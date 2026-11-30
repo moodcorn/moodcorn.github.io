@@ -1,0 +1,1353 @@
+{
+ "format": 1,
+ "version": 1,
+ "updated": "2026-11-30",
+ "items": [
+  {
+   "id": "harry-potter",
+   "names": {
+    "tr": "Harry Potter",
+    "en": "Harry Potter",
+    "es": "Harry Potter",
+    "pt": "Harry Potter",
+    "fr": "Harry Potter",
+    "ru": "Гарри Поттер"
+   },
+   "members": [
+    "harry-potter-philosophers-stone",
+    "harry-potter-chamber-of-secrets",
+    "harry-potter-prisoner-of-azkaban",
+    "harry-potter-goblet-of-fire",
+    "harry-potter-and-the-order",
+    "harry-potter-and-the-half-blood-prince",
+    "harry-potter-and-the-deathly",
+    "harry-potter-deathly-hallows-part-2"
+   ]
+  },
+  {
+   "id": "lord-of-the-rings",
+   "names": {
+    "tr": "Yüzüklerin Efendisi",
+    "en": "The Lord of the Rings",
+    "es": "El Señor de los Anillos",
+    "pt": "O Senhor dos Anéis",
+    "fr": "Le Seigneur des anneaux",
+    "ru": "Властелин колец"
+   },
+   "members": [
+    "lotr-fellowship",
+    "lotr-the-two-towers",
+    "lotr-return-of-the-king"
+   ],
+   "related": [
+    "the-hobbit"
+   ]
+  },
+  {
+   "id": "the-hobbit",
+   "names": {
+    "tr": "Hobbit",
+    "en": "The Hobbit",
+    "es": "El Hobbit",
+    "pt": "O Hobbit",
+    "fr": "Le Hobbit",
+    "ru": "Хоббит"
+   },
+   "members": [
+    "the-hobbit-an-unexpected-journey",
+    "hobbit-the-desolation-of-smaug",
+    "hobbit-the-battle-of-the-five-armies"
+   ],
+   "related": [
+    "lord-of-the-rings"
+   ]
+  },
+  {
+   "id": "star-wars",
+   "names": {
+    "tr": "Star Wars",
+    "en": "Star Wars",
+    "es": "Star Wars",
+    "pt": "Star Wars",
+    "fr": "Star Wars",
+    "ru": "Звёздные войны"
+   },
+   "members": [
+    "star-wars",
+    "the-empire-strikes-back",
+    "return-of-the-jedi",
+    "star-wars-the-phantom-menace",
+    "star-wars-attack-of-the-clones",
+    "star-wars-revenge-of-the-sith",
+    "star-wars-the-force-awakens",
+    "rogue-one-a-star-wars-story",
+    "star-wars-the-last-jedi",
+    "solo-a-star-wars-story",
+    "star-wars-the-rise-of-skywalker"
+   ]
+  },
+  {
+   "id": "avengers",
+   "names": {
+    "tr": "Yenilmezler",
+    "en": "The Avengers",
+    "es": "Los Vengadores",
+    "pt": "Os Vingadores",
+    "fr": "Avengers",
+    "ru": "Мстители"
+   },
+   "members": [
+    "the-avengers",
+    "avengers-age-of-ultron",
+    "avengers-infinity-war",
+    "avengers-endgame"
+   ],
+   "related": [
+    "iron-man",
+    "captain-america",
+    "thor",
+    "spider-man-holland",
+    "guardians-of-the-galaxy",
+    "black-panther",
+    "doctor-strange"
+   ]
+  },
+  {
+   "id": "iron-man",
+   "names": {
+    "tr": "Demir Adam",
+    "en": "Iron Man",
+    "es": "Iron Man",
+    "pt": "Homem de Ferro",
+    "fr": "Iron Man",
+    "ru": "Железный человек"
+   },
+   "members": [
+    "iron-man",
+    "iron-man-2",
+    "iron-man-3"
+   ],
+   "related": [
+    "avengers"
+   ]
+  },
+  {
+   "id": "captain-america",
+   "names": {
+    "tr": "Kaptan Amerika",
+    "en": "Captain America",
+    "es": "Capitán América",
+    "pt": "Capitão América",
+    "fr": "Captain America",
+    "ru": "Капитан Америка"
+   },
+   "members": [
+    "captain-america-the-first-avenger",
+    "captain-america-the-winter-soldier",
+    "captain-america-civil-war",
+    "captain-america-brave-new-world"
+   ],
+   "related": [
+    "avengers"
+   ]
+  },
+  {
+   "id": "thor",
+   "names": {
+    "tr": "Thor",
+    "en": "Thor",
+    "es": "Thor",
+    "pt": "Thor",
+    "fr": "Thor",
+    "ru": "Тор"
+   },
+   "members": [
+    "thor-2011",
+    "thor-the-dark-world",
+    "thor-ragnarok",
+    "thor-love-and-thunder"
+   ],
+   "related": [
+    "avengers"
+   ]
+  },
+  {
+   "id": "spider-man-holland",
+   "names": {
+    "tr": "Örümcek-Adam (Tom Holland)",
+    "en": "Spider-Man (Tom Holland)",
+    "es": "Spider-Man (Tom Holland)",
+    "pt": "Homem-Aranha (Tom Holland)",
+    "fr": "Spider-Man (Tom Holland)",
+    "ru": "Человек-паук (Том Холланд)"
+   },
+   "members": [
+    "spider-man-homecoming",
+    "spider-man-far-from-home",
+    "spider-man-no-way-home",
+    "spider-man-brand-new-day"
+   ],
+   "related": [
+    "avengers",
+    "spider-man-raimi",
+    "spider-verse"
+   ]
+  },
+  {
+   "id": "spider-man-raimi",
+   "names": {
+    "tr": "Örümcek Adam (Tobey Maguire)",
+    "en": "Spider-Man (Tobey Maguire)",
+    "es": "El Hombre Araña (Tobey Maguire)",
+    "pt": "Homem-Aranha (Tobey Maguire)",
+    "fr": "Spider-Man (Tobey Maguire)",
+    "ru": "Человек-паук (Тоби Магуайр)"
+   },
+   "members": [
+    "spider-man-2002",
+    "spider-man-2",
+    "spider-man-3"
+   ],
+   "related": [
+    "spider-man-holland",
+    "spider-verse"
+   ]
+  },
+  {
+   "id": "spider-verse",
+   "names": {
+    "tr": "Örümcek-Evreni",
+    "en": "Spider-Verse",
+    "es": "Spider-Verse",
+    "pt": "Aranhaverso",
+    "fr": "Spider-Verse",
+    "ru": "Через вселенные"
+   },
+   "members": [
+    "into-the-spider-verse",
+    "across-the-spider-verse"
+   ],
+   "related": [
+    "spider-man-holland",
+    "spider-man-raimi"
+   ]
+  },
+  {
+   "id": "guardians-of-the-galaxy",
+   "names": {
+    "tr": "Galaksinin Koruyucuları",
+    "en": "Guardians of the Galaxy",
+    "es": "Guardianes de la Galaxia",
+    "pt": "Guardiões da Galáxia",
+    "fr": "Les Gardiens de la Galaxie",
+    "ru": "Стражи Галактики"
+   },
+   "members": [
+    "guardians-of-the-galaxy",
+    "guardians-of-the-galaxy-vol-2",
+    "guardians-of-the-galaxy-vol-3"
+   ],
+   "related": [
+    "avengers"
+   ]
+  },
+  {
+   "id": "black-panther",
+   "names": {
+    "tr": "Black Panther",
+    "en": "Black Panther",
+    "es": "Black Panther",
+    "pt": "Pantera Negra",
+    "fr": "Black Panther",
+    "ru": "Чёрная пантера"
+   },
+   "members": [
+    "black-panther",
+    "black-panther-wakanda-forever"
+   ],
+   "related": [
+    "avengers"
+   ]
+  },
+  {
+   "id": "doctor-strange",
+   "names": {
+    "tr": "Doctor Strange",
+    "en": "Doctor Strange",
+    "es": "Doctor Strange",
+    "pt": "Doutor Estranho",
+    "fr": "Doctor Strange",
+    "ru": "Доктор Стрэндж"
+   },
+   "members": [
+    "doctor-strange",
+    "doctor-strange-multiverse-of-madness"
+   ],
+   "related": [
+    "avengers"
+   ]
+  },
+  {
+   "id": "x-men",
+   "names": {
+    "tr": "X-Men (2011–2019)",
+    "en": "X-Men (2011–2019)",
+    "es": "X-Men (2011–2019)",
+    "pt": "X-Men (2011–2019)",
+    "fr": "X-Men (2011–2019)",
+    "ru": "Люди Икс (2011–2019)"
+   },
+   "members": [
+    "x-men-first-class",
+    "x-men-days",
+    "x-men-apocalypse",
+    "x-men-dark-phoenix"
+   ],
+   "related": [
+    "deadpool"
+   ]
+  },
+  {
+   "id": "deadpool",
+   "names": {
+    "tr": "Deadpool",
+    "en": "Deadpool",
+    "es": "Deadpool",
+    "pt": "Deadpool",
+    "fr": "Deadpool",
+    "ru": "Дэдпул"
+   },
+   "members": [
+    "deadpool",
+    "deadpool-2",
+    "deadpool-and-wolverine"
+   ],
+   "related": [
+    "x-men"
+   ]
+  },
+  {
+   "id": "dark-knight",
+   "names": {
+    "tr": "Kara Şövalye üçlemesi",
+    "en": "The Dark Knight trilogy",
+    "es": "Trilogía de El caballero oscuro",
+    "pt": "Trilogia O Cavaleiro das Trevas",
+    "fr": "La trilogie The Dark Knight",
+    "ru": "Трилогия «Тёмный рыцарь»"
+   },
+   "members": [
+    "batman-begins",
+    "the-dark-knight",
+    "the-dark-knight-rises"
+   ]
+  },
+  {
+   "id": "joker",
+   "names": {
+    "tr": "Joker",
+    "en": "Joker",
+    "es": "Joker",
+    "pt": "Coringa",
+    "fr": "Joker",
+    "ru": "Джокер"
+   },
+   "members": [
+    "joker",
+    "joker-folie-a-deux"
+   ]
+  },
+  {
+   "id": "james-bond-craig",
+   "names": {
+    "tr": "James Bond (Daniel Craig)",
+    "en": "James Bond (Daniel Craig)",
+    "es": "James Bond (Daniel Craig)",
+    "pt": "James Bond (Daniel Craig)",
+    "fr": "James Bond (Daniel Craig)",
+    "ru": "Джеймс Бонд (Дэниел Крейг)"
+   },
+   "members": [
+    "casino-royale",
+    "quantum-of-solace",
+    "skyfall",
+    "spectre",
+    "no-time-to-die"
+   ]
+  },
+  {
+   "id": "the-matrix",
+   "names": {
+    "tr": "Matrix",
+    "en": "The Matrix",
+    "es": "Matrix",
+    "pt": "Matrix",
+    "fr": "Matrix",
+    "ru": "Матрица"
+   },
+   "members": [
+    "the-matrix",
+    "the-matrix-reloaded",
+    "the-matrix-revolutions",
+    "the-matrix-resurrections"
+   ]
+  },
+  {
+   "id": "the-godfather",
+   "names": {
+    "tr": "Baba",
+    "en": "The Godfather",
+    "es": "El padrino",
+    "pt": "O Poderoso Chefão",
+    "fr": "Le Parrain",
+    "ru": "Крёстный отец"
+   },
+   "members": [
+    "the-godfather",
+    "the-godfather-part-ii",
+    "the-godfather-part-iii"
+   ]
+  },
+  {
+   "id": "toy-story",
+   "names": {
+    "tr": "Oyuncak Hikayesi",
+    "en": "Toy Story",
+    "es": "Toy Story",
+    "pt": "Toy Story",
+    "fr": "Toy Story",
+    "ru": "История игрушек"
+   },
+   "members": [
+    "toy-story",
+    "toy-story-2",
+    "toy-story-3",
+    "toy-story-4",
+    "toy-story-5"
+   ]
+  },
+  {
+   "id": "pirates-of-the-caribbean",
+   "names": {
+    "tr": "Karayip Korsanları",
+    "en": "Pirates of the Caribbean",
+    "es": "Piratas del Caribe",
+    "pt": "Piratas do Caribe",
+    "fr": "Pirates des Caraïbes",
+    "ru": "Пираты Карибского моря"
+   },
+   "members": [
+    "pirates-black-pearl",
+    "pirates-dead-mans-chest",
+    "pirates-of-the-caribbean-at-world-s-end",
+    "pirates-of-the-caribbean-on-stranger-tides",
+    "pirates-of-the-caribbean-dead-men-tell-no-tales"
+   ]
+  },
+  {
+   "id": "fast-and-furious",
+   "names": {
+    "tr": "Hızlı ve Öfkeli",
+    "en": "Fast & Furious",
+    "es": "Rápidos y furiosos",
+    "pt": "Velozes e Furiosos",
+    "fr": "Fast and Furious",
+    "ru": "Форсаж"
+   },
+   "members": [
+    "the-fast-and-the-furious",
+    "2-fast-2-furious",
+    "fast-and-furious-tokyo-drift",
+    "fast-and-furious-2009",
+    "fast-five",
+    "fast-and-furious-6",
+    "furious-7",
+    "the-fate-of-the-furious",
+    "f9",
+    "fast-x"
+   ]
+  },
+  {
+   "id": "mission-impossible",
+   "names": {
+    "tr": "Görevimiz Tehlike",
+    "en": "Mission: Impossible",
+    "es": "Misión: Imposible",
+    "pt": "Missão: Impossível",
+    "fr": "Mission impossible",
+    "ru": "Миссия невыполнима"
+   },
+   "members": [
+    "mission-impossible-1996",
+    "mission-impossible-2",
+    "mission-impossible-iii",
+    "mission-impossible-ghost-protocol",
+    "mission-impossible-rogue-nation",
+    "mission-impossible-fallout",
+    "mission-impossible-dead-reckoning",
+    "mission-impossible-final-reckoning"
+   ]
+  },
+  {
+   "id": "jurassic-park",
+   "names": {
+    "tr": "Jurassic Park",
+    "en": "Jurassic Park",
+    "es": "Jurassic Park",
+    "pt": "Jurassic Park",
+    "fr": "Jurassic Park",
+    "ru": "Парк Юрского периода"
+   },
+   "members": [
+    "jurassic-park",
+    "lost-world-jurassic-park",
+    "jurassic-park-iii",
+    "jurassic-world",
+    "jurassic-world-fallen-kingdom",
+    "jurassic-world-dominion",
+    "jurassic-world-rebirth"
+   ]
+  },
+  {
+   "id": "hunger-games",
+   "names": {
+    "tr": "Açlık Oyunları",
+    "en": "The Hunger Games",
+    "es": "Los juegos del hambre",
+    "pt": "Jogos Vorazes",
+    "fr": "Hunger Games",
+    "ru": "Голодные игры"
+   },
+   "members": [
+    "the-hunger-games",
+    "the-hunger-games-catching-fire",
+    "hunger-games-mockingjay-part-1",
+    "hunger-games-mockingjay-part-2",
+    "hunger-games-the-ballad-of"
+   ]
+  },
+  {
+   "id": "planet-of-the-apes",
+   "names": {
+    "tr": "Maymunlar Cehennemi (2011–2024)",
+    "en": "Planet of the Apes (2011–2024)",
+    "es": "El planeta de los simios (2011–2024)",
+    "pt": "Planeta dos Macacos (2011–2024)",
+    "fr": "La Planète des singes (2011–2024)",
+    "ru": "Планета обезьян (2011–2024)"
+   },
+   "members": [
+    "rise-of-the-planet-of-the-apes",
+    "dawn-of-the-planet-of-the-apes",
+    "war-for-the-planet-of-the-apes",
+    "kingdom-of-the-planet-of-the-apes"
+   ]
+  },
+  {
+   "id": "despicable-me",
+   "names": {
+    "tr": "Çılgın Hırsız ve Minyonlar",
+    "en": "Despicable Me & Minions",
+    "es": "Mi villano favorito y los Minions",
+    "pt": "Meu Malvado Favorito e Minions",
+    "fr": "Moi, moche et méchant et les Minions",
+    "ru": "Гадкий я и Миньоны"
+   },
+   "members": [
+    "despicable-me",
+    "despicable-me-2",
+    "minions",
+    "despicable-me-3",
+    "minions-the-rise-of-gru",
+    "despicable-me-4"
+   ]
+  },
+  {
+   "id": "bourne",
+   "names": {
+    "tr": "Bourne",
+    "en": "Bourne",
+    "es": "Bourne",
+    "pt": "Bourne",
+    "fr": "Jason Bourne",
+    "ru": "Борн"
+   },
+   "members": [
+    "the-bourne-identity",
+    "bourne-supremacy",
+    "bourne-ultimatum",
+    "the-bourne-legacy",
+    "jason-bourne"
+   ]
+  },
+  {
+   "id": "the-conjuring",
+   "names": {
+    "tr": "Korku Seansı",
+    "en": "The Conjuring",
+    "es": "El conjuro",
+    "pt": "Invocação do Mal",
+    "fr": "Conjuring",
+    "ru": "Заклятие"
+   },
+   "members": [
+    "the-conjuring",
+    "the-conjuring-2",
+    "the-conjuring-the-devil-made-me-do-it",
+    "the-conjuring-last-rites"
+   ]
+  },
+  {
+   "id": "indiana-jones",
+   "names": {
+    "tr": "Indiana Jones",
+    "en": "Indiana Jones",
+    "es": "Indiana Jones",
+    "pt": "Indiana Jones",
+    "fr": "Indiana Jones",
+    "ru": "Индиана Джонс"
+   },
+   "members": [
+    "raiders-of-the-lost-ark",
+    "indiana-jones-and-the-temple-of-doom",
+    "indiana-jones-last-crusade",
+    "indiana-jones-kingdom-of-the-crystal-skull",
+    "indiana-jones-and-the-dial-of-destiny"
+   ]
+  },
+  {
+   "id": "shrek",
+   "names": {
+    "tr": "Shrek",
+    "en": "Shrek",
+    "es": "Shrek",
+    "pt": "Shrek",
+    "fr": "Shrek",
+    "ru": "Шрэк"
+   },
+   "members": [
+    "shrek",
+    "shrek-2",
+    "shrek-the-third",
+    "shrek-forever-after"
+   ]
+  },
+  {
+   "id": "how-to-train-your-dragon",
+   "names": {
+    "tr": "Ejderhanı Nasıl Eğitirsin",
+    "en": "How to Train Your Dragon",
+    "es": "Cómo entrenar a tu dragón",
+    "pt": "Como Treinar o Seu Dragão",
+    "fr": "Dragons",
+    "ru": "Как приручить дракона"
+   },
+   "members": [
+    "how-to-train-your-dragon",
+    "httyd-2",
+    "httyd-the-hidden-world"
+   ]
+  },
+  {
+   "id": "back-to-the-future",
+   "names": {
+    "tr": "Geleceğe Dönüş",
+    "en": "Back to the Future",
+    "es": "Regreso al futuro",
+    "pt": "De Volta para o Futuro",
+    "fr": "Retour vers le futur",
+    "ru": "Назад в будущее"
+   },
+   "members": [
+    "back-to-the-future",
+    "back-to-the-future-part-ii",
+    "back-to-the-future-part-iii"
+   ]
+  },
+  {
+   "id": "john-wick",
+   "names": {
+    "tr": "John Wick",
+    "en": "John Wick",
+    "es": "John Wick",
+    "pt": "John Wick",
+    "fr": "John Wick",
+    "ru": "Джон Уик"
+   },
+   "members": [
+    "john-wick",
+    "john-wick-chapter-2",
+    "john-wick-chapter-3",
+    "john-wick-chapter-4"
+   ]
+  },
+  {
+   "id": "alien",
+   "names": {
+    "tr": "Yaratık",
+    "en": "Alien",
+    "es": "Alien",
+    "pt": "Alien",
+    "fr": "Alien",
+    "ru": "Чужой"
+   },
+   "members": [
+    "alien",
+    "aliens",
+    "alien-3",
+    "alien-resurrection",
+    "prometheus",
+    "alien-covenant",
+    "alien-romulus"
+   ]
+  },
+  {
+   "id": "terminator",
+   "names": {
+    "tr": "Terminatör",
+    "en": "The Terminator",
+    "es": "Terminator",
+    "pt": "O Exterminador do Futuro",
+    "fr": "Terminator",
+    "ru": "Терминатор"
+   },
+   "members": [
+    "the-terminator",
+    "terminator-2",
+    "terminator-3",
+    "terminator-salvation",
+    "terminator-genisys",
+    "terminator-dark-fate"
+   ]
+  },
+  {
+   "id": "mad-max",
+   "names": {
+    "tr": "Mad Max",
+    "en": "Mad Max",
+    "es": "Mad Max",
+    "pt": "Mad Max",
+    "fr": "Mad Max",
+    "ru": "Безумный Макс"
+   },
+   "members": [
+    "mad-max-1979",
+    "mad-max-2",
+    "mad-max-beyond-thunderdome",
+    "mad-max-fury-road",
+    "furiosa"
+   ]
+  },
+  {
+   "id": "ghostbusters",
+   "names": {
+    "tr": "Hayalet Avcıları",
+    "en": "Ghostbusters",
+    "es": "Cazafantasmas",
+    "pt": "Os Caça-Fantasmas",
+    "fr": "SOS Fantômes",
+    "ru": "Охотники за привидениями"
+   },
+   "members": [
+    "ghostbusters",
+    "ghostbusters-ii",
+    "ghostbusters-afterlife",
+    "ghostbusters-frozen-empire"
+   ]
+  },
+  {
+   "id": "kingsman",
+   "names": {
+    "tr": "Kingsman",
+    "en": "Kingsman",
+    "es": "Kingsman",
+    "pt": "Kingsman",
+    "fr": "Kingsman",
+    "ru": "Kingsman"
+   },
+   "members": [
+    "kingsman-the-secret-service",
+    "kingsman-the-golden-circle",
+    "the-kings-man"
+   ]
+  },
+  {
+   "id": "28-days-later",
+   "names": {
+    "tr": "28 Gün Sonra",
+    "en": "28 Days Later",
+    "es": "28 días después",
+    "pt": "Extermínio",
+    "fr": "28 jours plus tard",
+    "ru": "28 дней спустя"
+   },
+   "members": [
+    "28-days-later",
+    "28-weeks-later",
+    "28-years-later",
+    "28-years-later-the-bone-temple"
+   ]
+  },
+  {
+   "id": "a-quiet-place",
+   "names": {
+    "tr": "Sessiz Bir Yer",
+    "en": "A Quiet Place",
+    "es": "Un lugar en silencio",
+    "pt": "Um Lugar Silencioso",
+    "fr": "Sans un bruit",
+    "ru": "Тихое место"
+   },
+   "members": [
+    "a-quiet-place",
+    "a-quiet-place-part-ii",
+    "a-quiet-place-day-one"
+   ]
+  },
+  {
+   "id": "final-destination",
+   "names": {
+    "tr": "Son Durak",
+    "en": "Final Destination",
+    "es": "Destino final",
+    "pt": "Premonição",
+    "fr": "Destination finale",
+    "ru": "Пункт назначения"
+   },
+   "members": [
+    "final-destination",
+    "final-destination-2",
+    "final-destination-3",
+    "the-final-destination",
+    "final-destination-5",
+    "final-destination-bloodlines"
+   ]
+  },
+  {
+   "id": "now-you-see-me",
+   "names": {
+    "tr": "Sihirbazlar Çetesi",
+    "en": "Now You See Me",
+    "es": "Ahora me ves",
+    "pt": "Truque de Mestre",
+    "fr": "Insaisissables",
+    "ru": "Иллюзия обмана"
+   },
+   "members": [
+    "now-you-see-me",
+    "now-you-see-me-2",
+    "now-you-see-me-now-you-dont"
+   ]
+  },
+  {
+   "id": "ice-age",
+   "names": {
+    "tr": "Buz Devri",
+    "en": "Ice Age",
+    "es": "La era de hielo",
+    "pt": "A Era do Gelo",
+    "fr": "L'Âge de glace",
+    "ru": "Ледниковый период"
+   },
+   "members": [
+    "ice-age",
+    "ice-age-the-meltdown",
+    "ice-age-dawn-of-the-dinosaurs",
+    "ice-age-continental-drift",
+    "ice-age-collision-course"
+   ]
+  },
+  {
+   "id": "creed",
+   "names": {
+    "tr": "Creed",
+    "en": "Creed",
+    "es": "Creed",
+    "pt": "Creed",
+    "fr": "Creed",
+    "ru": "Крид"
+   },
+   "members": [
+    "creed",
+    "creed-ii",
+    "creed-iii"
+   ]
+  },
+  {
+   "id": "before-trilogy",
+   "names": {
+    "tr": "Gün Doğmadan üçlemesi",
+    "en": "The Before trilogy",
+    "es": "Trilogía Antes del amanecer",
+    "pt": "Trilogia Antes do Amanhecer",
+    "fr": "La trilogie Before",
+    "ru": "Трилогия «Перед рассветом»"
+   },
+   "members": [
+    "before-sunrise",
+    "before-sunset",
+    "before-midnight"
+   ]
+  },
+  {
+   "id": "transformers",
+   "names": {
+    "tr": "Transformers (Michael Bay)",
+    "en": "Transformers (Michael Bay)",
+    "es": "Transformers (Michael Bay)",
+    "pt": "Transformers (Michael Bay)",
+    "fr": "Transformers (Michael Bay)",
+    "ru": "Трансформеры (Майкл Бэй)"
+   },
+   "members": [
+    "transformers-2007",
+    "transformers-revenge-of-the-fallen",
+    "transformers-dark-of-the-moon",
+    "transformers-age-of-extinction",
+    "transformers-the-last-knight"
+   ]
+  },
+  {
+   "id": "the-lion-king-2019",
+   "names": {
+    "tr": "Aslan Kral (2019)",
+    "en": "The Lion King (2019)",
+    "es": "El rey león (2019)",
+    "pt": "O Rei Leão (2019)",
+    "fr": "Le Roi lion (2019)",
+    "ru": "Король Лев (2019)"
+   },
+   "members": [
+    "the-lion-king-2019",
+    "mufasa"
+   ]
+  },
+  {
+   "id": "avatar",
+   "names": {
+    "tr": "Avatar",
+    "en": "Avatar",
+    "es": "Avatar",
+    "pt": "Avatar",
+    "fr": "Avatar",
+    "ru": "Аватар"
+   },
+   "members": [
+    "avatar",
+    "avatar-the-way-of-water",
+    "avatar-fire-and-ash"
+   ]
+  },
+  {
+   "id": "dune",
+   "names": {
+    "tr": "Dune",
+    "en": "Dune",
+    "es": "Dune",
+    "pt": "Duna",
+    "fr": "Dune",
+    "ru": "Дюна"
+   },
+   "members": [
+    "dune",
+    "dune-part-two"
+   ]
+  },
+  {
+   "id": "paddington",
+   "names": {
+    "tr": "Paddington",
+    "en": "Paddington",
+    "es": "Paddington",
+    "pt": "Paddington",
+    "fr": "Paddington",
+    "ru": "Приключения Паддингтона"
+   },
+   "members": [
+    "paddington",
+    "paddington-2",
+    "paddington-in-peru"
+   ]
+  },
+  {
+   "id": "kung-fu-panda",
+   "names": {
+    "tr": "Kung Fu Panda",
+    "en": "Kung Fu Panda",
+    "es": "Kung Fu Panda",
+    "pt": "Kung Fu Panda",
+    "fr": "Kung Fu Panda",
+    "ru": "Кунг-фу панда"
+   },
+   "members": [
+    "kung-fu-panda",
+    "kung-fu-panda-2",
+    "kung-fu-panda-3",
+    "kung-fu-panda-4"
+   ]
+  },
+  {
+   "id": "frozen",
+   "names": {
+    "tr": "Karlar Ülkesi",
+    "en": "Frozen",
+    "es": "Frozen",
+    "pt": "Frozen",
+    "fr": "La Reine des neiges",
+    "ru": "Холодное сердце"
+   },
+   "members": [
+    "frozen",
+    "frozen-ii"
+   ]
+  },
+  {
+   "id": "the-incredibles",
+   "names": {
+    "tr": "İnanılmaz Aile",
+    "en": "The Incredibles",
+    "es": "Los Increíbles",
+    "pt": "Os Incríveis",
+    "fr": "Les Indestructibles",
+    "ru": "Суперсемейка"
+   },
+   "members": [
+    "the-incredibles",
+    "incredibles-2"
+   ]
+  },
+  {
+   "id": "inside-out",
+   "names": {
+    "tr": "Ters Yüz",
+    "en": "Inside Out",
+    "es": "Del revés",
+    "pt": "Divertida Mente",
+    "fr": "Vice-versa",
+    "ru": "Головоломка"
+   },
+   "members": [
+    "inside-out",
+    "inside-out-2"
+   ]
+  },
+  {
+   "id": "monsters-inc",
+   "names": {
+    "tr": "Sevimli Canavarlar",
+    "en": "Monsters, Inc.",
+    "es": "Monstruos, S.A.",
+    "pt": "Monstros S.A.",
+    "fr": "Monstres et Cie",
+    "ru": "Корпорация монстров"
+   },
+   "members": [
+    "monsters-inc",
+    "monsters-university"
+   ]
+  },
+  {
+   "id": "finding-nemo",
+   "names": {
+    "tr": "Kayıp Balık Nemo",
+    "en": "Finding Nemo",
+    "es": "Buscando a Nemo",
+    "pt": "Procurando Nemo",
+    "fr": "Le Monde de Nemo",
+    "ru": "В поисках Немо"
+   },
+   "members": [
+    "finding-nemo",
+    "finding-dory"
+   ]
+  },
+  {
+   "id": "zootopia",
+   "names": {
+    "tr": "Zootropolis",
+    "en": "Zootopia",
+    "es": "Zootopia",
+    "pt": "Zootopia",
+    "fr": "Zootopie",
+    "ru": "Зверополис"
+   },
+   "members": [
+    "zootopia",
+    "zootopia-2"
+   ]
+  },
+  {
+   "id": "moana",
+   "names": {
+    "tr": "Moana",
+    "en": "Moana",
+    "es": "Vaiana",
+    "pt": "Moana",
+    "fr": "Vaiana",
+    "ru": "Моана"
+   },
+   "members": [
+    "moana",
+    "moana-2"
+   ]
+  },
+  {
+   "id": "top-gun",
+   "names": {
+    "tr": "Top Gun",
+    "en": "Top Gun",
+    "es": "Top Gun",
+    "pt": "Top Gun",
+    "fr": "Top Gun",
+    "ru": "Лучший стрелок"
+   },
+   "members": [
+    "top-gun",
+    "top-gun-maverick"
+   ]
+  },
+  {
+   "id": "gladiator",
+   "names": {
+    "tr": "Gladyatör",
+    "en": "Gladiator",
+    "es": "Gladiator",
+    "pt": "Gladiador",
+    "fr": "Gladiator",
+    "ru": "Гладиатор"
+   },
+   "members": [
+    "gladiator",
+    "gladiator-ii"
+   ]
+  },
+  {
+   "id": "kill-bill",
+   "names": {
+    "tr": "Kill Bill",
+    "en": "Kill Bill",
+    "es": "Kill Bill",
+    "pt": "Kill Bill",
+    "fr": "Kill Bill",
+    "ru": "Убить Билла"
+   },
+   "members": [
+    "kill-bill",
+    "kill-bill-vol-2"
+   ]
+  },
+  {
+   "id": "sherlock-holmes",
+   "names": {
+    "tr": "Sherlock Holmes (Guy Ritchie)",
+    "en": "Sherlock Holmes (Guy Ritchie)",
+    "es": "Sherlock Holmes (Guy Ritchie)",
+    "pt": "Sherlock Holmes (Guy Ritchie)",
+    "fr": "Sherlock Holmes (Guy Ritchie)",
+    "ru": "Шерлок Холмс (Гай Ричи)"
+   },
+   "members": [
+    "sherlock-holmes-2009",
+    "sherlock-holmes-a-game-of-shadows"
+   ]
+  },
+  {
+   "id": "oceans",
+   "names": {
+    "tr": "Ocean's",
+    "en": "Ocean's",
+    "es": "Ocean's",
+    "pt": "Onze Homens e um Segredo",
+    "fr": "Ocean's",
+    "ru": "Друзья Оушена"
+   },
+   "members": [
+    "oceans-eleven",
+    "ocean-s-twelve",
+    "ocean-s-thirteen"
+   ]
+  },
+  {
+   "id": "knives-out",
+   "names": {
+    "tr": "Bıçaklar Çekildi",
+    "en": "Knives Out",
+    "es": "Puñales por la espalda",
+    "pt": "Entre Facas e Segredos",
+    "fr": "À couteaux tirés",
+    "ru": "Достать ножи"
+   },
+   "members": [
+    "knives-out",
+    "glass-onion",
+    "wake-up-dead-man-a-knives-out-mystery"
+   ]
+  },
+  {
+   "id": "jumanji",
+   "names": {
+    "tr": "Jumanji",
+    "en": "Jumanji",
+    "es": "Jumanji",
+    "pt": "Jumanji",
+    "fr": "Jumanji",
+    "ru": "Джуманджи"
+   },
+   "members": [
+    "jumanji",
+    "jumanji-welcome-to-the-jungle",
+    "jumanji-the-next-level"
+   ]
+  },
+  {
+   "id": "jump-street",
+   "names": {
+    "tr": "Jump Street",
+    "en": "Jump Street",
+    "es": "Infiltrados",
+    "pt": "Anjos da Lei",
+    "fr": "21 Jump Street",
+    "ru": "Мачо и ботан"
+   },
+   "members": [
+    "21-jump-street",
+    "22-jump-street"
+   ]
+  },
+  {
+   "id": "mamma-mia",
+   "names": {
+    "tr": "Mamma Mia!",
+    "en": "Mamma Mia!",
+    "es": "Mamma Mia!",
+    "pt": "Mamma Mia!",
+    "fr": "Mamma Mia!",
+    "ru": "Mamma Mia!"
+   },
+   "members": [
+    "mamma-mia",
+    "mamma-mia-here-we-go-again"
+   ]
+  },
+  {
+   "id": "home-alone",
+   "names": {
+    "tr": "Evde Tek Başına",
+    "en": "Home Alone",
+    "es": "Solo en casa",
+    "pt": "Esqueceram de Mim",
+    "fr": "Maman, j'ai raté l'avion",
+    "ru": "Один дома"
+   },
+   "members": [
+    "home-alone",
+    "home-alone-2"
+   ]
+  },
+  {
+   "id": "blade-runner",
+   "names": {
+    "tr": "Blade Runner",
+    "en": "Blade Runner",
+    "es": "Blade Runner",
+    "pt": "Blade Runner",
+    "fr": "Blade Runner",
+    "ru": "Бегущий по лезвию"
+   },
+   "members": [
+    "blade-runner",
+    "blade-runner-2049"
+   ]
+  },
+  {
+   "id": "wicked",
+   "names": {
+    "tr": "Wicked",
+    "en": "Wicked",
+    "es": "Wicked",
+    "pt": "Wicked",
+    "fr": "Wicked",
+    "ru": "Злая"
+   },
+   "members": [
+    "wicked",
+    "wicked-for-good"
+   ]
+  },
+  {
+   "id": "super-mario",
+   "names": {
+    "tr": "Süper Mario",
+    "en": "Super Mario",
+    "es": "Super Mario",
+    "pt": "Super Mario",
+    "fr": "Super Mario",
+    "ru": "Супербратья Марио"
+   },
+   "members": [
+    "the-super-mario-bros-movie",
+    "the-super-mario-galaxy-movie"
+   ]
+  },
+  {
+   "id": "happy-death-day",
+   "names": {
+    "tr": "Ölüm Günün Kutlu Olsun",
+    "en": "Happy Death Day",
+    "es": "Feliz día de tu muerte",
+    "pt": "A Morte Te Dá Parabéns",
+    "fr": "Happy Birthdead",
+    "ru": "Счастливого дня смерти"
+   },
+   "members": [
+    "happy-death-day",
+    "happy-death-day-2u"
+   ]
+  },
+  {
+   "id": "devil-wears-prada",
+   "names": {
+    "tr": "Şeytan Marka Giyer",
+    "en": "The Devil Wears Prada",
+    "es": "El diablo viste de Prada",
+    "pt": "O Diabo Veste Prada",
+    "fr": "Le Diable s'habille en Prada",
+    "ru": "Дьявол носит Prada"
+   },
+   "members": [
+    "the-devil-wears-prada",
+    "the-devil-wears-prada-2"
+   ]
+  },
+  {
+   "id": "the-bad-guys",
+   "names": {
+    "tr": "Kötü Çocuklar",
+    "en": "The Bad Guys",
+    "es": "Los tipos malos",
+    "pt": "Os Caras Malvados",
+    "fr": "Les Bad Guys",
+    "ru": "Плохие парни"
+   },
+   "members": [
+    "the-bad-guys",
+    "the-bad-guys-2"
+   ]
+  },
+  {
+   "id": "wallace-and-gromit",
+   "names": {
+    "tr": "Wallace ve Gromit",
+    "en": "Wallace & Gromit",
+    "es": "Wallace y Gromit",
+    "pt": "Wallace & Gromit",
+    "fr": "Wallace et Gromit",
+    "ru": "Уоллес и Громит"
+   },
+   "members": [
+    "wallace-and-gromit-were-rabbit",
+    "wallace-and-gromit-vengeance-most-fowl"
+   ]
+  }
+ ]
+}
