@@ -1,0 +1,1062 @@
+{
+  "format": 1,
+  "version": 1,
+  "updated": "2026-11-30",
+  "items": [
+    {
+      "id": "cakallarla-dans-8",
+      "title": "Çakallarla Dans 8: Şututgart Çıkarması",
+      "release": "2026-11-06",
+      "releases": {
+        "TR": "2026-11-06"
+      },
+      "genres": [
+        "comedy"
+      ],
+      "moods": {
+        "happy": 3.5,
+        "laugh": 4.5,
+        "heartwarming": 2.5,
+        "cry": 0.5,
+        "romantic": 0.5,
+        "nostalgia": 2,
+        "adrenaline": 1,
+        "adventure": 2,
+        "suspense": 0.5,
+        "horror": 0,
+        "mind_bending": 0,
+        "inspiring": 1,
+        "unwind": 3.5
+      },
+      "age": 13,
+      "summary": {
+        "tr": "Bildik ekip bu kez yolu Stuttgart'a uzanan bir maceraya atılıyor; serinin sevilen mahalle komedisi kaldığı yerden sürüyor.",
+        "en": "The familiar gang heads off on an adventure that takes them all the way to Stuttgart in the latest chapter of the popular Turkish comedy series.",
+        "es": "La pandilla de siempre se embarca en una aventura que la lleva hasta Stuttgart, en una nueva entrega de esta popular comedia turca.",
+        "pt": "A turma de sempre parte numa aventura que a leva até Stuttgart, em mais um capítulo desta popular comédia turca.",
+        "fr": "La bande habituelle se lance dans une aventure qui la mène jusqu'à Stuttgart, nouvel épisode de cette comédie turque populaire.",
+        "ru": "Знакомая компания отправляется в приключение, которое приводит её в Штутгарт, — новая часть популярной турецкой комедии."
+      }
+    },
+    {
+      "id": "the-cat-in-the-hat-2026",
+      "title": "The Cat in the Hat",
+      "titles": {
+        "tr": "Şapkalı Kedi"
+      },
+      "release": "2026-11-06",
+      "genres": [
+        "animation",
+        "family",
+        "comedy"
+      ],
+      "moods": {
+        "happy": 4.5,
+        "laugh": 4,
+        "heartwarming": 3,
+        "cry": 0.5,
+        "romantic": 0,
+        "nostalgia": 2.5,
+        "adrenaline": 1.5,
+        "adventure": 3,
+        "suspense": 0.5,
+        "horror": 0,
+        "mind_bending": 0.5,
+        "inspiring": 1.5,
+        "unwind": 3.5
+      },
+      "director": "Erica Rivinoja, Alessandro Carloni",
+      "summary": {
+        "tr": "Dr. Seuss'un ünlü şapkalı kedisi, sıkıcı bir günü kahkahalı bir kaosa çeviren yeni bir animasyonla beyaz perdede.",
+        "en": "Dr. Seuss's famous hat-wearing cat returns in a new animated film that turns a dull day into joyful chaos.",
+        "es": "El famoso gato con sombrero del Dr. Seuss vuelve en una nueva película animada que convierte un día aburrido en un caos divertidísimo.",
+        "pt": "O famoso gato de chapéu do Dr. Seuss volta numa nova animação que transforma um dia chato num caos divertido.",
+        "fr": "Le célèbre chat chapeauté du Dr Seuss revient dans un nouveau film d'animation qui transforme une journée ennuyeuse en joyeux chaos.",
+        "ru": "Знаменитый кот в шляпе доктора Сьюза возвращается в новом мультфильме и превращает скучный день в весёлый хаос."
+      }
+    },
+    {
+      "id": "ebenezer-2026",
+      "title": "Ebenezer",
+      "titles": {
+        "tr": "Ebenezer: Bir Noel Şarkısı"
+      },
+      "release": "2026-11-13",
+      "genres": [
+        "drama",
+        "fantasy"
+      ],
+      "moods": {
+        "happy": 2,
+        "laugh": 0.5,
+        "heartwarming": 3.5,
+        "cry": 2.5,
+        "romantic": 0.5,
+        "nostalgia": 3,
+        "adrenaline": 0.5,
+        "adventure": 1.5,
+        "suspense": 2.5,
+        "horror": 2.5,
+        "mind_bending": 1,
+        "inspiring": 3.5,
+        "unwind": 1
+      },
+      "director": "Ti West",
+      "summary": {
+        "tr": "Charles Dickens'ın Noel Şarkısı'na yeni bir bakış: cimri Ebenezer Scrooge, Noel gecesi hayaletlerin ziyaretiyle hayatına yeniden bakmak zorunda kalır.",
+        "en": "A new take on Charles Dickens's A Christmas Carol: miserly Ebenezer Scrooge is visited by ghosts on Christmas Eve and made to look back on his life.",
+        "es": "Nueva versión de Cuento de Navidad de Charles Dickens: el avaro Ebenezer Scrooge recibe la visita de fantasmas en Nochebuena y debe mirar su vida de frente.",
+        "pt": "Nova versão de Um Conto de Natal, de Charles Dickens: o avarento Ebenezer Scrooge recebe a visita de fantasmas na véspera de Natal e é obrigado a rever a sua vida.",
+        "fr": "Nouvelle adaptation du Conte de Noël de Charles Dickens : l'avare Ebenezer Scrooge reçoit la visite de fantômes la veille de Noël et doit revoir sa vie.",
+        "ru": "Новый взгляд на «Рождественскую песнь» Диккенса: скупца Эбенезера Скруджа в сочельник навещают призраки, и ему приходится заново взглянуть на свою жизнь."
+      }
+    },
+    {
+      "id": "hunger-games-sunrise-on-the-reaping",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "titles": {
+        "tr": "Açlık Oyunları: Hasatta Gündoğumu"
+      },
+      "release": "2026-11-20",
+      "genres": [
+        "action",
+        "adventure",
+        "sci_fi"
+      ],
+      "moods": {
+        "happy": 0.5,
+        "laugh": 0,
+        "heartwarming": 1,
+        "cry": 3,
+        "romantic": 1,
+        "nostalgia": 0.5,
+        "adrenaline": 4,
+        "adventure": 3.5,
+        "suspense": 4.5,
+        "horror": 1.5,
+        "mind_bending": 1.5,
+        "inspiring": 3,
+        "unwind": 0
+      },
+      "director": "Francis Lawrence",
+      "cast": [
+        "Joseph Zada",
+        "Jesse Plemons",
+        "Elle Fanning"
+      ],
+      "summary": {
+        "tr": "Serinin öncesi: genç Haymitch Abernathy, Capitol'ün acımasız 50. Açlık Oyunları'na seçilir ve hayatta kalmanın yolunu arar.",
+        "en": "A prequel: young Haymitch Abernathy is chosen for the brutal 50th Hunger Games and has to find a way to survive.",
+        "es": "Una precuela: el joven Haymitch Abernathy es elegido para los brutales 50.º Juegos del Hambre y debe encontrar la forma de sobrevivir.",
+        "pt": "Uma prequela: o jovem Haymitch Abernathy é escolhido para os brutais 50.º Jogos Vorazes e precisa encontrar um jeito de sobreviver.",
+        "fr": "Un préquel : le jeune Haymitch Abernathy est désigné pour les impitoyables 50es Hunger Games et doit trouver un moyen de survivre.",
+        "ru": "Приквел: юного Хеймитча Эбернети выбирают для жестоких 50-х Голодных игр, и ему нужно найти способ выжить."
+      }
+    },
+    {
+      "id": "ask-tesadufleri-sever-3",
+      "title": "Aşk Tesadüfleri Sever 3",
+      "release": "2026-11-20",
+      "releases": {
+        "TR": "2026-11-20"
+      },
+      "genres": [
+        "romance",
+        "drama"
+      ],
+      "moods": {
+        "happy": 3,
+        "laugh": 1.5,
+        "heartwarming": 3.5,
+        "cry": 3,
+        "romantic": 5,
+        "nostalgia": 3,
+        "adrenaline": 0,
+        "adventure": 0.5,
+        "suspense": 1,
+        "horror": 0,
+        "mind_bending": 1,
+        "inspiring": 2,
+        "unwind": 2.5
+      },
+      "director": "Ömer Faruk Sorak",
+      "cast": [
+        "Mehmet Günsür",
+        "Devrim Özkan"
+      ],
+      "summary": {
+        "tr": "Tesadüflerle örülü aşk hikâyesi yıllar sonra yeni bir bölümle dönüyor; kader bu kez de iki yolu kesiştiriyor.",
+        "en": "The Turkish romance built on coincidences returns years later with a new chapter in which fate crosses two paths once more.",
+        "es": "El romance turco tejido de casualidades vuelve años después con un nuevo capítulo en el que el destino cruza otra vez dos caminos.",
+        "pt": "O romance turco feito de coincidências volta anos depois com um novo capítulo em que o destino cruza dois caminhos outra vez.",
+        "fr": "La romance turque tissée de coïncidences revient des années plus tard avec un nouveau chapitre où le destin croise à nouveau deux chemins.",
+        "ru": "Турецкая романтическая история, сотканная из совпадений, возвращается спустя годы: судьба снова сводит два пути."
+      }
+    },
+    {
+      "id": "hexed-2026",
+      "title": "Hexed",
+      "release": "2026-11-25",
+      "genres": [
+        "animation",
+        "family",
+        "fantasy"
+      ],
+      "moods": {
+        "happy": 4,
+        "laugh": 3,
+        "heartwarming": 4,
+        "cry": 1.5,
+        "romantic": 0.5,
+        "nostalgia": 1,
+        "adrenaline": 2.5,
+        "adventure": 4,
+        "suspense": 1.5,
+        "horror": 0.5,
+        "mind_bending": 1,
+        "inspiring": 3,
+        "unwind": 2.5
+      },
+      "director": "Fawn Veerasunthorn, Jason Hand",
+      "cast": [
+        "Hailee Steinfeld",
+        "Rashida Jones",
+        "Jodie Foster"
+      ],
+      "summary": {
+        "tr": "Genç Billie'nin gizli büyüsü kazara açığa çıkar ve onu banliyöden Hexe adlı büyülü bir dünyaya taşır; bir anne-kız macerası başlar.",
+        "en": "Teenager Billie's secret magic is accidentally unleashed, pulling her from the suburbs into a magical world called Hexe in a mother-daughter adventure.",
+        "es": "La magia secreta de la adolescente Billie se desata por accidente y la lleva de las afueras a un mundo mágico llamado Hexe, en una aventura de madre e hija.",
+        "pt": "A magia secreta da adolescente Billie desperta por acidente e a leva do subúrbio para um mundo mágico chamado Hexe, numa aventura de mãe e filha.",
+        "fr": "La magie secrète de l'adolescente Billie se réveille par accident et l'entraîne de sa banlieue vers un monde enchanté appelé Hexe, dans une aventure mère-fille.",
+        "ru": "Тайная магия девочки-подростка Билли случайно вырывается наружу и переносит её из пригорода в волшебный мир Хексе — приключение мамы и дочки."
+      }
+    },
+    {
+      "id": "focker-in-law",
+      "title": "Focker In-Law",
+      "release": "2026-11-25",
+      "genres": [
+        "comedy"
+      ],
+      "moods": {
+        "happy": 3.5,
+        "laugh": 5,
+        "heartwarming": 2.5,
+        "cry": 0.5,
+        "romantic": 1.5,
+        "nostalgia": 3,
+        "adrenaline": 0.5,
+        "adventure": 0.5,
+        "suspense": 0.5,
+        "horror": 0,
+        "mind_bending": 0,
+        "inspiring": 0.5,
+        "unwind": 4
+      },
+      "director": "John Hamburg",
+      "cast": [
+        "Robert De Niro",
+        "Ben Stiller",
+        "Ariana Grande"
+      ],
+      "summary": {
+        "tr": "Greg Focker bu kez kayınpeder koltuğunda: oğlu Henry, ailenin hiç beklemediği güçlü karakterli bir kızla evlenmeye karar verince kaos başlar.",
+        "en": "This time Greg Focker is the father-in-law: when his son Henry decides to marry a strong-willed woman nobody saw coming, chaos follows.",
+        "es": "Ahora Greg Focker es el suegro: cuando su hijo Henry decide casarse con una mujer de carácter que nadie esperaba, empieza el caos.",
+        "pt": "Agora Greg Focker é o sogro: quando o filho Henry decide se casar com uma mulher de personalidade forte que ninguém esperava, o caos começa.",
+        "fr": "Cette fois, c'est Greg Focker le beau-père : quand son fils Henry décide d'épouser une femme au caractère bien trempé que personne n'attendait, c'est le chaos.",
+        "ru": "Теперь тесть — Грег Факер: когда его сын Генри решает жениться на девушке с сильным характером, которую никто не ждал, начинается хаос."
+      }
+    },
+    {
+      "id": "asterix-royaume-de-nubie",
+      "title": "Astérix – Le Royaume de Nubie",
+      "release": "2026-12-02",
+      "releases": {
+        "FR": "2026-12-02"
+      },
+      "genres": [
+        "animation",
+        "comedy",
+        "adventure"
+      ],
+      "moods": {
+        "happy": 4.5,
+        "laugh": 4.5,
+        "heartwarming": 3,
+        "cry": 0.5,
+        "romantic": 0.5,
+        "nostalgia": 2.5,
+        "adrenaline": 1.5,
+        "adventure": 4,
+        "suspense": 0.5,
+        "horror": 0,
+        "mind_bending": 0.5,
+        "inspiring": 1.5,
+        "unwind": 3.5
+      },
+      "director": "Alexandre Heboyan",
+      "cast": [
+        "Christian Clavier",
+        "François-Xavier Demaison"
+      ],
+      "summary": {
+        "tr": "Sihirli iksire yanlışlıkla bir gençlik iksiri karışınca bütün köy çocuğa döner; Asteriks ile Oburiks panzehir için Nubya Krallığı'na yola çıkar.",
+        "en": "When a youth elixir accidentally ends up in the magic potion, the whole village turns into children, and Asterix and Obelix set off for the Kingdom of Nubia to find the antidote.",
+        "es": "Cuando un elixir de juventud acaba por error en la poción mágica, toda la aldea se convierte en niños, y Astérix y Obélix parten al Reino de Nubia en busca del antídoto.",
+        "pt": "Quando um elixir da juventude cai por engano na poção mágica, a aldeia inteira vira criança, e Asterix e Obelix partem para o Reino da Núbia atrás do antídoto.",
+        "fr": "Un élixir de jouvence versé par erreur dans la potion magique transforme tout le village en enfants : Astérix et Obélix partent au Royaume de Nubie chercher l'antidote.",
+        "ru": "Эликсир молодости случайно попадает в волшебное зелье, и вся деревня превращается в детей. Астерикс и Обеликс отправляются в Нубийское царство за противоядием."
+      }
+    },
+    {
+      "id": "violent-night-2",
+      "title": "Violent Night 2",
+      "titles": {
+        "es": "Noche de paz 2"
+      },
+      "release": "2026-12-02",
+      "releases": {
+        "US": "2026-12-04",
+        "FR": "2026-12-02",
+        "ES": "2026-12-04"
+      },
+      "genres": [
+        "action",
+        "comedy"
+      ],
+      "moods": {
+        "happy": 2,
+        "laugh": 3.5,
+        "heartwarming": 1.5,
+        "cry": 0,
+        "romantic": 0,
+        "nostalgia": 1,
+        "adrenaline": 4.5,
+        "adventure": 2,
+        "suspense": 2.5,
+        "horror": 1,
+        "mind_bending": 0,
+        "inspiring": 0.5,
+        "unwind": 1.5
+      },
+      "director": "Tommy Wirkola",
+      "cast": [
+        "David Harbour",
+        "Kristen Bell",
+        "Jared Harris"
+      ],
+      "summary": {
+        "tr": "Noel Baba yine bayram gecesini bozmak isteyen suçlularla karşı karşıya; sert ama esprili aksiyon devam ediyor.",
+        "en": "Santa Claus once again takes on criminals out to ruin the holidays in this rough-and-tumble, tongue-in-cheek action sequel.",
+        "es": "Papá Noel vuelve a enfrentarse a criminales dispuestos a arruinar las fiestas en esta secuela de acción contundente y con humor.",
+        "pt": "O Papai Noel volta a enfrentar criminosos dispostos a estragar as festas nesta sequência de ação pesada e bem-humorada.",
+        "fr": "Le père Noël affronte de nouveau des criminels bien décidés à gâcher les fêtes, dans une suite d'action musclée et pleine d'humour.",
+        "ru": "Санта-Клаус снова сталкивается с преступниками, которые хотят испортить праздник, — жёсткий и ироничный боевик-сиквел."
+      }
+    },
+    {
+      "id": "iki-aile-arasinda",
+      "title": "2 Aile Arasında",
+      "release": "2026-12-04",
+      "releases": {
+        "TR": "2026-12-04"
+      },
+      "genres": [
+        "comedy"
+      ],
+      "moods": {
+        "happy": 3.5,
+        "laugh": 5,
+        "heartwarming": 3,
+        "cry": 1,
+        "romantic": 1.5,
+        "nostalgia": 1.5,
+        "adrenaline": 0,
+        "adventure": 0.5,
+        "suspense": 0.5,
+        "horror": 0,
+        "mind_bending": 0,
+        "inspiring": 1,
+        "unwind": 4
+      },
+      "director": "Ozan Açıktan",
+      "cast": [
+        "Engin Günaydın",
+        "Demet Evgar"
+      ],
+      "summary": {
+        "tr": "Sevilen komedi Aile Arasında'nın devamı: tanıdık yüzler bu kez yepyeni bir aile karmaşasının ortasında.",
+        "en": "The sequel to the hit Turkish comedy Aile Arasında: familiar faces land in the middle of a brand-new family mess.",
+        "es": "La secuela del éxito de la comedia turca Aile Arasında: caras conocidas en medio de un nuevo lío familiar.",
+        "pt": "A continuação do sucesso da comédia turca Aile Arasında: rostos conhecidos no meio de uma nova confusão familiar.",
+        "fr": "La suite du succès de la comédie turque Aile Arasında : des visages familiers au cœur d'une nouvelle pagaille familiale.",
+        "ru": "Продолжение популярной турецкой комедии «Aile Arasında»: знакомые лица попадают в новую семейную неразбериху."
+      }
+    },
+    {
+      "id": "burundanga-2026",
+      "title": "Burundanga",
+      "release": "2026-12-04",
+      "releases": {
+        "ES": "2026-12-04"
+      },
+      "genres": [
+        "comedy",
+        "romance"
+      ],
+      "moods": {
+        "happy": 3.5,
+        "laugh": 4.5,
+        "heartwarming": 2.5,
+        "cry": 0.5,
+        "romantic": 3,
+        "nostalgia": 0.5,
+        "adrenaline": 0,
+        "adventure": 0.5,
+        "suspense": 1,
+        "horror": 0,
+        "mind_bending": 0.5,
+        "inspiring": 0.5,
+        "unwind": 3.5
+      },
+      "director": "José Corbacho",
+      "cast": [
+        "Adriana Torrebejano",
+        "Carol Rovira",
+        "Marcel Borràs"
+      ],
+      "summary": {
+        "tr": "Hamile Berta, sevgilisi Manel'in onu gerçekten sevip sevmediğinden emin değildir; bir arkadaşının önerdiği 'doğruyu söyletme' hilesi her şeyi karıştırır. Sevilen tiyatro komedisinden uyarlama.",
+        "en": "Pregnant Berta isn't sure her partner Manel truly loves her, and a friend's 'truth drug' trick only tangles things further. Based on the hit stage comedy.",
+        "es": "Berta, embarazada, duda de que su pareja Manel la quiera de verdad, y el truco de la «droga de la verdad» que le sugiere una amiga lo complica todo. Basada en la exitosa comedia teatral.",
+        "pt": "Grávida, Berta não tem certeza de que o namorado Manel a ama de verdade, e o truque do «soro da verdade» sugerido por uma amiga complica tudo. Baseado na comédia teatral de sucesso.",
+        "fr": "Enceinte, Berta doute de l'amour de son compagnon Manel, et l'astuce du « sérum de vérité » suggérée par une amie va tout compliquer. D'après la comédie à succès du théâtre.",
+        "ru": "Беременная Берта не уверена, что её парень Манель действительно её любит, а «сыворотка правды», которую советует подруга, всё только запутывает. По мотивам популярной пьесы."
+      }
+    },
+    {
+      "id": "avengers-doomsday",
+      "title": "Avengers: Doomsday",
+      "release": "2026-12-16",
+      "releases": {
+        "US": "2026-12-18",
+        "GB": "2026-12-16",
+        "FR": "2026-12-16"
+      },
+      "genres": [
+        "action",
+        "sci_fi",
+        "adventure"
+      ],
+      "moods": {
+        "happy": 2,
+        "laugh": 2,
+        "heartwarming": 2,
+        "cry": 2.5,
+        "romantic": 0.5,
+        "nostalgia": 3,
+        "adrenaline": 5,
+        "adventure": 4.5,
+        "suspense": 4,
+        "horror": 0.5,
+        "mind_bending": 2.5,
+        "inspiring": 3,
+        "unwind": 0.5
+      },
+      "director": "Anthony Russo, Joe Russo",
+      "cast": [
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth"
+      ],
+      "summary": {
+        "tr": "Yenilmezler ve diğer Marvel kahramanları, Doctor Doom'un başını çektiği dev bir tehdide karşı yeniden bir araya geliyor.",
+        "en": "The Avengers and other Marvel heroes reunite to face an enormous threat led by Doctor Doom.",
+        "es": "Los Vengadores y otros héroes de Marvel se reúnen para enfrentarse a una enorme amenaza encabezada por el Doctor Doom.",
+        "pt": "Os Vingadores e outros heróis da Marvel se reúnem para enfrentar uma ameaça enorme liderada pelo Doutor Destino.",
+        "fr": "Les Avengers et d'autres héros Marvel s'unissent face à une menace colossale menée par Docteur Fatalis.",
+        "ru": "Мстители и другие герои Marvel объединяются против огромной угрозы во главе с Доктором Думом."
+      }
+    },
+    {
+      "id": "dune-part-three",
+      "title": "Dune: Part Three",
+      "titles": {
+        "fr": "Dune : Troisième partie",
+        "es": "Dune: Parte tres"
+      },
+      "release": "2026-12-16",
+      "releases": {
+        "US": "2026-12-18",
+        "FR": "2026-12-16",
+        "ES": "2026-12-18"
+      },
+      "genres": [
+        "sci_fi",
+        "adventure",
+        "drama"
+      ],
+      "moods": {
+        "happy": 0.5,
+        "laugh": 0,
+        "heartwarming": 1,
+        "cry": 3,
+        "romantic": 2,
+        "nostalgia": 0.5,
+        "adrenaline": 3.5,
+        "adventure": 4,
+        "suspense": 4,
+        "horror": 1,
+        "mind_bending": 3.5,
+        "inspiring": 2.5,
+        "unwind": 0
+      },
+      "director": "Denis Villeneuve",
+      "cast": [
+        "Timothée Chalamet",
+        "Zendaya",
+        "Florence Pugh"
+      ],
+      "summary": {
+        "tr": "Frank Herbert'in Dune Mesihi romanından: yükselişinden yıllar sonra Paul Atreides, zaferin bedelinin giderek ağırlaştığını görür.",
+        "en": "Adapted from Frank Herbert's Dune Messiah: years after his rise, Paul Atreides finds the price of victory growing ever heavier.",
+        "es": "Basada en El Mesías de Dune de Frank Herbert: años después de su ascenso, Paul Atreides descubre que el precio de la victoria es cada vez mayor.",
+        "pt": "Baseado em O Messias de Duna, de Frank Herbert: anos após sua ascensão, Paul Atreides descobre que o preço da vitória só aumenta.",
+        "fr": "D'après Le Messie de Dune de Frank Herbert : des années après son ascension, Paul Atréides voit le prix de sa victoire devenir de plus en plus lourd.",
+        "ru": "По роману Фрэнка Герберта «Мессия Дюны»: спустя годы после своего возвышения Пол Атрейдес понимает, что цена победы становится всё тяжелее."
+      }
+    },
+    {
+      "id": "angry-birds-3",
+      "title": "The Angry Birds Movie 3",
+      "titles": {
+        "fr": "Angry Birds – La Grande Envolée"
+      },
+      "release": "2026-12-23",
+      "releases": {
+        "US": "2026-12-23",
+        "FR": "2026-12-23"
+      },
+      "genres": [
+        "animation",
+        "family",
+        "comedy"
+      ],
+      "moods": {
+        "happy": 4.5,
+        "laugh": 4.5,
+        "heartwarming": 2.5,
+        "cry": 0.5,
+        "romantic": 0.5,
+        "nostalgia": 1,
+        "adrenaline": 2.5,
+        "adventure": 3.5,
+        "suspense": 0.5,
+        "horror": 0,
+        "mind_bending": 0,
+        "inspiring": 1,
+        "unwind": 3.5
+      },
+      "director": "John Rice",
+      "cast": [
+        "Jason Sudeikis",
+        "Josh Gad",
+        "Emma Myers"
+      ],
+      "summary": {
+        "tr": "Red, Chuck, Bomb ve ekibi yeni bir maceraya kanat açıyor; renkli ve gürültülü bir aile komedisi.",
+        "en": "Red, Chuck, Bomb and the flock take off on a new adventure in a colourful, noisy family comedy.",
+        "es": "Red, Chuck, Bomb y compañía emprenden el vuelo hacia una nueva aventura en una comedia familiar colorida y ruidosa.",
+        "pt": "Red, Chuck, Bomb e o bando partem para uma nova aventura numa comédia familiar colorida e barulhenta.",
+        "fr": "Red, Chuck, Bombe et la bande prennent leur envol pour une nouvelle aventure, dans une comédie familiale colorée et bruyante.",
+        "ru": "Ред, Чак, Бомб и вся стая отправляются в новое приключение — яркая и шумная семейная комедия."
+      }
+    },
+    {
+      "id": "jumanji-open-world",
+      "title": "Jumanji: Open World",
+      "titles": {
+        "es": "Jumanji: Mundo abierto"
+      },
+      "release": "2026-12-25",
+      "releases": {
+        "US": "2026-12-25",
+        "ES": "2026-12-25"
+      },
+      "genres": [
+        "adventure",
+        "comedy",
+        "action"
+      ],
+      "moods": {
+        "happy": 4,
+        "laugh": 4.5,
+        "heartwarming": 2.5,
+        "cry": 0.5,
+        "romantic": 1,
+        "nostalgia": 2.5,
+        "adrenaline": 4,
+        "adventure": 5,
+        "suspense": 2.5,
+        "horror": 0.5,
+        "mind_bending": 1,
+        "inspiring": 1.5,
+        "unwind": 2.5
+      },
+      "director": "Jake Kasdan",
+      "cast": [
+        "Dwayne Johnson",
+        "Jack Black",
+        "Kevin Hart"
+      ],
+      "summary": {
+        "tr": "Jumanji oyununun dünyası hiç olmadığı kadar büyüyor; tanıdık ekip yeni ve tehlikeli bir maceraya çekiliyor.",
+        "en": "The world of the Jumanji game grows bigger than ever as the familiar team is pulled into a new, dangerous adventure.",
+        "es": "El mundo del juego Jumanji crece más que nunca y el equipo de siempre se ve arrastrado a una nueva y peligrosa aventura.",
+        "pt": "O mundo do jogo Jumanji fica maior do que nunca, e a equipe de sempre é puxada para uma nova e perigosa aventura.",
+        "fr": "Le monde du jeu Jumanji s'agrandit plus que jamais et l'équipe habituelle est entraînée dans une nouvelle aventure périlleuse.",
+        "ru": "Мир игры «Джуманджи» становится больше, чем когда-либо, и знакомая команда снова попадает в опасное приключение."
+      }
+    },
+    {
+      "id": "werwulf",
+      "title": "Werwulf",
+      "titles": {
+        "fr": "Werwulf : La Bête maudite"
+      },
+      "release": "2026-12-25",
+      "releases": {
+        "US": "2026-12-25",
+        "FR": "2027-01-06"
+      },
+      "genres": [
+        "horror",
+        "fantasy"
+      ],
+      "moods": {
+        "happy": 0,
+        "laugh": 0,
+        "heartwarming": 0,
+        "cry": 1.5,
+        "romantic": 0.5,
+        "nostalgia": 0.5,
+        "adrenaline": 2.5,
+        "adventure": 1.5,
+        "suspense": 4.5,
+        "horror": 5,
+        "mind_bending": 2.5,
+        "inspiring": 0.5,
+        "unwind": 0
+      },
+      "director": "Robert Eggers",
+      "cast": [
+        "Aaron Taylor-Johnson",
+        "Willem Dafoe",
+        "Lily-Rose Depp"
+      ],
+      "summary": {
+        "tr": "Robert Eggers'tan, Orta Çağ İngiltere'sinde geçen karanlık bir kurt adam masalı.",
+        "en": "Robert Eggers' dark werewolf tale set in medieval England.",
+        "es": "Un oscuro cuento de hombres lobo ambientado en la Inglaterra medieval, firmado por Robert Eggers.",
+        "pt": "Um sombrio conto de lobisomem ambientado na Inglaterra medieval, assinado por Robert Eggers.",
+        "fr": "Un sombre conte de loup-garou dans l'Angleterre médiévale, signé Robert Eggers.",
+        "ru": "Мрачная история об оборотне в средневековой Англии от Роберта Эггерса."
+      }
+    },
+    {
+      "id": "cheburashka-3",
+      "title": "Чебурашка 3",
+      "titles": {
+        "tr": "Cheburashka 3",
+        "en": "Cheburashka 3",
+        "es": "Cheburashka 3",
+        "pt": "Cheburashka 3",
+        "fr": "Cheburashka 3"
+      },
+      "release": "2027-01-01",
+      "releases": {
+        "RU": "2027-01-01"
+      },
+      "genres": [
+        "family",
+        "comedy",
+        "fantasy"
+      ],
+      "moods": {
+        "happy": 4.5,
+        "laugh": 4,
+        "heartwarming": 4.5,
+        "cry": 1.5,
+        "romantic": 0.5,
+        "nostalgia": 3,
+        "adrenaline": 0.5,
+        "adventure": 2,
+        "suspense": 0.5,
+        "horror": 0,
+        "mind_bending": 0,
+        "inspiring": 2,
+        "unwind": 3.5
+      },
+      "summary": {
+        "tr": "Sevimli Çeburaşka ve dostlarının hikâyesi üçüncü filmle sürüyor; Rusya'nın büyük yılbaşı aile komedisi.",
+        "en": "The story of lovable Cheburashka and his friends continues in a third film — Russia's big New Year family comedy.",
+        "es": "La historia del adorable Cheburashka y sus amigos continúa en una tercera película, la gran comedia familiar rusa de Año Nuevo.",
+        "pt": "A história do adorável Cheburashka e seus amigos continua num terceiro filme, a grande comédia familiar russa de Ano-Novo.",
+        "fr": "L'histoire de l'adorable Cheburashka et de ses amis continue dans un troisième film, la grande comédie familiale russe du Nouvel An.",
+        "ru": "История обаятельного Чебурашки и его друзей продолжается в третьем фильме — большая новогодняя семейная комедия."
+      }
+    },
+    {
+      "id": "umka-2027",
+      "title": "Умка",
+      "titles": {
+        "tr": "Umka",
+        "en": "Umka",
+        "es": "Umka",
+        "pt": "Umka",
+        "fr": "Umka"
+      },
+      "release": "2027-01-01",
+      "releases": {
+        "RU": "2027-01-01"
+      },
+      "genres": [
+        "family",
+        "adventure"
+      ],
+      "moods": {
+        "happy": 4,
+        "laugh": 2.5,
+        "heartwarming": 4.5,
+        "cry": 2,
+        "romantic": 0,
+        "nostalgia": 3,
+        "adrenaline": 1,
+        "adventure": 4,
+        "suspense": 1,
+        "horror": 0,
+        "mind_bending": 0,
+        "inspiring": 2.5,
+        "unwind": 3
+      },
+      "director": "Maksim Peshkov",
+      "summary": {
+        "tr": "Sovyet çizgi filminin sevilen kahramanı yavru kutup ayısı Umka, beyaz perdede yeni bir maceraya atılıyor.",
+        "en": "Umka, the beloved polar bear cub from the Soviet cartoon, sets off on a new big-screen adventure.",
+        "es": "Umka, el querido osezno polar de los dibujos animados soviéticos, vive una nueva aventura en la gran pantalla.",
+        "pt": "Umka, o querido filhote de urso-polar do desenho animado soviético, vive uma nova aventura na telona.",
+        "fr": "Umka, l'ourson polaire adoré du dessin animé soviétique, vit une nouvelle aventure sur grand écran.",
+        "ru": "Умка, любимый белый медвежонок из советского мультфильма, отправляется в новое приключение на большом экране."
+      }
+    },
+    {
+      "id": "children-of-blood-and-bone",
+      "title": "Children of Blood and Bone",
+      "titles": {
+        "fr": "Le Royaume d'Orïsha"
+      },
+      "release": "2027-01-15",
+      "releases": {
+        "US": "2027-01-15",
+        "FR": "2027-01-27"
+      },
+      "genres": [
+        "fantasy",
+        "adventure",
+        "action"
+      ],
+      "moods": {
+        "happy": 1.5,
+        "laugh": 0.5,
+        "heartwarming": 2,
+        "cry": 2.5,
+        "romantic": 2,
+        "nostalgia": 0.5,
+        "adrenaline": 4,
+        "adventure": 4.5,
+        "suspense": 3.5,
+        "horror": 1,
+        "mind_bending": 2,
+        "inspiring": 4,
+        "unwind": 0.5
+      },
+      "director": "Gina Prince-Bythewood",
+      "cast": [
+        "Thuso Mbedu",
+        "Damson Idris",
+        "Amandla Stenberg"
+      ],
+      "summary": {
+        "tr": "Tomi Adeyemi'nin romanından: büyünün yok edildiği Orïsha'da genç Zélie, büyüyü geri getirmek için tehlikeli bir yolculuğa çıkar.",
+        "en": "Based on Tomi Adeyemi's novel: in Orïsha, where magic has been wiped out, young Zélie sets out on a dangerous quest to bring it back.",
+        "es": "Basada en la novela de Tomi Adeyemi: en Orïsha, donde la magia ha sido aniquilada, la joven Zélie emprende un peligroso viaje para recuperarla.",
+        "pt": "Baseado no romance de Tomi Adeyemi: em Orïsha, onde a magia foi destruída, a jovem Zélie parte numa jornada perigosa para trazê-la de volta.",
+        "fr": "D'après le roman de Tomi Adeyemi : à Orïsha, où la magie a été anéantie, la jeune Zélie se lance dans une quête périlleuse pour la faire revenir.",
+        "ru": "По роману Томи Адейеми: в Орише, где магия уничтожена, юная Зели отправляется в опасный путь, чтобы вернуть её."
+      }
+    },
+    {
+      "id": "ice-age-boiling-point",
+      "title": "Ice Age: Boiling Point",
+      "titles": {
+        "fr": "L'Âge de glace : le réveil du volcan"
+      },
+      "release": "2027-02-03",
+      "releases": {
+        "US": "2027-02-05",
+        "FR": "2027-02-03"
+      },
+      "genres": [
+        "animation",
+        "family",
+        "comedy"
+      ],
+      "moods": {
+        "happy": 4.5,
+        "laugh": 4.5,
+        "heartwarming": 3.5,
+        "cry": 1,
+        "romantic": 0.5,
+        "nostalgia": 3,
+        "adrenaline": 2,
+        "adventure": 4,
+        "suspense": 1,
+        "horror": 0,
+        "mind_bending": 0,
+        "inspiring": 1.5,
+        "unwind": 3.5
+      },
+      "director": "John C. Donkin",
+      "cast": [
+        "Ray Romano",
+        "John Leguizamo",
+        "Denis Leary"
+      ],
+      "summary": {
+        "tr": "Manny, Sid, Diego ve sürü Kayıp Dünya'ya geri dönüyor; uyanan bir yanardağ ortamı iyice ısıtıyor.",
+        "en": "Manny, Sid, Diego and the herd head back to the Lost World, where an awakening volcano turns up the heat.",
+        "es": "Manny, Sid, Diego y la manada regresan al Mundo Perdido, donde un volcán que despierta sube la temperatura.",
+        "pt": "Manny, Sid, Diego e a turma voltam ao Mundo Perdido, onde um vulcão que desperta esquenta a aventura.",
+        "fr": "Manny, Sid, Diego et la bande retournent dans le Monde perdu, où un volcan qui se réveille fait monter la température.",
+        "ru": "Мэнни, Сид, Диего и вся компания возвращаются в Затерянный мир, где просыпающийся вулкан накаляет обстановку."
+      }
+    },
+    {
+      "id": "gatto",
+      "title": "Gatto",
+      "titles": {
+        "fr": "Nero, chat noir"
+      },
+      "release": "2027-03-03",
+      "releases": {
+        "US": "2027-03-05",
+        "FR": "2027-03-03"
+      },
+      "genres": [
+        "animation",
+        "family",
+        "adventure"
+      ],
+      "moods": {
+        "happy": 3.5,
+        "laugh": 3,
+        "heartwarming": 4.5,
+        "cry": 2.5,
+        "romantic": 0.5,
+        "nostalgia": 2,
+        "adrenaline": 1.5,
+        "adventure": 3.5,
+        "suspense": 1.5,
+        "horror": 0,
+        "mind_bending": 1,
+        "inspiring": 3,
+        "unwind": 2.5
+      },
+      "director": "Enrico Casarosa",
+      "cast": [
+        "Mark Ruffalo",
+        "Laurence Fishburne",
+        "Isabella Rossellini"
+      ],
+      "summary": {
+        "tr": "Kara kedilerin uğursuz sayıldığı Venedik'te, yüzme bilmeyen kara kedi Nero yerel bir mafya kedisine borçlanır ve bir insan kızla beklenmedik bir dostluk kurar.",
+        "en": "In Venice, where black cats are seen as bad luck, Nero — a black cat who can't swim — falls into debt with a local crime cat and forms an unlikely bond with a human girl.",
+        "es": "En Venecia, donde los gatos negros dan mala suerte, Nero, un gato negro que no sabe nadar, queda en deuda con un gato mafioso y forja una amistad inesperada con una niña.",
+        "pt": "Em Veneza, onde gatos pretos são vistos como azar, Nero, um gato preto que não sabe nadar, fica devendo a um gato mafioso e cria um laço inesperado com uma menina.",
+        "fr": "À Venise, où les chats noirs portent malheur, Nero, un chat noir qui ne sait pas nager, s'endette auprès d'un chat mafieux et noue un lien inattendu avec une petite fille.",
+        "ru": "В Венеции, где чёрных котов считают дурной приметой, чёрный кот Неро, который не умеет плавать, влезает в долги к местному коту-мафиози и неожиданно сближается с девочкой."
+      }
+    },
+    {
+      "id": "kaamelott-2-partie-2",
+      "title": "Kaamelott – Deuxième Volet, Partie 2",
+      "release": "2027-03-10",
+      "releases": {
+        "FR": "2027-03-10"
+      },
+      "genres": [
+        "comedy",
+        "adventure",
+        "fantasy"
+      ],
+      "moods": {
+        "happy": 2.5,
+        "laugh": 4.5,
+        "heartwarming": 1.5,
+        "cry": 1,
+        "romantic": 0.5,
+        "nostalgia": 3,
+        "adrenaline": 1.5,
+        "adventure": 3,
+        "suspense": 1.5,
+        "horror": 0,
+        "mind_bending": 1,
+        "inspiring": 1.5,
+        "unwind": 2.5
+      },
+      "director": "Alexandre Astier",
+      "cast": [
+        "Alexandre Astier"
+      ],
+      "summary": {
+        "tr": "Alexandre Astier'in Kral Arthur efsanesini mizahla anlatan Kaamelott destanı, ikinci filmin ikinci bölümüyle sürüyor.",
+        "en": "Alexandre Astier's comic take on the legend of King Arthur continues with the second part of Kaamelott's second film.",
+        "es": "La versión cómica de Alexandre Astier de la leyenda del rey Arturo continúa con la segunda parte de la segunda película de Kaamelott.",
+        "pt": "A versão cômica de Alexandre Astier para a lenda do rei Artur continua com a segunda parte do segundo filme de Kaamelott.",
+        "fr": "La relecture comique de la légende arthurienne par Alexandre Astier se poursuit avec la deuxième partie du deuxième volet de Kaamelott.",
+        "ru": "Комедийная версия легенды о короле Артуре от Александра Астье продолжается во второй части второго фильма «Kaamelott»."
+      }
+    },
+    {
+      "id": "exorcist-martyrs",
+      "title": "The Exorcist: Martyrs",
+      "titles": {
+        "fr": "L'Exorciste : Martyrs"
+      },
+      "release": "2027-03-10",
+      "releases": {
+        "US": "2027-03-12",
+        "FR": "2027-03-10"
+      },
+      "genres": [
+        "horror"
+      ],
+      "moods": {
+        "happy": 0,
+        "laugh": 0,
+        "heartwarming": 0,
+        "cry": 1.5,
+        "romantic": 0,
+        "nostalgia": 0.5,
+        "adrenaline": 1.5,
+        "adventure": 0.5,
+        "suspense": 4.5,
+        "horror": 5,
+        "mind_bending": 2,
+        "inspiring": 0.5,
+        "unwind": 0
+      },
+      "director": "Mike Flanagan",
+      "cast": [
+        "Scarlett Johansson",
+        "Chiwetel Ejiofor",
+        "Diane Lane"
+      ],
+      "summary": {
+        "tr": "Mike Flanagan, Şeytan Çıkarıcı evrenine yeni ve ürkütücü bir hikâye getiriyor.",
+        "en": "Mike Flanagan brings a new, chilling story to the world of The Exorcist.",
+        "es": "Mike Flanagan lleva una nueva y escalofriante historia al universo de El exorcista.",
+        "pt": "Mike Flanagan leva uma nova e arrepiante história ao universo de O Exorcista.",
+        "fr": "Mike Flanagan apporte une nouvelle histoire glaçante à l'univers de L'Exorciste.",
+        "ru": "Майк Флэнаган приносит во вселенную «Изгоняющего дьявола» новую леденящую историю."
+      }
+    },
+    {
+      "id": "sonic-4",
+      "title": "Sonic the Hedgehog 4",
+      "release": "2027-03-19",
+      "releases": {
+        "US": "2027-03-19"
+      },
+      "genres": [
+        "family",
+        "action",
+        "adventure"
+      ],
+      "moods": {
+        "happy": 4.5,
+        "laugh": 4,
+        "heartwarming": 3,
+        "cry": 0.5,
+        "romantic": 0,
+        "nostalgia": 2,
+        "adrenaline": 4,
+        "adventure": 4.5,
+        "suspense": 1.5,
+        "horror": 0,
+        "mind_bending": 0.5,
+        "inspiring": 2,
+        "unwind": 2.5
+      },
+      "director": "Jeff Fowler",
+      "cast": [
+        "Jim Carrey",
+        "Ben Schwartz",
+        "Kristen Bell"
+      ],
+      "summary": {
+        "tr": "Hızlı kirpi Sonic ve dostları yeni bir maceraya koşuyor; Jim Carrey de yine kadroda.",
+        "en": "Speedy hedgehog Sonic and his friends race into a new adventure, with Jim Carrey back in the cast.",
+        "es": "El veloz erizo Sonic y sus amigos se lanzan a una nueva aventura, con Jim Carrey de nuevo en el reparto.",
+        "pt": "O veloz ouriço Sonic e seus amigos correm para uma nova aventura, com Jim Carrey de volta ao elenco.",
+        "fr": "Le hérisson supersonique Sonic et ses amis foncent vers une nouvelle aventure, avec Jim Carrey de retour au casting.",
+        "ru": "Быстрый ёжик Соник и его друзья мчатся навстречу новому приключению, а Джим Керри снова в составе."
+      }
+    },
+    {
+      "id": "godzilla-x-kong-supernova",
+      "title": "Godzilla x Kong: Supernova",
+      "release": "2027-03-24",
+      "releases": {
+        "US": "2027-03-26",
+        "FR": "2027-03-24"
+      },
+      "genres": [
+        "action",
+        "sci_fi",
+        "adventure"
+      ],
+      "moods": {
+        "happy": 1.5,
+        "laugh": 1,
+        "heartwarming": 0.5,
+        "cry": 0.5,
+        "romantic": 0,
+        "nostalgia": 1.5,
+        "adrenaline": 5,
+        "adventure": 4.5,
+        "suspense": 2.5,
+        "horror": 1,
+        "mind_bending": 1,
+        "inspiring": 1,
+        "unwind": 1.5
+      },
+      "director": "Grant Sputore",
+      "cast": [
+        "Kaitlyn Dever",
+        "Dan Stevens",
+        "Jack O'Connell"
+      ],
+      "summary": {
+        "tr": "Godzilla ile Kong, MonsterVerse'ün yeni bölümüyle yeniden dev ekranda.",
+        "en": "Godzilla and Kong return to the big screen in the next chapter of the MonsterVerse.",
+        "es": "Godzilla y Kong vuelven a la gran pantalla en el nuevo capítulo del MonsterVerse.",
+        "pt": "Godzilla e Kong voltam à telona no novo capítulo do MonsterVerse.",
+        "fr": "Godzilla et Kong reviennent sur grand écran dans le nouveau chapitre du MonsterVerse.",
+        "ru": "Годзилла и Конг возвращаются на большой экран в новой главе MonsterVerse."
+      }
+    }
+  ]
+}
