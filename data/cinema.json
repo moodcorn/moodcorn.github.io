@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "version": 1,
-  "updated": "2026-11-30",
+  "version": 2,
+  "updated": "2026-12-01",
   "items": [
     {
       "id": "cakallarla-dans-8",
@@ -35,7 +35,8 @@
         "es": "La pandilla de siempre se embarca en una aventura que la lleva hasta Stuttgart, en una nueva entrega de esta popular comedia turca.",
         "pt": "A turma de sempre parte numa aventura que a leva até Stuttgart, em mais um capítulo desta popular comédia turca.",
         "fr": "La bande habituelle se lance dans une aventure qui la mène jusqu'à Stuttgart, nouvel épisode de cette comédie turque populaire.",
-        "ru": "Знакомая компания отправляется в приключение, которое приводит её в Штутгарт, — новая часть популярной турецкой комедии."
+        "ru": "Знакомая компания отправляется в приключение, которое приводит её в Штутгарт, — новая часть популярной турецкой комедии.",
+        "de": "Die bekannte Truppe bricht zu einem Abenteuer auf, das sie bis nach Stuttgart führt – das neueste Kapitel der beliebten türkischen Komödienreihe."
       }
     },
     {
@@ -72,7 +73,8 @@
         "es": "El famoso gato con sombrero del Dr. Seuss vuelve en una nueva película animada que convierte un día aburrido en un caos divertidísimo.",
         "pt": "O famoso gato de chapéu do Dr. Seuss volta numa nova animação que transforma um dia chato num caos divertido.",
         "fr": "Le célèbre chat chapeauté du Dr Seuss revient dans un nouveau film d'animation qui transforme une journée ennuyeuse en joyeux chaos.",
-        "ru": "Знаменитый кот в шляпе доктора Сьюза возвращается в новом мультфильме и превращает скучный день в весёлый хаос."
+        "ru": "Знаменитый кот в шляпе доктора Сьюза возвращается в новом мультфильме и превращает скучный день в весёлый хаос.",
+        "de": "Dr. Seuss' berühmter Kater mit Hut kehrt in einem neuen Animationsfilm zurück und macht aus einem langweiligen Tag ein fröhliches Chaos."
       }
     },
     {
@@ -108,7 +110,8 @@
         "es": "Nueva versión de Cuento de Navidad de Charles Dickens: el avaro Ebenezer Scrooge recibe la visita de fantasmas en Nochebuena y debe mirar su vida de frente.",
         "pt": "Nova versão de Um Conto de Natal, de Charles Dickens: o avarento Ebenezer Scrooge recebe a visita de fantasmas na véspera de Natal e é obrigado a rever a sua vida.",
         "fr": "Nouvelle adaptation du Conte de Noël de Charles Dickens : l'avare Ebenezer Scrooge reçoit la visite de fantômes la veille de Noël et doit revoir sa vie.",
-        "ru": "Новый взгляд на «Рождественскую песнь» Диккенса: скупца Эбенезера Скруджа в сочельник навещают призраки, и ему приходится заново взглянуть на свою жизнь."
+        "ru": "Новый взгляд на «Рождественскую песнь» Диккенса: скупца Эбенезера Скруджа в сочельник навещают призраки, и ему приходится заново взглянуть на свою жизнь.",
+        "de": "Eine neue Fassung von Charles Dickens' Weihnachtsgeschichte: Der geizige Ebenezer Scrooge bekommt an Heiligabend Besuch von Geistern und muss auf sein Leben zurückblicken."
       }
     },
     {
@@ -150,7 +153,8 @@
         "es": "Una precuela: el joven Haymitch Abernathy es elegido para los brutales 50.º Juegos del Hambre y debe encontrar la forma de sobrevivir.",
         "pt": "Uma prequela: o jovem Haymitch Abernathy é escolhido para os brutais 50.º Jogos Vorazes e precisa encontrar um jeito de sobreviver.",
         "fr": "Un préquel : le jeune Haymitch Abernathy est désigné pour les impitoyables 50es Hunger Games et doit trouver un moyen de survivre.",
-        "ru": "Приквел: юного Хеймитча Эбернети выбирают для жестоких 50-х Голодных игр, и ему нужно найти способ выжить."
+        "ru": "Приквел: юного Хеймитча Эбернети выбирают для жестоких 50-х Голодных игр, и ему нужно найти способ выжить.",
+        "de": "Ein Prequel: Der junge Haymitch Abernathy wird für die brutalen 50. Hungerspiele ausgewählt und muss einen Weg finden zu überleben."
       }
     },
     {
@@ -190,7 +194,8 @@
         "es": "El romance turco tejido de casualidades vuelve años después con un nuevo capítulo en el que el destino cruza otra vez dos caminos.",
         "pt": "O romance turco feito de coincidências volta anos depois com um novo capítulo em que o destino cruza dois caminhos outra vez.",
         "fr": "La romance turque tissée de coïncidences revient des années plus tard avec un nouveau chapitre où le destin croise à nouveau deux chemins.",
-        "ru": "Турецкая романтическая история, сотканная из совпадений, возвращается спустя годы: судьба снова сводит два пути."
+        "ru": "Турецкая романтическая история, сотканная из совпадений, возвращается спустя годы: судьба снова сводит два пути.",
+        "de": "Die türkische Liebesgeschichte voller Zufälle kehrt Jahre später mit einem neuen Kapitel zurück, in dem das Schicksal zwei Wege erneut kreuzt."
       }
     },
     {
@@ -229,7 +234,8 @@
         "es": "La magia secreta de la adolescente Billie se desata por accidente y la lleva de las afueras a un mundo mágico llamado Hexe, en una aventura de madre e hija.",
         "pt": "A magia secreta da adolescente Billie desperta por acidente e a leva do subúrbio para um mundo mágico chamado Hexe, numa aventura de mãe e filha.",
         "fr": "La magie secrète de l'adolescente Billie se réveille par accident et l'entraîne de sa banlieue vers un monde enchanté appelé Hexe, dans une aventure mère-fille.",
-        "ru": "Тайная магия девочки-подростка Билли случайно вырывается наружу и переносит её из пригорода в волшебный мир Хексе — приключение мамы и дочки."
+        "ru": "Тайная магия девочки-подростка Билли случайно вырывается наружу и переносит её из пригорода в волшебный мир Хексе — приключение мамы и дочки.",
+        "de": "Die geheime Magie der jungen Billie bricht versehentlich hervor und zieht sie aus der Vorstadt in eine magische Welt namens Hexe – ein Mutter-Tochter-Abenteuer."
       }
     },
     {
@@ -266,7 +272,8 @@
         "es": "Ahora Greg Focker es el suegro: cuando su hijo Henry decide casarse con una mujer de carácter que nadie esperaba, empieza el caos.",
         "pt": "Agora Greg Focker é o sogro: quando o filho Henry decide se casar com uma mulher de personalidade forte que ninguém esperava, o caos começa.",
         "fr": "Cette fois, c'est Greg Focker le beau-père : quand son fils Henry décide d'épouser une femme au caractère bien trempé que personne n'attendait, c'est le chaos.",
-        "ru": "Теперь тесть — Грег Факер: когда его сын Генри решает жениться на девушке с сильным характером, которую никто не ждал, начинается хаос."
+        "ru": "Теперь тесть — Грег Факер: когда его сын Генри решает жениться на девушке с сильным характером, которую никто не ждал, начинается хаос.",
+        "de": "Diesmal ist Greg Focker der Schwiegervater: Als sein Sohn Henry eine willensstarke Frau heiraten will, mit der niemand gerechnet hat, bricht das Chaos aus."
       }
     },
     {
@@ -307,7 +314,8 @@
         "es": "Cuando un elixir de juventud acaba por error en la poción mágica, toda la aldea se convierte en niños, y Astérix y Obélix parten al Reino de Nubia en busca del antídoto.",
         "pt": "Quando um elixir da juventude cai por engano na poção mágica, a aldeia inteira vira criança, e Asterix e Obelix partem para o Reino da Núbia atrás do antídoto.",
         "fr": "Un élixir de jouvence versé par erreur dans la potion magique transforme tout le village en enfants : Astérix et Obélix partent au Royaume de Nubie chercher l'antidote.",
-        "ru": "Эликсир молодости случайно попадает в волшебное зелье, и вся деревня превращается в детей. Астерикс и Обеликс отправляются в Нубийское царство за противоядием."
+        "ru": "Эликсир молодости случайно попадает в волшебное зелье, и вся деревня превращается в детей. Астерикс и Обеликс отправляются в Нубийское царство за противоядием.",
+        "de": "Als ein Jugendelixier aus Versehen im Zaubertrank landet, wird das ganze Dorf zu Kindern, und Asterix und Obelix brechen ins Königreich Nubien auf, um das Gegenmittel zu finden."
       }
     },
     {
@@ -353,7 +361,8 @@
         "es": "Papá Noel vuelve a enfrentarse a criminales dispuestos a arruinar las fiestas en esta secuela de acción contundente y con humor.",
         "pt": "O Papai Noel volta a enfrentar criminosos dispostos a estragar as festas nesta sequência de ação pesada e bem-humorada.",
         "fr": "Le père Noël affronte de nouveau des criminels bien décidés à gâcher les fêtes, dans une suite d'action musclée et pleine d'humour.",
-        "ru": "Санта-Клаус снова сталкивается с преступниками, которые хотят испортить праздник, — жёсткий и ироничный боевик-сиквел."
+        "ru": "Санта-Клаус снова сталкивается с преступниками, которые хотят испортить праздник, — жёсткий и ироничный боевик-сиквел.",
+        "de": "Der Weihnachtsmann legt sich erneut mit Verbrechern an, die das Fest ruinieren wollen – eine raue, augenzwinkernde Action-Fortsetzung."
       }
     },
     {
@@ -392,7 +401,8 @@
         "es": "La secuela del éxito de la comedia turca Aile Arasında: caras conocidas en medio de un nuevo lío familiar.",
         "pt": "A continuação do sucesso da comédia turca Aile Arasında: rostos conhecidos no meio de uma nova confusão familiar.",
         "fr": "La suite du succès de la comédie turque Aile Arasında : des visages familiers au cœur d'une nouvelle pagaille familiale.",
-        "ru": "Продолжение популярной турецкой комедии «Aile Arasında»: знакомые лица попадают в новую семейную неразбериху."
+        "ru": "Продолжение популярной турецкой комедии «Aile Arasında»: знакомые лица попадают в новую семейную неразбериху.",
+        "de": "Die Fortsetzung der erfolgreichen türkischen Komödie Aile Arasında: Bekannte Gesichter landen mitten in einem ganz neuen Familienchaos."
       }
     },
     {
@@ -433,7 +443,8 @@
         "es": "Berta, embarazada, duda de que su pareja Manel la quiera de verdad, y el truco de la «droga de la verdad» que le sugiere una amiga lo complica todo. Basada en la exitosa comedia teatral.",
         "pt": "Grávida, Berta não tem certeza de que o namorado Manel a ama de verdade, e o truque do «soro da verdade» sugerido por uma amiga complica tudo. Baseado na comédia teatral de sucesso.",
         "fr": "Enceinte, Berta doute de l'amour de son compagnon Manel, et l'astuce du « sérum de vérité » suggérée par une amie va tout compliquer. D'après la comédie à succès du théâtre.",
-        "ru": "Беременная Берта не уверена, что её парень Манель действительно её любит, а «сыворотка правды», которую советует подруга, всё только запутывает. По мотивам популярной пьесы."
+        "ru": "Беременная Берта не уверена, что её парень Манель действительно её любит, а «сыворотка правды», которую советует подруга, всё только запутывает. По мотивам популярной пьесы.",
+        "de": "Die schwangere Berta ist nicht sicher, ob ihr Freund Manel sie wirklich liebt, und der Wahrheitsdroge-Trick einer Freundin macht alles nur noch komplizierter. Nach der erfolgreichen Bühnenkomödie."
       }
     },
     {
@@ -477,7 +488,8 @@
         "es": "Los Vengadores y otros héroes de Marvel se reúnen para enfrentarse a una enorme amenaza encabezada por el Doctor Doom.",
         "pt": "Os Vingadores e outros heróis da Marvel se reúnem para enfrentar uma ameaça enorme liderada pelo Doutor Destino.",
         "fr": "Les Avengers et d'autres héros Marvel s'unissent face à une menace colossale menée par Docteur Fatalis.",
-        "ru": "Мстители и другие герои Marvel объединяются против огромной угрозы во главе с Доктором Думом."
+        "ru": "Мстители и другие герои Marvel объединяются против огромной угрозы во главе с Доктором Думом.",
+        "de": "Die Avengers und weitere Marvel-Helden schließen sich zusammen, um einer gewaltigen Bedrohung unter der Führung von Doctor Doom entgegenzutreten."
       }
     },
     {
@@ -525,7 +537,8 @@
         "es": "Basada en El Mesías de Dune de Frank Herbert: años después de su ascenso, Paul Atreides descubre que el precio de la victoria es cada vez mayor.",
         "pt": "Baseado em O Messias de Duna, de Frank Herbert: anos após sua ascensão, Paul Atreides descobre que o preço da vitória só aumenta.",
         "fr": "D'après Le Messie de Dune de Frank Herbert : des années après son ascension, Paul Atréides voit le prix de sa victoire devenir de plus en plus lourd.",
-        "ru": "По роману Фрэнка Герберта «Мессия Дюны»: спустя годы после своего возвышения Пол Атрейдес понимает, что цена победы становится всё тяжелее."
+        "ru": "По роману Фрэнка Герберта «Мессия Дюны»: спустя годы после своего возвышения Пол Атрейдес понимает, что цена победы становится всё тяжелее.",
+        "de": "Nach Frank Herberts Der Herr des Wüstenplaneten: Jahre nach seinem Aufstieg merkt Paul Atreides, dass der Preis des Sieges immer schwerer wiegt."
       }
     },
     {
@@ -571,7 +584,8 @@
         "es": "Red, Chuck, Bomb y compañía emprenden el vuelo hacia una nueva aventura en una comedia familiar colorida y ruidosa.",
         "pt": "Red, Chuck, Bomb e o bando partem para uma nova aventura numa comédia familiar colorida e barulhenta.",
         "fr": "Red, Chuck, Bombe et la bande prennent leur envol pour une nouvelle aventure, dans une comédie familiale colorée et bruyante.",
-        "ru": "Ред, Чак, Бомб и вся стая отправляются в новое приключение — яркая и шумная семейная комедия."
+        "ru": "Ред, Чак, Бомб и вся стая отправляются в новое приключение — яркая и шумная семейная комедия.",
+        "de": "Red, Chuck, Bomb und der ganze Schwarm starten in ein neues Abenteuer – eine bunte, laute Familienkomödie."
       }
     },
     {
@@ -617,7 +631,8 @@
         "es": "El mundo del juego Jumanji crece más que nunca y el equipo de siempre se ve arrastrado a una nueva y peligrosa aventura.",
         "pt": "O mundo do jogo Jumanji fica maior do que nunca, e a equipe de sempre é puxada para uma nova e perigosa aventura.",
         "fr": "Le monde du jeu Jumanji s'agrandit plus que jamais et l'équipe habituelle est entraînée dans une nouvelle aventure périlleuse.",
-        "ru": "Мир игры «Джуманджи» становится больше, чем когда-либо, и знакомая команда снова попадает в опасное приключение."
+        "ru": "Мир игры «Джуманджи» становится больше, чем когда-либо, и знакомая команда снова попадает в опасное приключение.",
+        "de": "Die Welt des Jumanji-Spiels wird größer denn je, und das bekannte Team wird in ein neues, gefährliches Abenteuer gezogen."
       }
     },
     {
@@ -662,7 +677,8 @@
         "es": "Un oscuro cuento de hombres lobo ambientado en la Inglaterra medieval, firmado por Robert Eggers.",
         "pt": "Um sombrio conto de lobisomem ambientado na Inglaterra medieval, assinado por Robert Eggers.",
         "fr": "Un sombre conte de loup-garou dans l'Angleterre médiévale, signé Robert Eggers.",
-        "ru": "Мрачная история об оборотне в средневековой Англии от Роберта Эггерса."
+        "ru": "Мрачная история об оборотне в средневековой Англии от Роберта Эггерса.",
+        "de": "Robert Eggers' düstere Werwolf-Geschichte im mittelalterlichen England."
       }
     },
     {
@@ -673,7 +689,8 @@
         "en": "Cheburashka 3",
         "es": "Cheburashka 3",
         "pt": "Cheburashka 3",
-        "fr": "Cheburashka 3"
+        "fr": "Cheburashka 3",
+        "de": "Cheburashka 3"
       },
       "release": "2027-01-01",
       "releases": {
@@ -705,7 +722,8 @@
         "es": "La historia del adorable Cheburashka y sus amigos continúa en una tercera película, la gran comedia familiar rusa de Año Nuevo.",
         "pt": "A história do adorável Cheburashka e seus amigos continua num terceiro filme, a grande comédia familiar russa de Ano-Novo.",
         "fr": "L'histoire de l'adorable Cheburashka et de ses amis continue dans un troisième film, la grande comédie familiale russe du Nouvel An.",
-        "ru": "История обаятельного Чебурашки и его друзей продолжается в третьем фильме — большая новогодняя семейная комедия."
+        "ru": "История обаятельного Чебурашки и его друзей продолжается в третьем фильме — большая новогодняя семейная комедия.",
+        "de": "Die Geschichte des liebenswerten Cheburashka und seiner Freunde geht im dritten Film weiter – Russlands große Neujahrs-Familienkomödie."
       }
     },
     {
@@ -716,7 +734,8 @@
         "en": "Umka",
         "es": "Umka",
         "pt": "Umka",
-        "fr": "Umka"
+        "fr": "Umka",
+        "de": "Umka"
       },
       "release": "2027-01-01",
       "releases": {
@@ -748,7 +767,8 @@
         "es": "Umka, el querido osezno polar de los dibujos animados soviéticos, vive una nueva aventura en la gran pantalla.",
         "pt": "Umka, o querido filhote de urso-polar do desenho animado soviético, vive uma nova aventura na telona.",
         "fr": "Umka, l'ourson polaire adoré du dessin animé soviétique, vit une nouvelle aventure sur grand écran.",
-        "ru": "Умка, любимый белый медвежонок из советского мультфильма, отправляется в новое приключение на большом экране."
+        "ru": "Умка, любимый белый медвежонок из советского мультфильма, отправляется в новое приключение на большом экране.",
+        "de": "Umka, das beliebte Eisbärjunge aus dem sowjetischen Zeichentrickfilm, erlebt ein neues Abenteuer auf der großen Leinwand."
       }
     },
     {
@@ -794,7 +814,8 @@
         "es": "Basada en la novela de Tomi Adeyemi: en Orïsha, donde la magia ha sido aniquilada, la joven Zélie emprende un peligroso viaje para recuperarla.",
         "pt": "Baseado no romance de Tomi Adeyemi: em Orïsha, onde a magia foi destruída, a jovem Zélie parte numa jornada perigosa para trazê-la de volta.",
         "fr": "D'après le roman de Tomi Adeyemi : à Orïsha, où la magie a été anéantie, la jeune Zélie se lance dans une quête périlleuse pour la faire revenir.",
-        "ru": "По роману Томи Адейеми: в Орише, где магия уничтожена, юная Зели отправляется в опасный путь, чтобы вернуть её."
+        "ru": "По роману Томи Адейеми: в Орише, где магия уничтожена, юная Зели отправляется в опасный путь, чтобы вернуть её.",
+        "de": "Nach dem Roman von Tomi Adeyemi: In Orïsha, wo die Magie ausgelöscht wurde, begibt sich die junge Zélie auf eine gefährliche Reise, um sie zurückzubringen."
       }
     },
     {
@@ -840,7 +861,8 @@
         "es": "Manny, Sid, Diego y la manada regresan al Mundo Perdido, donde un volcán que despierta sube la temperatura.",
         "pt": "Manny, Sid, Diego e a turma voltam ao Mundo Perdido, onde um vulcão que desperta esquenta a aventura.",
         "fr": "Manny, Sid, Diego et la bande retournent dans le Monde perdu, où un volcan qui se réveille fait monter la température.",
-        "ru": "Мэнни, Сид, Диего и вся компания возвращаются в Затерянный мир, где просыпающийся вулкан накаляет обстановку."
+        "ru": "Мэнни, Сид, Диего и вся компания возвращаются в Затерянный мир, где просыпающийся вулкан накаляет обстановку.",
+        "de": "Manny, Sid, Diego und die Herde kehren in die Vergessene Welt zurück, wo ein erwachender Vulkan für mächtig Hitze sorgt."
       }
     },
     {
@@ -886,7 +908,8 @@
         "es": "En Venecia, donde los gatos negros dan mala suerte, Nero, un gato negro que no sabe nadar, queda en deuda con un gato mafioso y forja una amistad inesperada con una niña.",
         "pt": "Em Veneza, onde gatos pretos são vistos como azar, Nero, um gato preto que não sabe nadar, fica devendo a um gato mafioso e cria um laço inesperado com uma menina.",
         "fr": "À Venise, où les chats noirs portent malheur, Nero, un chat noir qui ne sait pas nager, s'endette auprès d'un chat mafieux et noue un lien inattendu avec une petite fille.",
-        "ru": "В Венеции, где чёрных котов считают дурной приметой, чёрный кот Неро, который не умеет плавать, влезает в долги к местному коту-мафиози и неожиданно сближается с девочкой."
+        "ru": "В Венеции, где чёрных котов считают дурной приметой, чёрный кот Неро, который не умеет плавать, влезает в долги к местному коту-мафиози и неожиданно сближается с девочкой.",
+        "de": "In Venedig, wo schwarze Katzen als Unglücksbringer gelten, gerät der schwarze Kater Nero, der nicht schwimmen kann, bei einem Mafia-Kater in die Schuld und schließt eine unerwartete Freundschaft mit einem Mädchen."
       }
     },
     {
@@ -926,7 +949,8 @@
         "es": "La versión cómica de Alexandre Astier de la leyenda del rey Arturo continúa con la segunda parte de la segunda película de Kaamelott.",
         "pt": "A versão cômica de Alexandre Astier para a lenda do rei Artur continua com a segunda parte do segundo filme de Kaamelott.",
         "fr": "La relecture comique de la légende arthurienne par Alexandre Astier se poursuit avec la deuxième partie du deuxième volet de Kaamelott.",
-        "ru": "Комедийная версия легенды о короле Артуре от Александра Астье продолжается во второй части второго фильма «Kaamelott»."
+        "ru": "Комедийная версия легенды о короле Артуре от Александра Астье продолжается во второй части второго фильма «Kaamelott».",
+        "de": "Alexandre Astiers komische Version der Artussage geht mit dem zweiten Teil des zweiten Kaamelott-Films weiter."
       }
     },
     {
@@ -970,7 +994,8 @@
         "es": "Mike Flanagan lleva una nueva y escalofriante historia al universo de El exorcista.",
         "pt": "Mike Flanagan leva uma nova e arrepiante história ao universo de O Exorcista.",
         "fr": "Mike Flanagan apporte une nouvelle histoire glaçante à l'univers de L'Exorciste.",
-        "ru": "Майк Флэнаган приносит во вселенную «Изгоняющего дьявола» новую леденящую историю."
+        "ru": "Майк Флэнаган приносит во вселенную «Изгоняющего дьявола» новую леденящую историю.",
+        "de": "Mike Flanagan bringt eine neue, schaurige Geschichte in die Welt von Der Exorzist."
       }
     },
     {
@@ -1012,7 +1037,8 @@
         "es": "El veloz erizo Sonic y sus amigos se lanzan a una nueva aventura, con Jim Carrey de nuevo en el reparto.",
         "pt": "O veloz ouriço Sonic e seus amigos correm para uma nova aventura, com Jim Carrey de volta ao elenco.",
         "fr": "Le hérisson supersonique Sonic et ses amis foncent vers une nouvelle aventure, avec Jim Carrey de retour au casting.",
-        "ru": "Быстрый ёжик Соник и его друзья мчатся навстречу новому приключению, а Джим Керри снова в составе."
+        "ru": "Быстрый ёжик Соник и его друзья мчатся навстречу новому приключению, а Джим Керри снова в составе.",
+        "de": "Der flinke Igel Sonic und seine Freunde rasen in ein neues Abenteuer, und Jim Carrey ist wieder mit dabei."
       }
     },
     {
@@ -1055,7 +1081,8 @@
         "es": "Godzilla y Kong vuelven a la gran pantalla en el nuevo capítulo del MonsterVerse.",
         "pt": "Godzilla e Kong voltam à telona no novo capítulo do MonsterVerse.",
         "fr": "Godzilla et Kong reviennent sur grand écran dans le nouveau chapitre du MonsterVerse.",
-        "ru": "Годзилла и Конг возвращаются на большой экран в новой главе MonsterVerse."
+        "ru": "Годзилла и Конг возвращаются на большой экран в новой главе MonsterVerse.",
+        "de": "Godzilla und Kong kehren im nächsten Kapitel des MonsterVerse auf die große Leinwand zurück."
       }
     }
   ]

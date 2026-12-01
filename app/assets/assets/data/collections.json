@@ -11,7 +11,8 @@
     "es": "Récords de taquilla",
     "pt": "Campeões de bilheteria",
     "fr": "Records au box-office",
-    "ru": "Рекордсмены проката"
+    "ru": "Рекордсмены проката",
+    "de": "Kassenschlager"
    },
    "hints": {
     "tr": "Dünyada en çok hasılat yapan filmler",
@@ -19,7 +20,8 @@
     "es": "Las películas más taquilleras del mundo",
     "pt": "Os filmes de maior bilheteria do mundo",
     "fr": "Les plus gros succès du box-office mondial",
-    "ru": "Самые кассовые фильмы в мире"
+    "ru": "Самые кассовые фильмы в мире",
+    "de": "Die erfolgreichsten Filme an den Kinokassen weltweit"
    },
    "items": [
     "avengers-endgame",
@@ -82,7 +84,8 @@
     "es": "Ganadoras del Óscar a mejor película",
     "pt": "Vencedores do Oscar de melhor filme",
     "fr": "Oscars du meilleur film",
-    "ru": "Лауреаты «Оскара» за лучший фильм"
+    "ru": "Лауреаты «Оскара» за лучший фильм",
+    "de": "Oscar-Gewinner: Bester Film"
    },
    "hints": {
     "tr": "Son 50 törenin kazananları, yeniden eskiye",
@@ -90,7 +93,8 @@
     "es": "Ganadoras de las últimas 50 ceremonias, de la más reciente a la más antigua",
     "pt": "Vencedores das últimas 50 cerimônias, do mais recente ao mais antigo",
     "fr": "Lauréats des 50 dernières cérémonies, du plus récent au plus ancien",
-    "ru": "Победители последних 50 церемоний, от новых к старым"
+    "ru": "Победители последних 50 церемоний, от новых к старым",
+    "de": "Die Gewinner der letzten 50 Verleihungen, neueste zuerst"
    },
    "items": [
     "one-battle-after-another",
@@ -153,7 +157,8 @@
     "es": "Clásicos que todos conocen",
     "pt": "Clássicos que todo mundo conhece",
     "fr": "Les classiques que tout le monde connaît",
-    "ru": "Классика, которую знают все"
+    "ru": "Классика, которую знают все",
+    "de": "Klassiker, die jeder kennt"
    },
    "hints": {
     "tr": "Hayatta bir kez de olsa izlenmeli",
@@ -161,7 +166,8 @@
     "es": "Para ver al menos una vez en la vida",
     "pt": "Para ver pelo menos uma vez na vida",
     "fr": "À voir au moins une fois dans sa vie",
-    "ru": "Стоит увидеть хотя бы раз в жизни"
+    "ru": "Стоит увидеть хотя бы раз в жизни",
+    "de": "Sollte man mindestens einmal im Leben gesehen haben"
    },
    "items": [
     "casablanca",
@@ -199,7 +205,8 @@
     "es": "Miniseries para ver de una sentada",
     "pt": "Minisséries para ver de uma vez",
     "fr": "Mini-séries à dévorer d'une traite",
-    "ru": "Мини-сериалы на один заход"
+    "ru": "Мини-сериалы на один заход",
+    "de": "Miniserien am Stück"
    },
    "hints": {
     "tr": "Tek sezon, kısa ve tamamlanmış",
@@ -207,7 +214,8 @@
     "es": "Una temporada, breves y completas",
     "pt": "Uma temporada, curtas e completas",
     "fr": "Une saison, courtes et complètes",
-    "ru": "Один сезон, коротко и с финалом"
+    "ru": "Один сезон, коротко и с финалом",
+    "de": "Eine Staffel, kurz und abgeschlossen"
    },
    "items": [
     "adolescence",
