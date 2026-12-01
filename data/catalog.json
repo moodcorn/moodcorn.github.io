@@ -1,6 +1,6 @@
 {
- "version": 13,
- "updated": "2026-11-30",
+ "version": 14,
+ "updated": "2026-12-01",
  "items": [
   {
    "id": "paddington-2",
@@ -34,8 +34,9 @@
    "score": 8.4,
    "scale": "mid",
    "topics": [
-    "animals",
     "family_ties",
+    "animals",
+    "prison",
     "happy_ending",
     "based_on_book"
    ],
@@ -212,7 +213,8 @@
    "scale": "indie",
    "topics": [
     "art",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -391,7 +393,8 @@
    "topics": [
     "time_travel",
     "happy_ending",
-    "small_town"
+    "small_town",
+    "winter_snow"
    ],
    "levels": {
     "dark": 2,
@@ -506,7 +509,8 @@
     "friendship",
     "revenge",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "royalty"
    ],
    "levels": {
     "dark": 1,
@@ -744,7 +748,8 @@
    "scale": "mid",
    "topics": [
     "family_ties",
-    "happy_ending"
+    "happy_ending",
+    "winter_snow"
    ],
    "levels": {
     "dark": 1,
@@ -803,11 +808,12 @@
    "score": 7.9,
    "scale": "big",
    "topics": [
-    "friendship",
     "magic",
+    "friendship",
     "happy_ending",
     "based_on_book",
-    "enemies_to_lovers"
+    "enemies_to_lovers",
+    "royalty"
    ],
    "levels": {
     "dark": 1,
@@ -867,7 +873,9 @@
     "sea",
     "happy_ending",
     "second_chance",
-    "wedding"
+    "wedding",
+    "summer",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -981,7 +989,8 @@
    "topics": [
     "friendship",
     "coming_of_age",
-    "based_on_book"
+    "based_on_book",
+    "world_war"
    ],
    "levels": {
     "dark": 3,
@@ -1098,7 +1107,8 @@
    "scale": "mid",
    "topics": [
     "road_trip",
-    "happy_ending"
+    "happy_ending",
+    "summer"
    ],
    "levels": {
     "dark": 1,
@@ -1215,7 +1225,8 @@
    "topics": [
     "magic",
     "family_ties",
-    "happy_ending"
+    "happy_ending",
+    "winter_snow"
    ],
    "levels": {
     "dark": 1,
@@ -1402,7 +1413,8 @@
    "topics": [
     "magic",
     "coming_of_age",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -1459,7 +1471,9 @@
     "magic",
     "family_ties",
     "happy_ending",
-    "small_town"
+    "small_town",
+    "summer",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -1516,7 +1530,8 @@
    "topics": [
     "magic",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -1574,7 +1589,8 @@
     "coming_of_age",
     "happy_ending",
     "based_on_book",
-    "small_town"
+    "small_town",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -1688,7 +1704,9 @@
    "topics": [
     "survival",
     "family_ties",
-    "based_on_book"
+    "based_on_book",
+    "world_war",
+    "grief_loss"
    ],
    "levels": {
     "dark": 5,
@@ -1909,9 +1927,10 @@
    "score": 8.3,
    "scale": "big",
    "topics": [
-    "coming_of_age",
     "family_ties",
-    "happy_ending"
+    "coming_of_age",
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -2148,7 +2167,8 @@
    "topics": [
     "space",
     "robots_ai",
-    "happy_ending"
+    "happy_ending",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 2,
@@ -2271,9 +2291,10 @@
    "score": 8.5,
    "scale": "big",
    "topics": [
-    "animals",
     "family_ties",
-    "happy_ending"
+    "animals",
+    "happy_ending",
+    "royalty"
    ],
    "levels": {
     "dark": 2,
@@ -2514,9 +2535,10 @@
    "score": 8.2,
    "scale": "mid",
    "topics": [
-    "friendship",
     "magic",
-    "happy_ending"
+    "friendship",
+    "happy_ending",
+    "winter_snow"
    ],
    "levels": {
     "dark": 1,
@@ -2636,9 +2658,10 @@
    "score": 7.6,
    "scale": "mid",
    "topics": [
-    "animals",
     "detective",
-    "happy_ending"
+    "animals",
+    "happy_ending",
+    "dogs"
    ],
    "levels": {
     "dark": 1,
@@ -2697,7 +2720,8 @@
    "topics": [
     "magic",
     "family_ties",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -2812,7 +2836,8 @@
    "topics": [
     "magic",
     "ghosts",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -2935,7 +2960,8 @@
    },
    "topics": [
     "based_on_book",
-    "second_chance"
+    "second_chance",
+    "illness"
    ],
    "levels": {
     "dark": 2,
@@ -3059,7 +3085,8 @@
    "score": 8.1,
    "scale": "indie",
    "topics": [
-    "road_trip"
+    "road_trip",
+    "summer"
    ],
    "levels": {
     "dark": 1,
@@ -3118,7 +3145,8 @@
    "topics": [
     "happy_ending",
     "based_on_book",
-    "enemies_to_lovers"
+    "enemies_to_lovers",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -3417,7 +3445,8 @@
     "unwind": 3
    },
    "topics": [
-    "second_chance"
+    "second_chance",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -3707,7 +3736,8 @@
    "scale": "mid",
    "topics": [
     "politics",
-    "based_on_book"
+    "based_on_book",
+    "world_war"
    ],
    "levels": {
     "dark": 5,
@@ -3766,7 +3796,8 @@
    "score": 8.6,
    "scale": "mid",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "world_war"
    ],
    "levels": {
     "dark": 4,
@@ -3940,7 +3971,9 @@
    "score": 8.1,
    "scale": "mid",
    "topics": [
-    "animals"
+    "animals",
+    "grief_loss",
+    "dogs"
    ],
    "levels": {
     "dark": 3,
@@ -3996,7 +4029,9 @@
    "scale": "indie",
    "topics": [
     "family_ties",
-    "small_town"
+    "small_town",
+    "grief_loss",
+    "winter_snow"
    ],
    "levels": {
     "dark": 5,
@@ -4166,9 +4201,11 @@
    "score": 7.1,
    "scale": "mid",
    "topics": [
-    "animals",
     "family_ties",
-    "based_on_book"
+    "animals",
+    "based_on_book",
+    "grief_loss",
+    "dogs"
    ],
    "levels": {
     "dark": 2,
@@ -4225,9 +4262,10 @@
    "score": 7.6,
    "scale": "mid",
    "topics": [
-    "hospital",
     "coming_of_age",
-    "based_on_book"
+    "hospital",
+    "based_on_book",
+    "illness"
    ],
    "levels": {
     "dark": 3,
@@ -4282,7 +4320,8 @@
    },
    "topics": [
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "illness"
    ],
    "levels": {
     "dark": 3,
@@ -4452,7 +4491,9 @@
    "score": 7.7,
    "scale": "indie",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "grief_loss",
+    "summer"
    ],
    "levels": {
     "dark": 4,
@@ -4803,11 +4844,13 @@
    "score": 8.1,
    "scale": "mid",
    "topics": [
+    "road_trip",
     "friendship",
     "coming_of_age",
-    "road_trip",
     "based_on_book",
-    "small_town"
+    "small_town",
+    "grief_loss",
+    "summer"
    ],
    "levels": {
     "dark": 3,
@@ -4991,7 +5034,8 @@
     "family_ties",
     "art",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -5049,9 +5093,10 @@
    "score": 8.4,
    "scale": "big",
    "topics": [
-    "dystopia",
     "road_trip",
-    "survival"
+    "dystopia",
+    "survival",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 4,
@@ -5110,7 +5155,8 @@
    "score": 9.1,
    "scale": "big",
    "topics": [
-    "superhero"
+    "superhero",
+    "mafia"
    ],
    "levels": {
     "dark": 5,
@@ -5220,6 +5266,7 @@
     "unwind": 1
    },
    "topics": [
+    "friendship",
     "happy_ending"
    ],
    "levels": {
@@ -5338,7 +5385,8 @@
     "unwind": 0.5
    },
    "topics": [
-    "happy_ending"
+    "happy_ending",
+    "single_location"
    ],
    "levels": {
     "dark": 3,
@@ -6008,7 +6056,8 @@
    "topics": [
     "space",
     "politics",
-    "based_on_book"
+    "based_on_book",
+    "royalty"
    ],
    "levels": {
     "dark": 4,
@@ -6248,9 +6297,10 @@
    "score": 8.7,
    "scale": "mid",
    "topics": [
-    "serial_killer",
     "detective",
-    "based_on_book"
+    "serial_killer",
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -6365,7 +6415,8 @@
    "scale": "mid",
    "topics": [
     "detective",
-    "based_on_book"
+    "based_on_book",
+    "single_location"
    ],
    "levels": {
     "dark": 3,
@@ -6484,7 +6535,8 @@
    "topics": [
     "detective",
     "twist_ending",
-    "based_on_book"
+    "based_on_book",
+    "illness"
    ],
    "levels": {
     "dark": 5,
@@ -6661,7 +6713,8 @@
     "survival",
     "aliens",
     "family_ties",
-    "monsters"
+    "monsters",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 4,
@@ -6718,7 +6771,8 @@
    "score": 7.5,
    "scale": "mid",
    "topics": [
-    "ghosts"
+    "ghosts",
+    "haunted_house"
    ],
    "levels": {
     "dark": 4,
@@ -6777,8 +6831,12 @@
    "score": 8.5,
    "scale": "mid",
    "topics": [
+    "family_ties",
     "ghosts",
-    "based_on_book"
+    "based_on_book",
+    "haunted_house",
+    "single_location",
+    "winter_snow"
    ],
    "levels": {
     "dark": 5,
@@ -6838,8 +6896,9 @@
    "score": 7.9,
    "scale": "mid",
    "topics": [
+    "survival",
     "zombies",
-    "survival"
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 4,
@@ -6959,9 +7018,11 @@
    "scale": "mid",
    "topics": [
     "space",
-    "aliens",
     "survival",
-    "monsters"
+    "aliens",
+    "monsters",
+    "single_location",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -7082,7 +7143,9 @@
    "topics": [
     "aliens",
     "twist_ending",
-    "based_on_book"
+    "based_on_book",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -7260,7 +7323,8 @@
    "topics": [
     "family_ties",
     "happy_ending",
-    "martial_arts"
+    "martial_arts",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -7373,7 +7437,8 @@
    "topics": [
     "space",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -7427,6 +7492,7 @@
    "score": 8.6,
    "scale": "indie",
    "topics": [
+    "school",
     "art"
    ],
    "levels": {
@@ -7484,7 +7550,8 @@
    "scale": "indie",
    "topics": [
     "courtroom",
-    "happy_ending"
+    "happy_ending",
+    "single_location"
    ],
    "levels": {
     "dark": 2,
@@ -7542,7 +7609,8 @@
    "scale": "mid",
    "topics": [
     "politics",
-    "happy_ending"
+    "happy_ending",
+    "royalty"
    ],
    "levels": {
     "dark": 2,
@@ -7707,8 +7775,9 @@
    "score": 7.6,
    "scale": "indie",
    "topics": [
+    "survival",
     "animals",
-    "survival"
+    "winter_snow"
    ],
    "levels": {
     "dark": 2,
@@ -7837,7 +7906,10 @@
     "pt": "Depois do desembarque na Normandia, um capitão e sua pequena unidade avançam atrás das linhas inimigas para encontrar um soldado cujos irmãos morreram todos e mandá-lo para casa.",
     "fr": "Après le débarquement en Normandie, un capitaine et sa petite unité s'enfoncent derrière les lignes ennemies pour retrouver un soldat dont tous les frères ont été tués, et le renvoyer chez lui.",
     "ru": "После высадки в Нормандии капитан и его небольшой отряд отправляются в тыл врага, чтобы найти солдата, все братья которого погибли, и отправить его домой."
-   }
+   },
+   "topics": [
+    "world_war"
+   ]
   },
   {
    "id": "1917",
@@ -7871,7 +7943,8 @@
    "score": 8.4,
    "scale": "big",
    "topics": [
-    "survival"
+    "survival",
+    "world_war"
    ],
    "levels": {
     "dark": 4,
@@ -7987,7 +8060,8 @@
    "score": 8.0,
    "scale": "indie",
    "topics": [
-    "art"
+    "art",
+    "workplace"
    ],
    "levels": {
     "dark": 1,
@@ -8044,7 +8118,9 @@
    "scale": "mid",
    "topics": [
     "family_ties",
-    "small_town"
+    "small_town",
+    "grief_loss",
+    "illness"
    ],
    "levels": {
     "dark": 4,
@@ -8102,7 +8178,8 @@
    "score": 8.3,
    "scale": "mid",
    "topics": [
-    "revenge"
+    "revenge",
+    "prison"
    ],
    "levels": {
     "dark": 4,
@@ -8401,7 +8478,11 @@
     "pt": "Um ator aposentado que administra um pequeno hotel na Capadócia é obrigado a encarar a esposa e a irmã quando o inverno chega e os hóspedes rareiam. Um filme premiado tecido em longas conversas reveladoras.",
     "fr": "Un acteur à la retraite qui tient un petit hôtel en Cappadoce doit affronter sa femme et sa sœur à l'arrivée de l'hiver, quand les clients se font rares. Un film primé tissé de longues conversations profondes.",
     "ru": "Актёр на пенсии, держащий маленькую гостиницу в Каппадокии, с приходом зимы и уходом гостей вынужден столкнуться лицом к лицу с женой и сестрой. Отмеченный наградами фильм, сотканный из долгих откровенных разговоров."
-   }
+   },
+   "topics": [
+    "family_ties",
+    "winter_snow"
+   ]
   },
   {
    "id": "hababam-sinifi",
@@ -8614,8 +8695,13 @@
    "score": 7.8,
    "scale": "mid",
    "topics": [
+    "family_ties",
     "ghosts",
-    "twist_ending"
+    "twist_ending",
+    "world_war",
+    "haunted_house",
+    "single_location",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -8678,7 +8764,8 @@
     "coming_of_age",
     "based_on_book",
     "small_town",
-    "monsters"
+    "monsters",
+    "summer"
    ],
    "levels": {
     "dark": 4,
@@ -8736,7 +8823,9 @@
    "score": 7.4,
    "scale": "indie",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -8797,9 +8886,10 @@
    "score": 7.4,
    "scale": "mid",
    "topics": [
-    "serial_killer",
     "school",
-    "small_town"
+    "serial_killer",
+    "small_town",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -9092,11 +9182,12 @@
    "score": 8.6,
    "scale": "mid",
    "topics": [
-    "politics",
     "friendship",
+    "politics",
     "happy_ending",
     "workplace",
-    "small_town"
+    "small_town",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -9211,7 +9302,9 @@
    "score": 8.2,
    "scale": "mid",
    "topics": [
-    "friendship"
+    "friendship",
+    "twist_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -9326,7 +9419,8 @@
    "score": 8.3,
    "scale": "mid",
    "topics": [
-    "friendship"
+    "friendship",
+    "wedding"
    ],
    "levels": {
     "dark": 1,
@@ -9501,7 +9595,8 @@
     "school",
     "friendship",
     "coming_of_age",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -9617,7 +9712,9 @@
    "scale": "mid",
    "topics": [
     "school",
-    "coming_of_age"
+    "coming_of_age",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -9733,10 +9830,11 @@
    "score": 8.2,
    "scale": "mid",
    "topics": [
-    "family_ties",
     "school",
+    "family_ties",
     "happy_ending",
-    "small_town"
+    "small_town",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -9970,7 +10068,8 @@
    "score": 8.6,
    "scale": "mid",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "grief_loss"
    ],
    "levels": {
     "dark": 3,
@@ -10028,7 +10127,10 @@
    "score": 8.6,
    "scale": "big",
    "topics": [
-    "politics"
+    "family_ties",
+    "politics",
+    "royalty",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -10089,7 +10191,8 @@
     "family_ties",
     "coming_of_age",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -10147,7 +10250,9 @@
    "score": 8.4,
    "scale": "indie",
    "topics": [
-    "animals"
+    "animals",
+    "workplace",
+    "grief_loss"
    ],
    "levels": {
     "dark": 3,
@@ -10203,9 +10308,10 @@
    "score": 8.5,
    "scale": "mid",
    "topics": [
-    "food",
     "family_ties",
-    "workplace"
+    "food",
+    "workplace",
+    "grief_loss"
    ],
    "levels": {
     "dark": 3,
@@ -10381,7 +10487,8 @@
    "topics": [
     "sports",
     "coming_of_age",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -10687,7 +10794,8 @@
    "topics": [
     "courtroom",
     "happy_ending",
-    "workplace"
+    "workplace",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -10807,7 +10915,8 @@
     "art",
     "based_on_book",
     "enemies_to_lovers",
-    "workplace"
+    "workplace",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -11279,7 +11388,9 @@
     "detective",
     "family_ties",
     "twist_ending",
-    "small_town"
+    "small_town",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -11338,7 +11449,8 @@
    "topics": [
     "detective",
     "twist_ending",
-    "small_town"
+    "small_town",
+    "grief_loss"
    ],
    "levels": {
     "dark": 4,
@@ -11573,9 +11685,10 @@
    "score": 8.9,
    "scale": "mid",
    "topics": [
-    "mafia",
     "detective",
-    "small_town"
+    "mafia",
+    "small_town",
+    "winter_snow"
    ],
    "levels": {
     "dark": 4,
@@ -11691,9 +11804,11 @@
    "score": 8.6,
    "scale": "mid",
    "topics": [
-    "ghosts",
     "family_ties",
-    "based_on_book"
+    "ghosts",
+    "based_on_book",
+    "haunted_house",
+    "grief_loss"
    ],
    "levels": {
     "dark": 5,
@@ -11816,9 +11931,12 @@
    "score": 8.4,
    "scale": "mid",
    "topics": [
+    "survival",
     "zombies",
     "politics",
-    "survival"
+    "royalty",
+    "pandemic_apocalypse",
+    "winter_snow"
    ],
    "levels": {
     "dark": 5,
@@ -11941,10 +12059,12 @@
    "score": 9.2,
    "scale": "big",
    "topics": [
-    "politics",
     "magic",
+    "family_ties",
     "revenge",
-    "based_on_book"
+    "politics",
+    "based_on_book",
+    "royalty"
    ],
    "levels": {
     "dark": 5,
@@ -12119,7 +12239,8 @@
    "topics": [
     "magic",
     "based_on_book",
-    "monsters"
+    "monsters",
+    "royalty"
    ],
    "levels": {
     "dark": 4,
@@ -12238,7 +12359,8 @@
    "topics": [
     "family_ties",
     "politics",
-    "video_games"
+    "video_games",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -12297,10 +12419,11 @@
    "score": 8.7,
    "scale": "big",
    "topics": [
-    "zombies",
     "survival",
+    "zombies",
     "family_ties",
-    "video_games"
+    "video_games",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 5,
@@ -12420,7 +12543,9 @@
    "scale": "big",
    "topics": [
     "school",
-    "detective"
+    "detective",
+    "monsters",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -12599,7 +12724,8 @@
    "scale": "mid",
    "topics": [
     "time_travel",
-    "family_ties"
+    "family_ties",
+    "grief_loss"
    ],
    "levels": {
     "dark": 5,
@@ -12840,10 +12966,11 @@
    "score": 8.9,
    "scale": "mid",
    "topics": [
-    "family_ties",
     "magic",
+    "family_ties",
     "happy_ending",
-    "small_town"
+    "small_town",
+    "summer"
    ],
    "levels": {
     "dark": 2,
@@ -12904,7 +13031,10 @@
    "score": 9.4,
    "scale": "indie",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "animals",
+    "dogs",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -12963,7 +13093,8 @@
    "topics": [
     "survival",
     "politics",
-    "monsters"
+    "monsters",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 5,
@@ -13070,7 +13201,9 @@
    "score": 8.9,
    "scale": "mid",
    "topics": [
-    "detective"
+    "detective",
+    "serial_killer",
+    "based_on_book"
    ],
    "levels": {
     "dark": 4,
@@ -13344,9 +13477,10 @@
    "score": 9.1,
    "scale": "mid",
    "topics": [
-    "magic",
     "road_trip",
-    "friendship"
+    "magic",
+    "friendship",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -13403,8 +13537,10 @@
    "score": 8.6,
    "scale": "mid",
    "topics": [
+    "school",
     "art",
-    "school"
+    "grief_loss",
+    "illness"
    ],
    "levels": {
     "dark": 4,
@@ -13784,7 +13920,8 @@
    "score": 8.4,
    "scale": "indie",
    "topics": [
-    "food"
+    "food",
+    "based_on_book"
    ],
    "levels": {
     "dark": 2,
@@ -14133,7 +14270,8 @@
    "score": 7.5,
    "scale": "big",
    "topics": [
-    "politics"
+    "politics",
+    "royalty"
    ],
    "levels": {
     "dark": 3,
@@ -14212,7 +14350,11 @@
     "pt": "Em Istambul, as vidas de pessoas de mundos muito diferentes se cruzam em torno de uma jovem faxineira e de sua terapeuta. Um olhar íntimo sobre as muitas faces da Turquia.",
     "fr": "À Istanbul, les vies de personnes issues de mondes très différents se croisent autour d'une jeune femme de ménage et de sa thérapeute. Un regard intime sur les multiples visages de la Turquie.",
     "ru": "В Стамбуле жизни людей из совершенно разных миров пересекаются вокруг молодой уборщицы и её психотерапевта. Интимный взгляд на многоликую Турцию."
-   }
+   },
+   "topics": [
+    "illness",
+    "female_lead"
+   ]
   },
   {
    "id": "atiye",
@@ -14251,7 +14393,9 @@
    "score": 6.4,
    "scale": "mid",
    "topics": [
-    "magic"
+    "magic",
+    "art",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -14306,7 +14450,8 @@
    "score": 8.0,
    "scale": "mid",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "illness"
    ],
    "levels": {
     "dark": 4,
@@ -14363,8 +14508,9 @@
    "score": 8.1,
    "scale": "big",
    "topics": [
+    "survival",
     "zombies",
-    "survival"
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 5,
@@ -14545,7 +14691,8 @@
    "scale": "big",
    "topics": [
     "time_travel",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -14603,7 +14750,8 @@
    "scale": "mid",
    "topics": [
     "family_ties",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -14662,7 +14810,8 @@
    "score": 7.8,
    "scale": "mid",
    "topics": [
-    "time_travel"
+    "time_travel",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -14718,8 +14867,9 @@
    "score": 8.1,
    "scale": "indie",
    "topics": [
-    "coming_of_age",
-    "school"
+    "school",
+    "family_ties",
+    "coming_of_age"
    ],
    "levels": {
     "dark": 3,
@@ -14908,7 +15058,10 @@
     "pt": "Depois de uma noite de tumulto num subúrbio de Paris, três jovens amigos vagam pela cidade nas vinte e quatro horas seguintes. Em preto e branco, tenso e ainda muito atual.",
     "fr": "Après une nuit d'émeutes en banlieue parisienne, trois jeunes amis errent dans la ville pendant vingt-quatre heures. En noir et blanc, tendu et toujours aussi actuel.",
     "ru": "После ночи беспорядков в парижском пригороде трое молодых друзей сутки бродят по городу. Чёрно-белый, напряжённый и до сих пор очень актуальный фильм."
-   }
+   },
+   "topics": [
+    "friendship"
+   ]
   },
   {
    "id": "le-diner-de-cons",
@@ -14941,7 +15094,8 @@
     "unwind": 4.5
    },
    "topics": [
-    "happy_ending"
+    "happy_ending",
+    "single_location"
    ],
    "levels": {
     "dark": 1,
@@ -15058,7 +15212,8 @@
    "score": 8.1,
    "scale": "indie",
    "topics": [
-    "art"
+    "art",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -15171,7 +15326,8 @@
    "score": 8.7,
    "scale": "mid",
    "topics": [
-    "spy"
+    "spy",
+    "politics"
    ],
    "levels": {
     "dark": 4,
@@ -15227,7 +15383,8 @@
    "score": 8.0,
    "scale": "mid",
    "topics": [
-    "ghosts"
+    "ghosts",
+    "grief_loss"
    ],
    "levels": {
     "dark": 4,
@@ -15341,7 +15498,9 @@
    "score": 7.8,
    "scale": "indie",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -15396,7 +15555,8 @@
     "unwind": 1
    },
    "topics": [
-    "based_on_book"
+    "based_on_book",
+    "illness"
    ],
    "levels": {
     "dark": 3,
@@ -15451,7 +15611,8 @@
    "score": 7.6,
    "scale": "indie",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -15509,7 +15670,10 @@
    "scale": "mid",
    "topics": [
     "ghosts",
-    "twist_ending"
+    "twist_ending",
+    "haunted_house",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -15855,7 +16019,8 @@
    "scale": "big",
    "topics": [
     "politics",
-    "based_on_book"
+    "based_on_book",
+    "world_war"
    ],
    "levels": {
     "dark": 4,
@@ -15908,7 +16073,8 @@
     "unwind": 3.5
    },
    "topics": [
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -15971,9 +16137,10 @@
    "scale": "big",
    "topics": [
     "space",
-    "politics",
     "revenge",
-    "based_on_book"
+    "politics",
+    "based_on_book",
+    "royalty"
    ],
    "levels": {
     "dark": 4,
@@ -16032,7 +16199,8 @@
    "score": 8.6,
    "scale": "big",
    "topics": [
-    "superhero"
+    "superhero",
+    "family_ties"
    ],
    "levels": {
     "dark": 2,
@@ -16091,8 +16259,10 @@
    "score": 7.6,
    "scale": "big",
    "topics": [
+    "family_ties",
     "coming_of_age",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -16147,9 +16317,10 @@
    "score": 7.5,
    "scale": "big",
    "topics": [
+    "school",
     "magic",
     "friendship",
-    "school"
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -16330,7 +16501,8 @@
    "topics": [
     "detective",
     "happy_ending",
-    "twist_ending"
+    "twist_ending",
+    "summer"
    ],
    "levels": {
     "dark": 1,
@@ -16569,7 +16741,8 @@
    "scale": "big",
    "topics": [
     "family_ties",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -16631,9 +16804,10 @@
    "score": 7.0,
    "scale": "big",
    "topics": [
-    "coming_of_age",
     "family_ties",
-    "happy_ending"
+    "coming_of_age",
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -16691,7 +16865,8 @@
    "topics": [
     "friendship",
     "sea",
-    "happy_ending"
+    "happy_ending",
+    "summer"
    ],
    "levels": {
     "dark": 1,
@@ -16751,11 +16926,12 @@
    "score": 8.2,
    "scale": "big",
    "topics": [
+    "survival",
     "robots_ai",
     "animals",
-    "survival",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -16930,7 +17106,9 @@
    "score": 8.2,
    "scale": "big",
    "topics": [
-    "superhero"
+    "superhero",
+    "friendship",
+    "grief_loss"
    ],
    "levels": {
     "dark": 3,
@@ -17070,7 +17248,12 @@
     "pt": "Depois de um incidente perturbador com uma paciente, uma psiquiatra começa a ver sorrisos arrepiantes em toda parte. Um terror tenso do começo ao fim.",
     "fr": "Après un incident troublant avec une patiente, une psychiatre commence à voir des sourires glaçants partout. Un film d'horreur d'une tension constante.",
     "ru": "После тревожного случая с пациенткой психиатр начинает повсюду видеть жуткие улыбки. Фильм ужасов, напряжение в котором не спадает ни на минуту."
-   }
+   },
+   "topics": [
+    "hospital",
+    "monsters",
+    "female_lead"
+   ]
   },
   {
    "id": "talk-to-me",
@@ -17105,7 +17288,9 @@
    "score": 7.1,
    "scale": "indie",
    "topics": [
-    "ghosts"
+    "ghosts",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -17239,7 +17424,12 @@
     "pt": "Tess descobre que a casa que alugou em Detroit também foi alugada para um desconhecido e decide passar a noite mesmo assim. Mas o porão conta uma história bem diferente.",
     "fr": "Tess découvre que la maison qu'elle a louée à Detroit a aussi été réservée par un inconnu et décide malgré tout d'y passer la nuit. Mais le sous-sol raconte une tout autre histoire.",
     "ru": "Тесс обнаруживает, что дом в Детройте, который она арендовала, сдан ещё и незнакомцу, но всё равно решает остаться на ночь. Однако подвал рассказывает совсем другую историю."
-   }
+   },
+   "topics": [
+    "survival",
+    "monsters",
+    "single_location"
+   ]
   },
   {
    "id": "m3gan",
@@ -17272,7 +17462,8 @@
    "score": 6.4,
    "scale": "mid",
    "topics": [
-    "robots_ai"
+    "robots_ai",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -17331,7 +17522,9 @@
    "score": 7.0,
    "scale": "mid",
    "topics": [
-    "serial_killer"
+    "serial_killer",
+    "ghosts",
+    "based_on_book"
    ],
    "levels": {
     "dark": 4,
@@ -17452,7 +17645,8 @@
    "topics": [
     "space",
     "politics",
-    "disaster"
+    "disaster",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 3,
@@ -17589,7 +17783,12 @@
     "pt": "Ladybug, um assassino famoso pelo azar, é contratado para pegar uma simples maleta num trem-bala que sai de Tóquio, mas a bordo há outros matadores atrás do mesmo serviço.",
     "fr": "Ladybug, un tueur réputé pour sa malchance, doit récupérer une simple mallette dans un train à grande vitesse au départ de Tokyo, mais d'autres tueurs à bord visent la même mission.",
     "ru": "Невезучий наёмный убийца Божья Коровка должен забрать обычный кейс в скоростном поезде из Токио, но на борту за тем же кейсом охотятся и другие киллеры."
-   }
+   },
+   "topics": [
+    "mafia",
+    "based_on_book",
+    "single_location"
+   ]
   },
   {
    "id": "the-fall-guy",
@@ -17680,7 +17879,8 @@
    "scale": "big",
    "topics": [
     "survival",
-    "disaster"
+    "disaster",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -17738,7 +17938,9 @@
    "scale": "mid",
    "topics": [
     "survival",
-    "monsters"
+    "monsters",
+    "world_war",
+    "grief_loss"
    ],
    "levels": {
     "dark": 4,
@@ -17916,7 +18118,9 @@
    "score": 7.9,
    "scale": "indie",
    "topics": [
-    "school"
+    "school",
+    "grief_loss",
+    "winter_snow"
    ],
    "levels": {
     "dark": 2,
@@ -17979,7 +18183,9 @@
    "topics": [
     "magic",
     "coming_of_age",
-    "happy_ending"
+    "happy_ending",
+    "world_war",
+    "grief_loss"
    ],
    "levels": {
     "dark": 3,
@@ -18030,10 +18236,12 @@
    "score": 7.7,
    "scale": "mid",
    "topics": [
-    "magic",
     "road_trip",
+    "magic",
     "happy_ending",
-    "disaster"
+    "disaster",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -18088,7 +18296,8 @@
    "scale": "mid",
    "topics": [
     "politics",
-    "twist_ending"
+    "twist_ending",
+    "single_location"
    ],
    "levels": {
     "dark": 3,
@@ -18312,7 +18521,8 @@
    "score": 7.2,
    "scale": "mid",
    "topics": [
-    "food"
+    "food",
+    "single_location"
    ],
    "levels": {
     "dark": 4,
@@ -18371,7 +18581,9 @@
    "scale": "big",
    "topics": [
     "dystopia",
-    "revenge"
+    "revenge",
+    "pandemic_apocalypse",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -18431,7 +18643,9 @@
    "topics": [
     "survival",
     "aliens",
-    "monsters"
+    "family_ties",
+    "monsters",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 4,
@@ -18668,11 +18882,12 @@
    "score": 8.1,
    "scale": "mid",
    "topics": [
-    "sea",
     "animals",
+    "sea",
     "based_on_book",
     "small_town",
-    "monsters"
+    "monsters",
+    "summer"
    ],
    "levels": {
     "dark": 3,
@@ -18729,8 +18944,9 @@
    "score": 7.3,
    "scale": "mid",
    "topics": [
+    "family_ties",
     "ghosts",
-    "family_ties"
+    "haunted_house"
    ],
    "levels": {
     "dark": 3,
@@ -18790,10 +19006,12 @@
    "score": 8.2,
    "scale": "mid",
    "topics": [
-    "aliens",
     "survival",
+    "aliens",
     "based_on_book",
-    "monsters"
+    "monsters",
+    "single_location",
+    "winter_snow"
    ],
    "levels": {
     "dark": 5,
@@ -18851,7 +19069,8 @@
     "animals",
     "happy_ending",
     "small_town",
-    "monsters"
+    "monsters",
+    "winter_snow"
    ],
    "levels": {
     "dark": 2,
@@ -18911,7 +19130,8 @@
    "scale": "mid",
    "topics": [
     "ghosts",
-    "happy_ending"
+    "happy_ending",
+    "haunted_house"
    ],
    "levels": {
     "dark": 2,
@@ -18972,7 +19192,10 @@
    "score": 7.1,
    "scale": "mid",
    "topics": [
-    "ghosts"
+    "detective",
+    "ghosts",
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -19033,8 +19256,9 @@
    "score": 7.6,
    "scale": "indie",
    "topics": [
+    "survival",
     "zombies",
-    "survival"
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 5,
@@ -19090,7 +19314,8 @@
    "score": 6.8,
    "scale": "indie",
    "topics": [
-    "ghosts"
+    "ghosts",
+    "haunted_house"
    ],
    "levels": {
     "dark": 4,
@@ -19167,7 +19392,11 @@
     "pt": "No subúrbio de Detroit, Jay se torna, depois de um encontro, o alvo de uma presença invisível que a segue devagar, mas sem parar. Um terror independente silencioso, onírico e muito perturbador.",
     "fr": "Dans la banlieue de Detroit, Jay devient, après un rendez-vous, la cible d'une présence invisible qui la suit lentement mais sans relâche. Une horreur indépendante feutrée, onirique et très dérangeante.",
     "ru": "В пригороде Детройта после свидания Джей становится целью невидимого присутствия, которое медленно, но неотступно следует за ней. Тихий, сновидческий и очень тревожный независимый хоррор."
-   }
+   },
+   "topics": [
+    "ghosts",
+    "female_lead"
+   ]
   },
   {
    "id": "the-babadook",
@@ -19200,7 +19429,9 @@
    "score": 6.9,
    "scale": "indie",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -19260,7 +19491,8 @@
    "scale": "mid",
    "topics": [
     "family_ties",
-    "twist_ending"
+    "twist_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -19380,7 +19612,8 @@
    "scale": "mid",
    "topics": [
     "time_travel",
-    "twist_ending"
+    "twist_ending",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 4,
@@ -19849,7 +20082,8 @@
    "scale": "indie",
    "topics": [
     "robots_ai",
-    "twist_ending"
+    "twist_ending",
+    "single_location"
    ],
    "levels": {
     "dark": 4,
@@ -19961,7 +20195,8 @@
    "score": 8.5,
    "scale": "mid",
    "topics": [
-    "politics"
+    "politics",
+    "world_war"
    ],
    "levels": {
     "dark": 2,
@@ -20021,7 +20256,8 @@
    "score": 8.0,
    "scale": "mid",
    "topics": [
-    "road_trip"
+    "road_trip",
+    "royalty"
    ],
    "levels": {
     "dark": 1,
@@ -20079,10 +20315,12 @@
    "score": 7.0,
    "scale": "mid",
    "topics": [
-    "art",
     "coming_of_age",
+    "art",
     "happy_ending",
-    "dance"
+    "dance",
+    "summer",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -20203,7 +20441,9 @@
    "score": 7.2,
    "scale": "mid",
    "topics": [
-    "ghosts"
+    "ghosts",
+    "con_artists",
+    "grief_loss"
    ],
    "levels": {
     "dark": 2,
@@ -20264,7 +20504,8 @@
    "scale": "mid",
    "topics": [
     "family_ties",
-    "happy_ending"
+    "happy_ending",
+    "grief_loss"
    ],
    "levels": {
     "dark": 1,
@@ -20449,7 +20690,9 @@
     "unwind": 5
    },
    "topics": [
-    "happy_ending"
+    "happy_ending",
+    "winter_snow",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -20579,7 +20822,8 @@
    "topics": [
     "art",
     "happy_ending",
-    "dance"
+    "dance",
+    "illness"
    ],
    "levels": {
     "dark": 2,
@@ -20634,7 +20878,9 @@
     "unwind": 2.5
    },
    "topics": [
-    "based_on_book"
+    "based_on_book",
+    "illness",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -20758,7 +21004,8 @@
     "coming_of_age",
     "happy_ending",
     "based_on_book",
-    "fake_dating"
+    "fake_dating",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -20818,7 +21065,9 @@
    },
    "topics": [
     "twist_ending",
-    "based_on_book"
+    "based_on_book",
+    "world_war",
+    "summer"
    ],
    "levels": {
     "dark": 4,
@@ -20940,7 +21189,8 @@
    "topics": [
     "family_ties",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -21354,7 +21604,8 @@
    "score": 7.9,
    "scale": "mid",
    "topics": [
-    "spy"
+    "spy",
+    "based_on_book"
    ],
    "levels": {
     "dark": 3,
@@ -21710,7 +21961,8 @@
    "topics": [
     "superhero",
     "politics",
-    "happy_ending"
+    "happy_ending",
+    "royalty"
    ],
    "levels": {
     "dark": 3,
@@ -21951,7 +22203,8 @@
    "topics": [
     "dystopia",
     "survival",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -22011,7 +22264,8 @@
    "topics": [
     "magic",
     "friendship",
-    "based_on_book"
+    "based_on_book",
+    "royalty"
    ],
    "levels": {
     "dark": 4,
@@ -22314,7 +22568,10 @@
    "topics": [
     "magic",
     "family_ties",
-    "happy_ending"
+    "happy_ending",
+    "royalty",
+    "winter_snow",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -22373,9 +22630,10 @@
    "score": 7.6,
    "scale": "big",
    "topics": [
-    "sea",
     "road_trip",
-    "happy_ending"
+    "sea",
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -22436,7 +22694,9 @@
    "topics": [
     "magic",
     "happy_ending",
-    "enemies_to_lovers"
+    "enemies_to_lovers",
+    "royalty",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -22494,7 +22754,8 @@
    "scale": "big",
    "topics": [
     "magic",
-    "happy_ending"
+    "happy_ending",
+    "royalty"
    ],
    "levels": {
     "dark": 1,
@@ -22551,7 +22812,8 @@
    "scale": "big",
    "topics": [
     "family_ties",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -22966,7 +23228,8 @@
     "art",
     "happy_ending",
     "based_on_book",
-    "workplace"
+    "workplace",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -23027,7 +23290,8 @@
     "school",
     "courtroom",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -23085,7 +23349,8 @@
    "scale": "mid",
    "topics": [
     "school",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -23202,7 +23467,8 @@
    "scale": "indie",
    "topics": [
     "school",
-    "friendship"
+    "friendship",
+    "single_location"
    ],
    "levels": {
     "dark": 2,
@@ -23436,7 +23702,8 @@
    "topics": [
     "politics",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -23614,7 +23881,8 @@
    "scale": "mid",
    "topics": [
     "family_ties",
-    "based_on_book"
+    "based_on_book",
+    "illness"
    ],
    "levels": {
     "dark": 2,
@@ -23673,9 +23941,10 @@
    "score": 7.2,
    "scale": "mid",
    "topics": [
-    "friendship",
     "school",
-    "based_on_book"
+    "friendship",
+    "based_on_book",
+    "grief_loss"
    ],
    "levels": {
     "dark": 3,
@@ -23851,7 +24120,8 @@
     "family_ties",
     "art",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -24030,7 +24300,8 @@
    "score": 8.4,
    "scale": "mid",
    "topics": [
-    "detective"
+    "detective",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -24089,7 +24360,8 @@
    "scale": "big",
    "topics": [
     "robots_ai",
-    "twist_ending"
+    "twist_ending",
+    "western"
    ],
    "levels": {
     "dark": 4,
@@ -24148,7 +24420,8 @@
    "scale": "mid",
    "topics": [
     "politics",
-    "twist_ending"
+    "twist_ending",
+    "illness"
    ],
    "levels": {
     "dark": 5,
@@ -24265,7 +24538,9 @@
    "score": 7.9,
    "scale": "big",
    "topics": [
-    "superhero"
+    "superhero",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -24324,7 +24599,8 @@
    "scale": "mid",
    "topics": [
     "sea",
-    "twist_ending"
+    "twist_ending",
+    "single_location"
    ],
    "levels": {
     "dark": 4,
@@ -24383,7 +24659,8 @@
    "topics": [
     "dystopia",
     "survival",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -24501,9 +24778,10 @@
    "score": 7.8,
    "scale": "big",
    "topics": [
+    "time_travel",
     "superhero",
     "family_ties",
-    "time_travel"
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 3,
@@ -24558,7 +24836,8 @@
    "score": 7.9,
    "scale": "mid",
    "topics": [
-    "ghosts"
+    "ghosts",
+    "haunted_house"
    ],
    "levels": {
     "dark": 5,
@@ -24618,9 +24897,11 @@
    "score": 8.1,
    "scale": "mid",
    "topics": [
-    "serial_killer",
     "family_ties",
-    "based_on_book"
+    "serial_killer",
+    "based_on_book",
+    "small_town",
+    "illness"
    ],
    "levels": {
     "dark": 5,
@@ -24797,7 +25078,9 @@
    "scale": "mid",
    "topics": [
     "survival",
-    "based_on_book"
+    "based_on_book",
+    "monsters",
+    "winter_snow"
    ],
    "levels": {
     "dark": 5,
@@ -24856,7 +25139,10 @@
    "scale": "mid",
    "topics": [
     "ghosts",
-    "based_on_book"
+    "based_on_book",
+    "haunted_house",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -24918,7 +25204,8 @@
    "scale": "mid",
    "topics": [
     "magic",
-    "family_ties"
+    "family_ties",
+    "grief_loss"
    ],
    "levels": {
     "dark": 3,
@@ -24976,7 +25263,10 @@
    "scale": "mid",
    "topics": [
     "survival",
-    "monsters"
+    "monsters",
+    "pandemic_apocalypse",
+    "grief_loss",
+    "single_location"
    ],
    "levels": {
     "dark": 5,
@@ -25033,9 +25323,10 @@
    "score": 7.5,
    "scale": "mid",
    "topics": [
-    "zombies",
     "school",
-    "survival"
+    "survival",
+    "zombies",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 5,
@@ -25093,6 +25384,7 @@
    "scale": "mid",
    "topics": [
     "survival",
+    "family_ties",
     "monsters"
    ],
    "levels": {
@@ -25215,7 +25507,8 @@
     "family_ties",
     "happy_ending",
     "based_on_book",
-    "enemies_to_lovers"
+    "enemies_to_lovers",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -25272,7 +25565,8 @@
    },
    "topics": [
     "based_on_book",
-    "enemies_to_lovers"
+    "enemies_to_lovers",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -25390,7 +25684,8 @@
    "score": 7.6,
    "scale": "mid",
    "topics": [
-    "hospital"
+    "hospital",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -25445,7 +25740,9 @@
    },
    "topics": [
     "based_on_book",
-    "small_town"
+    "small_town",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -25508,7 +25805,8 @@
    "scale": "big",
    "topics": [
     "art",
-    "workplace"
+    "workplace",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -25567,10 +25865,13 @@
    "score": 7.2,
    "scale": "mid",
    "topics": [
+    "family_ties",
     "coming_of_age",
     "sea",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "summer",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -25872,7 +26173,8 @@
    "topics": [
     "family_ties",
     "happy_ending",
-    "second_chance"
+    "second_chance",
+    "illness"
    ],
    "levels": {
     "dark": 2,
@@ -25930,7 +26232,9 @@
    "score": 8.7,
    "scale": "indie",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -25989,7 +26293,8 @@
    "scale": "big",
    "topics": [
     "friendship",
-    "based_on_book"
+    "based_on_book",
+    "world_war"
    ],
    "levels": {
     "dark": 5,
@@ -26329,7 +26634,8 @@
    "scale": "mid",
    "topics": [
     "family_ties",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -26386,7 +26692,8 @@
    "scale": "indie",
    "topics": [
     "family_ties",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -26503,7 +26810,9 @@
    "scale": "mid",
    "topics": [
     "coming_of_age",
-    "based_on_book"
+    "based_on_book",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -26560,7 +26869,8 @@
    "topics": [
     "family_ties",
     "based_on_book",
-    "small_town"
+    "small_town",
+    "western"
    ],
    "levels": {
     "dark": 2,
@@ -26617,7 +26927,8 @@
    "scale": "indie",
    "topics": [
     "family_ties",
-    "animals"
+    "animals",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -26730,9 +27041,10 @@
    "score": 8.0,
    "scale": "mid",
    "topics": [
-    "family_ties",
     "friendship",
-    "happy_ending"
+    "family_ties",
+    "happy_ending",
+    "summer"
    ],
    "levels": {
     "dark": 1,
@@ -26903,7 +27215,8 @@
     "magic",
     "politics",
     "happy_ending",
-    "martial_arts"
+    "martial_arts",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -27079,7 +27392,8 @@
    "scale": "indie",
    "topics": [
     "magic",
-    "animals"
+    "animals",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -27136,10 +27450,11 @@
    "score": 8.5,
    "scale": "mid",
    "topics": [
-    "magic",
     "school",
+    "magic",
     "happy_ending",
-    "enemies_to_lovers"
+    "enemies_to_lovers",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -27198,7 +27513,8 @@
    "score": 8.2,
    "scale": "mid",
    "topics": [
-    "magic"
+    "magic",
+    "royalty"
    ],
    "levels": {
     "dark": 2,
@@ -27311,7 +27627,8 @@
    "scale": "mid",
    "topics": [
     "magic",
-    "friendship"
+    "friendship",
+    "royalty"
    ],
    "levels": {
     "dark": 2,
@@ -27370,7 +27687,8 @@
    "scale": "mid",
    "topics": [
     "magic",
-    "family_ties"
+    "family_ties",
+    "royalty"
    ],
    "levels": {
     "dark": 2,
@@ -27606,9 +27924,10 @@
    "score": 8.3,
    "scale": "big",
    "topics": [
-    "politics",
     "magic",
-    "based_on_book"
+    "politics",
+    "based_on_book",
+    "royalty"
    ],
    "levels": {
     "dark": 5,
@@ -27668,7 +27987,8 @@
    "scale": "big",
    "topics": [
     "magic",
-    "based_on_book"
+    "based_on_book",
+    "royalty"
    ],
    "levels": {
     "dark": 3,
@@ -27726,8 +28046,9 @@
    "score": 8.7,
    "scale": "mid",
    "topics": [
+    "detective",
     "hospital",
-    "detective"
+    "illness"
    ],
    "levels": {
     "dark": 3,
@@ -27843,6 +28164,7 @@
    "score": 8.3,
    "scale": "mid",
    "topics": [
+    "family_ties",
     "prison"
    ],
    "levels": {
@@ -28070,7 +28392,8 @@
    "score": 8.2,
    "scale": "mid",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "workplace"
    ],
    "levels": {
     "dark": 1,
@@ -28262,7 +28585,10 @@
     "pt": "Uma semana na vida dos hóspedes ricos de um resort de luxo e dos funcionários que os atendem, contada com tensão e humor ácido. Cada temporada se passa num hotel diferente, em outro país.",
     "fr": "Une semaine dans la vie des riches clients d'un hôtel de luxe et du personnel qui les sert, racontée avec tension et humour noir. Chaque saison se déroule dans un hôtel différent, dans un autre pays.",
     "ru": "Неделя из жизни богатых гостей роскошного курорта и обслуживающего их персонала, рассказанная с напряжением и чёрным юмором. Каждый сезон проходит в другом отеле в другой стране."
-   }
+   },
+   "topics": [
+    "summer"
+   ]
   },
   {
    "id": "fallout",
@@ -28300,7 +28626,8 @@
    "topics": [
     "dystopia",
     "survival",
-    "video_games"
+    "video_games",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 3,
@@ -28819,7 +29146,8 @@
    "scale": "mid",
    "topics": [
     "friendship",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -28878,7 +29206,8 @@
    "scale": "mid",
    "topics": [
     "art",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -28994,7 +29323,8 @@
    "score": 8.5,
    "scale": "mid",
    "topics": [
-    "politics"
+    "politics",
+    "royalty"
    ],
    "levels": {
     "dark": 4,
@@ -29105,7 +29435,8 @@
    "score": 8.9,
    "scale": "mid",
    "topics": [
-    "space"
+    "space",
+    "mafia"
    ],
    "levels": {
     "dark": 3,
@@ -29159,7 +29490,8 @@
    "score": 8.5,
    "scale": "mid",
    "topics": [
-    "robots_ai"
+    "robots_ai",
+    "coming_of_age"
    ],
    "levels": {
     "dark": 5,
@@ -29503,7 +29835,8 @@
    "score": 7.8,
    "scale": "indie",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -29682,7 +30015,9 @@
    "topics": [
     "family_ties",
     "politics",
-    "based_on_book"
+    "based_on_book",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -29739,7 +30074,8 @@
    "topics": [
     "survival",
     "revenge",
-    "small_town"
+    "small_town",
+    "western"
    ],
    "levels": {
     "dark": 4,
@@ -29857,8 +30193,9 @@
    "score": 8.0,
    "scale": "indie",
    "topics": [
+    "family_ties",
     "animals",
-    "family_ties"
+    "dogs"
    ],
    "levels": {
     "dark": 5,
@@ -29912,7 +30249,8 @@
    "score": 8.3,
    "scale": "mid",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -29970,9 +30308,10 @@
    "score": 7.1,
    "scale": "indie",
    "topics": [
-    "food",
     "family_ties",
-    "based_on_book"
+    "food",
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -30445,7 +30784,8 @@
     "family_ties",
     "food",
     "happy_ending",
-    "wedding"
+    "wedding",
+    "illness"
    ],
    "levels": {
     "dark": 2,
@@ -30502,8 +30842,9 @@
    "score": 6.9,
    "scale": "indie",
    "topics": [
+    "detective",
     "ghosts",
-    "detective"
+    "haunted_house"
    ],
    "levels": {
     "dark": 5,
@@ -30980,7 +31321,9 @@
    "scale": "mid",
    "topics": [
     "survival",
-    "aliens"
+    "aliens",
+    "pandemic_apocalypse",
+    "winter_snow"
    ],
    "levels": {
     "dark": 5,
@@ -31159,7 +31502,8 @@
    "score": 7.3,
    "scale": "mid",
    "topics": [
-    "art"
+    "art",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -31219,7 +31563,8 @@
    "topics": [
     "ghosts",
     "based_on_book",
-    "vampires"
+    "vampires",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -31396,8 +31741,9 @@
    "score": 6.7,
    "scale": "indie",
    "topics": [
+    "detective",
     "serial_killer",
-    "detective"
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -31453,7 +31799,8 @@
    "score": 7.0,
    "scale": "indie",
    "topics": [
-    "ghosts"
+    "ghosts",
+    "single_location"
    ],
    "levels": {
     "dark": 4,
@@ -31510,7 +31857,9 @@
    "score": 6.5,
    "scale": "mid",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "single_location",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -31566,9 +31915,11 @@
    "score": 7.0,
    "scale": "indie",
    "topics": [
-    "art",
     "family_ties",
-    "dance"
+    "serial_killer",
+    "art",
+    "dance",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -31645,7 +31996,11 @@
     "pt": "Duas jovens missionárias batem à porta do simpático e esperto Sr. Reed e entram em sua casa. A conversa vira uma batalha de crenças, e a casa, um labirinto. Um terror inteligente construído no diálogo.",
     "fr": "Deux jeunes missionnaires frappent à la porte du charmant et brillant M. Reed et entrent chez lui. La conversation devient un duel de croyances, et la maison un labyrinthe. Un film d'horreur malin porté par les dialogues.",
     "ru": "Две юные миссионерки стучатся в дверь обаятельного и умного мистера Рида и заходят в дом. Беседа превращается в спор о вере, а дом — в лабиринт. Умный хоррор, построенный на диалогах."
-   }
+   },
+   "topics": [
+    "single_location",
+    "female_lead"
+   ]
   },
   {
    "id": "five-nights-at-freddys",
@@ -31678,9 +32033,11 @@
    "score": 5.5,
    "scale": "mid",
    "topics": [
-    "family_ties",
     "robots_ai",
-    "video_games"
+    "family_ties",
+    "video_games",
+    "haunted_house",
+    "single_location"
    ],
    "levels": {
     "dark": 3,
@@ -31739,7 +32096,8 @@
     "unwind": 0
    },
    "topics": [
-    "twist_ending"
+    "twist_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -31799,7 +32157,8 @@
    "scale": "mid",
    "topics": [
     "heist",
-    "vampires"
+    "vampires",
+    "single_location"
    ],
    "levels": {
     "dark": 4,
@@ -31860,9 +32219,10 @@
    "score": 6.9,
    "scale": "mid",
    "topics": [
-    "zombies",
     "survival",
-    "coming_of_age"
+    "zombies",
+    "coming_of_age",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 5,
@@ -31919,7 +32279,9 @@
    "scale": "mid",
    "topics": [
     "robots_ai",
-    "twist_ending"
+    "twist_ending",
+    "single_location",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -31974,8 +32336,9 @@
    "score": 7.4,
    "scale": "indie",
    "topics": [
+    "school",
     "serial_killer",
-    "school"
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -32034,7 +32397,8 @@
     "unwind": 0
    },
    "topics": [
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -32097,7 +32461,8 @@
    "scale": "indie",
    "topics": [
     "magic",
-    "family_ties"
+    "family_ties",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -32155,7 +32520,10 @@
    "score": 7.1,
    "scale": "indie",
    "topics": [
-    "road_trip"
+    "road_trip",
+    "grief_loss",
+    "summer",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -32215,7 +32583,9 @@
    "topics": [
     "survival",
     "friendship",
-    "monsters"
+    "monsters",
+    "single_location",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -32271,9 +32641,10 @@
    "score": 6.8,
    "scale": "mid",
    "topics": [
-    "ghosts",
     "detective",
-    "family_ties"
+    "family_ties",
+    "ghosts",
+    "haunted_house"
    ],
    "levels": {
     "dark": 5,
@@ -32333,8 +32704,9 @@
    "score": 7.4,
    "scale": "indie",
    "topics": [
+    "detective",
     "ghosts",
-    "detective"
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -32399,7 +32771,9 @@
     "twist_ending",
     "based_on_book",
     "small_town",
-    "monsters"
+    "monsters",
+    "pandemic_apocalypse",
+    "single_location"
    ],
    "levels": {
     "dark": 5,
@@ -32513,7 +32887,8 @@
    "scale": "mid",
    "topics": [
     "zombies",
-    "friendship"
+    "friendship",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 2,
@@ -32572,10 +32947,11 @@
    "score": 7.6,
    "scale": "mid",
    "topics": [
-    "zombies",
     "road_trip",
+    "zombies",
     "friendship",
-    "happy_ending"
+    "happy_ending",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 2,
@@ -32635,9 +33011,10 @@
    "scale": "big",
    "topics": [
     "space",
-    "aliens",
     "robots_ai",
-    "based_on_book"
+    "aliens",
+    "based_on_book",
+    "winter_snow"
    ],
    "levels": {
     "dark": 3,
@@ -32698,7 +33075,8 @@
    "topics": [
     "road_trip",
     "coming_of_age",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -32757,7 +33135,9 @@
    "topics": [
     "road_trip",
     "family_ties",
-    "twist_ending"
+    "twist_ending",
+    "winter_snow",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -32816,7 +33196,8 @@
    "scale": "mid",
    "topics": [
     "family_ties",
-    "politics"
+    "politics",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 4,
@@ -32876,7 +33257,9 @@
    "scale": "indie",
    "topics": [
     "courtroom",
-    "family_ties"
+    "family_ties",
+    "winter_snow",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -32933,7 +33316,8 @@
    "scale": "mid",
    "topics": [
     "school",
-    "twist_ending"
+    "twist_ending",
+    "summer"
    ],
    "levels": {
     "dark": 4,
@@ -32992,7 +33376,9 @@
    "scale": "indie",
    "topics": [
     "family_ties",
-    "twist_ending"
+    "twist_ending",
+    "illness",
+    "single_location"
    ],
    "levels": {
     "dark": 4,
@@ -33049,9 +33435,11 @@
    "score": 6.8,
    "scale": "mid",
    "topics": [
-    "aliens",
     "survival",
-    "based_on_book"
+    "aliens",
+    "based_on_book",
+    "monsters",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -33108,7 +33496,8 @@
    "scale": "indie",
    "topics": [
     "friendship",
-    "twist_ending"
+    "twist_ending",
+    "single_location"
    ],
    "levels": {
     "dark": 3,
@@ -33222,9 +33611,10 @@
    "score": 7.9,
    "scale": "indie",
    "topics": [
-    "art",
     "detective",
-    "twist_ending"
+    "art",
+    "twist_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -33397,7 +33787,8 @@
    "topics": [
     "space",
     "robots_ai",
-    "twist_ending"
+    "twist_ending",
+    "single_location"
    ],
    "levels": {
     "dark": 3,
@@ -33453,7 +33844,8 @@
    "topics": [
     "robots_ai",
     "detective",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -33504,10 +33896,12 @@
    "score": 8.0,
    "scale": "indie",
    "topics": [
-    "art",
     "serial_killer",
+    "art",
     "twist_ending",
-    "based_on_book"
+    "based_on_book",
+    "illness",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -33675,7 +34069,8 @@
    "scale": "mid",
    "topics": [
     "art",
-    "second_chance"
+    "second_chance",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -33734,7 +34129,8 @@
    "scale": "mid",
    "topics": [
     "politics",
-    "enemies_to_lovers"
+    "enemies_to_lovers",
+    "royalty"
    ],
    "levels": {
     "dark": 1,
@@ -33854,7 +34250,8 @@
    "topics": [
     "art",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -33911,8 +34308,9 @@
    "score": 7.1,
    "scale": "mid",
    "topics": [
+    "family_ties",
     "food",
-    "family_ties"
+    "illness"
    ],
    "levels": {
     "dark": 3,
@@ -34153,7 +34551,8 @@
    "score": 7.6,
    "scale": "indie",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -34211,7 +34610,8 @@
    "topics": [
     "coming_of_age",
     "art",
-    "based_on_book"
+    "based_on_book",
+    "summer"
    ],
    "levels": {
     "dark": 2,
@@ -34274,7 +34674,8 @@
    "scale": "mid",
    "topics": [
     "sea",
-    "spy"
+    "spy",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -34454,7 +34855,9 @@
    },
    "topics": [
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "workplace",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -34518,9 +34921,10 @@
    "score": 6.8,
    "scale": "mid",
    "topics": [
-    "sea",
     "family_ties",
-    "happy_ending"
+    "sea",
+    "happy_ending",
+    "illness"
    ],
    "levels": {
     "dark": 1,
@@ -34584,7 +34988,8 @@
     "school",
     "magic",
     "based_on_book",
-    "vampires"
+    "vampires",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -34764,11 +35169,12 @@
    "score": 7.6,
    "scale": "mid",
    "topics": [
-    "magic",
     "road_trip",
+    "magic",
     "happy_ending",
     "based_on_book",
-    "enemies_to_lovers"
+    "enemies_to_lovers",
+    "royalty"
    ],
    "levels": {
     "dark": 1,
@@ -34827,7 +35233,9 @@
    "scale": "indie",
    "topics": [
     "road_trip",
-    "based_on_book"
+    "based_on_book",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -34938,7 +35346,10 @@
    "scale": "indie",
    "topics": [
     "family_ties",
-    "art"
+    "art",
+    "grief_loss",
+    "illness",
+    "single_location"
    ],
    "levels": {
     "dark": 4,
@@ -34995,9 +35406,10 @@
    "score": 7.5,
    "scale": "mid",
    "topics": [
-    "family_ties",
     "friendship",
-    "based_on_book"
+    "family_ties",
+    "based_on_book",
+    "grief_loss"
    ],
    "levels": {
     "dark": 3,
@@ -35049,9 +35461,10 @@
    "score": 7.8,
    "scale": "indie",
    "topics": [
+    "school",
     "friendship",
     "coming_of_age",
-    "school"
+    "grief_loss"
    ],
    "levels": {
     "dark": 4,
@@ -35108,7 +35521,8 @@
    "score": 7.7,
    "scale": "indie",
    "topics": [
-    "art"
+    "art",
+    "illness"
    ],
    "levels": {
     "dark": 3,
@@ -35168,7 +35582,8 @@
    "topics": [
     "friendship",
     "politics",
-    "based_on_book"
+    "based_on_book",
+    "world_war"
    ],
    "levels": {
     "dark": 5,
@@ -35284,9 +35699,10 @@
    "score": 8.1,
    "scale": "indie",
    "topics": [
-    "family_ties",
     "survival",
-    "based_on_book"
+    "family_ties",
+    "based_on_book",
+    "single_location"
    ],
    "levels": {
     "dark": 4,
@@ -35345,7 +35761,9 @@
    "topics": [
     "magic",
     "family_ties",
-    "based_on_book"
+    "based_on_book",
+    "grief_loss",
+    "illness"
    ],
    "levels": {
     "dark": 4,
@@ -35406,7 +35824,8 @@
    "topics": [
     "survival",
     "art",
-    "based_on_book"
+    "based_on_book",
+    "world_war"
    ],
    "levels": {
     "dark": 5,
@@ -35522,9 +35941,10 @@
    "score": 6.8,
    "scale": "big",
    "topics": [
-    "sea",
     "road_trip",
-    "happy_ending"
+    "sea",
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -36065,7 +36485,8 @@
     "aliens",
     "family_ties",
     "animals",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -36183,10 +36604,11 @@
    "score": 7.6,
    "scale": "mid",
    "topics": [
+    "magic",
     "friendship",
     "art",
-    "magic",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -36553,9 +36975,11 @@
    "score": 7.6,
    "scale": "mid",
    "topics": [
-    "friendship",
     "magic",
-    "happy_ending"
+    "friendship",
+    "happy_ending",
+    "royalty",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -36727,10 +37151,11 @@
    "score": 7.0,
    "scale": "mid",
    "topics": [
-    "aliens",
     "survival",
+    "aliens",
     "animals",
-    "monsters"
+    "monsters",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -37030,7 +37455,8 @@
     "detective",
     "family_ties",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -37202,8 +37628,10 @@
    "score": 7.3,
    "scale": "indie",
    "topics": [
+    "time_travel",
     "family_ties",
-    "time_travel"
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -37257,7 +37685,8 @@
    "scale": "indie",
    "topics": [
     "road_trip",
-    "family_ties"
+    "family_ties",
+    "grief_loss"
    ],
    "levels": {
     "dark": 3,
@@ -37483,10 +37912,11 @@
    "score": 7.8,
    "scale": "mid",
    "topics": [
-    "animals",
     "robots_ai",
+    "animals",
     "revenge",
-    "happy_ending"
+    "happy_ending",
+    "dogs"
    ],
    "levels": {
     "dark": 1,
@@ -37920,10 +38350,11 @@
    "score": 7.3,
    "scale": "big",
    "topics": [
+    "road_trip",
     "magic",
     "family_ties",
-    "road_trip",
-    "happy_ending"
+    "happy_ending",
+    "royalty"
    ],
    "levels": {
     "dark": 1,
@@ -38369,10 +38800,12 @@
    "score": 7.7,
    "scale": "big",
    "topics": [
-    "magic",
     "road_trip",
+    "magic",
     "happy_ending",
-    "enemies_to_lovers"
+    "enemies_to_lovers",
+    "royalty",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -38429,11 +38862,12 @@
    "score": 7.0,
    "scale": "mid",
    "topics": [
-    "magic",
     "school",
+    "magic",
     "family_ties",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -38683,7 +39117,8 @@
    "scale": "mid",
    "topics": [
     "revenge",
-    "spy"
+    "spy",
+    "world_war"
    ],
    "levels": {
     "dark": 4,
@@ -38745,7 +39180,8 @@
    "topics": [
     "space",
     "survival",
-    "disaster"
+    "disaster",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -38807,8 +39243,9 @@
    "score": 8.5,
    "scale": "mid",
    "topics": [
+    "road_trip",
     "revenge",
-    "road_trip"
+    "western"
    ],
    "levels": {
     "dark": 4,
@@ -38865,9 +39302,10 @@
    "score": 7.3,
    "scale": "mid",
    "topics": [
-    "ghosts",
     "detective",
-    "art"
+    "ghosts",
+    "art",
+    "haunted_house"
    ],
    "levels": {
     "dark": 4,
@@ -38929,7 +39367,9 @@
     "survival",
     "friendship",
     "coming_of_age",
-    "disaster"
+    "disaster",
+    "winter_snow",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -39050,9 +39490,10 @@
    "score": 7.2,
    "scale": "mid",
    "topics": [
+    "family_ties",
     "ghosts",
     "art",
-    "family_ties"
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -39293,8 +39734,10 @@
    "score": 7.0,
    "scale": "mid",
    "topics": [
+    "survival",
     "aliens",
-    "survival"
+    "monsters",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -39535,9 +39978,10 @@
    "scale": "mid",
    "topics": [
     "friendship",
-    "hospital",
     "ghosts",
-    "based_on_book"
+    "hospital",
+    "based_on_book",
+    "illness"
    ],
    "levels": {
     "dark": 4,
@@ -39596,11 +40040,12 @@
    "score": 7.3,
    "scale": "mid",
    "topics": [
-    "zombies",
     "survival",
+    "zombies",
     "hospital",
     "based_on_book",
-    "vampires"
+    "vampires",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 5,
@@ -39658,8 +40103,9 @@
    "score": 7.8,
    "scale": "mid",
    "topics": [
+    "survival",
     "friendship",
-    "survival"
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -39717,7 +40163,8 @@
    "scale": "mid",
    "topics": [
     "superhero",
-    "hospital"
+    "hospital",
+    "illness"
    ],
    "levels": {
     "dark": 4,
@@ -39777,7 +40224,8 @@
    "scale": "mid",
    "topics": [
     "robots_ai",
-    "friendship"
+    "friendship",
+    "illness"
    ],
    "levels": {
     "dark": 3,
@@ -39834,7 +40282,8 @@
    "scale": "mid",
    "topics": [
     "robots_ai",
-    "detective"
+    "detective",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -40008,7 +40457,8 @@
    "scale": "mid",
    "topics": [
     "family_ties",
-    "small_town"
+    "small_town",
+    "grief_loss"
    ],
    "levels": {
     "dark": 5,
@@ -40065,11 +40515,12 @@
    "score": 8.1,
    "scale": "mid",
    "topics": [
-    "art",
-    "survival",
     "dystopia",
+    "survival",
+    "art",
     "based_on_book",
-    "disaster"
+    "disaster",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 4,
@@ -40128,7 +40579,9 @@
    "scale": "mid",
    "topics": [
     "time_travel",
-    "family_ties"
+    "family_ties",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -40185,9 +40638,10 @@
    "score": 7.6,
    "scale": "mid",
    "topics": [
-    "politics",
+    "dystopia",
     "detective",
-    "dystopia"
+    "politics",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 3,
@@ -40588,9 +41042,11 @@
    "score": 8.6,
    "scale": "mid",
    "topics": [
-    "family_ties",
     "magic",
-    "happy_ending"
+    "family_ties",
+    "happy_ending",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -40761,7 +41217,8 @@
     "time_travel",
     "art",
     "happy_ending",
-    "second_chance"
+    "second_chance",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -40821,9 +41278,11 @@
    "score": 7.4,
    "scale": "big",
    "topics": [
-    "politics",
     "family_ties",
-    "happy_ending"
+    "politics",
+    "happy_ending",
+    "royalty",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -41002,7 +41461,8 @@
    "topics": [
     "school",
     "coming_of_age",
-    "fake_dating"
+    "fake_dating",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -41062,7 +41522,8 @@
    "scale": "mid",
    "topics": [
     "family_ties",
-    "sea"
+    "sea",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -41121,7 +41582,8 @@
    "topics": [
     "family_ties",
     "coming_of_age",
-    "happy_ending"
+    "happy_ending",
+    "grief_loss"
    ],
    "levels": {
     "dark": 4,
@@ -41177,8 +41639,10 @@
    "scale": "mid",
    "topics": [
     "friendship",
+    "coming_of_age",
     "ghosts",
-    "coming_of_age"
+    "grief_loss",
+    "summer"
    ],
    "levels": {
     "dark": 4,
@@ -41230,7 +41694,8 @@
    "score": 8.6,
    "scale": "mid",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "grief_loss"
    ],
    "levels": {
     "dark": 3,
@@ -41341,7 +41806,8 @@
    "score": 8.7,
    "scale": "mid",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "grief_loss"
    ],
    "levels": {
     "dark": 4,
@@ -41685,7 +42151,8 @@
    "score": 8.4,
    "scale": "mid",
    "topics": [
-    "politics"
+    "politics",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -41743,9 +42210,10 @@
    "score": 8.2,
    "scale": "mid",
    "topics": [
-    "art",
     "friendship",
-    "workplace"
+    "art",
+    "workplace",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -41803,7 +42271,8 @@
    "scale": "mid",
    "topics": [
     "friendship",
-    "family_ties"
+    "family_ties",
+    "grief_loss"
    ],
    "levels": {
     "dark": 2,
@@ -41860,9 +42329,10 @@
    "score": 8.3,
    "scale": "mid",
    "topics": [
-    "ghosts",
     "friendship",
-    "family_ties"
+    "family_ties",
+    "ghosts",
+    "haunted_house"
    ],
    "levels": {
     "dark": 1,
@@ -42039,9 +42509,10 @@
    "score": 8.8,
    "scale": "mid",
    "topics": [
-    "art",
+    "friendship",
     "animals",
-    "friendship"
+    "art",
+    "illness"
    ],
    "levels": {
     "dark": 4,
@@ -42273,8 +42744,9 @@
    "scale": "mid",
    "topics": [
     "friendship",
+    "coming_of_age",
     "sea",
-    "coming_of_age"
+    "summer"
    ],
    "levels": {
     "dark": 2,
@@ -42395,10 +42867,11 @@
    "score": 7.5,
    "scale": "big",
    "topics": [
-    "magic",
     "heist",
+    "magic",
     "politics",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -42457,9 +42930,10 @@
    "scale": "big",
    "topics": [
     "magic",
-    "animals",
     "coming_of_age",
-    "based_on_book"
+    "animals",
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -42648,9 +43122,10 @@
    "scale": "mid",
    "topics": [
     "space",
-    "robots_ai",
     "survival",
-    "politics"
+    "robots_ai",
+    "politics",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 4,
@@ -42886,9 +43361,10 @@
    "score": 8.6,
    "scale": "mid",
    "topics": [
-    "revenge",
     "road_trip",
-    "martial_arts"
+    "revenge",
+    "martial_arts",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -43007,9 +43483,10 @@
    "score": 8.8,
    "scale": "mid",
    "topics": [
-    "revenge",
+    "road_trip",
     "coming_of_age",
-    "road_trip"
+    "revenge",
+    "royalty"
    ],
    "levels": {
     "dark": 4,
@@ -43518,7 +43995,8 @@
    "topics": [
     "spy",
     "serial_killer",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -43634,7 +44112,8 @@
    "scale": "mid",
    "topics": [
     "detective",
-    "family_ties"
+    "family_ties",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -43810,8 +44289,9 @@
    "score": 7.9,
    "scale": "mid",
    "topics": [
+    "spy",
     "politics",
-    "spy"
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -43869,7 +44349,8 @@
    "scale": "mid",
    "topics": [
     "family_ties",
-    "sea"
+    "sea",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -43926,8 +44407,9 @@
    "score": 8.1,
    "scale": "mid",
    "topics": [
+    "school",
     "revenge",
-    "school"
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -44103,8 +44585,9 @@
    "score": 8.9,
    "scale": "mid",
    "topics": [
+    "friendship",
     "hospital",
-    "friendship"
+    "single_location"
    ],
    "levels": {
     "dark": 3,
@@ -44486,7 +44969,9 @@
    "score": 7.9,
    "scale": "mid",
    "topics": [
-    "art"
+    "art",
+    "small_town",
+    "winter_snow"
    ],
    "levels": {
     "dark": 3,
@@ -44550,7 +45035,8 @@
    "topics": [
     "family_ties",
     "happy_ending",
-    "small_town"
+    "small_town",
+    "winter_snow"
    ],
    "levels": {
     "dark": 2,
@@ -44614,7 +45100,8 @@
    "topics": [
     "magic",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "winter_snow"
    ],
    "levels": {
     "dark": 2,
@@ -44677,7 +45164,8 @@
    "topics": [
     "magic",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "winter_snow"
    ],
    "levels": {
     "dark": 1,
@@ -44740,7 +45228,8 @@
    "scale": "big",
    "topics": [
     "family_ties",
-    "happy_ending"
+    "happy_ending",
+    "winter_snow"
    ],
    "levels": {
     "dark": 1,
@@ -44802,9 +45291,10 @@
    "score": 7.7,
    "scale": "mid",
    "topics": [
-    "ghosts",
     "magic",
-    "happy_ending"
+    "ghosts",
+    "happy_ending",
+    "winter_snow"
    ],
    "levels": {
     "dark": 1,
@@ -44862,7 +45352,8 @@
    "scale": "big",
    "topics": [
     "family_ties",
-    "happy_ending"
+    "happy_ending",
+    "winter_snow"
    ],
    "levels": {
     "dark": 1,
@@ -44920,7 +45411,8 @@
    "scale": "mid",
    "topics": [
     "family_ties",
-    "happy_ending"
+    "happy_ending",
+    "winter_snow"
    ],
    "levels": {
     "dark": 1,
@@ -45000,7 +45492,12 @@
     "pt": "Kate trabalha vestida de elfo numa loja de Natal de Londres aberta o ano todo e vive de uma má decisão para outra. Então conhece Tom, um estranho gentil que parece enxergar a cidade, e ela, com outros olhos.",
     "fr": "Kate travaille déguisée en elfe dans une boutique de Noël londonienne ouverte toute l'année et enchaîne les mauvaises décisions. Puis elle rencontre Tom, un inconnu bienveillant qui semble voir la ville, et elle, d'un autre œil.",
     "ru": "Кейт круглый год работает эльфом в лондонском рождественском магазинчике и принимает одно неудачное решение за другим. Однажды она встречает Тома — доброго незнакомца, который будто видит город и её саму совсем другими глазами."
-   }
+   },
+   "topics": [
+    "twist_ending",
+    "illness",
+    "female_lead"
+   ]
   },
   {
    "id": "hotel-transylvania",
@@ -45164,7 +45661,8 @@
     "unwind": 4.5
    },
    "topics": [
-    "happy_ending"
+    "happy_ending",
+    "winter_snow"
    ],
    "levels": {
     "dark": 1,
@@ -45232,7 +45730,8 @@
    "scale": "mid",
    "topics": [
     "friendship",
-    "happy_ending"
+    "happy_ending",
+    "winter_snow"
    ],
    "levels": {
     "dark": 1,
@@ -45356,7 +45855,8 @@
     "friendship",
     "happy_ending",
     "based_on_book",
-    "second_chance"
+    "second_chance",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -45473,7 +45973,8 @@
    },
    "topics": [
     "happy_ending",
-    "second_chance"
+    "second_chance",
+    "winter_snow"
    ],
    "levels": {
     "dark": 1,
@@ -45537,7 +46038,8 @@
     "friendship",
     "happy_ending",
     "based_on_book",
-    "enemies_to_lovers"
+    "enemies_to_lovers",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -45598,10 +46100,12 @@
    "scale": "mid",
    "topics": [
     "school",
-    "coming_of_age",
     "family_ties",
+    "coming_of_age",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "royalty",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -45657,7 +46161,9 @@
    "scale": "big",
    "topics": [
     "magic",
-    "happy_ending"
+    "happy_ending",
+    "royalty",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -45720,7 +46226,8 @@
    "score": 7.6,
    "scale": "big",
    "topics": [
-    "art"
+    "art",
+    "illness"
    ],
    "levels": {
     "dark": 3,
@@ -45902,9 +46409,10 @@
    "score": 7.5,
    "scale": "indie",
    "topics": [
-    "hospital",
     "family_ties",
-    "happy_ending"
+    "hospital",
+    "happy_ending",
+    "illness"
    ],
    "levels": {
     "dark": 2,
@@ -46017,7 +46525,9 @@
     "unwind": 4
    },
    "topics": [
-    "based_on_book"
+    "happy_ending",
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -46131,10 +46641,11 @@
    "score": 7.5,
    "scale": "indie",
    "topics": [
-    "coming_of_age",
     "family_ties",
+    "coming_of_age",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -46319,7 +46830,8 @@
    "score": 7.8,
    "scale": "big",
    "topics": [
-    "time_travel"
+    "time_travel",
+    "friendship"
    ],
    "levels": {
     "dark": 1,
@@ -46677,10 +47189,11 @@
    "score": 8.4,
    "scale": "big",
    "topics": [
-    "aliens",
     "space",
     "survival",
-    "monsters"
+    "aliens",
+    "monsters",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -46740,8 +47253,9 @@
    "score": 8.1,
    "scale": "mid",
    "topics": [
+    "time_travel",
     "robots_ai",
-    "time_travel"
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -46861,7 +47375,8 @@
    "topics": [
     "superhero",
     "magic",
-    "happy_ending"
+    "happy_ending",
+    "royalty"
    ],
    "levels": {
     "dark": 1,
@@ -46982,9 +47497,11 @@
    "score": 8.1,
    "scale": "big",
    "topics": [
-    "superhero",
     "road_trip",
-    "family_ties"
+    "superhero",
+    "family_ties",
+    "western",
+    "illness"
    ],
    "levels": {
     "dark": 5,
@@ -47162,7 +47679,8 @@
    "topics": [
     "dystopia",
     "survival",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -47595,10 +48113,12 @@
    "score": 7.2,
    "scale": "big",
    "topics": [
-    "zombies",
     "survival",
+    "zombies",
     "animals",
-    "based_on_book"
+    "based_on_book",
+    "pandemic_apocalypse",
+    "dogs"
    ],
    "levels": {
     "dark": 5,
@@ -47717,7 +48237,8 @@
    "score": 7.6,
    "scale": "big",
    "topics": [
-    "animals"
+    "animals",
+    "illness"
    ],
    "levels": {
     "dark": 3,
@@ -47778,7 +48299,8 @@
    "topics": [
     "dystopia",
     "survival",
-    "based_on_book"
+    "based_on_book",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 5,
@@ -47895,7 +48417,8 @@
    "score": 7.6,
    "scale": "big",
    "topics": [
-    "space"
+    "space",
+    "aliens"
    ],
    "levels": {
     "dark": 2,
@@ -48067,7 +48590,10 @@
    "topics": [
     "dystopia",
     "animals",
-    "happy_ending"
+    "happy_ending",
+    "royalty",
+    "pandemic_apocalypse",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -48179,7 +48705,9 @@
    "topics": [
     "coming_of_age",
     "art",
-    "happy_ending"
+    "happy_ending",
+    "summer",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -48236,7 +48764,9 @@
     "time_travel",
     "school",
     "friendship",
-    "based_on_book"
+    "based_on_book",
+    "summer",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -48290,8 +48820,10 @@
    "scale": "mid",
    "topics": [
     "family_ties",
+    "coming_of_age",
     "animals",
-    "coming_of_age"
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -48347,7 +48879,8 @@
    "topics": [
     "robots_ai",
     "family_ties",
-    "happy_ending"
+    "happy_ending",
+    "summer"
    ],
    "levels": {
     "dark": 1,
@@ -48459,7 +48992,9 @@
     "school",
     "friendship",
     "coming_of_age",
-    "based_on_book"
+    "based_on_book",
+    "grief_loss",
+    "illness"
    ],
    "levels": {
     "dark": 3,
@@ -48753,7 +49288,9 @@
    "topics": [
     "dystopia",
     "survival",
-    "politics"
+    "politics",
+    "pandemic_apocalypse",
+    "winter_snow"
    ],
    "levels": {
     "dark": 5,
@@ -48813,9 +49350,10 @@
    "score": 7.3,
    "scale": "mid",
    "topics": [
-    "animals",
     "friendship",
-    "politics"
+    "animals",
+    "politics",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -49001,7 +49539,8 @@
    "topics": [
     "dystopia",
     "prison",
-    "politics"
+    "politics",
+    "single_location"
    ],
    "levels": {
     "dark": 5,
@@ -49137,7 +49676,10 @@
     "pt": "Desempregado e ambicioso, Lou Bloom descobre em Los Angeles o mundo dos cinegrafistas freelancers de crimes: filmar acidentes e crimes à noite e vender as imagens para os telejornais. Para conseguir imagens melhores, ele topa ultrapassar cada vez mais limites.",
     "fr": "Chômeur et ambitieux, Lou Bloom découvre à Los Angeles le monde des cameramen indépendants : filmer de nuit accidents et crimes, puis vendre les images aux journaux télévisés. Pour obtenir de meilleures images, il est prêt à franchir des limites de plus en plus graves.",
     "ru": "Безработный и амбициозный Лу Блум открывает для себя в Лос-Анджелесе мир внештатной криминальной хроники: снимать по ночам аварии и преступления и продавать кадры телеканалам. Ради лучших кадров он готов переходить всё больше границ."
-   }
+   },
+   "topics": [
+    "workplace"
+   ]
   },
   {
    "id": "the-girl-with-the-dragon-tattoo",
@@ -49178,7 +49720,8 @@
     "detective",
     "serial_killer",
     "twist_ending",
-    "based_on_book"
+    "based_on_book",
+    "winter_snow"
    ],
    "levels": {
     "dark": 5,
@@ -49238,7 +49781,9 @@
    "topics": [
     "detective",
     "twist_ending",
-    "based_on_book"
+    "based_on_book",
+    "single_location",
+    "winter_snow"
    ],
    "levels": {
     "dark": 3,
@@ -49297,7 +49842,10 @@
    "score": 7.7,
    "scale": "indie",
    "topics": [
-    "detective"
+    "detective",
+    "western",
+    "grief_loss",
+    "winter_snow"
    ],
    "levels": {
     "dark": 5,
@@ -49534,7 +50082,9 @@
    "scale": "mid",
    "topics": [
     "survival",
-    "based_on_book"
+    "based_on_book",
+    "single_location",
+    "winter_snow"
    ],
    "levels": {
     "dark": 4,
@@ -49589,7 +50139,9 @@
     "unwind": 0
    },
    "topics": [
-    "twist_ending"
+    "twist_ending",
+    "illness",
+    "single_location"
    ],
    "levels": {
     "dark": 4,
@@ -49648,7 +50200,8 @@
    "score": 7.3,
    "scale": "mid",
    "topics": [
-    "ghosts"
+    "ghosts",
+    "haunted_house"
    ],
    "levels": {
     "dark": 4,
@@ -49707,7 +50260,9 @@
    "score": 6.3,
    "scale": "indie",
    "topics": [
-    "ghosts"
+    "ghosts",
+    "haunted_house",
+    "single_location"
    ],
    "levels": {
     "dark": 4,
@@ -49765,7 +50320,8 @@
    "score": 6.6,
    "scale": "indie",
    "topics": [
-    "ghosts"
+    "ghosts",
+    "haunted_house"
    ],
    "levels": {
     "dark": 5,
@@ -49826,7 +50382,8 @@
    "scale": "indie",
    "topics": [
     "serial_killer",
-    "twist_ending"
+    "twist_ending",
+    "single_location"
    ],
    "levels": {
     "dark": 5,
@@ -49887,7 +50444,8 @@
    "topics": [
     "time_travel",
     "school",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -49970,7 +50528,11 @@
     "pt": "Seymour, o tímido ajudante de uma floricultura, descobre uma plantinha estranha que traz fama e clientes para a loja em crise. Só tem um problema: a planta fala, não para de crescer e adora sangue humano.",
     "fr": "Seymour, timide employé d'un fleuriste, découvre une étrange petite plante qui attire gloire et clients dans la boutique en difficulté. Un seul problème : la plante parle, ne cesse de grandir et raffole du sang humain.",
     "ru": "Застенчивый помощник цветочника Сеймур находит странное растеньице, которое приносит славу и покупателей прогорающей лавке. Есть лишь одна проблема: растение умеет говорить, всё растёт и обожает человеческую кровь."
-   }
+   },
+   "topics": [
+    "happy_ending",
+    "monsters"
+   ]
   },
   {
    "id": "superbad",
@@ -50068,7 +50630,8 @@
    "topics": [
     "friendship",
     "happy_ending",
-    "wedding"
+    "wedding",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -50124,7 +50687,8 @@
    "topics": [
     "school",
     "friendship",
-    "coming_of_age"
+    "coming_of_age",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -50483,7 +51047,8 @@
     "unwind": 4.5
    },
    "topics": [
-    "happy_ending"
+    "happy_ending",
+    "single_location"
    ],
    "levels": {
     "dark": 1,
@@ -50671,7 +51236,8 @@
    "topics": [
     "school",
     "friendship",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -50854,11 +51420,12 @@
    "score": 8.1,
    "scale": "mid",
    "topics": [
-    "magic",
     "road_trip",
+    "magic",
     "friendship",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -50920,7 +51487,8 @@
     "magic",
     "family_ties",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -51100,7 +51668,8 @@
    "scale": "mid",
    "topics": [
     "family_ties",
-    "based_on_book"
+    "based_on_book",
+    "illness"
    ],
    "levels": {
     "dark": 3,
@@ -51159,7 +51728,8 @@
    "scale": "mid",
    "topics": [
     "spy",
-    "based_on_book"
+    "based_on_book",
+    "world_war"
    ],
    "levels": {
     "dark": 3,
@@ -51338,7 +51908,8 @@
    "topics": [
     "courtroom",
     "happy_ending",
-    "workplace"
+    "workplace",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -51395,7 +51966,8 @@
    "score": 8.1,
    "scale": "mid",
    "topics": [
-    "politics"
+    "politics",
+    "workplace"
    ],
    "levels": {
     "dark": 3,
@@ -51453,8 +52025,10 @@
    "score": 7.3,
    "scale": "big",
    "topics": [
+    "survival",
     "animals",
-    "survival"
+    "dogs",
+    "winter_snow"
    ],
    "levels": {
     "dark": 2,
@@ -51513,10 +52087,11 @@
    "score": 7.0,
    "scale": "mid",
    "topics": [
-    "animals",
     "family_ties",
+    "animals",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "dogs"
    ],
    "levels": {
     "dark": 2,
@@ -51594,7 +52169,10 @@
     "pt": "Desmond Doss se alista como socorrista do exército na Segunda Guerra Mundial, mas se recusa a carregar armas por causa de suas crenças. Ridicularizado pelos colegas, ele entra na brutal Batalha de Okinawa armado apenas com sua coragem. Baseado em uma história real.",
     "fr": "Desmond Doss s'engage comme infirmier militaire pendant la Seconde Guerre mondiale, mais refuse de porter une arme à cause de ses convictions. Moqué par ses camarades, il entre dans la terrible bataille d'Okinawa armé de son seul courage. D'après une histoire vraie.",
     "ru": "Десмонд Досс идёт на Вторую мировую войну санитаром, но из-за своих убеждений отказывается брать в руки оружие. Несмотря на насмешки сослуживцев, он вступает в жестокую битву за Окинаву, вооружённый лишь мужеством. Основано на реальной истории."
-   }
+   },
+   "topics": [
+    "world_war"
+   ]
   },
   {
    "id": "dunkirk",
@@ -51632,7 +52210,8 @@
    "scale": "big",
    "topics": [
     "survival",
-    "sea"
+    "sea",
+    "world_war"
    ],
    "levels": {
     "dark": 4,
@@ -51939,7 +52518,9 @@
    "topics": [
     "survival",
     "revenge",
-    "based_on_book"
+    "based_on_book",
+    "western",
+    "winter_snow"
    ],
    "levels": {
     "dark": 5,
@@ -52003,7 +52584,8 @@
    "score": 8.8,
    "scale": "mid",
    "topics": [
-    "revenge"
+    "revenge",
+    "western"
    ],
    "levels": {
     "dark": 3,
@@ -52312,7 +52894,8 @@
    "scale": "mid",
    "topics": [
     "friendship",
-    "twist_ending"
+    "twist_ending",
+    "single_location"
    ],
    "levels": {
     "dark": 3,
@@ -52373,7 +52956,9 @@
     "friendship",
     "sea",
     "happy_ending",
-    "small_town"
+    "small_town",
+    "world_war",
+    "summer"
    ],
    "levels": {
     "dark": 1,
@@ -52435,10 +53020,11 @@
    "score": 8.6,
    "scale": "mid",
    "topics": [
+    "school",
     "friendship",
     "coming_of_age",
-    "school",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -52690,7 +53276,8 @@
    "scale": "mid",
    "topics": [
     "family_ties",
-    "politics"
+    "politics",
+    "illness"
    ],
    "levels": {
     "dark": 2,
@@ -52772,7 +53359,11 @@
     "pt": "Lola recebe uma ligação desesperada do namorado, Manni: ele perdeu uma sacola de dinheiro de um chefão perigoso e tem 20 minutos para repor a quantia. Lola começa a correr por Berlim, e o filme mostra a corrida de três jeitos diferentes.",
     "fr": "Lola reçoit un appel désespéré de son copain Manni : il a perdu un sac d'argent appartenant à un caïd dangereux et a 20 minutes pour le remplacer. Lola se met à courir à travers Berlin, et le film raconte sa course de trois façons différentes.",
     "ru": "Лоле в отчаянии звонит её парень Манни: он потерял сумку с деньгами опасного босса, и у него есть 20 минут, чтобы вернуть сумму. Лола бросается бежать через весь Берлин, а фильм показывает её забег тремя разными способами."
-   }
+   },
+   "topics": [
+    "time_travel",
+    "female_lead"
+   ]
   },
   {
    "id": "das-boot",
@@ -52809,9 +53400,11 @@
    "score": 8.4,
    "scale": "mid",
    "topics": [
-    "sea",
     "survival",
-    "based_on_book"
+    "sea",
+    "based_on_book",
+    "world_war",
+    "single_location"
    ],
    "levels": {
     "dark": 5,
@@ -52875,7 +53468,8 @@
    "scale": "big",
    "topics": [
     "survival",
-    "based_on_book"
+    "based_on_book",
+    "world_war"
    ],
    "levels": {
     "dark": 5,
@@ -53245,7 +53839,8 @@
    "scale": "mid",
    "topics": [
     "family_ties",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -53480,8 +54075,9 @@
    "score": 7.8,
    "scale": "mid",
    "topics": [
+    "friendship",
     "art",
-    "friendship"
+    "illness"
    ],
    "levels": {
     "dark": 4,
@@ -53541,7 +54137,8 @@
    "topics": [
     "road_trip",
     "friendship",
-    "happy_ending"
+    "happy_ending",
+    "western"
    ],
    "levels": {
     "dark": 1,
@@ -53660,8 +54257,9 @@
    "scale": "mid",
    "topics": [
     "detective",
+    "family_ties",
     "serial_killer",
-    "family_ties"
+    "illness"
    ],
    "levels": {
     "dark": 4,
@@ -53721,7 +54319,8 @@
    "scale": "mid",
    "topics": [
     "family_ties",
-    "art"
+    "art",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -54051,7 +54650,11 @@
     "pt": "Basil Fawlty, dono de um pequeno hotel no litoral inglês, é grosso, impaciente e vive em pânico. Ao lado da esposa durona Sybil e do garçom espanhol Manuel, cada hospedagem vira um desastre.",
     "fr": "Basil Fawlty, propriétaire d'un petit hôtel sur la côte anglaise, est grossier, impatient et toujours au bord de la panique. Avec sa femme sévère Sybil et Manuel, le serveur espagnol, chaque séjour de client tourne à la catastrophe.",
     "ru": "Бэзил Фолти, хозяин маленького отеля на английском побережье, груб, нетерпелив и вечно паникует. Вместе со строгой женой Сибил и официантом-испанцем Мануэлем он превращает пребывание каждого гостя в катастрофу."
-   }
+   },
+   "topics": [
+    "workplace",
+    "single_location"
+   ]
   },
   {
    "id": "mr-bean",
@@ -54143,7 +54746,8 @@
    "score": 8.8,
    "scale": "mid",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "con_artists"
    ],
    "levels": {
     "dark": 1,
@@ -54322,7 +54926,8 @@
    "topics": [
     "art",
     "happy_ending",
-    "workplace"
+    "workplace",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -54443,7 +55048,8 @@
    "scale": "big",
    "topics": [
     "family_ties",
-    "workplace"
+    "workplace",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -54570,7 +55176,8 @@
    "score": 8.2,
    "scale": "big",
    "topics": [
-    "friendship"
+    "friendship",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -54635,7 +55242,9 @@
    "score": 8.0,
    "scale": "big",
    "topics": [
-    "friendship"
+    "friendship",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -54698,7 +55307,8 @@
    "topics": [
     "friendship",
     "happy_ending",
-    "second_chance"
+    "second_chance",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -54891,9 +55501,10 @@
    "score": 7.4,
    "scale": "big",
    "topics": [
-    "friendship",
     "school",
-    "twist_ending"
+    "friendship",
+    "twist_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -55028,9 +55639,10 @@
    "scale": "big",
    "topics": [
     "school",
-    "friendship",
     "magic",
-    "vampires"
+    "friendship",
+    "vampires",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -55095,7 +55707,8 @@
    "scale": "big",
    "topics": [
     "magic",
-    "family_ties"
+    "family_ties",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -55218,7 +55831,9 @@
    "scale": "big",
    "topics": [
     "spy",
-    "politics"
+    "politics",
+    "illness",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -55530,7 +56145,9 @@
    "score": 8.0,
    "scale": "mid",
    "topics": [
-    "detective"
+    "detective",
+    "grief_loss",
+    "illness"
    ],
    "levels": {
     "dark": 1,
@@ -55842,7 +56459,8 @@
    "topics": [
     "friendship",
     "family_ties",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -55902,8 +56520,9 @@
    "scale": "big",
    "topics": [
     "family_ties",
+    "animals",
     "politics",
-    "animals"
+    "western"
    ],
    "levels": {
     "dark": 4,
@@ -56036,7 +56655,9 @@
     "detective",
     "family_ties",
     "twist_ending",
-    "small_town"
+    "small_town",
+    "illness",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -56103,7 +56724,8 @@
     "courtroom",
     "family_ties",
     "twist_ending",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -56169,7 +56791,8 @@
    "topics": [
     "revenge",
     "politics",
-    "based_on_book"
+    "based_on_book",
+    "royalty"
    ],
    "levels": {
     "dark": 4,
@@ -56294,7 +56917,8 @@
    "score": 8.1,
    "scale": "mid",
    "topics": [
-    "politics"
+    "politics",
+    "royalty"
    ],
    "levels": {
     "dark": 4,
@@ -56426,7 +57050,8 @@
    "score": 7.7,
    "scale": "big",
    "topics": [
-    "magic"
+    "magic",
+    "based_on_book"
    ],
    "levels": {
     "dark": 4,
@@ -56489,10 +57114,11 @@
    "score": 7.7,
    "scale": "big",
    "topics": [
+    "road_trip",
     "survival",
     "animals",
-    "road_trip",
-    "disaster"
+    "disaster",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 3,
@@ -56675,7 +57301,9 @@
    "score": 8.3,
    "scale": "mid",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "con_artists",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -56736,9 +57364,11 @@
    "score": 7.6,
    "scale": "big",
    "topics": [
-    "survival",
+    "space",
     "dystopia",
-    "space"
+    "survival",
+    "pandemic_apocalypse",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -56926,7 +57556,8 @@
    "scale": "mid",
    "topics": [
     "space",
-    "friendship"
+    "friendship",
+    "western"
    ],
    "levels": {
     "dark": 2,
@@ -56988,8 +57619,9 @@
    "score": 7.2,
    "scale": "big",
    "topics": [
+    "superhero",
     "magic",
-    "superhero"
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -57058,7 +57690,8 @@
    "scale": "big",
    "topics": [
     "superhero",
-    "family_ties"
+    "family_ties",
+    "winter_snow"
    ],
    "levels": {
     "dark": 2,
@@ -57125,8 +57758,9 @@
    "score": 7.4,
    "scale": "big",
    "topics": [
+    "school",
     "magic",
-    "school"
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -57193,7 +57827,8 @@
    "scale": "big",
    "topics": [
     "school",
-    "friendship"
+    "friendship",
+    "monsters"
    ],
    "levels": {
     "dark": 3,
@@ -57322,7 +57957,9 @@
    "score": 7.4,
    "scale": "big",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "grief_loss",
+    "single_location"
    ],
    "levels": {
     "dark": 4,
@@ -57520,7 +58157,8 @@
    "topics": [
     "friendship",
     "animals",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -57585,10 +58223,12 @@
    "score": 8.0,
    "scale": "mid",
    "topics": [
-    "friendship",
     "magic",
+    "friendship",
     "happy_ending",
-    "enemies_to_lovers"
+    "enemies_to_lovers",
+    "royalty",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -57780,9 +58420,10 @@
    "scale": "mid",
    "topics": [
     "detective",
-    "animals",
     "friendship",
-    "ghosts"
+    "animals",
+    "ghosts",
+    "dogs"
    ],
    "levels": {
     "dark": 1,
@@ -57848,8 +58489,9 @@
    "score": 7.0,
    "scale": "big",
    "topics": [
+    "friendship",
     "animals",
-    "friendship"
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -58023,10 +58665,11 @@
    "score": 7.8,
    "scale": "big",
    "topics": [
-    "friendship",
-    "magic",
     "school",
-    "superhero"
+    "superhero",
+    "magic",
+    "friendship",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -58086,9 +58729,10 @@
    "score": 8.7,
    "scale": "mid",
    "topics": [
-    "politics",
+    "school",
     "revenge",
-    "school"
+    "politics",
+    "royalty"
    ],
    "levels": {
     "dark": 4,
@@ -58267,9 +58911,10 @@
    "score": 8.2,
    "scale": "mid",
    "topics": [
+    "road_trip",
     "friendship",
     "food",
-    "road_trip"
+    "winter_snow"
    ],
    "levels": {
     "dark": 1,
@@ -58331,7 +58976,9 @@
     "detective",
     "hospital",
     "politics",
-    "based_on_book"
+    "based_on_book",
+    "royalty",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -58576,7 +59223,8 @@
     "hospital",
     "art",
     "happy_ending",
-    "enemies_to_lovers"
+    "enemies_to_lovers",
+    "illness"
    ],
    "levels": {
     "dark": 3,
@@ -58949,8 +59597,9 @@
    "score": 8.2,
    "scale": "mid",
    "topics": [
+    "friendship",
     "prison",
-    "friendship"
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -59011,7 +59660,8 @@
    "topics": [
     "friendship",
     "family_ties",
-    "workplace"
+    "workplace",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -59256,7 +59906,8 @@
    "scale": "mid",
    "topics": [
     "magic",
-    "friendship"
+    "friendship",
+    "royalty"
    ],
    "levels": {
     "dark": 1,
@@ -59318,7 +59969,8 @@
    "scale": "big",
    "topics": [
     "detective",
-    "family_ties"
+    "family_ties",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -59559,7 +60211,8 @@
    "scale": "mid",
    "topics": [
     "family_ties",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -59684,7 +60337,8 @@
    "scale": "mid",
    "topics": [
     "time_travel",
-    "happy_ending"
+    "happy_ending",
+    "royalty"
    ],
    "levels": {
     "dark": 1,
@@ -60016,7 +60670,12 @@
     "pt": "Dois jovens apaixonados em Moscou são separados quando a guerra começa. A jovem que fica carrega o peso de esperar pelo homem que ama em meio à incerteza e à solidão.",
     "fr": "Deux jeunes amoureux moscovites sont séparés quand la guerre éclate. Restée seule, la jeune femme porte le poids de l'attente de l'homme qu'elle aime, entre incertitude et solitude.",
     "ru": "Война разлучает двух влюблённых москвичей. Оставшаяся в тылу девушка живёт в неизвестности и одиночестве, не зная, дождётся ли любимого."
-   }
+   },
+   "topics": [
+    "world_war",
+    "grief_loss",
+    "female_lead"
+   ]
   },
   {
    "id": "ru-white-sun",
@@ -60057,7 +60716,8 @@
    "score": 8.0,
    "scale": "mid",
    "topics": [
-    "road_trip"
+    "road_trip",
+    "western"
    ],
    "levels": {
     "dark": 2,
@@ -60457,7 +61117,8 @@
    "topics": [
     "friendship",
     "revenge",
-    "small_town"
+    "small_town",
+    "western"
    ],
    "levels": {
     "dark": 3,
@@ -60519,7 +61180,8 @@
    "score": 8.0,
    "scale": "big",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "royalty"
    ],
    "levels": {
     "dark": 2,
@@ -60575,7 +61237,8 @@
    "score": 8.2,
    "scale": "mid",
    "topics": [
-    "art"
+    "art",
+    "twist_ending"
    ],
    "levels": {
     "dark": 3,
@@ -60757,7 +61420,8 @@
    "topics": [
     "heist",
     "twist_ending",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -61058,7 +61722,8 @@
    "scale": "mid",
    "topics": [
     "school",
-    "coming_of_age"
+    "coming_of_age",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -61115,7 +61780,8 @@
     "unwind": 3.5
    },
    "topics": [
-    "happy_ending"
+    "happy_ending",
+    "grief_loss"
    ],
    "levels": {
     "dark": 1,
@@ -61378,7 +62044,10 @@
     "pt": "Na Gotham de 1981, um homem solitário que trabalha como palhaço e sonha em fazer stand-up vive à margem de uma sociedade que o rejeita sem parar. Uma sequência de golpes o empurra para uma transformação sombria.",
     "fr": "En 1981, à Gotham, un homme solitaire qui gagne sa vie comme clown et rêve de faire du stand-up vit en marge d'une société qui le rejette sans cesse. Une suite de coups durs le pousse vers une sombre transformation.",
     "ru": "Готэм, 1981 год. Одинокий человек, работающий клоуном и мечтающий о стендапе, живёт на обочине общества, которое снова и снова его отвергает. Череда ударов судьбы толкает его к мрачному перерождению."
-   }
+   },
+   "topics": [
+    "illness"
+   ]
   },
   {
    "id": "wonder-woman",
@@ -61417,7 +62086,9 @@
    "score": 7.3,
    "scale": "big",
    "topics": [
-    "superhero"
+    "superhero",
+    "world_war",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -61543,7 +62214,8 @@
    "score": 7.6,
    "scale": "big",
    "topics": [
-    "sports"
+    "sports",
+    "family_ties"
    ],
    "levels": {
     "dark": 2,
@@ -61607,7 +62279,8 @@
    "topics": [
     "survival",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "single_location"
    ],
    "levels": {
     "dark": 3,
@@ -61725,9 +62398,10 @@
    "score": 7.4,
    "scale": "indie",
    "topics": [
-    "coming_of_age",
+    "school",
     "family_ties",
-    "school"
+    "coming_of_age",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -61789,7 +62463,9 @@
    "scale": "mid",
    "topics": [
     "revenge",
-    "small_town"
+    "small_town",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -61915,7 +62591,8 @@
    "scale": "big",
    "topics": [
     "friendship",
-    "happy_ending"
+    "happy_ending",
+    "single_location"
    ],
    "levels": {
     "dark": 1,
@@ -62148,9 +62825,11 @@
    "score": 8.7,
    "scale": "mid",
    "topics": [
-    "hospital",
     "friendship",
-    "based_on_book"
+    "hospital",
+    "based_on_book",
+    "illness",
+    "single_location"
    ],
    "levels": {
     "dark": 4,
@@ -62211,9 +62890,11 @@
    "score": 7.6,
    "scale": "big",
    "topics": [
-    "sea",
     "magic",
-    "happy_ending"
+    "sea",
+    "happy_ending",
+    "royalty",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -62342,10 +63023,11 @@
    "score": 7.5,
    "scale": "big",
    "topics": [
-    "animals",
-    "friendship",
     "road_trip",
-    "happy_ending"
+    "friendship",
+    "animals",
+    "happy_ending",
+    "winter_snow"
    ],
    "levels": {
     "dark": 1,
@@ -62467,7 +63149,8 @@
     "unwind": 4
    },
    "topics": [
-    "happy_ending"
+    "happy_ending",
+    "twist_ending"
    ],
    "levels": {
     "dark": 1,
@@ -62969,7 +63652,8 @@
    "topics": [
     "superhero",
     "sea",
-    "happy_ending"
+    "happy_ending",
+    "royalty"
    ],
    "levels": {
     "dark": 1,
@@ -63221,7 +63905,8 @@
    "topics": [
     "superhero",
     "aliens",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -63595,7 +64280,8 @@
    "scale": "big",
    "topics": [
     "revenge",
-    "martial_arts"
+    "martial_arts",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -63675,7 +64361,12 @@
     "pt": "Poucos anos após a Guerra Civil, um caçador de recompensas e sua prisioneira fogem de uma nevasca e se abrigam numa estalagem nas montanhas de Wyoming. Nenhum dos estranhos lá dentro é quem parece, e a tensão cresce a cada hora.",
     "fr": "Quelques années après la guerre de Sécession, un chasseur de primes et sa prisonnière fuient un blizzard en s'abritant dans une auberge de montagne du Wyoming. Aucun des inconnus présents n'est ce qu'il paraît, et la tension monte d'heure en heure.",
     "ru": "Через несколько лет после Гражданской войны охотник за головами и его пленница спасаются от бурана в придорожной лавке в горах заснеженного Вайоминга. Никто из незнакомцев внутри не тот, кем кажется, и напряжение растёт с каждым часом."
-   }
+   },
+   "topics": [
+    "western",
+    "single_location",
+    "winter_snow"
+   ]
   },
   {
    "id": "no-country",
@@ -63712,7 +64403,8 @@
     "unwind": 0
    },
    "topics": [
-    "based_on_book"
+    "based_on_book",
+    "western"
    ],
    "levels": {
     "dark": 5,
@@ -63773,7 +64465,8 @@
    "score": 8.2,
    "scale": "mid",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "based_on_book"
    ],
    "levels": {
     "dark": 4,
@@ -63912,7 +64605,11 @@
     "pt": "Uma agente idealista do FBI entra numa força-tarefa secreta contra os cartéis na fronteira entre os Estados Unidos e o México. Numa operação em que as regras se confundem, ela tem dificuldade de entender quem realmente quer o quê.",
     "fr": "Une agente idéaliste du FBI rejoint une unité secrète luttant contre les cartels à la frontière américano-mexicaine. Dans une opération où les règles s'estompent, elle peine à comprendre qui poursuit vraiment quoi.",
     "ru": "Идеалистичная агент ФБР присоединяется к секретной группе, воюющей с наркокартелями на границе США и Мексики. В операции, где правила постоянно размываются, ей трудно понять, кто на самом деле чего добивается."
-   }
+   },
+   "topics": [
+    "mafia",
+    "female_lead"
+   ]
   },
   {
    "id": "the-irishman",
@@ -64500,7 +65197,8 @@
     "school",
     "coming_of_age",
     "based_on_book",
-    "enemies_to_lovers"
+    "enemies_to_lovers",
+    "illness"
    ],
    "levels": {
     "dark": 3,
@@ -64684,7 +65382,8 @@
    "score": 7.4,
    "scale": "mid",
    "topics": [
-    "politics"
+    "politics",
+    "world_war"
    ],
    "levels": {
     "dark": 3,
@@ -64872,7 +65571,8 @@
    "topics": [
     "space",
     "family_ties",
-    "based_on_book"
+    "based_on_book",
+    "grief_loss"
    ],
    "levels": {
     "dark": 3,
@@ -64931,7 +65631,8 @@
    "scale": "big",
    "topics": [
     "survival",
-    "disaster"
+    "disaster",
+    "winter_snow"
    ],
    "levels": {
     "dark": 4,
@@ -65311,7 +66012,8 @@
    "topics": [
     "dystopia",
     "coming_of_age",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -65375,7 +66077,9 @@
    "topics": [
     "magic",
     "family_ties",
-    "based_on_book"
+    "based_on_book",
+    "royalty",
+    "winter_snow"
    ],
    "levels": {
     "dark": 2,
@@ -65505,7 +66209,9 @@
    "score": 8.2,
    "scale": "mid",
    "topics": [
-    "magic"
+    "magic",
+    "royalty",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -65945,8 +66651,9 @@
    "score": 6.6,
    "scale": "big",
    "topics": [
+    "family_ties",
     "animals",
-    "family_ties"
+    "royalty"
    ],
    "levels": {
     "dark": 2,
@@ -66123,10 +66830,11 @@
    "score": 6.4,
    "scale": "big",
    "topics": [
-    "family_ties",
     "magic",
+    "family_ties",
     "happy_ending",
-    "wedding"
+    "wedding",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -66243,10 +66951,11 @@
    "score": 7.4,
    "scale": "indie",
    "topics": [
-    "coming_of_age",
-    "family_ties",
     "school",
-    "happy_ending"
+    "family_ties",
+    "coming_of_age",
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -66306,10 +67015,11 @@
    "score": 7.9,
    "scale": "indie",
    "topics": [
-    "coming_of_age",
-    "friendship",
     "school",
-    "based_on_book"
+    "friendship",
+    "coming_of_age",
+    "based_on_book",
+    "illness"
    ],
    "levels": {
     "dark": 3,
@@ -66492,7 +67202,8 @@
     "unwind": 0.5
    },
    "topics": [
-    "based_on_book"
+    "based_on_book",
+    "workplace"
    ],
    "levels": {
     "dark": 3,
@@ -66675,7 +67386,8 @@
    "score": 7.4,
    "scale": "indie",
    "topics": [
-    "art"
+    "art",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -66914,7 +67626,8 @@
    "scale": "big",
    "topics": [
     "politics",
-    "happy_ending"
+    "happy_ending",
+    "single_location"
    ],
    "levels": {
     "dark": 3,
@@ -66975,7 +67688,8 @@
    "score": 7.2,
    "scale": "big",
    "topics": [
-    "revenge"
+    "revenge",
+    "mafia"
    ],
    "levels": {
     "dark": 4,
@@ -67099,7 +67813,8 @@
    "score": 6.5,
    "scale": "big",
    "topics": [
-    "spy"
+    "spy",
+    "based_on_book"
    ],
    "levels": {
     "dark": 2,
@@ -67164,7 +67879,8 @@
    "topics": [
     "time_travel",
     "family_ties",
-    "happy_ending"
+    "happy_ending",
+    "grief_loss"
    ],
    "levels": {
     "dark": 2,
@@ -67224,9 +67940,11 @@
    "score": 6.6,
    "scale": "big",
    "topics": [
+    "dystopia",
     "survival",
     "family_ties",
-    "dystopia"
+    "pandemic_apocalypse",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -67292,11 +68010,12 @@
    "score": 7.8,
    "scale": "big",
    "topics": [
+    "sports",
     "survival",
     "friendship",
-    "sports",
     "based_on_book",
-    "disaster"
+    "disaster",
+    "winter_snow"
    ],
    "levels": {
     "dark": 5,
@@ -67360,7 +68079,10 @@
    "topics": [
     "magic",
     "family_ties",
-    "happy_ending"
+    "happy_ending",
+    "royalty",
+    "winter_snow",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -67424,10 +68146,11 @@
    "score": 7.2,
    "scale": "big",
    "topics": [
-    "sea",
-    "animals",
     "family_ties",
-    "happy_ending"
+    "animals",
+    "sea",
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -67492,7 +68215,8 @@
    "topics": [
     "superhero",
     "family_ties",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -67679,8 +68403,11 @@
     "unwind": 4.5
    },
    "topics": [
+    "animals",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "dogs",
+    "winter_snow"
    ],
    "levels": {
     "dark": 1,
@@ -67749,7 +68476,8 @@
    "topics": [
     "ghosts",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "winter_snow"
    ],
    "levels": {
     "dark": 3,
@@ -67816,7 +68544,8 @@
     "family_ties",
     "happy_ending",
     "based_on_book",
-    "small_town"
+    "small_town",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -67876,9 +68605,10 @@
    "score": 6.2,
    "scale": "big",
    "topics": [
-    "ghosts",
     "friendship",
-    "happy_ending"
+    "ghosts",
+    "happy_ending",
+    "haunted_house"
    ],
    "levels": {
     "dark": 1,
@@ -67939,8 +68669,10 @@
    "score": 6.9,
    "scale": "mid",
    "topics": [
+    "school",
     "animals",
-    "school"
+    "grief_loss",
+    "dogs"
    ],
    "levels": {
     "dark": 2,
@@ -68006,7 +68738,8 @@
    "score": 7.2,
    "scale": "big",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "royalty"
    ],
    "levels": {
     "dark": 3,
@@ -68199,7 +68932,8 @@
     "food",
     "happy_ending",
     "based_on_book",
-    "enemies_to_lovers"
+    "enemies_to_lovers",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -68262,10 +68996,11 @@
    "score": 7.4,
    "scale": "big",
    "topics": [
-    "friendship",
     "road_trip",
+    "friendship",
     "animals",
-    "happy_ending"
+    "happy_ending",
+    "royalty"
    ],
    "levels": {
     "dark": 1,
@@ -68329,7 +69064,8 @@
    "topics": [
     "animals",
     "prison",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -68517,8 +69253,9 @@
    "score": 7.0,
    "scale": "big",
    "topics": [
+    "survival",
     "zombies",
-    "survival"
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 4,
@@ -68573,7 +69310,8 @@
    "score": 8.1,
    "scale": "mid",
    "topics": [
-    "friendship"
+    "friendship",
+    "grief_loss"
    ],
    "levels": {
     "dark": 3,
@@ -68767,7 +69505,8 @@
    "scale": "mid",
    "topics": [
     "spy",
-    "based_on_book"
+    "based_on_book",
+    "world_war"
    ],
    "levels": {
     "dark": 3,
@@ -69248,7 +69987,8 @@
    "score": 8.5,
    "scale": "mid",
    "topics": [
-    "detective"
+    "detective",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -69600,8 +70340,10 @@
    "score": 8.1,
    "scale": "mid",
    "topics": [
+    "magic",
     "ghosts",
-    "magic"
+    "haunted_house",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -69715,7 +70457,8 @@
    "score": 8.2,
    "scale": "mid",
    "topics": [
-    "friendship"
+    "friendship",
+    "based_on_book"
    ],
    "levels": {
     "dark": 5,
@@ -69770,8 +70513,9 @@
    "score": 8.0,
    "scale": "mid",
    "topics": [
+    "survival",
     "family_ties",
-    "survival"
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -69828,7 +70572,8 @@
    "score": 8.2,
    "scale": "mid",
    "topics": [
-    "ghosts"
+    "ghosts",
+    "based_on_book"
    ],
    "levels": {
     "dark": 4,
@@ -69889,8 +70634,9 @@
    "score": 8.3,
    "scale": "big",
    "topics": [
+    "school",
     "coming_of_age",
-    "school"
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -69969,7 +70715,10 @@
     "pt": "Donny, um comediante em dificuldades que trabalha num pub de Londres, oferece uma xícara de chá a uma cliente que parece triste, e a vida dele muda de rumo. A atenção dela vira aos poucos obsessão, e Donny é forçado a encarar o próprio passado.",
     "fr": "Donny, humoriste en galère qui travaille dans un pub londonien, offre une tasse de thé à une cliente qui semble triste, et sa vie bascule. L'attention de cette femme vire peu à peu à l'obsession, et Donny doit affronter son propre passé.",
     "ru": "Донни, начинающий комик, работающий в лондонском пабе, угощает чаем грустную на вид посетительницу, и его жизнь резко меняется. Её внимание постепенно перерастает в одержимость, и Донни приходится встретиться с собственным прошлым."
-   }
+   },
+   "topics": [
+    "art"
+   ]
   },
   {
    "id": "the-gentlemen",
@@ -70067,9 +70816,10 @@
    "score": 7.4,
    "scale": "mid",
    "topics": [
+    "school",
     "family_ties",
     "coming_of_age",
-    "school"
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -70133,7 +70883,8 @@
    "scale": "big",
    "topics": [
     "dystopia",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -70749,8 +71500,9 @@
    "score": 7.6,
    "scale": "big",
    "topics": [
+    "friendship",
     "family_ties",
-    "friendship"
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -70811,8 +71563,9 @@
    "scale": "mid",
    "topics": [
     "courtroom",
+    "family_ties",
     "politics",
-    "family_ties"
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -70874,7 +71627,8 @@
     "friendship",
     "family_ties",
     "based_on_book",
-    "small_town"
+    "small_town",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -70935,7 +71689,9 @@
    "scale": "mid",
    "topics": [
     "friendship",
-    "based_on_book"
+    "based_on_book",
+    "illness",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -70995,7 +71751,9 @@
    "topics": [
     "family_ties",
     "coming_of_age",
-    "based_on_book"
+    "based_on_book",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -71112,7 +71870,8 @@
    "score": 8.0,
    "scale": "mid",
    "topics": [
-    "friendship"
+    "friendship",
+    "workplace"
    ],
    "levels": {
     "dark": 3,
@@ -71540,7 +72299,8 @@
    "topics": [
     "magic",
     "friendship",
-    "based_on_book"
+    "based_on_book",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 2,
@@ -71686,7 +72446,10 @@
     "pt": "Em cada episódio, pessoas comuns se veem em situações estranhas, inexplicáveis e às vezes assustadoras. Histórias curtas e independentes, com finais inesperados, levantam perguntas instigantes sobre a natureza humana.",
     "fr": "À chaque épisode, des gens ordinaires se retrouvent dans des situations étranges, inexpliquées et parfois effrayantes. Des histoires courtes et indépendantes, aux chutes inattendues, posent des questions troublantes sur la nature humaine.",
     "ru": "В каждой серии обычные люди попадают в странные, необъяснимые, а порой пугающие ситуации. Короткие самостоятельные истории с неожиданными финалами заставляют задуматься о человеческой природе."
-   }
+   },
+   "topics": [
+    "twist_ending"
+   ]
   },
   {
    "id": "love-death-robots",
@@ -71910,7 +72673,8 @@
    "scale": "mid",
    "topics": [
     "superhero",
-    "detective"
+    "detective",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -72032,7 +72796,8 @@
    "topics": [
     "superhero",
     "family_ties",
-    "coming_of_age"
+    "coming_of_age",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -72217,8 +72982,9 @@
    "score": 7.6,
    "scale": "big",
    "topics": [
+    "school",
     "superhero",
-    "school"
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -72277,7 +73043,8 @@
    "score": 7.4,
    "scale": "big",
    "topics": [
-    "space"
+    "space",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -73243,7 +74010,8 @@
    "scale": "big",
    "topics": [
     "politics",
-    "workplace"
+    "workplace",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -73301,7 +74069,8 @@
    "topics": [
     "friendship",
     "coming_of_age",
-    "small_town"
+    "small_town",
+    "grief_loss"
    ],
    "levels": {
     "dark": 2,
@@ -73601,7 +74370,8 @@
    "score": 7.6,
    "scale": "big",
    "topics": [
-    "spy"
+    "spy",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -73722,7 +74492,8 @@
    "scale": "mid",
    "topics": [
     "art",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -73782,7 +74553,8 @@
    "scale": "mid",
    "topics": [
     "family_ties",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -73841,7 +74613,8 @@
     "unwind": 2
    },
    "topics": [
-    "con_artists"
+    "con_artists",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -73896,7 +74669,8 @@
     "unwind": 0.5
    },
    "topics": [
-    "con_artists"
+    "con_artists",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -73957,7 +74731,8 @@
    "scale": "mid",
    "topics": [
     "politics",
-    "based_on_book"
+    "based_on_book",
+    "royalty"
    ],
    "levels": {
     "dark": 3,
@@ -74095,7 +74870,10 @@
     "pt": "Cada episódio é uma história curta e independente que se passa num lugar diferente marcado pelo número 9. Humor ácido, suspense e terror costumam se juntar numa reviravolta surpreendente no último minuto.",
     "fr": "Chaque épisode est une courte histoire indépendante située dans un lieu différent qui porte le numéro 9. Humour noir, suspense et horreur s'y mêlent, souvent avec un retournement final surprenant.",
     "ru": "Каждая серия — самостоятельная короткая история, действие которой происходит в новом месте под номером 9. Чёрный юмор, саспенс и ужас обычно сходятся в неожиданном финальном повороте."
-   }
+   },
+   "topics": [
+    "twist_ending"
+   ]
   },
   {
    "id": "peep-show",
@@ -74248,7 +75026,8 @@
    "score": 8.6,
    "scale": "mid",
    "topics": [
-    "politics"
+    "politics",
+    "royalty"
    ],
    "levels": {
     "dark": 2,
@@ -74374,7 +75153,8 @@
    "scale": "big",
    "topics": [
     "mafia",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -74437,8 +75217,9 @@
    "score": 7.1,
    "scale": "mid",
    "topics": [
+    "detective",
     "courtroom",
-    "detective"
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -74560,7 +75341,8 @@
    "scale": "mid",
    "topics": [
     "family_ties",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -74618,7 +75400,8 @@
     "unwind": 1
    },
    "topics": [
-    "based_on_book"
+    "based_on_book",
+    "single_location"
    ],
    "levels": {
     "dark": 3,
@@ -74743,8 +75526,10 @@
    "score": 7.4,
    "scale": "mid",
    "topics": [
+    "friendship",
     "spy",
-    "friendship"
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -75628,7 +76413,8 @@
    "topics": [
     "happy_ending",
     "workplace",
-    "wedding"
+    "wedding",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -75861,7 +76647,8 @@
    "scale": "indie",
    "topics": [
     "family_ties",
-    "based_on_book"
+    "based_on_book",
+    "world_war"
    ],
    "levels": {
     "dark": 5,
@@ -76296,7 +77083,8 @@
    "score": 7.8,
    "scale": "big",
    "topics": [
-    "space"
+    "space",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -76357,7 +77145,8 @@
    "scale": "big",
    "topics": [
     "space",
-    "spy"
+    "spy",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -76599,7 +77388,8 @@
    "score": 6.9,
    "scale": "big",
    "topics": [
-    "superhero"
+    "superhero",
+    "world_war"
    ],
    "levels": {
     "dark": 2,
@@ -76781,8 +77571,9 @@
    "scale": "big",
    "topics": [
     "superhero",
+    "family_ties",
     "spy",
-    "family_ties"
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -76902,7 +77693,9 @@
    "scale": "big",
    "topics": [
     "superhero",
-    "sea"
+    "sea",
+    "royalty",
+    "grief_loss"
    ],
    "levels": {
     "dark": 4,
@@ -77461,7 +78254,8 @@
    "topics": [
     "magic",
     "friendship",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -77525,7 +78319,9 @@
    "topics": [
     "magic",
     "family_ties",
-    "happy_ending"
+    "happy_ending",
+    "royalty",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -77589,7 +78385,9 @@
    "scale": "big",
    "topics": [
     "magic",
-    "revenge"
+    "revenge",
+    "royalty",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -77653,7 +78451,8 @@
    "scale": "big",
    "topics": [
     "family_ties",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -77841,7 +78640,8 @@
     "unwind": 1.5
    },
    "topics": [
-    "based_on_book"
+    "based_on_book",
+    "world_war"
    ],
    "levels": {
     "dark": 3,
@@ -78374,7 +79174,8 @@
    "scale": "mid",
    "topics": [
     "revenge",
-    "martial_arts"
+    "martial_arts",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -78439,7 +79240,8 @@
    "topics": [
     "friendship",
     "twist_ending",
-    "based_on_book"
+    "based_on_book",
+    "grief_loss"
    ],
    "levels": {
     "dark": 5,
@@ -78500,7 +79302,8 @@
    "score": 7.5,
    "scale": "big",
    "topics": [
-    "art"
+    "art",
+    "illness"
    ],
    "levels": {
     "dark": 3,
@@ -78562,7 +79365,8 @@
    "score": 8.1,
    "scale": "mid",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "politics"
    ],
    "levels": {
     "dark": 5,
@@ -78685,7 +79489,8 @@
     "unwind": 1.5
    },
    "topics": [
-    "based_on_book"
+    "based_on_book",
+    "western"
    ],
    "levels": {
     "dark": 4,
@@ -78812,7 +79617,8 @@
    "score": 8.0,
    "scale": "big",
    "topics": [
-    "spy"
+    "spy",
+    "based_on_book"
    ],
    "levels": {
     "dark": 3,
@@ -78933,7 +79739,9 @@
    "scale": "mid",
    "topics": [
     "art",
-    "dance"
+    "dance",
+    "illness",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -78988,9 +79796,11 @@
    "score": 7.6,
    "scale": "mid",
    "topics": [
-    "revenge",
     "road_trip",
-    "based_on_book"
+    "revenge",
+    "based_on_book",
+    "western",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -79052,7 +79862,8 @@
    "score": 7.9,
    "scale": "mid",
    "topics": [
-    "hospital"
+    "hospital",
+    "illness"
    ],
    "levels": {
     "dark": 3,
@@ -79162,9 +79973,10 @@
    "score": 7.6,
    "scale": "mid",
    "topics": [
-    "family_ties",
     "heist",
-    "small_town"
+    "family_ties",
+    "small_town",
+    "western"
    ],
    "levels": {
     "dark": 4,
@@ -79226,7 +80038,8 @@
    "score": 7.5,
    "scale": "mid",
    "topics": [
-    "sports"
+    "sports",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -79414,7 +80227,9 @@
    "scale": "mid",
    "topics": [
     "revenge",
-    "twist_ending"
+    "twist_ending",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -79477,7 +80292,8 @@
    "scale": "mid",
    "topics": [
     "family_ties",
-    "based_on_book"
+    "based_on_book",
+    "western"
    ],
    "levels": {
     "dark": 4,
@@ -79777,7 +80593,8 @@
    "scale": "mid",
    "topics": [
     "sports",
-    "family_ties"
+    "family_ties",
+    "grief_loss"
    ],
    "levels": {
     "dark": 5,
@@ -79832,8 +80649,9 @@
    "score": 6.4,
    "scale": "mid",
    "topics": [
+    "aliens",
     "family_ties",
-    "aliens"
+    "grief_loss"
    ],
    "levels": {
     "dark": 2,
@@ -79952,9 +80770,10 @@
    "scale": "big",
    "topics": [
     "space",
-    "aliens",
     "survival",
-    "monsters"
+    "aliens",
+    "monsters",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -80008,7 +80827,8 @@
    "score": 6.7,
    "scale": "big",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -80240,8 +81060,9 @@
    "score": 6.9,
    "scale": "big",
    "topics": [
+    "dystopia",
     "animals",
-    "dystopia"
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 3,
@@ -80304,9 +81125,11 @@
    "score": 7.4,
    "scale": "big",
    "topics": [
-    "animals",
     "dystopia",
-    "revenge"
+    "animals",
+    "revenge",
+    "pandemic_apocalypse",
+    "winter_snow"
    ],
    "levels": {
     "dark": 5,
@@ -80758,7 +81581,8 @@
    "score": 5.2,
    "scale": "big",
    "topics": [
-    "courtroom"
+    "courtroom",
+    "illness"
    ],
    "levels": {
     "dark": 5,
@@ -81262,9 +82086,10 @@
    "score": 6.5,
    "scale": "big",
    "topics": [
-    "animals",
     "friendship",
-    "happy_ending"
+    "animals",
+    "happy_ending",
+    "dogs"
    ],
    "levels": {
     "dark": 1,
@@ -81326,7 +82151,9 @@
     "unwind": 0
    },
    "topics": [
-    "twist_ending"
+    "twist_ending",
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -81389,8 +82216,10 @@
    "score": 6.8,
    "scale": "mid",
    "topics": [
+    "heist",
     "family_ties",
-    "heist"
+    "single_location",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -81517,7 +82346,8 @@
    "scale": "mid",
    "topics": [
     "food",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -81581,7 +82411,8 @@
    "scale": "big",
    "topics": [
     "family_ties",
-    "happy_ending"
+    "happy_ending",
+    "summer"
    ],
    "levels": {
     "dark": 1,
@@ -81703,9 +82534,11 @@
    "score": 7.8,
    "scale": "indie",
    "topics": [
-    "family_ties",
     "road_trip",
-    "happy_ending"
+    "family_ties",
+    "happy_ending",
+    "grief_loss",
+    "illness"
    ],
    "levels": {
     "dark": 2,
@@ -81891,10 +82724,11 @@
    "score": 6.3,
    "scale": "big",
    "topics": [
-    "family_ties",
     "magic",
+    "family_ties",
     "happy_ending",
-    "wedding"
+    "wedding",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -81956,10 +82790,11 @@
    "score": 6.3,
    "scale": "mid",
    "topics": [
-    "coming_of_age",
     "magic",
+    "coming_of_age",
     "happy_ending",
-    "workplace"
+    "workplace",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -82020,9 +82855,10 @@
    "score": 6.4,
    "scale": "mid",
    "topics": [
-    "sports",
     "school",
-    "happy_ending"
+    "sports",
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -82147,9 +82983,10 @@
    "score": 7.8,
    "scale": "indie",
    "topics": [
-    "coming_of_age",
     "road_trip",
-    "happy_ending"
+    "coming_of_age",
+    "happy_ending",
+    "summer"
    ],
    "levels": {
     "dark": 1,
@@ -82274,8 +83111,9 @@
    "score": 7.8,
    "scale": "mid",
    "topics": [
+    "road_trip",
     "animals",
-    "road_trip"
+    "dogs"
    ],
    "levels": {
     "dark": 3,
@@ -82804,7 +83642,10 @@
     "pt": "Ao voltar das Cruzadas para uma Suécia devastada pela peste, o cavaleiro Antonius Block desafia a Morte para uma partida de xadrez. Enquanto o jogo dura, ele busca o sentido da vida entre artistas itinerantes e pessoas simples que encontra pelo caminho.",
     "fr": "De retour des croisades dans une Suède ravagée par la peste, le chevalier Antonius Block défie la Mort aux échecs. Tant que dure la partie, il cherche le sens de la vie parmi les comédiens ambulants et les gens simples croisés en chemin.",
     "ru": "Вернувшись из крестового похода в охваченную чумой Швецию, рыцарь Антониус Блок предлагает Смерти сыграть в шахматы. Пока длится партия, он ищет смысл жизни среди бродячих актёров и простых людей, встреченных в пути."
-   }
+   },
+   "topics": [
+    "pandemic_apocalypse"
+   ]
   },
   {
    "id": "se-smultronstallet",
@@ -82908,8 +83749,9 @@
    "score": 8.1,
    "scale": "indie",
    "topics": [
+    "magic",
     "family_ties",
-    "magic"
+    "grief_loss"
    ],
    "levels": {
     "dark": 3,
@@ -82976,10 +83818,11 @@
    "score": 7.8,
    "scale": "indie",
    "topics": [
-    "coming_of_age",
     "friendship",
+    "coming_of_age",
     "based_on_book",
-    "vampires"
+    "vampires",
+    "winter_snow"
    ],
    "levels": {
     "dark": 4,
@@ -83044,10 +83887,12 @@
    "score": 7.6,
    "scale": "indie",
    "topics": [
-    "coming_of_age",
     "family_ties",
+    "coming_of_age",
     "based_on_book",
-    "small_town"
+    "small_town",
+    "illness",
+    "summer"
    ],
    "levels": {
     "dark": 2,
@@ -83108,7 +83953,8 @@
    "scale": "mid",
    "topics": [
     "friendship",
-    "based_on_book"
+    "based_on_book",
+    "grief_loss"
    ],
    "levels": {
     "dark": 3,
@@ -83336,7 +84182,8 @@
    "score": 8.0,
    "scale": "indie",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "single_location"
    ],
    "levels": {
     "dark": 5,
@@ -83528,7 +84375,9 @@
    "scale": "mid",
    "topics": [
     "politics",
-    "based_on_book"
+    "based_on_book",
+    "royalty",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -83582,7 +84431,8 @@
     "unwind": 0
    },
    "topics": [
-    "twist_ending"
+    "twist_ending",
+    "single_location"
    ],
    "levels": {
     "dark": 4,
@@ -83638,7 +84488,8 @@
    "scale": "mid",
    "topics": [
     "spy",
-    "based_on_book"
+    "based_on_book",
+    "world_war"
    ],
    "levels": {
     "dark": 3,
@@ -83758,7 +84609,8 @@
    "score": 7.7,
    "scale": "indie",
    "topics": [
-    "coming_of_age"
+    "coming_of_age",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -83928,7 +84780,8 @@
    "topics": [
     "friendship",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "illness"
    ],
    "levels": {
     "dark": 1,
@@ -84474,7 +85327,8 @@
    "scale": "big",
    "topics": [
     "family_ties",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -84775,9 +85629,10 @@
    "score": 8.3,
    "scale": "big",
    "topics": [
-    "friendship",
     "survival",
-    "based_on_book"
+    "friendship",
+    "based_on_book",
+    "world_war"
    ],
    "levels": {
     "dark": 5,
@@ -84836,7 +85691,8 @@
    "scale": "big",
    "topics": [
     "friendship",
-    "based_on_book"
+    "based_on_book",
+    "world_war"
    ],
    "levels": {
     "dark": 4,
@@ -84894,7 +85750,8 @@
    "score": 8.6,
    "scale": "big",
    "topics": [
-    "politics"
+    "politics",
+    "western"
    ],
    "levels": {
     "dark": 5,
@@ -85020,7 +85877,8 @@
    "scale": "big",
    "topics": [
     "courtroom",
-    "twist_ending"
+    "twist_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -85097,7 +85955,11 @@
     "pt": "Rebecca, uma advogada bem-sucedida, mas infeliz, de Nova York, reencontra Josh, o ex do acampamento de verão, e larga tudo para se mudar para a cidadezinha dele na Califórnia. A vida dela vira um caos de músicas e coreografias.",
     "fr": "Rebecca, avocate new-yorkaise brillante mais malheureuse, recroise Josh, son ex de colonie de vacances, et plaque tout pour s'installer dans sa petite ville de Californie. Sa vie devient un chaos de chansons et de chorégraphies.",
     "ru": "Успешная, но несчастная нью-йоркский юрист Ребекка случайно встречает Джоша, свою любовь из летнего лагеря, и бросает всё, чтобы переехать в его маленький калифорнийский городок. Её жизнь превращается в хаос из песен и танцевальных номеров."
-   }
+   },
+   "topics": [
+    "illness",
+    "female_lead"
+   ]
   },
   {
    "id": "letterkenny",
@@ -85189,7 +86051,8 @@
    "scale": "mid",
    "topics": [
     "friendship",
-    "family_ties"
+    "family_ties",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -85247,7 +86110,8 @@
    "topics": [
     "family_ties",
     "animals",
-    "small_town"
+    "small_town",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -85306,7 +86170,8 @@
    "scale": "big",
    "topics": [
     "space",
-    "aliens"
+    "aliens",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -85369,9 +86234,10 @@
    "score": 8.0,
    "scale": "big",
    "topics": [
-    "prison",
     "friendship",
-    "based_on_book"
+    "prison",
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -85752,7 +86618,8 @@
    "score": 7.9,
    "scale": "indie",
    "topics": [
-    "friendship"
+    "friendship",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -85929,9 +86796,10 @@
    "score": 6.8,
    "scale": "big",
    "topics": [
-    "zombies",
     "survival",
-    "family_ties"
+    "zombies",
+    "family_ties",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 4,
@@ -85988,9 +86856,10 @@
    "score": 6.7,
    "scale": "indie",
    "topics": [
-    "zombies",
     "road_trip",
-    "survival"
+    "survival",
+    "zombies",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 3,
@@ -86048,7 +86917,8 @@
    "scale": "mid",
    "topics": [
     "zombies",
-    "detective"
+    "detective",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -86165,7 +87035,8 @@
    "scale": "big",
    "topics": [
     "superhero",
-    "aliens"
+    "aliens",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -86281,7 +87152,8 @@
    "score": 7.2,
    "scale": "big",
    "topics": [
-    "superhero"
+    "superhero",
+    "illness"
    ],
    "levels": {
     "dark": 3,
@@ -86406,7 +87278,8 @@
    "scale": "big",
    "topics": [
     "superhero",
-    "courtroom"
+    "courtroom",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -86471,7 +87344,8 @@
    "score": 7.2,
    "scale": "big",
    "topics": [
-    "space"
+    "space",
+    "mafia"
    ],
    "levels": {
     "dark": 2,
@@ -86593,7 +87467,8 @@
    "score": 7.6,
    "scale": "mid",
    "topics": [
-    "detective"
+    "detective",
+    "based_on_book"
    ],
    "levels": {
     "dark": 2,
@@ -86770,7 +87645,8 @@
    "score": 8.0,
    "scale": "mid",
    "topics": [
-    "magic"
+    "magic",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -86828,7 +87704,8 @@
    "scale": "mid",
    "topics": [
     "superhero",
-    "friendship"
+    "friendship",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -87009,7 +87886,8 @@
    "score": 7.5,
    "scale": "big",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "small_town"
    ],
    "levels": {
     "dark": 1,
@@ -87135,10 +88013,12 @@
    "score": 7.9,
    "scale": "mid",
    "topics": [
+    "school",
     "magic",
     "friendship",
-    "school",
-    "happy_ending"
+    "happy_ending",
+    "royalty",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -87199,11 +88079,12 @@
    "score": 8.1,
    "scale": "mid",
    "topics": [
-    "animals",
-    "friendship",
     "survival",
+    "friendship",
+    "animals",
     "happy_ending",
-    "monsters"
+    "monsters",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -87324,7 +88205,9 @@
    "score": 7.7,
    "scale": "mid",
    "topics": [
-    "coming_of_age"
+    "coming_of_age",
+    "based_on_book",
+    "monsters"
    ],
    "levels": {
     "dark": 5,
@@ -87599,7 +88482,8 @@
    "scale": "mid",
    "topics": [
     "survival",
-    "friendship"
+    "friendship",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 1,
@@ -87766,7 +88650,8 @@
    "score": 7.6,
    "scale": "mid",
    "topics": [
-    "survival"
+    "survival",
+    "based_on_book"
    ],
    "levels": {
     "dark": 5,
@@ -87938,7 +88823,9 @@
    "scale": "mid",
    "topics": [
     "friendship",
-    "coming_of_age"
+    "coming_of_age",
+    "art",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -87991,7 +88878,8 @@
    "scale": "mid",
    "topics": [
     "friendship",
-    "spy"
+    "spy",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -88265,7 +89153,8 @@
    "score": 7.8,
    "scale": "mid",
    "topics": [
-    "superhero"
+    "superhero",
+    "monsters"
    ],
    "levels": {
     "dark": 3,
@@ -88377,7 +89266,9 @@
    "score": 8.2,
    "scale": "mid",
    "topics": [
-    "coming_of_age"
+    "coming_of_age",
+    "second_chance",
+    "summer"
    ],
    "levels": {
     "dark": 1,
@@ -88440,7 +89331,8 @@
    "scale": "mid",
    "topics": [
     "superhero",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -88568,7 +89460,8 @@
    "topics": [
     "school",
     "coming_of_age",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -88814,7 +89707,9 @@
    "score": 7.5,
    "scale": "mid",
    "topics": [
-    "revenge"
+    "revenge",
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -88877,7 +89772,8 @@
    "scale": "big",
    "topics": [
     "survival",
-    "monsters"
+    "monsters",
+    "world_war"
    ],
    "levels": {
     "dark": 5,
@@ -88938,6 +89834,7 @@
    "score": 7.5,
    "scale": "mid",
    "topics": [
+    "mafia",
     "spy"
    ],
    "levels": {
@@ -89056,7 +89953,8 @@
    "scale": "mid",
    "topics": [
     "mafia",
-    "small_town"
+    "small_town",
+    "winter_snow"
    ],
    "levels": {
     "dark": 2,
@@ -89223,7 +90121,8 @@
    "score": 8.1,
    "scale": "mid",
    "topics": [
-    "revenge"
+    "revenge",
+    "western"
    ],
    "levels": {
     "dark": 4,
@@ -89281,8 +90180,10 @@
    "score": 7.2,
    "scale": "mid",
    "topics": [
+    "magic",
     "ghosts",
-    "magic"
+    "western",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -89454,7 +90355,8 @@
    "scale": "mid",
    "topics": [
     "school",
-    "coming_of_age"
+    "coming_of_age",
+    "royalty"
    ],
    "levels": {
     "dark": 2,
@@ -89511,9 +90413,10 @@
    "score": 7.2,
    "scale": "mid",
    "topics": [
-    "courtroom",
     "school",
-    "based_on_book"
+    "courtroom",
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -89567,8 +90470,9 @@
    "score": 8.5,
    "scale": "mid",
    "topics": [
+    "family_ties",
     "politics",
-    "family_ties"
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -89626,8 +90530,9 @@
    "scale": "mid",
    "topics": [
     "detective",
+    "family_ties",
     "politics",
-    "family_ties"
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -89926,8 +90831,9 @@
    "score": 7.4,
    "scale": "big",
    "topics": [
+    "survival",
     "family_ties",
-    "survival"
+    "grief_loss"
    ],
    "levels": {
     "dark": 3,
@@ -89986,7 +90892,8 @@
     "magic",
     "friendship",
     "politics",
-    "happy_ending"
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -90162,7 +91069,8 @@
    "score": 7.3,
    "scale": "mid",
    "topics": [
-    "aliens"
+    "aliens",
+    "twist_ending"
    ],
    "levels": {
     "dark": 4,
@@ -90218,7 +91126,9 @@
    "topics": [
     "family_ties",
     "art",
-    "based_on_book"
+    "based_on_book",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -90326,7 +91236,8 @@
    "scale": "indie",
    "topics": [
     "family_ties",
-    "art"
+    "art",
+    "grief_loss"
    ],
    "levels": {
     "dark": 3,
@@ -90436,7 +91347,9 @@
    "scale": "mid",
    "topics": [
     "coming_of_age",
-    "based_on_book"
+    "based_on_book",
+    "pandemic_apocalypse",
+    "illness"
    ],
    "levels": {
     "dark": 2,
@@ -90669,7 +91582,8 @@
    "scale": "big",
    "topics": [
     "friendship",
-    "workplace"
+    "workplace",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -90898,7 +91812,8 @@
    "score": 7.1,
    "scale": "indie",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "grief_loss"
    ],
    "levels": {
     "dark": 5,
@@ -90952,8 +91867,9 @@
    "score": 6.3,
    "scale": "big",
    "topics": [
+    "family_ties",
     "ghosts",
-    "family_ties"
+    "haunted_house"
    ],
    "levels": {
     "dark": 4,
@@ -91011,8 +91927,9 @@
    "score": 7.0,
    "scale": "big",
    "topics": [
+    "survival",
     "zombies",
-    "survival"
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 5,
@@ -91127,7 +92044,9 @@
    "topics": [
     "survival",
     "family_ties",
-    "wedding"
+    "wedding",
+    "single_location",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -91184,8 +92103,9 @@
    "scale": "mid",
    "topics": [
     "time_travel",
+    "family_ties",
     "serial_killer",
-    "family_ties"
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -91244,8 +92164,11 @@
    "score": 6.8,
    "scale": "indie",
    "topics": [
+    "friendship",
     "family_ties",
-    "friendship"
+    "grief_loss",
+    "summer",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -91477,7 +92400,8 @@
    "topics": [
     "magic",
     "robots_ai",
-    "friendship"
+    "friendship",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -91532,7 +92456,8 @@
    "score": 7.0,
    "scale": "big",
    "topics": [
-    "magic"
+    "magic",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -91593,7 +92518,8 @@
    "scale": "mid",
    "topics": [
     "school",
-    "coming_of_age"
+    "coming_of_age",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -91651,7 +92577,8 @@
    "score": 6.5,
    "scale": "indie",
    "topics": [
-    "friendship"
+    "friendship",
+    "single_location"
    ],
    "levels": {
     "dark": 3,
@@ -91774,7 +92701,8 @@
    "topics": [
     "friendship",
     "ghosts",
-    "monsters"
+    "monsters",
+    "haunted_house"
    ],
    "levels": {
     "dark": 2,
@@ -91897,7 +92825,9 @@
    "scale": "mid",
    "topics": [
     "school",
-    "magic"
+    "magic",
+    "grief_loss",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -91958,7 +92888,8 @@
    "topics": [
     "magic",
     "family_ties",
-    "based_on_book"
+    "based_on_book",
+    "haunted_house"
    ],
    "levels": {
     "dark": 2,
@@ -92083,7 +93014,9 @@
    "score": 6.8,
    "scale": "big",
    "topics": [
-    "ghosts"
+    "ghosts",
+    "haunted_house",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -92142,7 +93075,8 @@
    "score": 6.6,
    "scale": "mid",
    "topics": [
-    "zombies"
+    "zombies",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 2,
@@ -92202,9 +93136,10 @@
    "scale": "mid",
    "topics": [
     "time_travel",
-    "friendship",
     "school",
-    "happy_ending"
+    "friendship",
+    "happy_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -92444,7 +93379,8 @@
     "time_travel",
     "family_ties",
     "animals",
-    "happy_ending"
+    "happy_ending",
+    "dogs"
    ],
    "levels": {
     "dark": 1,
@@ -92869,9 +93805,10 @@
    "score": 8.0,
    "scale": "indie",
    "topics": [
+    "magic",
     "family_ties",
     "sea",
-    "magic"
+    "grief_loss"
    ],
    "levels": {
     "dark": 2,
@@ -92928,9 +93865,10 @@
    "score": 8.1,
    "scale": "indie",
    "topics": [
-    "animals",
+    "magic",
     "friendship",
-    "magic"
+    "animals",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -92986,10 +93924,11 @@
    "score": 7.5,
    "scale": "big",
    "topics": [
-    "art",
     "family_ties",
+    "art",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "winter_snow"
    ],
    "levels": {
     "dark": 2,
@@ -93230,10 +94169,11 @@
    "score": 7.6,
    "scale": "mid",
    "topics": [
+    "space",
     "friendship",
     "coming_of_age",
-    "space",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -93411,8 +94351,9 @@
    "score": 7.4,
    "scale": "big",
    "topics": [
+    "robots_ai",
     "animals",
-    "robots_ai"
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -93522,7 +94463,9 @@
    "scale": "big",
    "topics": [
     "dystopia",
-    "aliens"
+    "aliens",
+    "pandemic_apocalypse",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -94336,9 +95279,10 @@
    "score": 7.2,
    "scale": "big",
    "topics": [
-    "aliens",
     "robots_ai",
-    "monsters"
+    "aliens",
+    "monsters",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -94397,7 +95341,8 @@
    "scale": "big",
    "topics": [
     "friendship",
-    "based_on_book"
+    "based_on_book",
+    "royalty"
    ],
    "levels": {
     "dark": 2,
@@ -94454,7 +95399,9 @@
    "score": 6.3,
    "scale": "mid",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -94510,7 +95457,8 @@
    "score": 7.6,
    "scale": "mid",
    "topics": [
-    "hospital"
+    "hospital",
+    "based_on_book"
    ],
    "levels": {
     "dark": 2,
@@ -94743,9 +95691,10 @@
    "score": 7.5,
    "scale": "mid",
    "topics": [
-    "family_ties",
     "courtroom",
-    "disaster"
+    "family_ties",
+    "disaster",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -94802,7 +95751,8 @@
    "score": 7.1,
    "scale": "big",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "based_on_book"
    ],
    "levels": {
     "dark": 1,
@@ -94855,7 +95805,8 @@
    "score": 7.2,
    "scale": "mid",
    "topics": [
-    "dystopia"
+    "dystopia",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 3,
@@ -95080,8 +96031,9 @@
    "score": 6.5,
    "scale": "big",
    "topics": [
+    "serial_killer",
     "hospital",
-    "serial_killer"
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -95139,7 +96091,9 @@
    "scale": "mid",
    "topics": [
     "family_ties",
-    "ghosts"
+    "ghosts",
+    "haunted_house",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -95195,7 +96149,8 @@
    "score": 6.8,
    "scale": "indie",
    "topics": [
-    "ghosts"
+    "ghosts",
+    "small_town"
    ],
    "levels": {
     "dark": 2,
@@ -95311,7 +96266,9 @@
     "unwind": 0
    },
    "topics": [
-    "twist_ending"
+    "twist_ending",
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -95613,7 +96570,8 @@
    "scale": "big",
    "topics": [
     "heist",
-    "spy"
+    "spy",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -95734,8 +96692,9 @@
    "score": 8.2,
    "scale": "mid",
    "topics": [
+    "friendship",
     "coming_of_age",
-    "friendship"
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -95794,7 +96753,9 @@
    "scale": "indie",
    "topics": [
     "family_ties",
-    "twist_ending"
+    "twist_ending",
+    "single_location",
+    "summer"
    ],
    "levels": {
     "dark": 5,
@@ -95859,7 +96820,8 @@
    "scale": "indie",
    "topics": [
     "family_ties",
-    "monsters"
+    "monsters",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -95989,7 +96951,8 @@
    "scale": "indie",
    "topics": [
     "school",
-    "detective"
+    "detective",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -96054,9 +97017,10 @@
    "score": 7.4,
    "scale": "mid",
    "topics": [
-    "ghosts",
     "friendship",
-    "coming_of_age"
+    "coming_of_age",
+    "ghosts",
+    "haunted_house"
    ],
    "levels": {
     "dark": 4,
@@ -96116,8 +97080,9 @@
    "score": 7.4,
    "scale": "indie",
    "topics": [
+    "survival",
     "zombies",
-    "survival"
+    "single_location"
    ],
    "levels": {
     "dark": 5,
@@ -96242,7 +97207,10 @@
    "scale": "mid",
    "topics": [
     "detective",
-    "family_ties"
+    "family_ties",
+    "grief_loss",
+    "illness",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -96301,9 +97269,11 @@
    "score": 6.2,
    "scale": "mid",
    "topics": [
-    "ghosts",
+    "friendship",
     "family_ties",
-    "friendship"
+    "ghosts",
+    "haunted_house",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -96436,8 +97406,9 @@
    "scale": "indie",
    "topics": [
     "family_ties",
+    "small_town",
     "monsters",
-    "small_town"
+    "winter_snow"
    ],
    "levels": {
     "dark": 3,
@@ -96502,7 +97473,8 @@
    "scale": "mid",
    "topics": [
     "school",
-    "twist_ending"
+    "twist_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -96632,7 +97604,8 @@
    "topics": [
     "friendship",
     "serial_killer",
-    "twist_ending"
+    "twist_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -96697,8 +97670,9 @@
    "scale": "indie",
    "topics": [
     "school",
+    "family_ties",
     "coming_of_age",
-    "family_ties"
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -96824,8 +97798,9 @@
    "scale": "indie",
    "topics": [
     "survival",
+    "friendship",
     "monsters",
-    "friendship"
+    "single_location"
    ],
    "levels": {
     "dark": 4,
@@ -96952,7 +97927,9 @@
    "topics": [
     "ghosts",
     "based_on_book",
-    "small_town"
+    "small_town",
+    "haunted_house",
+    "grief_loss"
    ],
    "levels": {
     "dark": 4,
@@ -97014,7 +97991,9 @@
    "scale": "indie",
    "topics": [
     "hospital",
-    "art"
+    "art",
+    "illness",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -97142,9 +98121,11 @@
    "score": 6.5,
    "scale": "indie",
    "topics": [
-    "ghosts",
     "survival",
-    "politics"
+    "ghosts",
+    "politics",
+    "haunted_house",
+    "grief_loss"
    ],
    "levels": {
     "dark": 5,
@@ -97271,9 +98252,10 @@
    "score": 7.3,
    "scale": "mid",
    "topics": [
+    "school",
     "magic",
     "dance",
-    "school"
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -97335,10 +98317,11 @@
    "score": 7.0,
    "scale": "indie",
    "topics": [
-    "coming_of_age",
-    "magic",
     "school",
-    "family_ties"
+    "magic",
+    "family_ties",
+    "coming_of_age",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -97399,7 +98382,8 @@
    "topics": [
     "friendship",
     "family_ties",
-    "coming_of_age"
+    "coming_of_age",
+    "summer"
    ],
    "levels": {
     "dark": 5,
@@ -97595,10 +98579,11 @@
    "score": 7.0,
    "scale": "mid",
    "topics": [
-    "survival",
     "road_trip",
+    "survival",
+    "based_on_book",
     "disaster",
-    "based_on_book"
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 5,
@@ -97663,7 +98648,8 @@
    "topics": [
     "space",
     "aliens",
-    "monsters"
+    "monsters",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -98079,9 +99065,12 @@
    "score": 7.0,
    "scale": "mid",
    "topics": [
-    "wedding",
     "family_ties",
-    "disaster"
+    "wedding",
+    "disaster",
+    "pandemic_apocalypse",
+    "illness",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -98139,9 +99128,10 @@
    "score": 6.3,
    "scale": "mid",
    "topics": [
-    "survival",
     "dystopia",
-    "family_ties"
+    "survival",
+    "family_ties",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 4,
@@ -98318,7 +99308,8 @@
    "scale": "mid",
    "topics": [
     "time_travel",
-    "family_ties"
+    "family_ties",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -98502,7 +99493,8 @@
    "scale": "mid",
    "topics": [
     "detective",
-    "small_town"
+    "small_town",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -98620,7 +99612,8 @@
    "scale": "indie",
    "topics": [
     "sea",
-    "twist_ending"
+    "twist_ending",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -98680,7 +99673,8 @@
    "scale": "indie",
    "topics": [
     "aliens",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -98856,7 +99850,8 @@
    "scale": "indie",
    "topics": [
     "dystopia",
-    "small_town"
+    "small_town",
+    "single_location"
    ],
    "levels": {
     "dark": 4,
@@ -98917,7 +99912,8 @@
    "scale": "mid",
    "topics": [
     "space",
-    "based_on_book"
+    "based_on_book",
+    "grief_loss"
    ],
    "levels": {
     "dark": 3,
@@ -98979,7 +99975,8 @@
    "score": 7.3,
    "scale": "indie",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "winter_snow"
    ],
    "levels": {
     "dark": 3,
@@ -99162,9 +100159,10 @@
    "score": 7.9,
    "scale": "mid",
    "topics": [
-    "hospital",
     "friendship",
-    "dance"
+    "hospital",
+    "dance",
+    "illness"
    ],
    "levels": {
     "dark": 4,
@@ -99288,7 +100286,9 @@
    "topics": [
     "spy",
     "art",
-    "based_on_book"
+    "based_on_book",
+    "world_war",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -99348,7 +100348,8 @@
    "scale": "mid",
    "topics": [
     "friendship",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -99411,7 +100412,8 @@
    "scale": "indie",
    "topics": [
     "friendship",
-    "based_on_book"
+    "based_on_book",
+    "world_war"
    ],
    "levels": {
     "dark": 3,
@@ -99472,7 +100474,9 @@
    "scale": "big",
    "topics": [
     "detective",
-    "based_on_book"
+    "based_on_book",
+    "world_war",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -99783,7 +100787,10 @@
     "pt": "Na Inglaterra de antes da guerra, Laura, uma dona de casa casada, conhece Alec, um médico também casado, na estação da cidade que visita toda quinta-feira. Os breves encontros semanais viram um amor silencioso e proibido que abala a vida dos dois.",
     "fr": "Dans l'Angleterre d'avant-guerre, Laura, mère de famille mariée, rencontre Alec, médecin lui aussi marié, à la gare de la ville où elle se rend chaque jeudi. Leurs brefs rendez-vous hebdomadaires deviennent un amour silencieux et interdit qui ébranle leurs deux vies.",
     "ru": "В довоенной Англии замужняя домохозяйка Лора знакомится на вокзале городка, куда ездит по четвергам, с доктором Алеком, тоже женатым. Короткие еженедельные встречи перерастают в тихую запретную любовь, которая переворачивает жизнь обоих."
-   }
+   },
+   "topics": [
+    "female_lead"
+   ]
   },
   {
    "id": "a-room-with-a-view",
@@ -99823,7 +100830,8 @@
    "score": 7.3,
    "scale": "mid",
    "topics": [
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -99879,7 +100887,8 @@
    "scale": "mid",
    "topics": [
     "based_on_book",
-    "small_town"
+    "small_town",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -99940,8 +100949,9 @@
    "score": 7.3,
    "scale": "indie",
    "topics": [
+    "happy_ending",
     "second_chance",
-    "happy_ending"
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -100001,7 +101011,8 @@
    "scale": "mid",
    "topics": [
     "coming_of_age",
-    "small_town"
+    "small_town",
+    "world_war"
    ],
    "levels": {
     "dark": 3,
@@ -100139,7 +101150,10 @@
     "pt": "Em Lisboa, a bondosa Pilar, que vive sozinha, cuida de Aurora, a vizinha idosa, rabugenta e excêntrica. Um nome do passado de Aurora abre a porta para uma antiga e apaixonada história de amor passada na África e contada em preto e branco.",
     "fr": "À Lisbonne, Pilar, femme généreuse qui vit seule, veille sur Aurora, sa vieille voisine acariâtre et excentrique. Un nom surgi du passé d'Aurora ouvre la porte à une ancienne histoire d'amour passionnée, située en Afrique et racontée en noir et blanc.",
     "ru": "В Лиссабоне добрая одинокая Пилар присматривает за своей ворчливой и странной пожилой соседкой Авророй. Имя из прошлого Авроры открывает дверь в давнюю страстную историю любви, которая разворачивается в Африке и рассказана в чёрно-белых кадрах."
-   }
+   },
+   "topics": [
+    "female_lead"
+   ]
   },
   {
    "id": "ru-cruel-romance",
@@ -100179,7 +101193,8 @@
    "score": 7.9,
    "scale": "mid",
    "topics": [
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -100243,7 +101258,8 @@
    "score": 7.3,
    "scale": "mid",
    "topics": [
-    "workplace"
+    "workplace",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -100541,7 +101557,8 @@
    "score": 6.8,
    "scale": "mid",
    "topics": [
-    "family_ties"
+    "family_ties",
+    "female_lead"
    ],
    "levels": {
     "dark": 1,
@@ -100601,7 +101618,8 @@
    "score": 7.7,
    "scale": "mid",
    "topics": [
-    "prison"
+    "prison",
+    "single_location"
    ],
    "levels": {
     "dark": 5,
@@ -100665,7 +101683,8 @@
    "scale": "big",
    "topics": [
     "politics",
-    "based_on_book"
+    "based_on_book",
+    "world_war"
    ],
    "levels": {
     "dark": 5,
@@ -100720,7 +101739,8 @@
    "scale": "indie",
    "topics": [
     "family_ties",
-    "workplace"
+    "workplace",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -100780,9 +101800,10 @@
    "score": 7.5,
    "scale": "mid",
    "topics": [
-    "revenge",
+    "friendship",
     "family_ties",
-    "friendship"
+    "revenge",
+    "grief_loss"
    ],
    "levels": {
     "dark": 4,
@@ -100843,7 +101864,8 @@
    "score": 7.6,
    "scale": "mid",
    "topics": [
-    "prison"
+    "prison",
+    "single_location"
    ],
    "levels": {
     "dark": 5,
@@ -101028,7 +102050,8 @@
    "scale": "big",
    "topics": [
     "friendship",
-    "based_on_book"
+    "based_on_book",
+    "royalty"
    ],
    "levels": {
     "dark": 1,
@@ -101089,7 +102112,8 @@
    "topics": [
     "coming_of_age",
     "politics",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -101566,9 +102590,10 @@
    "score": 7.6,
    "scale": "indie",
    "topics": [
-    "coming_of_age",
     "friendship",
-    "politics"
+    "coming_of_age",
+    "politics",
+    "summer"
    ],
    "levels": {
     "dark": 4,
@@ -101629,7 +102654,8 @@
    "score": 7.9,
    "scale": "mid",
    "topics": [
-    "friendship"
+    "friendship",
+    "mafia"
    ],
    "levels": {
     "dark": 4,
@@ -101799,8 +102825,10 @@
    "score": 7.4,
    "scale": "indie",
    "topics": [
+    "road_trip",
     "family_ties",
-    "road_trip"
+    "world_war",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -102001,7 +103029,10 @@
     "pt": "Grosseiro, barulhento e confiante ao extremo, Recep İvedik se hospeda num hotel de luxo para cumprir o último desejo de um velho que conheceu na estrada. Lá ele reencontra Sibel, seu amor de infância, e tenta conquistá-la sem se importar nem um pouco com boas maneiras.",
     "fr": "Grossier, bruyant et sûr de lui à l'extrême, Recep İvedik s'installe dans un hôtel de luxe pour exaucer le dernier vœu d'un vieil homme rencontré sur la route. Il y retrouve Sibel, son amour d'enfance, et tente de la séduire sans se soucier le moins du monde des bonnes manières.",
     "ru": "Грубый, шумный и безмерно самоуверенный Реджеп Иведик заселяется в роскошный курортный отель, чтобы исполнить последнюю волю старика, встреченного в дороге. Там он встречает свою детскую любовь Сибель и пытается её покорить, совершенно не заботясь о хороших манерах."
-   }
+   },
+   "topics": [
+    "summer"
+   ]
   },
   {
    "id": "fatmagulun-sucu-ne",
@@ -102041,7 +103072,8 @@
    "topics": [
     "courtroom",
     "based_on_book",
-    "second_chance"
+    "second_chance",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -102291,9 +103323,11 @@
    "score": 6.8,
    "scale": "big",
    "topics": [
-    "animals",
     "family_ties",
-    "coming_of_age"
+    "coming_of_age",
+    "animals",
+    "royalty",
+    "grief_loss"
    ],
    "levels": {
     "dark": 2,
@@ -102421,8 +103455,9 @@
    "scale": "big",
    "topics": [
     "magic",
+    "happy_ending",
     "enemies_to_lovers",
-    "happy_ending"
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -102744,7 +103779,8 @@
    "score": 6.4,
    "scale": "big",
    "topics": [
-    "space"
+    "space",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -102986,7 +104022,9 @@
    "topics": [
     "family_ties",
     "coming_of_age",
-    "based_on_book"
+    "based_on_book",
+    "grief_loss",
+    "illness"
    ],
    "levels": {
     "dark": 4,
@@ -103168,7 +104206,10 @@
    "scale": "mid",
    "topics": [
     "family_ties",
-    "based_on_book"
+    "based_on_book",
+    "grief_loss",
+    "illness",
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -103288,8 +104329,9 @@
    "score": 7.1,
    "scale": "big",
    "topics": [
+    "animals",
     "based_on_book",
-    "animals"
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -103412,7 +104454,8 @@
    "score": 7.7,
    "scale": "big",
    "topics": [
-    "politics"
+    "politics",
+    "royalty"
    ],
    "levels": {
     "dark": 3,
@@ -103537,8 +104580,9 @@
    "score": 8.0,
    "scale": "big",
    "topics": [
+    "friendship",
     "animals",
-    "friendship"
+    "western"
    ],
    "levels": {
     "dark": 3,
@@ -103600,7 +104644,8 @@
    "score": 8.2,
    "scale": "mid",
    "topics": [
-    "revenge"
+    "revenge",
+    "western"
    ],
    "levels": {
     "dark": 5,
@@ -103662,7 +104707,8 @@
    "score": 7.4,
    "scale": "big",
    "topics": [
-    "based_on_book"
+    "based_on_book",
+    "world_war"
    ],
    "levels": {
     "dark": 4,
@@ -103782,9 +104828,10 @@
    "score": 7.2,
    "scale": "big",
    "topics": [
-    "dance",
     "courtroom",
-    "prison"
+    "prison",
+    "dance",
+    "female_lead"
    ],
    "levels": {
     "dark": 2,
@@ -104031,7 +105078,8 @@
    "scale": "big",
    "topics": [
     "space",
-    "racing"
+    "racing",
+    "royalty"
    ],
    "levels": {
     "dark": 2,
@@ -104280,7 +105328,8 @@
    "scale": "big",
    "topics": [
     "superhero",
-    "magic"
+    "magic",
+    "royalty"
    ],
    "levels": {
     "dark": 2,
@@ -104593,8 +105642,9 @@
    "score": 5.7,
    "scale": "big",
    "topics": [
+    "space",
     "superhero",
-    "space"
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -105728,7 +106778,8 @@
    "topics": [
     "dystopia",
     "politics",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -105792,7 +106843,8 @@
    "topics": [
     "dystopia",
     "politics",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -105854,9 +106906,10 @@
    "score": 7.6,
    "scale": "big",
    "topics": [
-    "animals",
     "dystopia",
-    "family_ties"
+    "family_ties",
+    "animals",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 4,
@@ -106358,7 +107411,8 @@
    "topics": [
     "magic",
     "friendship",
-    "happy_ending"
+    "happy_ending",
+    "royalty"
    ],
    "levels": {
     "dark": 1,
@@ -106553,7 +107607,8 @@
    "topics": [
     "time_travel",
     "friendship",
-    "happy_ending"
+    "happy_ending",
+    "western"
    ],
    "levels": {
     "dark": 1,
@@ -106739,9 +107794,10 @@
    "score": 6.4,
    "scale": "big",
    "topics": [
+    "space",
     "aliens",
     "prison",
-    "space"
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -106803,8 +107859,9 @@
    "score": 6.2,
    "scale": "big",
    "topics": [
+    "space",
     "aliens",
-    "space"
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -107051,9 +108108,10 @@
    "score": 6.5,
    "scale": "big",
    "topics": [
-    "robots_ai",
     "dystopia",
-    "survival"
+    "survival",
+    "robots_ai",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 4,
@@ -107174,8 +108232,9 @@
    "score": 6.2,
    "scale": "big",
    "topics": [
+    "time_travel",
     "robots_ai",
-    "time_travel"
+    "female_lead"
    ],
    "levels": {
     "dark": 3,
@@ -107300,7 +108359,8 @@
    "topics": [
     "dystopia",
     "survival",
-    "racing"
+    "racing",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 4,
@@ -107364,7 +108424,8 @@
    "scale": "mid",
    "topics": [
     "dystopia",
-    "survival"
+    "survival",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 3,
@@ -107491,8 +108552,9 @@
    "score": 6.1,
    "scale": "big",
    "topics": [
+    "family_ties",
     "ghosts",
-    "family_ties"
+    "winter_snow"
    ],
    "levels": {
     "dark": 2,
@@ -107554,8 +108616,9 @@
    "score": 6.3,
    "scale": "big",
    "topics": [
+    "family_ties",
     "spy",
-    "family_ties"
+    "world_war"
    ],
    "levels": {
     "dark": 3,
@@ -107617,9 +108680,10 @@
    "score": 6.9,
    "scale": "mid",
    "topics": [
-    "zombies",
     "survival",
-    "family_ties"
+    "zombies",
+    "family_ties",
+    "pandemic_apocalypse"
    ],
    "levels": {
     "dark": 5,
@@ -107684,9 +108748,12 @@
    "score": 6.2,
    "scale": "mid",
    "topics": [
-    "aliens",
     "survival",
-    "animals"
+    "aliens",
+    "animals",
+    "pandemic_apocalypse",
+    "illness",
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -107812,8 +108879,9 @@
    "score": 5.8,
    "scale": "mid",
    "topics": [
+    "survival",
     "disaster",
-    "survival"
+    "female_lead"
    ],
    "levels": {
     "dark": 4,
@@ -108331,8 +109399,9 @@
    "score": 7.9,
    "scale": "indie",
    "topics": [
+    "road_trip",
     "second_chance",
-    "road_trip"
+    "summer"
    ],
    "levels": {
     "dark": 2,
