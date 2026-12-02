@@ -11,7 +11,10 @@
     "es": "Harry Potter",
     "pt": "Harry Potter",
     "fr": "Harry Potter",
-    "ru": "Гарри Поттер"
+    "ru": "Гарри Поттер",
+    "de": "Harry Potter",
+    "it": "Harry Potter",
+    "pl": "Harry Potter"
    },
    "members": [
     "harry-potter-philosophers-stone",
@@ -32,7 +35,10 @@
     "es": "El Señor de los Anillos",
     "pt": "O Senhor dos Anéis",
     "fr": "Le Seigneur des anneaux",
-    "ru": "Властелин колец"
+    "ru": "Властелин колец",
+    "de": "Der Herr der Ringe",
+    "it": "Il Signore degli Anelli",
+    "pl": "Władca Pierścieni"
    },
    "members": [
     "lotr-fellowship",
@@ -51,7 +57,10 @@
     "es": "El Hobbit",
     "pt": "O Hobbit",
     "fr": "Le Hobbit",
-    "ru": "Хоббит"
+    "ru": "Хоббит",
+    "de": "Der Hobbit",
+    "it": "Lo Hobbit",
+    "pl": "Hobbit"
    },
    "members": [
     "the-hobbit-an-unexpected-journey",
@@ -70,7 +79,10 @@
     "es": "Star Wars",
     "pt": "Star Wars",
     "fr": "Star Wars",
-    "ru": "Звёздные войны"
+    "ru": "Звёздные войны",
+    "de": "Star Wars",
+    "it": "Star Wars",
+    "pl": "Gwiezdne wojny"
    },
    "members": [
     "star-wars",
@@ -94,7 +106,10 @@
     "es": "Los Vengadores",
     "pt": "Os Vingadores",
     "fr": "Avengers",
-    "ru": "Мстители"
+    "ru": "Мстители",
+    "de": "Marvel's The Avengers",
+    "it": "The Avengers",
+    "pl": "Avengers"
    },
    "members": [
     "the-avengers",
@@ -120,7 +135,10 @@
     "es": "Iron Man",
     "pt": "Homem de Ferro",
     "fr": "Iron Man",
-    "ru": "Железный человек"
+    "ru": "Железный человек",
+    "de": "Iron Man",
+    "it": "Iron Man",
+    "pl": "Iron Man"
    },
    "members": [
     "iron-man",
@@ -139,7 +157,10 @@
     "es": "Capitán América",
     "pt": "Capitão América",
     "fr": "Captain America",
-    "ru": "Капитан Америка"
+    "ru": "Капитан Америка",
+    "de": "Captain America",
+    "it": "Captain America",
+    "pl": "Kapitan Ameryka"
    },
    "members": [
     "captain-america-the-first-avenger",
@@ -159,7 +180,10 @@
     "es": "Thor",
     "pt": "Thor",
     "fr": "Thor",
-    "ru": "Тор"
+    "ru": "Тор",
+    "de": "Thor",
+    "it": "Thor",
+    "pl": "Thor"
    },
    "members": [
     "thor-2011",
@@ -179,7 +203,10 @@
     "es": "Spider-Man (Tom Holland)",
     "pt": "Homem-Aranha (Tom Holland)",
     "fr": "Spider-Man (Tom Holland)",
-    "ru": "Человек-паук (Том Холланд)"
+    "ru": "Человек-паук (Том Холланд)",
+    "de": "Spider-Man (Tom Holland)",
+    "it": "Spider-Man (Tom Holland)",
+    "pl": "Spider-Man (Tom Holland)"
    },
    "members": [
     "spider-man-homecoming",
@@ -201,7 +228,10 @@
     "es": "El Hombre Araña (Tobey Maguire)",
     "pt": "Homem-Aranha (Tobey Maguire)",
     "fr": "Spider-Man (Tobey Maguire)",
-    "ru": "Человек-паук (Тоби Магуайр)"
+    "ru": "Человек-паук (Тоби Магуайр)",
+    "de": "Spider-Man (Tobey Maguire)",
+    "it": "Spider-Man (Tobey Maguire)",
+    "pl": "Spider-Man (Tobey Maguire)"
    },
    "members": [
     "spider-man-2002",
@@ -240,7 +270,10 @@
     "es": "Guardianes de la Galaxia",
     "pt": "Guardiões da Galáxia",
     "fr": "Les Gardiens de la Galaxie",
-    "ru": "Стражи Галактики"
+    "ru": "Стражи Галактики",
+    "de": "Guardians of the Galaxy",
+    "it": "Guardiani della Galassia",
+    "pl": "Strażnicy Galaktyki"
    },
    "members": [
     "guardians-of-the-galaxy",
@@ -259,7 +292,10 @@
     "es": "Black Panther",
     "pt": "Pantera Negra",
     "fr": "Black Panther",
-    "ru": "Чёрная пантера"
+    "ru": "Чёрная пантера",
+    "de": "Black Panther",
+    "it": "Black Panther",
+    "pl": "Black Panther"
    },
    "members": [
     "black-panther",
@@ -277,7 +313,10 @@
     "es": "Doctor Strange",
     "pt": "Doutor Estranho",
     "fr": "Doctor Strange",
-    "ru": "Доктор Стрэндж"
+    "ru": "Доктор Стрэндж",
+    "de": "Doctor Strange",
+    "it": "Doctor Strange",
+    "pl": "Doctor Strange"
    },
    "members": [
     "doctor-strange",
@@ -295,7 +334,10 @@
     "es": "X-Men (2011–2019)",
     "pt": "X-Men (2011–2019)",
     "fr": "X-Men (2011–2019)",
-    "ru": "Люди Икс (2011–2019)"
+    "ru": "Люди Икс (2011–2019)",
+    "de": "X-Men (2011–2019)",
+    "it": "X-Men (2011–2019)",
+    "pl": "X-Men (2011–2019)"
    },
    "members": [
     "x-men-first-class",
@@ -315,7 +357,10 @@
     "es": "Deadpool",
     "pt": "Deadpool",
     "fr": "Deadpool",
-    "ru": "Дэдпул"
+    "ru": "Дэдпул",
+    "de": "Deadpool",
+    "it": "Deadpool",
+    "pl": "Deadpool"
    },
    "members": [
     "deadpool",
@@ -350,7 +395,10 @@
     "es": "Joker",
     "pt": "Coringa",
     "fr": "Joker",
-    "ru": "Джокер"
+    "ru": "Джокер",
+    "de": "Joker",
+    "it": "Joker",
+    "pl": "Joker"
    },
    "members": [
     "joker",
@@ -365,7 +413,10 @@
     "es": "James Bond (Daniel Craig)",
     "pt": "James Bond (Daniel Craig)",
     "fr": "James Bond (Daniel Craig)",
-    "ru": "Джеймс Бонд (Дэниел Крейг)"
+    "ru": "Джеймс Бонд (Дэниел Крейг)",
+    "de": "James Bond (Daniel Craig)",
+    "it": "James Bond (Daniel Craig)",
+    "pl": "James Bond (Daniel Craig)"
    },
    "members": [
     "casino-royale",
@@ -383,7 +434,10 @@
     "es": "Matrix",
     "pt": "Matrix",
     "fr": "Matrix",
-    "ru": "Матрица"
+    "ru": "Матрица",
+    "de": "Matrix",
+    "it": "Matrix",
+    "pl": "Matrix"
    },
    "members": [
     "the-matrix",
@@ -400,7 +454,10 @@
     "es": "El padrino",
     "pt": "O Poderoso Chefão",
     "fr": "Le Parrain",
-    "ru": "Крёстный отец"
+    "ru": "Крёстный отец",
+    "de": "Der Pate",
+    "it": "Il padrino",
+    "pl": "Ojciec chrzestny"
    },
    "members": [
     "the-godfather",
@@ -416,7 +473,10 @@
     "es": "Toy Story",
     "pt": "Toy Story",
     "fr": "Toy Story",
-    "ru": "История игрушек"
+    "ru": "История игрушек",
+    "de": "Toy Story",
+    "it": "Toy Story",
+    "pl": "Toy Story"
    },
    "members": [
     "toy-story",
@@ -434,7 +494,10 @@
     "es": "Piratas del Caribe",
     "pt": "Piratas do Caribe",
     "fr": "Pirates des Caraïbes",
-    "ru": "Пираты Карибского моря"
+    "ru": "Пираты Карибского моря",
+    "de": "Fluch der Karibik",
+    "it": "Pirati dei Caraibi",
+    "pl": "Piraci z Karaibów"
    },
    "members": [
     "pirates-black-pearl",
@@ -452,7 +515,10 @@
     "es": "Rápidos y furiosos",
     "pt": "Velozes e Furiosos",
     "fr": "Fast and Furious",
-    "ru": "Форсаж"
+    "ru": "Форсаж",
+    "de": "Fast & Furious",
+    "it": "Fast & Furious",
+    "pl": "Szybcy i wściekli"
    },
    "members": [
     "the-fast-and-the-furious",
@@ -475,7 +541,10 @@
     "es": "Misión: Imposible",
     "pt": "Missão: Impossível",
     "fr": "Mission impossible",
-    "ru": "Миссия невыполнима"
+    "ru": "Миссия невыполнима",
+    "de": "Mission: Impossible",
+    "it": "Mission: Impossible",
+    "pl": "Mission: Impossible"
    },
    "members": [
     "mission-impossible-1996",
@@ -496,7 +565,10 @@
     "es": "Jurassic Park",
     "pt": "Jurassic Park",
     "fr": "Jurassic Park",
-    "ru": "Парк Юрского периода"
+    "ru": "Парк Юрского периода",
+    "de": "Jurassic Park",
+    "it": "Jurassic Park",
+    "pl": "Park Jurajski"
    },
    "members": [
     "jurassic-park",
@@ -516,7 +588,10 @@
     "es": "Los juegos del hambre",
     "pt": "Jogos Vorazes",
     "fr": "Hunger Games",
-    "ru": "Голодные игры"
+    "ru": "Голодные игры",
+    "de": "Die Tribute von Panem",
+    "it": "Hunger Games",
+    "pl": "Igrzyska śmierci"
    },
    "members": [
     "the-hunger-games",
@@ -534,7 +609,10 @@
     "es": "El planeta de los simios (2011–2024)",
     "pt": "Planeta dos Macacos (2011–2024)",
     "fr": "La Planète des singes (2011–2024)",
-    "ru": "Планета обезьян (2011–2024)"
+    "ru": "Планета обезьян (2011–2024)",
+    "de": "Planet der Affen (2011–2024)",
+    "it": "Il pianeta delle scimmie (2011–2024)",
+    "pl": "Planeta małp (2011–2024)"
    },
    "members": [
     "rise-of-the-planet-of-the-apes",
@@ -551,7 +629,10 @@
     "es": "Mi villano favorito y los Minions",
     "pt": "Meu Malvado Favorito e Minions",
     "fr": "Moi, moche et méchant et les Minions",
-    "ru": "Гадкий я и Миньоны"
+    "ru": "Гадкий я и Миньоны",
+    "de": "Ich – Einfach unverbesserlich",
+    "it": "Cattivissimo me",
+    "pl": "Jak ukraść księżyc"
    },
    "members": [
     "despicable-me",
@@ -570,7 +651,10 @@
     "es": "Bourne",
     "pt": "Bourne",
     "fr": "Jason Bourne",
-    "ru": "Борн"
+    "ru": "Борн",
+    "de": "Bourne",
+    "it": "Bourne",
+    "pl": "Bourne"
    },
    "members": [
     "the-bourne-identity",
@@ -588,7 +672,9 @@
     "es": "El conjuro",
     "pt": "Invocação do Mal",
     "fr": "Conjuring",
-    "ru": "Заклятие"
+    "ru": "Заклятие",
+    "it": "The Conjuring",
+    "pl": "Obecność"
    },
    "members": [
     "the-conjuring",
@@ -605,7 +691,10 @@
     "es": "Indiana Jones",
     "pt": "Indiana Jones",
     "fr": "Indiana Jones",
-    "ru": "Индиана Джонс"
+    "ru": "Индиана Джонс",
+    "de": "Indiana Jones",
+    "it": "Indiana Jones",
+    "pl": "Indiana Jones"
    },
    "members": [
     "raiders-of-the-lost-ark",
@@ -623,7 +712,10 @@
     "es": "Shrek",
     "pt": "Shrek",
     "fr": "Shrek",
-    "ru": "Шрэк"
+    "ru": "Шрэк",
+    "de": "Shrek",
+    "it": "Shrek",
+    "pl": "Shrek"
    },
    "members": [
     "shrek",
@@ -640,7 +732,10 @@
     "es": "Cómo entrenar a tu dragón",
     "pt": "Como Treinar o Seu Dragão",
     "fr": "Dragons",
-    "ru": "Как приручить дракона"
+    "ru": "Как приручить дракона",
+    "de": "Drachenzähmen leicht gemacht",
+    "it": "Dragon Trainer",
+    "pl": "Jak wytresować smoka"
    },
    "members": [
     "how-to-train-your-dragon",
@@ -656,7 +751,10 @@
     "es": "Regreso al futuro",
     "pt": "De Volta para o Futuro",
     "fr": "Retour vers le futur",
-    "ru": "Назад в будущее"
+    "ru": "Назад в будущее",
+    "de": "Zurück in die Zukunft",
+    "it": "Ritorno al futuro",
+    "pl": "Powrót do przyszłości"
    },
    "members": [
     "back-to-the-future",
@@ -672,7 +770,10 @@
     "es": "John Wick",
     "pt": "John Wick",
     "fr": "John Wick",
-    "ru": "Джон Уик"
+    "ru": "Джон Уик",
+    "de": "John Wick",
+    "it": "John Wick",
+    "pl": "John Wick"
    },
    "members": [
     "john-wick",
@@ -689,7 +790,10 @@
     "es": "Alien",
     "pt": "Alien",
     "fr": "Alien",
-    "ru": "Чужой"
+    "ru": "Чужой",
+    "de": "Alien",
+    "it": "Alien",
+    "pl": "Alien"
    },
    "members": [
     "alien",
@@ -709,7 +813,10 @@
     "es": "Terminator",
     "pt": "O Exterminador do Futuro",
     "fr": "Terminator",
-    "ru": "Терминатор"
+    "ru": "Терминатор",
+    "de": "Terminator",
+    "it": "Terminator",
+    "pl": "Terminator"
    },
    "members": [
     "the-terminator",
@@ -728,7 +835,10 @@
     "es": "Mad Max",
     "pt": "Mad Max",
     "fr": "Mad Max",
-    "ru": "Безумный Макс"
+    "ru": "Безумный Макс",
+    "de": "Mad Max",
+    "it": "Mad Max",
+    "pl": "Mad Max"
    },
    "members": [
     "mad-max-1979",
@@ -746,7 +856,10 @@
     "es": "Cazafantasmas",
     "pt": "Os Caça-Fantasmas",
     "fr": "SOS Fantômes",
-    "ru": "Охотники за привидениями"
+    "ru": "Охотники за привидениями",
+    "de": "Ghostbusters",
+    "it": "Ghostbusters",
+    "pl": "Pogromcy duchów"
    },
    "members": [
     "ghostbusters",
@@ -763,7 +876,10 @@
     "es": "Kingsman",
     "pt": "Kingsman",
     "fr": "Kingsman",
-    "ru": "Kingsman"
+    "ru": "Kingsman",
+    "de": "Kingsman",
+    "it": "Kingsman",
+    "pl": "Kingsman"
    },
    "members": [
     "kingsman-the-secret-service",
@@ -779,7 +895,10 @@
     "es": "28 días después",
     "pt": "Extermínio",
     "fr": "28 jours plus tard",
-    "ru": "28 дней спустя"
+    "ru": "28 дней спустя",
+    "de": "28 Days Later",
+    "it": "28 giorni dopo",
+    "pl": "28 dni później"
    },
    "members": [
     "28-days-later",
@@ -796,7 +915,10 @@
     "es": "Un lugar en silencio",
     "pt": "Um Lugar Silencioso",
     "fr": "Sans un bruit",
-    "ru": "Тихое место"
+    "ru": "Тихое место",
+    "de": "A Quiet Place",
+    "it": "A Quiet Place",
+    "pl": "Ciche miejsce"
    },
    "members": [
     "a-quiet-place",
@@ -812,7 +934,10 @@
     "es": "Destino final",
     "pt": "Premonição",
     "fr": "Destination finale",
-    "ru": "Пункт назначения"
+    "ru": "Пункт назначения",
+    "de": "Final Destination",
+    "it": "Final Destination",
+    "pl": "Oszukać przeznaczenie"
    },
    "members": [
     "final-destination",
@@ -831,7 +956,10 @@
     "es": "Ahora me ves",
     "pt": "Truque de Mestre",
     "fr": "Insaisissables",
-    "ru": "Иллюзия обмана"
+    "ru": "Иллюзия обмана",
+    "de": "Die Unfassbaren",
+    "it": "Now You See Me",
+    "pl": "Iluzja"
    },
    "members": [
     "now-you-see-me",
@@ -847,7 +975,10 @@
     "es": "La era de hielo",
     "pt": "A Era do Gelo",
     "fr": "L'Âge de glace",
-    "ru": "Ледниковый период"
+    "ru": "Ледниковый период",
+    "de": "Ice Age",
+    "it": "L'era glaciale",
+    "pl": "Epoka lodowcowa"
    },
    "members": [
     "ice-age",
@@ -865,7 +996,10 @@
     "es": "Creed",
     "pt": "Creed",
     "fr": "Creed",
-    "ru": "Крид"
+    "ru": "Крид",
+    "de": "Creed",
+    "it": "Creed",
+    "pl": "Creed"
    },
    "members": [
     "creed",
@@ -897,7 +1031,10 @@
     "es": "Transformers (Michael Bay)",
     "pt": "Transformers (Michael Bay)",
     "fr": "Transformers (Michael Bay)",
-    "ru": "Трансформеры (Майкл Бэй)"
+    "ru": "Трансформеры (Майкл Бэй)",
+    "de": "Transformers (Michael Bay)",
+    "it": "Transformers (Michael Bay)",
+    "pl": "Transformers (Michael Bay)"
    },
    "members": [
     "transformers-2007",
@@ -915,7 +1052,10 @@
     "es": "El rey león (2019)",
     "pt": "O Rei Leão (2019)",
     "fr": "Le Roi lion (2019)",
-    "ru": "Король Лев (2019)"
+    "ru": "Король Лев (2019)",
+    "de": "Der König der Löwen (2019)",
+    "it": "Il re leone (2019)",
+    "pl": "Król Lew (2019)"
    },
    "members": [
     "the-lion-king-2019",
@@ -930,7 +1070,10 @@
     "es": "Avatar",
     "pt": "Avatar",
     "fr": "Avatar",
-    "ru": "Аватар"
+    "ru": "Аватар",
+    "de": "Avatar",
+    "it": "Avatar",
+    "pl": "Avatar"
    },
    "members": [
     "avatar",
@@ -946,7 +1089,10 @@
     "es": "Dune",
     "pt": "Duna",
     "fr": "Dune",
-    "ru": "Дюна"
+    "ru": "Дюна",
+    "de": "Dune",
+    "it": "Dune",
+    "pl": "Dune"
    },
    "members": [
     "dune",
@@ -961,7 +1107,10 @@
     "es": "Paddington",
     "pt": "Paddington",
     "fr": "Paddington",
-    "ru": "Приключения Паддингтона"
+    "ru": "Приключения Паддингтона",
+    "de": "Paddington",
+    "it": "Paddington",
+    "pl": "Paddington"
    },
    "members": [
     "paddington",
@@ -977,7 +1126,10 @@
     "es": "Kung Fu Panda",
     "pt": "Kung Fu Panda",
     "fr": "Kung Fu Panda",
-    "ru": "Кунг-фу панда"
+    "ru": "Кунг-фу панда",
+    "de": "Kung Fu Panda",
+    "it": "Kung Fu Panda",
+    "pl": "Kung Fu Panda"
    },
    "members": [
     "kung-fu-panda",
@@ -994,7 +1146,10 @@
     "es": "Frozen",
     "pt": "Frozen",
     "fr": "La Reine des neiges",
-    "ru": "Холодное сердце"
+    "ru": "Холодное сердце",
+    "de": "Die Eiskönigin",
+    "it": "Frozen",
+    "pl": "Kraina lodu"
    },
    "members": [
     "frozen",
@@ -1009,7 +1164,10 @@
     "es": "Los Increíbles",
     "pt": "Os Incríveis",
     "fr": "Les Indestructibles",
-    "ru": "Суперсемейка"
+    "ru": "Суперсемейка",
+    "de": "Die Unglaublichen",
+    "it": "Gli Incredibili",
+    "pl": "Iniemamocni"
    },
    "members": [
     "the-incredibles",
@@ -1024,7 +1182,10 @@
     "es": "Del revés",
     "pt": "Divertida Mente",
     "fr": "Vice-versa",
-    "ru": "Головоломка"
+    "ru": "Головоломка",
+    "de": "Alles steht Kopf",
+    "it": "Inside Out",
+    "pl": "W głowie się nie mieści"
    },
    "members": [
     "inside-out",
@@ -1039,7 +1200,10 @@
     "es": "Monstruos, S.A.",
     "pt": "Monstros S.A.",
     "fr": "Monstres et Cie",
-    "ru": "Корпорация монстров"
+    "ru": "Корпорация монстров",
+    "de": "Die Monster AG",
+    "it": "Monsters & Co.",
+    "pl": "Potwory i spółka"
    },
    "members": [
     "monsters-inc",
@@ -1054,7 +1218,10 @@
     "es": "Buscando a Nemo",
     "pt": "Procurando Nemo",
     "fr": "Le Monde de Nemo",
-    "ru": "В поисках Немо"
+    "ru": "В поисках Немо",
+    "de": "Findet Nemo",
+    "it": "Alla ricerca di Nemo",
+    "pl": "Gdzie jest Nemo"
    },
    "members": [
     "finding-nemo",
@@ -1069,7 +1236,10 @@
     "es": "Zootopia",
     "pt": "Zootopia",
     "fr": "Zootopie",
-    "ru": "Зверополис"
+    "ru": "Зверополис",
+    "de": "Zoomania",
+    "it": "Zootropolis",
+    "pl": "Zwierzogród"
    },
    "members": [
     "zootopia",
@@ -1084,7 +1254,10 @@
     "es": "Vaiana",
     "pt": "Moana",
     "fr": "Vaiana",
-    "ru": "Моана"
+    "ru": "Моана",
+    "de": "Vaiana",
+    "it": "Oceania",
+    "pl": "Vaiana"
    },
    "members": [
     "moana",
@@ -1099,7 +1272,10 @@
     "es": "Top Gun",
     "pt": "Top Gun",
     "fr": "Top Gun",
-    "ru": "Лучший стрелок"
+    "ru": "Лучший стрелок",
+    "de": "Top Gun",
+    "it": "Top Gun",
+    "pl": "Top Gun"
    },
    "members": [
     "top-gun",
@@ -1114,7 +1290,10 @@
     "es": "Gladiator",
     "pt": "Gladiador",
     "fr": "Gladiator",
-    "ru": "Гладиатор"
+    "ru": "Гладиатор",
+    "de": "Gladiator",
+    "it": "Il gladiatore",
+    "pl": "Gladiator"
    },
    "members": [
     "gladiator",
@@ -1129,7 +1308,10 @@
     "es": "Kill Bill",
     "pt": "Kill Bill",
     "fr": "Kill Bill",
-    "ru": "Убить Билла"
+    "ru": "Убить Билла",
+    "de": "Kill Bill",
+    "it": "Kill Bill",
+    "pl": "Kill Bill"
    },
    "members": [
     "kill-bill",
@@ -1144,7 +1326,10 @@
     "es": "Sherlock Holmes (Guy Ritchie)",
     "pt": "Sherlock Holmes (Guy Ritchie)",
     "fr": "Sherlock Holmes (Guy Ritchie)",
-    "ru": "Шерлок Холмс (Гай Ричи)"
+    "ru": "Шерлок Холмс (Гай Ричи)",
+    "de": "Sherlock Holmes (Guy Ritchie)",
+    "it": "Sherlock Holmes (Guy Ritchie)",
+    "pl": "Sherlock Holmes (Guy Ritchie)"
    },
    "members": [
     "sherlock-holmes-2009",
@@ -1159,7 +1344,10 @@
     "es": "Ocean's",
     "pt": "Onze Homens e um Segredo",
     "fr": "Ocean's",
-    "ru": "Друзья Оушена"
+    "ru": "Друзья Оушена",
+    "de": "Ocean's",
+    "it": "Ocean's",
+    "pl": "Ocean's"
    },
    "members": [
     "oceans-eleven",
@@ -1175,7 +1363,10 @@
     "es": "Puñales por la espalda",
     "pt": "Entre Facas e Segredos",
     "fr": "À couteaux tirés",
-    "ru": "Достать ножи"
+    "ru": "Достать ножи",
+    "de": "Knives Out",
+    "it": "Knives Out",
+    "pl": "Na noże"
    },
    "members": [
     "knives-out",
@@ -1191,7 +1382,10 @@
     "es": "Jumanji",
     "pt": "Jumanji",
     "fr": "Jumanji",
-    "ru": "Джуманджи"
+    "ru": "Джуманджи",
+    "de": "Jumanji",
+    "it": "Jumanji",
+    "pl": "Jumanji"
    },
    "members": [
     "jumanji",
@@ -1207,7 +1401,10 @@
     "es": "Infiltrados",
     "pt": "Anjos da Lei",
     "fr": "21 Jump Street",
-    "ru": "Мачо и ботан"
+    "ru": "Мачо и ботан",
+    "de": "Jump Street",
+    "it": "Jump Street",
+    "pl": "Jump Street"
    },
    "members": [
     "21-jump-street",
@@ -1222,7 +1419,10 @@
     "es": "Mamma Mia!",
     "pt": "Mamma Mia!",
     "fr": "Mamma Mia!",
-    "ru": "Mamma Mia!"
+    "ru": "Mamma Mia!",
+    "de": "Mamma Mia!",
+    "it": "Mamma Mia!",
+    "pl": "Mamma Mia!"
    },
    "members": [
     "mamma-mia",
@@ -1237,7 +1437,10 @@
     "es": "Solo en casa",
     "pt": "Esqueceram de Mim",
     "fr": "Maman, j'ai raté l'avion",
-    "ru": "Один дома"
+    "ru": "Один дома",
+    "de": "Kevin allein zu Haus",
+    "it": "Mamma, ho perso l'aereo",
+    "pl": "Kevin sam w domu"
    },
    "members": [
     "home-alone",
@@ -1252,7 +1455,10 @@
     "es": "Blade Runner",
     "pt": "Blade Runner",
     "fr": "Blade Runner",
-    "ru": "Бегущий по лезвию"
+    "ru": "Бегущий по лезвию",
+    "de": "Blade Runner",
+    "it": "Blade Runner",
+    "pl": "Blade Runner"
    },
    "members": [
     "blade-runner",
@@ -1267,7 +1473,10 @@
     "es": "Wicked",
     "pt": "Wicked",
     "fr": "Wicked",
-    "ru": "Злая"
+    "ru": "Злая",
+    "de": "Wicked",
+    "it": "Wicked",
+    "pl": "Wicked"
    },
    "members": [
     "wicked",
@@ -1282,7 +1491,10 @@
     "es": "Super Mario",
     "pt": "Super Mario",
     "fr": "Super Mario",
-    "ru": "Супербратья Марио"
+    "ru": "Супербратья Марио",
+    "de": "Super Mario",
+    "it": "Super Mario",
+    "pl": "Super Mario"
    },
    "members": [
     "the-super-mario-bros-movie",
@@ -1297,7 +1509,10 @@
     "es": "Feliz día de tu muerte",
     "pt": "A Morte Te Dá Parabéns",
     "fr": "Happy Birthdead",
-    "ru": "Счастливого дня смерти"
+    "ru": "Счастливого дня смерти",
+    "de": "Happy Deathday",
+    "it": "Happy Death Day",
+    "pl": "Happy Death Day"
    },
    "members": [
     "happy-death-day",
@@ -1312,7 +1527,10 @@
     "es": "El diablo viste de Prada",
     "pt": "O Diabo Veste Prada",
     "fr": "Le Diable s'habille en Prada",
-    "ru": "Дьявол носит Prada"
+    "ru": "Дьявол носит Prada",
+    "de": "Der Teufel trägt Prada",
+    "it": "Il diavolo veste Prada",
+    "pl": "Diabeł ubiera się u Prady"
    },
    "members": [
     "the-devil-wears-prada",
@@ -1342,7 +1560,10 @@
     "es": "Wallace y Gromit",
     "pt": "Wallace & Gromit",
     "fr": "Wallace et Gromit",
-    "ru": "Уоллес и Громит"
+    "ru": "Уоллес и Громит",
+    "de": "Wallace & Gromit",
+    "it": "Wallace & Gromit",
+    "pl": "Wallace i Gromit"
    },
    "members": [
     "wallace-and-gromit-were-rabbit",
