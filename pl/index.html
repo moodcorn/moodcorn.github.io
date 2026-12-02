@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="pl" data-style="cinema" data-mode="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Moodcorn: filmy i seriale dopasowane do nastroju</title><meta name="description" content="Powiedz Mısırowi, jak się czujesz, i znajdź film lub serial na dzisiejszy wieczór. Tytuły: 1 900+, nastroje: 13, języki: 9. Za darmo, bez konta, w przeglądarce."><link rel="canonical" href="https://moodcorn.app/pl/"><link rel="alternate" hreflang="en" href="https://moodcorn.app/"><link rel="alternate" hreflang="de" href="https://moodcorn.app/de/"><link rel="alternate" hreflang="fr" href="https://moodcorn.app/fr/"><link rel="alternate" hreflang="es" href="https://moodcorn.app/es/"><link rel="alternate" hreflang="pt" href="https://moodcorn.app/pt/"><link rel="alternate" hreflang="it" href="https://moodcorn.app/it/"><link rel="alternate" hreflang="pl" href="https://moodcorn.app/pl/"><link rel="alternate" hreflang="tr" href="https://moodcorn.app/tr/"><link rel="alternate" hreflang="ru" href="https://moodcorn.app/ru/"><link rel="alternate" hreflang="x-default" href="https://moodcorn.app/"><meta property="og:type" content="website"><meta property="og:site_name" content="Moodcorn"><meta property="og:locale" content="pl_PL"><meta property="og:url" content="https://moodcorn.app/pl/"><meta property="og:title" content="Moodcorn: filmy i seriale dopasowane do nastroju"><meta property="og:description" content="Powiedz Mısırowi, jak się czujesz, i znajdź film lub serial na dzisiejszy wieczór. Tytuły: 1 900+, nastroje: 13, języki: 9. Za darmo, bez konta, w przeglądarce."><meta property="og:image" content="https://moodcorn.app/assets/og/og-pl.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Moodcorn: filmy i seriale dopasowane do nastroju"><meta name="twitter:description" content="Powiedz Mısırowi, jak się czujesz, i znajdź film lub serial na dzisiejszy wieczór. Tytuły: 1 900+, nastroje: 13, języki: 9. Za darmo, bez konta, w przeglądarce."><meta name="twitter:image" content="https://moodcorn.app/assets/og/og-pl.jpg"><meta name="theme-color" content="#0F0F13"><link rel="icon" type="image/svg+xml" href="/logo.svg"><link rel="icon" type="image/png" href="/icon.png"><link rel="apple-touch-icon" href="/icon.png"><link rel="preload" href="/fonts/Inter-var.woff2" as="font" type="font/woff2" crossorigin><script>(function(){var d=document.documentElement,s="cinema",m=null;try{s=localStorage.getItem("moodcorn-style")||"cinema";m=localStorage.getItem("moodcorn-mode")}catch(e){}if(["cinema","clean","sweet"].indexOf(s)<0)s="cinema";if(m!=="light"&&m!=="dark")m=s==="cinema"?"dark":(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");d.dataset.style=s;d.dataset.mode=m})()</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Moodcorn","url":"https://moodcorn.app/pl/","applicationCategory":"EntertainmentApplication","operatingSystem":"Web, Android","inLanguage":"pl","description":"Powiedz Mısırowi, jak się czujesz, i znajdź film lub serial na dzisiejszy wieczór. Tytuły: 1 900+, nastroje: 13, języki: 9. Za darmo, bez konta, w przeglądarce.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Moodcorn","url":"https://moodcorn.app/","logo":"https://moodcorn.app/icon.png","email":"moodcorn.app@gmail.com"}</script>
+<script>
+/* Canlı deneme: büyük ekran + fare varsa uygulama çerçevede açılır; yoksa bağlantı tam ekran açar. */
+if (matchMedia('(min-width: 900px) and (hover: hover) and (pointer: fine)').matches) document.documentElement.classList.add('embed');
+</script>
+<style>
+@font-face { font-family: "Inter"; src: url("/fonts/Inter-var.woff2") format("woff2"); font-weight: 400 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Playfair Display"; src: url("/fonts/PlayfairDisplay-var.woff2") format("woff2"); font-weight: 500 700; font-style: normal; font-display: swap; }
+/* ---------- Tarz + mod değişkenleri ---------- */
+:root {
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-head: var(--font); --head-w: 700; --head-track: -.025em;
+  --r: 16px; --r-btn: 999px; --r-sm: 12px;
+  --glow: transparent;
+}
+/* Sinema */
+:root[data-style="cinema"] { --font-head: "Playfair Display", Georgia, "Times New Roman", serif; --head-w: 600; --head-track: -.015em; --r: 16px; --r-btn: 10px; --r-sm: 10px; }
+:root[data-style="cinema"][data-mode="dark"] {
+  --bg: #0F0F13; --bg2: #14141A; --card: #1A1A21; --ink: #F4F1EA; --soft: #A9A7B2; --line: rgba(255,255,255,.09);
+  --accent: #F2C14E; --accent-ink: #1A1405; --link: #F2C14E; --tint: rgba(242,193,78,.12); --tint-ink: #F2C14E;
+  --glow: rgba(242,193,78,.14); --shadow: 0 24px 60px rgba(0,0,0,.55); --frame: #07070A; --meta: #0F0F13;
+  --screen: linear-gradient(170deg, #1B1A22 0%, #121218 60%, #0B0B0F 100%);
+}
+:root[data-style="cinema"][data-mode="light"] {
+  --bg: #FBF8F1; --bg2: #F4EFE3; --card: #FFFFFF; --ink: #1B1A20; --soft: #5F5C66; --line: rgba(27,26,32,.12);
+  --accent: #F2C14E; --accent-ink: #1A1405; --link: #8A5A00; --tint: rgba(242,193,78,.28); --tint-ink: #6B4700;
+  --glow: rgba(242,193,78,.30); --shadow: 0 24px 60px rgba(60,45,10,.16); --frame: #121216; --meta: #FBF8F1;
+  --screen: linear-gradient(170deg, #1B1A22 0%, #121218 60%, #0B0B0F 100%);
+}
+/* Sade */
+:root[data-style="clean"] { --r: 12px; --r-btn: 8px; --r-sm: 8px; --head-w: 700; --head-track: -.03em; }
+:root[data-style="clean"][data-mode="light"] {
+  --bg: #FAFAF8; --bg2: #F2F2EE; --card: #FFFFFF; --ink: #1C1C1E; --soft: #5C5C62; --line: rgba(28,28,30,.12);
+  --accent: #E8553D; --accent-ink: #FFFFFF; --btn: #CF4129; --link: #C23A22; --tint: rgba(232,85,61,.10); --tint-ink: #B93520;
+  --glow: rgba(232,85,61,.08); --shadow: 0 20px 48px rgba(28,28,30,.10); --frame: #151517; --meta: #FAFAF8;
+  --screen: linear-gradient(170deg, #FFFFFF 0%, #F4F4F0 100%);
+}
+:root[data-style="clean"][data-mode="dark"] {
+  --bg: #141416; --bg2: #19191C; --card: #202023; --ink: #F2F2F0; --soft: #A7A7AE; --line: rgba(255,255,255,.10);
+  --accent: #FF6A52; --accent-ink: #1B0804; --link: #FF8470; --tint: rgba(255,106,82,.14); --tint-ink: #FF8470;
+  --glow: rgba(255,106,82,.10); --shadow: 0 24px 56px rgba(0,0,0,.5); --frame: #08080A; --meta: #141416;
+  --screen: linear-gradient(170deg, #222226 0%, #161618 100%);
+}
+/* Tatlı */
+:root[data-style="sweet"] { --r: 28px; --r-btn: 999px; --r-sm: 16px; --head-w: 700; --head-track: -.025em; }
+:root[data-style="sweet"][data-mode="light"] {
+  --bg: #FAF7FD; --bg2: #F2ECFA; --card: #FFFFFF; --ink: #2B2136; --soft: #66597A; --line: rgba(76,45,130,.14);
+  --accent: #6E42C4; --accent-ink: #FFFFFF; --link: #6E42C4; --tint: rgba(110,66,196,.10); --tint-ink: #5B33AB;
+  --glow: rgba(183,148,244,.30); --shadow: 0 20px 48px rgba(76,45,130,.14); --frame: #1E1530; --meta: #FAF7FD;
+  --screen: linear-gradient(170deg, #FFFFFF 0%, #F2ECFA 70%, #EADFF8 100%);
+}
+:root[data-style="sweet"][data-mode="dark"] {
+  --bg: #181220; --bg2: #1E1729; --card: #271E36; --ink: #F5EFFA; --soft: #BBAECD; --line: rgba(255,255,255,.11);
+  --accent: #B794F4; --accent-ink: #1B1030; --link: #C7A9F7; --tint: rgba(183,148,244,.16); --tint-ink: #C7A9F7;
+  --glow: rgba(183,148,244,.18); --shadow: 0 24px 56px rgba(0,0,0,.5); --frame: #0C0812; --meta: #181220;
+  --screen: linear-gradient(170deg, #2A2039 0%, #1E1729 70%, #181220 100%);
+}
+/* Telefon ekranının içi (kapak) kendi rengini taşır: Sinema'da her zaman koyu. */
+:root[data-style="cinema"] .screen { --ink: #F4F1EA; --soft: #A9A7B2; --card: #1F1E27; --line: rgba(255,255,255,.10); --tint: rgba(242,193,78,.14); }
+
+
+/* ---------- Temel ---------- */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scroll-padding-top: 80px; color-scheme: dark light; }
+html[data-mode="dark"] { color-scheme: dark; }
+html[data-mode="light"] { color-scheme: light; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font); font-size: 17px; line-height: 1.6; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+a { color: var(--link); text-underline-offset: 3px; }
+img { max-width: 100%; display: block; }
+h1, h2, h3 { font-family: var(--font-head); font-weight: var(--head-w); letter-spacing: var(--head-track); margin: 0; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.skip { position: absolute; left: -999px; top: 8px; background: var(--card); color: var(--ink); padding: 8px 16px; border-radius: 8px; z-index: 20; }
+.skip:focus { left: 16px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+.ic { width: 1.25em; height: 1.25em; fill: currentColor; flex: none; display: inline-block; vertical-align: -.25em; }
+.tx, .tx *, .tx *::before, .tx *::after { transition: background-color .28s ease, color .28s ease, border-color .28s ease, box-shadow .28s ease !important; }
+
+/* ---------- Üst çubuk ---------- */
+header.top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 82%, transparent);
+  backdrop-filter: blur(14px) saturate(1.2); -webkit-backdrop-filter: blur(14px) saturate(1.2); border-bottom: 1px solid var(--line); }
+.bar { display: flex; align-items: center; gap: 16px; height: 64px; }
+.logo { display: flex; align-items: center; gap: 8px; text-decoration: none; color: var(--ink); font-weight: 700; font-size: 1.15rem; letter-spacing: -.02em; flex: none; }
+.logo img { width: 32px; height: 32px; border-radius: 8px; }
+.logo b { color: var(--accent); font-weight: 700; }
+:root[data-mode="light"] .logo b { color: var(--link); }
+nav.links { display: flex; align-items: center; gap: 4px; margin-left: auto; }
+nav.links a { color: var(--soft); text-decoration: none; font-weight: 600; font-size: .95rem; padding: 8px 12px; border-radius: var(--r-sm); }
+nav.links a:hover { color: var(--ink); background: var(--tint); }
+nav.links a.nav-try { color: var(--accent-ink); background: var(--btn, var(--accent)); margin-left: 4px; border-radius: 8px; padding: 8px 16px; }
+:root[data-style="sweet"] nav.links a.nav-try { border-radius: 999px; }
+.tools { display: flex; align-items: center; gap: 8px; }
+.styles { display: flex; gap: 2px; padding: 3px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); }
+:root[data-style="sweet"] .styles { border-radius: 999px; }
+.sty { font: inherit; font-size: .85rem; font-weight: 600; color: var(--soft); background: transparent; border: 0; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 8px; height: 32px; padding: 0 10px; border-radius: 8px; }
+:root[data-style="sweet"] .sty { border-radius: 999px; }
+.sty:hover { color: var(--ink); }
+.sty[aria-pressed="true"] { background: var(--tint); color: var(--ink); }
+.sw { width: 14px; height: 14px; border-radius: 50%; border: 1px solid var(--line); flex: none; }
+.sty[data-style="cinema"] .sw { background: linear-gradient(135deg, #0F0F13 50%, #F2C14E 50%); }
+.sty[data-style="clean"] .sw { background: linear-gradient(135deg, #FAFAF8 50%, #E8553D 50%); }
+.sty[data-style="sweet"] .sw { background: linear-gradient(135deg, #F2ECFA 50%, #6E42C4 50%); }
+.icon-btn { width: 40px; height: 40px; display: grid; place-items: center; border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 10px; cursor: pointer; }
+:root[data-style="sweet"] .icon-btn { border-radius: 999px; }
+.icon-btn:hover { background: var(--tint); }
+.icon-btn svg { width: 18px; height: 18px; }
+.icon-btn .sun { display: none; } .icon-btn .moon { display: block; }
+html[data-mode="dark"] .icon-btn .sun { display: block; } html[data-mode="dark"] .icon-btn .moon { display: none; }
+html:not(.js) .styles, html:not(.js) #modeBtn { display: none; }
+details.langs { position: relative; }
+details.langs > summary { list-style: none; cursor: pointer; font-weight: 700; font-size: .85rem; border: 1px solid var(--line); background: var(--card); color: var(--ink);
+  border-radius: 10px; min-width: 44px; height: 40px; display: grid; place-items: center; padding: 0 10px; }
+:root[data-style="sweet"] details.langs > summary { border-radius: 999px; }
+details.langs > summary::-webkit-details-marker { display: none; }
+details.langs ul { position: absolute; right: 0; top: 46px; list-style: none; margin: 0; padding: 6px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; min-width: 170px; box-shadow: var(--shadow); z-index: 30; }
+details.langs a { display: block; padding: 8px 12px; color: var(--ink); text-decoration: none; border-radius: 8px; font-weight: 600; font-size: .95rem; }
+details.langs a:hover, details.langs a[aria-current] { background: var(--tint); }
+@media (max-width: 1100px) { .sty .lbl { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); } .sty { padding: 0 9px; } }
+@media (max-width: 960px) { nav.links a:not(.nav-try) { display: none; } }
+@media (max-width: 600px) { nav.links { display: none; } .tools { margin-left: auto; } }
+@media (max-width: 440px) { .logo .word { display: none; } .bar { gap: 8px; } .tools { gap: 6px; } .sty { padding: 0 7px; height: 30px; } .icon-btn { width: 36px; height: 36px; } details.langs > summary { height: 36px; } .wrap { padding: 0 16px; } }
+
+/* ---------- Düğmeler ---------- */
+.btns { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; font-weight: 600; font-size: 1rem; line-height: 1.25; text-align: center;
+  min-height: 48px; padding: 10px 24px; border-radius: var(--r-btn); border: 1px solid transparent; cursor: pointer; transition: transform .15s, filter .15s, background-color .15s; font-family: inherit; }
+.btn.primary { background: var(--btn, var(--accent)); color: var(--accent-ink); box-shadow: 0 10px 28px var(--glow); }
+.btn.primary:hover { filter: brightness(1.07); transform: translateY(-1px); }
+.btn.big { min-height: 58px; padding: 12px 30px; font-size: 1.1rem; font-weight: 700; }
+.btn.ghost { border-color: var(--line); color: var(--ink); background: transparent; }
+.btn.ghost:hover { background: var(--tint); }
+.note { margin: 14px 0 0; color: var(--soft); font-size: .95rem; display: flex; gap: 8px; align-items: flex-start; }
+.note .ic { color: var(--tint-ink); margin-top: .15em; }
+@media (max-width: 480px) { .btns .btn { width: 100%; } }
+
+/* ---------- Giriş ---------- */
+.hero { position: relative; padding: 56px 0 72px; overflow: hidden; overflow: clip; }
+.hero::before { content: ""; position: absolute; inset: -20% -10% auto auto; width: 70%; height: 120%; background: radial-gradient(closest-side, var(--glow), transparent 75%); pointer-events: none; }
+.hero .grid { position: relative; display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+.kicker { display: inline-flex; align-items: center; gap: 8px; color: var(--tint-ink); background: var(--tint); border-radius: 8px; padding: 4px 14px; font-weight: 600; font-size: .875rem; }
+:root[data-style="sweet"] .kicker { border-radius: 999px; }
+.kicker::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+h1 { font-size: clamp(2.3rem, 5.4vw, 4rem); line-height: 1.06; margin: 20px 0; text-wrap: balance; }
+.lead { font-size: clamp(1.08rem, 1.8vw, 1.28rem); color: var(--ink); margin: 0 0 12px; max-width: 42ch; line-height: 1.5; }
+.hook { color: var(--soft); margin: 0 0 28px; font-size: .95rem; max-width: 52ch; }
+.hook cite { font-style: normal; white-space: nowrap; }
+.stats { list-style: none; padding: 0; margin: 28px 0 0; display: flex; flex-wrap: wrap; gap: 8px 24px; color: var(--soft); font-size: .9rem; font-weight: 600; }
+.stats li { display: flex; align-items: center; gap: 8px; }
+.stats li::before { content: ""; width: 4px; height: 4px; border-radius: 50%; background: var(--accent); }
+@media (max-width: 900px) { .hero { padding: 32px 0 56px; } .hero .grid { grid-template-columns: 1fr; gap: 40px; } }
+
+/* ---------- Canlı deneme (telefon çerçevesi) ---------- */
+.demo { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.device { position: relative; width: min(300px, 82vw); aspect-ratio: 9 / 17.5; padding: 8px; background: var(--frame); border-radius: 44px; border: 1px solid var(--line); box-shadow: var(--shadow); }
+html.embed .device { width: 380px; height: min(780px, calc(100vh - 150px)); min-height: 600px; aspect-ratio: auto; }
+.device::after { content: ""; position: absolute; top: 16px; left: 50%; width: 72px; height: 6px; margin-left: -36px; border-radius: 6px; background: rgba(255,255,255,.08); pointer-events: none; z-index: 3; }
+html.live .device::after { display: none; }
+.screen { position: relative; width: 100%; height: 100%; border-radius: 36px; overflow: hidden; background: var(--screen); color: var(--ink); }
+.poster { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 40px 20px 28px; text-decoration: none; color: var(--ink); border-radius: 36px; cursor: pointer; text-align: center; }
+.poster:focus-visible { outline-offset: -6px; border-radius: 36px; }
+.poster .pbrand { position: absolute; top: 34px; left: 0; right: 0; font-weight: 700; font-size: .95rem; letter-spacing: -.02em; color: var(--ink); }
+.poster .pbrand b { color: var(--accent); }
+:root[data-style="clean"][data-mode="light"] .poster .pbrand b { color: var(--link); }
+.poster .pbubble { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 8px 14px; font-weight: 600; font-size: .88rem; max-width: 92%; box-shadow: 0 8px 24px rgba(0,0,0,.12); }
+.poster .pmisir { width: 128px; height: 128px; animation: bob 4s ease-in-out infinite; }
+.ptap { margin-top: 8px; display: inline-flex; align-items: center; gap: 8px; background: var(--btn, var(--accent)); color: var(--accent-ink); font-weight: 700; padding: 12px 22px; border-radius: 999px; position: relative; }
+.ptap::before { content: ""; position: absolute; inset: -6px; border-radius: inherit; border: 2px solid var(--accent); opacity: 0; animation: ring 2.4s ease-out infinite; }
+@keyframes ring { 0% { opacity: .7; transform: scale(.92); } 100% { opacity: 0; transform: scale(1.18); } }
+.poster:hover .ptap { filter: brightness(1.07); }
+.screen iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #FFFCF7; border-radius: 36px; }
+.loading { position: absolute; inset: 0; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 12px; background: var(--screen); font-weight: 600; color: var(--soft); z-index: 2; }
+.loading .lmisir { width: 88px; height: 88px; animation: bob 1.6s ease-in-out infinite; }
+html.loadingapp .loading { display: flex; }
+html.live .poster { display: none; }
+.demo-hint { margin: 0; color: var(--soft); font-size: .9rem; text-align: center; max-width: 380px; }
+.d-desk { display: none; } html.embed .d-desk { display: inline; } html.embed .d-mob { display: none; }
+.demo-ctl { display: none; gap: 8px; flex-wrap: wrap; justify-content: center; }
+html.live .demo-ctl { display: flex; }
+html.live .demo-hint { display: none; }
+.demo-ctl .btn { min-height: 40px; padding: 6px 16px; font-size: .92rem; }
+@keyframes bob { 0%,100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-6px) rotate(2deg); } }
+@keyframes hop { 0% { transform: translateY(0) scale(1); } 40% { transform: translateY(-20px) scale(1.06,.94); } 100% { transform: translateY(0) scale(1); } }
+.hop { animation: hop .45s ease-out !important; }
+
+/* ---------- Bölümler ---------- */
+section.block { padding: 88px 0; }
+section.alt { background: var(--bg2); border-block: 1px solid var(--line); }
+h2 { font-size: clamp(1.9rem, 4vw, 2.75rem); line-height: 1.12; margin: 0 0 16px; text-wrap: balance; }
+.sub { color: var(--soft); margin: 0 0 24px; max-width: 58ch; font-size: 1.08rem; }
+.eyebrow { display: block; color: var(--tint-ink); font-weight: 700; font-size: .82rem; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 10px; }
+@media (max-width: 760px) { section.block { padding: 60px 0; } }
+
+/* Özellik satırı: metin + gerçek ekran görüntüsü */
+.feat { display: grid; grid-template-columns: 1fr auto; gap: 56px; align-items: center; }
+.feat.rev { grid-template-columns: auto 1fr; }
+.feat.rev .shots { order: -1; }
+.shots { display: flex; gap: 20px; align-items: flex-start; justify-content: center; }
+.shot { margin: 0; flex: none; }
+.shot img { width: 280px; height: auto; aspect-ratio: 390 / 844; border-radius: 30px; border: 6px solid var(--frame); box-shadow: var(--shadow); background: var(--card); }
+.shots.two .shot:nth-child(2) { margin-top: 48px; }
+.shots.two .shot img { width: 240px; }
+@media (max-width: 900px) {
+  .feat, .feat.rev { grid-template-columns: 1fr; gap: 32px; }
+  .feat.rev .shots { order: 0; }
+  .shot img { width: min(280px, 72vw); }
+  .shots.two .shot img { width: min(200px, 42vw); }
+  .shots.two { gap: 12px; }
+  .shots.two .shot:nth-child(2) { margin-top: 32px; }
+}
+.examples { list-style: none; padding: 0; margin: 20px 0; display: grid; gap: 10px; }
+.examples li { display: flex; align-items: center; gap: 10px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 10px 14px; font-weight: 600; width: fit-content; max-width: 100%; }
+.examples li .ic { color: var(--tint-ink); }
+.noai { display: flex; gap: 14px; align-items: flex-start; border-top: 1px solid var(--line); padding-top: 18px; margin-top: 8px; max-width: 58ch; }
+.noai .ic { width: 28px; height: 28px; color: var(--tint-ink); margin-top: 2px; }
+.noai strong { display: block; }
+.noai p { margin: 2px 0 0; color: var(--soft); font-size: .95rem; }
+
+/* Modlar: her biri bir liste sayfasına bağlantı */
+.moods { display: grid; grid-template-columns: 200px 1fr; gap: 32px; align-items: start; margin-top: 8px; }
+.mascot-side { position: sticky; top: 96px; text-align: center; }
+.mascot-side .mid { width: 140px; height: 140px; margin: 0 auto; }
+.bubble { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 8px 16px; font-weight: 600; font-size: .9rem; box-shadow: var(--shadow); }
+.mascot-side .bubble { margin-bottom: 16px; min-height: 48px; display: grid; place-items: center; }
+.mgroup { margin-bottom: 18px; }
+.mgroup h3 { margin: 0 0 10px; font-family: var(--font); font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: var(--soft); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
+.chip { font-size: .95rem; font-weight: 600; color: var(--ink); background: var(--card); border: 1px solid var(--line); text-decoration: none;
+  border-radius: 8px; padding: 8px 16px; display: inline-flex; align-items: center; gap: 8px; transition: transform .15s, background-color .15s, border-color .15s; }
+:root[data-style="sweet"] .chip { border-radius: 999px; }
+.chip .ic { color: var(--tint-ink); }
+.chip:hover, .chip:focus-visible { transform: translateY(-2px); border-color: var(--accent); background: var(--tint); }
+@media (max-width: 900px) {
+  .moods { grid-template-columns: 1fr; gap: 20px; }
+  .mascot-side { position: static; display: flex; align-items: center; gap: 16px; text-align: left; }
+  .mascot-side .mid { width: 84px; height: 84px; flex: none; margin: 0; order: -1; }
+  .mascot-side .bubble { margin: 0; flex: 1; }
+}
+
+/* Mısır'a göster + diller + daha fazlası */
+.cards3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 26px 24px; }
+.card h3 { font-size: 1.3rem; margin: 0 0 8px; }
+.card p { margin: 0; color: var(--soft); }
+.cicon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: var(--r-sm); background: var(--tint); color: var(--tint-ink); margin-bottom: 14px; }
+.cicon .ic { width: 26px; height: 26px; }
+.badge { display: inline-block; font-size: .78rem; font-weight: 700; color: var(--tint-ink); border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px; margin-bottom: 10px; }
+.langlist { display: flex; flex-wrap: wrap; gap: 6px 12px; margin-top: 12px; padding: 0; list-style: none; font-weight: 600; }
+.langlist a { color: var(--ink); }
+.more { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 12px 0 0; }
+.more li { font-size: .9rem; font-weight: 600; border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; color: var(--soft); }
+@media (max-width: 960px) { .cards3 { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .cards3 { grid-template-columns: 1fr; } }
+
+/* Güven */
+.trust { font-family: var(--font-head); font-weight: var(--head-w); font-size: clamp(1.5rem, 3.2vw, 2.2rem); line-height: 1.2; margin: 0 0 28px; max-width: 30ch; text-wrap: balance; }
+.privacy { list-style: none; padding: 0; margin: 0 0 24px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.privacy li { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 24px; }
+.pico { display: grid; place-items: center; width: 44px; height: 44px; border-radius: var(--r-sm); background: var(--tint); color: var(--tint-ink); margin-bottom: 12px; }
+.pico .ic { width: 24px; height: 24px; }
+.privacy strong { display: block; font-weight: 600; font-size: 1.08rem; }
+.privacy p { margin: 6px 0 0; color: var(--soft); }
+@media (max-width: 760px) { .privacy { grid-template-columns: 1fr; gap: 14px; } }
+.arrow-link { font-weight: 600; display: inline-flex; align-items: center; gap: 6px; }
+
+/* Listelere göz at */
+.browse { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.browse a { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 100%; padding: 20px 22px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); color: var(--ink); text-decoration: none; font-weight: 700; font-size: 1.05rem; }
+.browse a:hover { border-color: var(--accent); background: var(--tint); }
+.browse .ic { color: var(--tint-ink); }
+@media (max-width: 760px) { .browse { grid-template-columns: 1fr; } }
+
+/* Son çağrı + test */
+.final { position: relative; overflow: hidden; text-align: center; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 56px 32px; }
+.final::before { content: ""; position: absolute; inset: -40% 10% auto 10%; height: 120%; background: radial-gradient(closest-side, var(--glow), transparent 75%); pointer-events: none; }
+.final > * { position: relative; }
+.final .mid { width: 112px; height: 112px; margin: 0 auto 16px; }
+.final h2 { margin-bottom: 24px; }
+.final .btns, .final .note { justify-content: center; }
+@media (max-width: 640px) { .final { padding: 40px 20px; } }
+.test { margin-top: 24px; border: 1px dashed var(--line); border-radius: var(--r); padding: 32px; display: grid; grid-template-columns: 56px 1fr auto; gap: 24px; align-items: center; }
+.test .ticon { display: grid; place-items: center; width: 56px; height: 56px; border-radius: var(--r-sm); background: var(--tint); color: var(--tint-ink); }
+.test .ticon .ic { width: 30px; height: 30px; }
+.test h2 { font-size: 1.4rem; margin: 0 0 6px; }
+.test p { margin: 0; color: var(--soft); max-width: 62ch; font-size: .97rem; }
+.test p.mail { margin-top: 8px; font-size: .9rem; }
+@media (max-width: 760px) { .test { grid-template-columns: 1fr; padding: 24px 20px; gap: 16px; } }
+
+footer { padding: 40px 0 48px; color: var(--soft); font-size: .9rem; }
+footer .row { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; border-top: 1px solid var(--line); padding-top: 24px; }
+footer nav, footer .flangs { display: flex; gap: 8px 20px; flex-wrap: wrap; list-style: none; padding: 0; margin: 0; }
+footer a { color: var(--soft); }
+footer a:hover { color: var(--ink); }
+footer .src { width: 100%; font-size: .82rem; margin: 0; }
+
+html.rv .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); }
+html.rv .reveal.in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after, .tx, .tx * { animation: none !important; scroll-behavior: auto !important; transition: none !important; }
+  html.rv .reveal { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-adrenaline" viewBox="0 0 1024 1024"><path d="M863 473Q861 465 856 459Q851 453 843 450L613 364L671 70Q672 69 672 67.5Q672 66 672 64Q672 51 662.5 41.5Q653 32 640 32Q633 32 627 35Q621 38 617 42L169 522Q165 527 162.5 532.5Q160 538 160 544Q160 555 165.5 563Q171 571 180 574H181L411 661L353 954Q352 955 352 956.5Q352 958 352 960Q352 973 361.5 982.5Q371 992 384 992Q391 992 397 989Q403 986 407 982L855 502Q859 497 861.5 491.5Q864 486 864 480Q864 478 864 476Q864 474 863 472V473ZM437 856 479 646Q480 645 480 643.5Q480 642 480 640Q480 630 474.5 622Q469 614 460 610H459L248 531L586 168L545 378Q544 379 544 380.5Q544 382 544 384Q544 394 549.5 402Q555 410 564 414H565L776 493Z"/></symbol><symbol id="i-adventure" viewBox="0 0 1024 1024"><path d="M512 96Q426 96 350 129Q274 161 217.5 217.5Q161 274 129 350Q96 426 96 512Q96 598 129 674Q161 750 217.5 806.5Q274 863 350 895Q426 928 512 928Q598 928 674 895Q750 863 806.5 806.5Q863 750 895 674Q928 598 928 512Q928 426 895 350Q862 274 806 218Q750 162 674 129Q598 96 512 96ZM512 864Q439 864 375 836Q311 809 263 761Q215 713 188 649Q160 585 160 512Q160 439 188 375Q215 311 263 263Q311 215 375 188Q439 160 512 160Q585 160 649 188Q713 215 761 263Q809 311 836 375Q864 439 864 512Q864 585 836 649Q809 713 761 761Q713 809 649 836Q585 864 512 864ZM690 291 434 419Q429 422 425.5 425.5Q422 429 419 433V434L291 690Q290 693 289 696.5Q288 700 288 704Q288 717 297.5 726.5Q307 736 320 736Q320 736 320 736Q320 736 320 736Q324 736 327.5 735Q331 734 335 733H334L590 605Q595 602 598.5 598.5Q602 595 605 591V590L733 334Q734 331 735 327.5Q736 324 736 320Q736 307 726.5 297.5Q717 288 704 288Q700 288 696.5 289Q693 290 689 291H690ZM552 552 392 632 472 472 633 392Z"/></symbol><symbol id="i-androidLogo" viewBox="0 0 1024 1024"><path d="M704 592Q704 612 690 626Q676 640 656 640Q636 640 622 626Q608 612 608 592Q608 572 622 558Q636 544 656 544Q676 544 690 558Q704 572 704 592ZM368 544Q348 544 334 558Q320 572 320 592Q320 612 334 626Q348 640 368 640Q388 640 402 626Q416 612 416 592Q416 572 402 558Q388 544 368 544ZM960 640V736Q960 763 941.5 781.5Q923 800 896 800H128Q101 800 82.5 781.5Q64 763 64 736V645Q64 644 64 644Q64 644 64 644Q64 596 74 550Q84 504 102 462Q120 420 147 383Q173 346 205 315H206L105 215Q101 210 98.5 204.5Q96 199 96 192Q96 179 105.5 169.5Q115 160 128 160Q135 160 140.5 162.5Q146 165 151 169L255 274Q309 236 374.5 214Q440 192 513 192Q585 192 650.5 213.5Q716 235 771 274L769 273L873 169Q878 165 883.5 162.5Q889 160 896 160Q909 160 918.5 169.5Q928 179 928 192Q928 199 925.5 204.5Q923 210 919 215L819 314Q822 316 824 318Q826 320 828 323Q859 353 883 389Q908 425 925 465Q942 505 951 549Q960 592 960 639Q960 639 960 639.5Q960 640 960 640ZM896 640Q896 560 866 491Q836 421 783.5 368.5Q731 316 661 286Q592 256 512 256H511Q432 256 362 287Q292 318 240 370.5Q188 423 158 494Q128 564 128 645V736H896Z"/></symbol><symbol id="i-arrowRight" viewBox="0 0 1024 1024"><path d="M887 535 599 823Q594 827 588.5 829.5Q583 832 576 832Q563 832 553.5 822.5Q544 813 544 800Q544 793 546.5 787.5Q549 782 553 777L787 544H160Q147 544 137.5 534.5Q128 525 128 512Q128 499 137.5 489.5Q147 480 160 480H787L553 247Q549 242 546.5 236.5Q544 231 544 224Q544 211 553.5 201.5Q563 192 576 192Q583 192 588.5 194.5Q594 197 599 201L887 489Q891 494 893.5 499.5Q896 505 896 512Q896 519 893.5 524.5Q891 530 887 535Z"/></symbol><symbol id="i-arrowSquareOut" viewBox="0 0 1024 1024"><path d="M896 416Q896 429 886.5 438.5Q877 448 864 448Q851 448 841.5 438.5Q832 429 832 416V237L567 503Q562 507 556.5 509.5Q551 512 544 512Q531 512 521.5 502.5Q512 493 512 480Q512 473 514.5 467.5Q517 462 521 457L787 192H608Q595 192 585.5 182.5Q576 173 576 160Q576 147 585.5 137.5Q595 128 608 128H864Q877 128 886.5 137.5Q896 147 896 160ZM736 512Q723 512 713.5 521.5Q704 531 704 544V832H192V320H480Q493 320 502.5 310.5Q512 301 512 288Q512 275 502.5 265.5Q493 256 480 256H192Q165 256 146.5 274.5Q128 293 128 320V832Q128 859 146.5 877.5Q165 896 192 896H704Q731 896 749.5 877.5Q768 859 768 832V544Q768 531 758.5 521.5Q749 512 736 512Z"/></symbol><symbol id="i-cameraSlash" viewBox="0 0 1024 1024"><path d="M216 138Q211 134 205 131Q199 128 192 128Q178 128 169 137Q160 146 160 160Q160 166 162 171.5Q164 177 168 182L207 224H192Q152 224 124 252Q96 280 96 320V768Q96 808 124 836Q152 864 192 864H789L808 886Q813 890 819 893Q825 896 832 896Q846 896 855 887Q864 878 864 864Q864 858 862 852.5Q860 847 856 842ZM422 461 570 624Q558 631 543 635.5Q528 640 512 640Q512 640 512 640Q512 640 512 640Q466 640 433 607Q400 574 400 528Q400 509 406 492Q412 475 423 461H422ZM192 800Q179 800 169.5 790.5Q160 781 160 768V320Q160 307 169.5 297.5Q179 288 192 288H265L379 413Q359 436 347.5 465.5Q336 495 336 528Q336 601 387.5 652.5Q439 704 512 704Q541 704 567 695.5Q593 687 614 671V672L731 800ZM928 320V744Q928 757 918.5 766.5Q909 776 896 776Q883 776 873.5 766.5Q864 757 864 744V320Q864 307 854.5 297.5Q845 288 832 288H704Q696 288 689 284Q682 280 677 274L623 192H401Q397 197 390.5 200.5Q384 204 376 204Q363 204 353.5 194.5Q344 185 344 172Q344 167 345.5 162.5Q347 158 349 154L357 142Q362 136 369 132Q376 128 384 128Q384 128 384 128Q384 128 384 128H640Q640 128 640 128Q640 128 640 128Q648 128 655 132Q662 136 667 142L721 224H832Q872 224 900 252Q928 280 928 320Z"/></symbol><symbol id="i-chatCircleText" viewBox="0 0 1024 1024"><path d="M672 448Q672 461 662.5 470.5Q653 480 640 480H384Q371 480 361.5 470.5Q352 461 352 448Q352 435 361.5 425.5Q371 416 384 416H640Q653 416 662.5 425.5Q672 435 672 448ZM640 544H384Q371 544 361.5 553.5Q352 563 352 576Q352 589 361.5 598.5Q371 608 384 608H640Q653 608 662.5 598.5Q672 589 672 576Q672 563 662.5 553.5Q653 544 640 544ZM928 512Q928 512 928 512Q928 512 928 512Q928 598 895 674Q863 750 806.5 806.5Q750 863 674 895Q598 928 512 928Q458 928 408 915Q358 902 314 878L316 879L180 925Q176 926 170.5 927Q165 928 160 928Q134 928 115 909Q96 890 96 864Q96 859 97 853.5Q98 848 99 843V844L145 708Q122 665 109 615.5Q96 566 96 512Q96 426 129 350Q161 274 217.5 218Q274 162 350 129Q426 96 512 96Q598 96 674 129Q750 162 806.5 218Q863 274 895 350Q928 426 928 512ZM864 512Q864 439 836 375Q809 311 761 263Q713 215 649 188Q585 160 512 160Q439 160 375 188Q311 215 263 263Q215 311 188 375Q160 439 160 512Q160 561 172.5 606Q185 651 208 690L207 688Q209 692 210.5 696Q212 700 212 704Q212 707 211.5 709.5Q211 712 210 715V714L160 864L310 814Q312 813 314.5 812.5Q317 812 320 812Q324 812 328 813.5Q332 815 336 817Q374 839 418.5 851.5Q463 864 512 864Q585 864 649 836Q713 809 761 761Q809 713 836 649Q864 585 864 512Q864 512 864 512Q864 512 864 512Z"/></symbol><symbol id="i-checkCircle" viewBox="0 0 1024 1024"><path d="M695 393Q699 398 701.5 403.5Q704 409 704 416Q704 423 701.5 428.5Q699 434 695 439L471 663Q466 667 460.5 669.5Q455 672 448 672Q441 672 435.5 669.5Q430 667 425 663L329 567Q325 562 322.5 556.5Q320 551 320 544Q320 531 329.5 521.5Q339 512 352 512Q359 512 364.5 514.5Q370 517 375 521L448 595L649 393Q654 389 659.5 386.5Q665 384 672 384Q679 384 684.5 386.5Q690 389 695 393ZM928 512Q928 598 895 674Q863 750 806.5 806.5Q750 863 674 895Q598 928 512 928Q426 928 350 895Q274 863 217.5 806.5Q161 750 129 674Q96 598 96 512Q96 426 129 350Q161 274 217.5 217.5Q274 161 350 129Q426 96 512 96Q598 96 674 129Q750 162 806 218Q862 274 895 350Q928 426 928 512ZM864 512Q864 439 836 375Q809 311 761 263Q713 215 649 188Q585 160 512 160Q439 160 375 188Q311 215 263 263Q215 311 188 375Q160 439 160 512Q160 585 188 649Q215 713 263 761Q311 809 375 836Q439 864 512 864Q585 864 649 836Q713 809 761 761Q809 713 836 649Q864 585 864 512Z"/></symbol><symbol id="i-cry" viewBox="0 0 1024 1024"><path d="M696 191Q659 148 618 110.5Q577 73 533 40L530 38Q526 35 521.5 33.5Q517 32 512 32Q507 32 502 33.5Q497 35 493 38Q447 72 406 110Q365 148 329 190L328 191Q287 238 255 287Q224 335 203 383.5Q182 432 171 481Q160 529 160 576Q160 649 188 713Q215 777 263 825Q311 873 375 900Q439 928 512 928Q585 928 649 900Q713 873 761 825Q809 777 836 713Q864 649 864 576Q864 529 853 481Q842 432 821 383.5Q800 335 769 287Q737 238 696 191ZM512 864Q452 864 400 841Q348 819 308.5 779.5Q269 740 247 688Q224 636 224 576Q224 490 260 413Q295 336 343 273.5Q391 211 439 167Q487 124 512 104Q537 123 585 167Q633 211 681 273.5Q729 336 764 413Q800 490 800 576Q800 636 777 688Q755 740 715.5 779.5Q676 819 624 841Q572 864 512 864ZM736 613Q722 685 671.5 735.5Q621 786 551 799L549 800Q548 800 546.5 800Q545 800 544 800Q531 800 521.5 790.5Q512 781 512 768Q512 756 519.5 747Q527 738 539 736Q588 728 626 690Q664 652 672 603Q674 591 683 583.5Q692 576 704 576Q717 576 726.5 585.5Q736 595 736 608Q736 609 736 610.5Q736 612 736 614V613Z"/></symbol><symbol id="i-gift" viewBox="0 0 1024 1024"><path d="M864 288H724Q725 287 726 286Q727 285 728 284Q746 268 756.5 246Q767 224 768 198Q768 197 768 196Q768 195 768 194Q768 140 730 102Q692 64 638 64Q637 64 636 64Q635 64 634 64Q608 65 586 75.5Q564 86 548 104Q537 116 528 130.5Q519 145 513 160L512 162Q505 145 496 130.5Q487 116 476 103V104Q460 86 438 75.5Q416 65 390 64Q389 64 388 64Q387 64 386 64Q332 64 294 102Q256 140 256 194Q256 195 256 196Q256 197 256 198Q257 224 267.5 246Q278 268 296 284Q297 285 298 286Q299 287 300 288H160Q133 288 114.5 306.5Q96 325 96 352V480Q96 507 114.5 525.5Q133 544 160 544V800Q160 827 178.5 845.5Q197 864 224 864H800Q827 864 845.5 845.5Q864 827 864 800V544Q891 544 909.5 525.5Q928 507 928 480V352Q928 325 909.5 306.5Q891 288 864 288ZM596 146Q603 138 613.5 133Q624 128 636 128H638Q665 128 684.5 147.5Q704 167 704 195Q704 195 704 195.5Q704 196 704 196Q704 208 699 218.5Q694 229 686 236Q658 262 616.5 272.5Q575 283 546 286Q550 254 561 213.5Q572 173 596 146ZM340 147Q349 139 361 133.5Q373 128 386 128H388Q400 128 410.5 133Q421 138 428 146Q453 174 464 215.5Q475 257 478 286Q449 283 408 272Q367 261 338 236Q330 229 325 218.5Q320 208 320 196Q320 196 320 195.5Q320 195 320 194Q320 181 325.5 168.5Q331 156 339 147ZM160 352H480V480H160ZM224 544H480V800H224ZM800 800H544V544H800ZM864 480H544V352H864Z"/></symbol><symbol id="i-handTap" viewBox="0 0 1024 1024"><path d="M224 304Q224 254 243 211Q262 167 294.5 134.5Q327 102 371 83Q414 64 464 64Q514 64 557 83Q601 102 633.5 134.5Q666 167 685 211Q704 254 704 304Q704 317 694.5 326.5Q685 336 672 336Q659 336 649.5 326.5Q640 317 640 304Q640 231 588.5 179.5Q537 128 464 128Q391 128 339.5 179.5Q288 231 288 304Q288 317 278.5 326.5Q269 336 256 336Q243 336 233.5 326.5Q224 317 224 304ZM784 480Q784 480 784 480Q784 480 784 480Q769 480 755.5 483.5Q742 487 730 494H731Q719 460 690 438Q661 416 624 416Q611 416 598.5 419Q586 422 575 427H576V304Q576 258 543 225Q510 192 464 192Q418 192 385 225Q352 258 352 304V624L337 599Q322 574 296.5 559Q271 544 240 544Q193 544 160.5 576.5Q128 609 128 656Q128 671 132 685.5Q136 700 143 713V712L260 912Q264 920 272 925Q280 930 289 930Q302 930 311.5 920.5Q321 911 321 898Q321 893 319.5 888.5Q318 884 315 880H316L198 680Q195 675 193.5 668.5Q192 662 192 655Q192 635 206 621Q220 607 240 607Q253 607 264 614Q275 621 281 632H282V633L357 753Q361 760 368 764Q375 768 384 768Q397 768 406.5 758.5Q416 749 416 736Q416 736 416 736Q416 736 416 736V304Q416 284 430 270Q444 256 464 256Q484 256 498 270Q512 284 512 304V576Q512 589 521.5 598.5Q531 608 544 608Q557 608 566.5 598.5Q576 589 576 576V528Q576 508 590 494Q604 480 624 480Q644 480 658 494Q672 508 672 528V608Q672 621 681.5 630.5Q691 640 704 640Q717 640 726.5 630.5Q736 621 736 608V592Q736 572 750 558Q764 544 784 544Q804 544 818 558Q832 572 832 592V736Q832 801 818 841Q804 881 803 882Q802 885 801 888.5Q800 892 800 896Q800 905 805 913Q810 921 817 925H818Q821 926 824.5 927Q828 928 832 928Q832 928 832 928Q832 928 832 928Q832 928 832 928Q832 928 832 928Q841 928 849 923Q857 918 861 911V910Q862 908 879 860.5Q896 813 896 736V592Q896 546 863 513Q830 480 784 480Q784 480 784 480Q784 480 784 480Z"/></symbol><symbol id="i-happy" viewBox="0 0 1024 1024"><path d="M480 160V64Q480 51 489.5 41.5Q499 32 512 32Q525 32 534.5 41.5Q544 51 544 64V160Q544 173 534.5 182.5Q525 192 512 192Q499 192 489.5 182.5Q480 173 480 160ZM768 512Q768 565 748 612Q728 658 693 693Q658 728 612 748Q565 768 512 768Q459 768 412 748Q366 728 331 693Q296 658 276 612Q256 565 256 512Q256 459 276 412Q296 366 331 331Q366 296 412 276Q459 256 512 256Q565 256 612 276Q658 296 693 331Q728 366 748 412Q768 459 768 512ZM704 512Q704 432 648 376Q592 320 512 320Q432 320 376 376Q320 432 320 512Q320 592 376 648Q432 704 512 704Q591 704 647.5 647.5Q704 591 704 512ZM233 279Q238 283 243.5 285.5Q249 288 256 288Q269 288 278.5 278.5Q288 269 288 256Q288 249 285.5 243.5Q283 238 279 233L215 169Q210 165 204.5 162.5Q199 160 192 160Q179 160 169.5 169.5Q160 179 160 192Q160 199 162.5 204.5Q165 210 169 215ZM233 745 169 809Q165 814 162.5 819.5Q160 825 160 832Q160 845 169.5 854.5Q179 864 192 864Q199 864 204.5 861.5Q210 859 215 855L279 791Q283 786 285.5 780.5Q288 775 288 768Q288 755 278.5 745.5Q269 736 256 736Q249 736 243.5 738.5Q238 741 233 745ZM768 288Q768 288 768 288Q768 288 768 288Q775 288 780.5 285.5Q786 283 791 279L855 215Q859 210 861.5 204.5Q864 199 864 192Q864 179 854.5 169.5Q845 160 832 160Q825 160 819.5 162.5Q814 165 809 169L745 233Q741 238 738.5 243.5Q736 249 736 256Q736 269 745.5 278.5Q755 288 768 288Q768 288 768 288Q768 288 768 288ZM791 745Q786 741 780.5 738.5Q775 736 768 736Q755 736 745.5 745.5Q736 755 736 768Q736 775 738.5 780.5Q741 786 745 791L809 855Q814 859 819.5 861.5Q825 864 832 864Q845 864 854.5 854.5Q864 845 864 832Q864 825 861.5 819.5Q859 814 855 809ZM192 512Q192 499 182.5 489.5Q173 480 160 480H64Q51 480 41.5 489.5Q32 499 32 512Q32 525 41.5 534.5Q51 544 64 544H160Q173 544 182.5 534.5Q192 525 192 512ZM512 832Q499 832 489.5 841.5Q480 851 480 864V960Q480 973 489.5 982.5Q499 992 512 992Q525 992 534.5 982.5Q544 973 544 960V864Q544 851 534.5 841.5Q525 832 512 832ZM960 480H864Q851 480 841.5 489.5Q832 499 832 512Q832 525 841.5 534.5Q851 544 864 544H960Q973 544 982.5 534.5Q992 525 992 512Q992 499 982.5 489.5Q973 480 960 480Z"/></symbol><symbol id="i-heartwarming" viewBox="0 0 1024 1024"><path d="M320 224V96Q320 83 329.5 73.5Q339 64 352 64Q365 64 374.5 73.5Q384 83 384 96V224Q384 237 374.5 246.5Q365 256 352 256Q339 256 329.5 246.5Q320 237 320 224ZM480 256Q493 256 502.5 246.5Q512 237 512 224V96Q512 83 502.5 73.5Q493 64 480 64Q467 64 457.5 73.5Q448 83 448 96V224Q448 237 457.5 246.5Q467 256 480 256ZM608 256Q621 256 630.5 246.5Q640 237 640 224V96Q640 83 630.5 73.5Q621 64 608 64Q595 64 585.5 73.5Q576 83 576 96V224Q576 237 585.5 246.5Q595 256 608 256ZM992 480V512Q992 576 948.5 622Q905 668 842 672Q825 719 797.5 759.5Q770 800 734 832H832Q845 832 854.5 841.5Q864 851 864 864Q864 877 854.5 886.5Q845 896 832 896H128Q115 896 105.5 886.5Q96 877 96 864Q96 851 105.5 841.5Q115 832 128 832H226Q196 805 172 773Q148 741 131 704.5Q114 668 105 627Q96 587 96 544V352Q96 339 105.5 329.5Q115 320 128 320H832Q898 320 945 367Q992 414 992 480ZM800 384H160V544Q160 591 173 635Q186 678 209.5 715Q233 752 266 782Q299 812 339 831L340 832H620Q660 812 693 782Q726 752 750 715Q774 678 787 635Q800 591 800 544ZM928 480Q928 449 910 424.5Q892 400 865 390H864V544Q864 560 862.5 575.5Q861 591 859 606V604Q889 595 908.5 569.5Q928 544 928 512Z"/></symbol><symbol id="i-horror" viewBox="0 0 1024 1024"><path d="M448 464Q448 484 434 498Q420 512 400 512Q380 512 366 498Q352 484 352 464Q352 444 366 430Q380 416 400 416Q420 416 434 430Q448 444 448 464ZM624 416Q604 416 590 430Q576 444 576 464Q576 484 590 498Q604 512 624 512Q644 512 658 498Q672 484 672 464Q672 444 658 430Q644 416 624 416ZM896 480V864Q896 864 896 864Q896 864 896 864Q896 877 886.5 886.5Q877 896 864 896Q858 896 853 894Q848 892 844 889L747 809L650 889Q645 892 640 894Q635 896 629 896Q624 896 618.5 894Q613 892 609 889L512 809L415 889Q411 892 405.5 894Q400 896 395 896Q389 896 383.5 894Q378 892 374 889L277 809L180 889Q176 892 171 894Q166 896 160 896Q147 896 137.5 886.5Q128 877 128 864Q128 864 128 864Q128 864 128 864V480Q128 400 158 331Q188 261 240.5 208.5Q293 156 363 126Q432 96 512 96Q592 96 661 126Q731 156 783.5 208.5Q836 261 866 331Q896 400 896 480ZM832 480Q832 414 807 355Q782 297 738.5 253.5Q695 210 637 185Q578 160 512 160Q446 160 387 185Q329 210 285.5 253.5Q242 297 217 355Q192 414 192 480V796L257 743Q261 740 266.5 738Q272 736 277 736Q283 736 288.5 738Q294 740 298 743L395 823L492 743Q496 740 501 738Q506 736 512 736Q518 736 523 738Q528 740 532 743L629 823L726 743Q731 740 736 738Q741 736 747 736Q752 736 757.5 738Q763 740 767 743L832 796Z"/></symbol><symbol id="i-inspiring" viewBox="0 0 1024 1024"><path d="M704 928Q704 941 694.5 950.5Q685 960 672 960H352Q339 960 329.5 950.5Q320 941 320 928Q320 915 329.5 905.5Q339 896 352 896H672Q685 896 694.5 905.5Q704 915 704 928ZM864 416Q864 416 864 416.5Q864 417 864 417Q864 459 855 498Q845 537 827.5 572.5Q810 608 785 638Q761 668 730 692L729 693Q718 702 711 715Q704 728 704 744V768Q704 795 685.5 813.5Q667 832 640 832H384Q357 832 338.5 813.5Q320 795 320 768V744Q320 729 313.5 715.5Q307 702 295 693Q264 669 239 639Q214 608 196.5 573Q179 538 170 499Q160 460 160 418Q160 346 186 283Q213 219 260 171Q307 123 369 94Q432 66 504 64Q505 64 507.5 64Q510 64 512 64Q585 64 649 92Q713 119 761 167Q809 215 836 279Q864 343 864 416Q864 416 864 416Q864 416 864 416ZM800 416Q800 416 800 416Q800 416 800 416Q800 356 777 304Q755 251 716 212Q677 173 624 151Q572 128 512 128Q510 128 508.5 128Q507 128 505 128Q447 129 395 153Q344 176 306 215.5Q268 255 246 307Q224 359 224 418Q224 486 254 544.5Q284 603 334 642L335 643Q357 660 370.5 686.5Q384 713 384 744Q384 744 384 744Q384 744 384 744V768H640V744Q640 713 653.5 686.5Q667 660 690 643Q740 603 770 544Q800 485 800 417Q800 417 800 416.5Q800 416 800 416ZM736 379Q722 307 671.5 256.5Q621 206 551 193L549 192Q548 192 546.5 192Q545 192 544 192Q531 192 521.5 201.5Q512 211 512 224Q512 236 519.5 245Q527 254 538 256H539Q588 264 626 302Q664 340 672 389Q674 401 683 408.5Q692 416 704 416Q704 416 704 416Q704 416 704 416Q705 416 706.5 416Q708 416 710 416H709Q721 414 728.5 405Q736 396 736 384Q736 383 736 381.5Q736 380 736 378Z"/></symbol><symbol id="i-laugh" viewBox="0 0 1024 1024"><path d="M512 96Q426 96 350 129Q274 161 217.5 217.5Q161 274 129 350Q96 426 96 512Q96 598 129 674Q161 750 217.5 806.5Q274 863 350 895Q426 928 512 928Q598 928 674 895Q750 863 806.5 806.5Q863 750 895 674Q928 598 928 512Q928 426 895 350Q862 274 806 218Q750 162 674 129Q598 96 512 96ZM512 864Q439 864 375 836Q311 809 263 761Q215 713 188 649Q160 585 160 512Q160 439 188 375Q215 311 263 263Q311 215 375 188Q439 160 512 160Q585 160 649 188Q713 215 761 263Q809 311 836 375Q864 439 864 512Q864 585 836 649Q809 713 761 761Q713 809 649 836Q585 864 512 864ZM320 432Q320 412 334 398Q348 384 368 384Q388 384 402 398Q416 412 416 432Q416 452 402 466Q388 480 368 480Q348 480 334 466Q320 452 320 432ZM704 432Q704 452 690 466Q676 480 656 480Q636 480 622 466Q608 452 608 432Q608 412 622 398Q636 384 656 384Q676 384 690 398Q704 412 704 432ZM700 624Q669 677 620 706.5Q571 736 512 736Q453 736 404 706.5Q355 677 324 624Q322 620 320.5 616Q319 612 319 607Q319 594 328.5 584.5Q338 575 351 575Q361 575 368.5 579.5Q376 584 380 592Q402 631 436 651.5Q470 672 512 672Q554 672 588 651.5Q622 631 644 592Q649 585 656 580.5Q663 576 672 576Q685 576 694.5 585.5Q704 595 704 608Q704 612 703 616.5Q702 621 700 624Z"/></symbol><symbol id="i-mindBending" viewBox="0 0 1024 1024"><path d="M992 576Q992 589 982.5 598.5Q973 608 960 608Q947 608 937.5 598.5Q928 589 928 576Q928 497 898 427Q868 357 815.5 304.5Q763 252 693 222Q624 192 544 192Q471 192 407 220Q343 247 295 295Q247 343 220 407Q192 471 192 544Q192 610 217 668Q242 727 285.5 770.5Q329 814 387 839Q446 864 512 864Q572 864 624 841Q676 819 715.5 779.5Q755 740 777 688Q800 636 800 576Q800 523 780 476Q760 430 725 395Q690 360 644 340Q597 320 544 320Q498 320 457 338Q416 355 385.5 385.5Q355 416 338 457Q320 498 320 544Q320 623 376.5 679.5Q433 736 512 736Q578 736 625 689Q672 642 672 576Q672 523 634.5 485.5Q597 448 544 448Q504 448 476 476Q448 504 448 544Q448 571 466.5 589.5Q485 608 512 608Q525 608 534.5 598.5Q544 589 544 576Q531 576 521.5 566.5Q512 557 512 544Q512 531 521.5 521.5Q531 512 544 512Q571 512 589.5 530.5Q608 549 608 576Q608 616 580 644Q552 672 512 672Q459 672 421.5 634.5Q384 597 384 544Q384 478 431 431Q478 384 544 384Q623 384 679.5 440.5Q736 497 736 576Q736 622 718 663Q701 704 670.5 734.5Q640 765 599 782Q558 800 512 800Q459 800 412 780Q366 760 331 725Q296 690 276 644Q256 597 256 544Q256 484 279 432Q301 380 340.5 340.5Q380 301 432 279Q484 256 544 256Q610 256 668 281Q727 306 770.5 349.5Q814 393 839 451Q864 510 864 576Q864 649 836 713Q809 777 761 825Q713 873 649 900Q585 928 512 928Q433 928 363 898Q293 868 240.5 815.5Q188 763 158 693Q128 624 128 544Q128 458 161 382Q194 306 250 250Q306 194 382 161Q458 128 544 128Q637 128 718 163Q800 199 860.5 259.5Q921 320 957 402Q992 483 992 576Z"/></symbol><symbol id="i-nostalgia" viewBox="0 0 1024 1024"><path d="M864 256H589L727 119Q731 114 733.5 108.5Q736 103 736 96Q736 83 726.5 73.5Q717 64 704 64Q697 64 691.5 66.5Q686 69 681 73L512 243L343 73Q338 69 332.5 66.5Q327 64 320 64Q307 64 297.5 73.5Q288 83 288 96Q288 103 290.5 108.5Q293 114 297 119L435 256H160Q133 256 114.5 274.5Q96 293 96 320V800Q96 827 114.5 845.5Q133 864 160 864H864Q891 864 909.5 845.5Q928 827 928 800V320Q928 293 909.5 274.5Q891 256 864 256ZM160 320H576V800H160ZM864 800H640V320H864ZM800 464Q800 484 786 498Q772 512 752 512Q732 512 718 498Q704 484 704 464Q704 444 718 430Q732 416 752 416Q772 416 786 430Q800 444 800 464ZM800 656Q800 676 786 690Q772 704 752 704Q732 704 718 690Q704 676 704 656Q704 636 718 622Q732 608 752 608Q772 608 786 622Q800 636 800 656Z"/></symbol><symbol id="i-photo" viewBox="0 0 1024 1024"><path d="M832 224H721L667 142Q662 136 655 132Q648 128 640 128H384Q376 128 369 132Q362 136 357 142L303 224H192Q152 224 124 252Q96 280 96 320V768Q96 808 124 836Q152 864 192 864H832Q872 864 900 836Q928 808 928 768V320Q928 280 900 252Q872 224 832 224ZM864 768Q864 781 854.5 790.5Q845 800 832 800H192Q179 800 169.5 790.5Q160 781 160 768V320Q160 307 169.5 297.5Q179 288 192 288H320Q320 288 320 288Q320 288 320 288Q328 288 335 284Q342 280 347 274L401 192H623L677 274Q682 280 689 284Q696 288 704 288Q704 288 704 288Q704 288 704 288H832Q845 288 854.5 297.5Q864 307 864 320ZM512 352Q439 352 387.5 403.5Q336 455 336 528Q336 601 387.5 652.5Q439 704 512 704Q585 704 636.5 652.5Q688 601 688 528Q688 455 636.5 403.5Q585 352 512 352ZM512 640Q466 640 433 607Q400 574 400 528Q400 482 433 449Q466 416 512 416Q558 416 591 449Q624 482 624 528Q624 574 591 607Q558 640 512 640Z"/></symbol><symbol id="i-play" viewBox="0 0 1024 1024"><path d="M930 458 353 105Q346 101 337.5 98.5Q329 96 320 96Q311 96 303 98Q295 100 288 104Q274 112 265 127Q256 142 256 159V865Q256 891 274.5 909.5Q293 928 320 928Q320 928 320 928Q320 928 320 928Q329 928 337.5 925.5Q346 923 354 918L353 919L930 566Q943 558 951.5 543.5Q960 529 960 512Q960 495 951.5 481Q943 467 930 458ZM320 864V160L895 512Z"/></symbol><symbol id="i-popcorn" viewBox="0 0 1024 1024"><path d="M918 297Q914 293 908.5 290.5Q903 288 896 288Q894 288 892.5 288.5Q891 289 889 289H890Q874 233 827 196.5Q780 160 720 160Q707 160 694.5 162Q682 164 671 167H672Q651 121 608 92.5Q565 64 512 64Q459 64 416 92.5Q373 121 352 166V167Q341 163 329 161.5Q317 160 304 160Q244 160 197.5 196Q151 232 135 287L134 289Q133 288 131.5 288Q130 288 128 288Q115 288 105.5 297.5Q96 307 96 320Q96 322 96 324Q96 326 97 328V327L219 847Q224 868 241.5 882Q259 896 281 896Q281 896 281 896Q281 896 281 896H743Q743 896 743 896Q743 896 743 896Q765 896 782.5 882Q800 868 805 847L927 327Q928 326 928 324Q928 322 928 320Q928 313 925.5 307Q923 301 918 297ZM304 224Q304 224 304 224Q304 224 304 224Q319 224 332 227.5Q345 231 357 237H356Q360 239 363.5 240Q367 241 371 241Q383 241 391.5 234Q400 227 403 216Q411 178 441.5 153Q472 128 512 128Q552 128 582.5 153Q613 178 621 215V216Q624 227 632.5 234Q641 241 653 241Q657 241 660.5 240Q664 239 668 237Q679 231 692.5 227.5Q706 224 720 224Q758 224 788 247Q818 270 828 305V306L674 350L536 295Q531 293 524.5 291.5Q518 290 512 290Q506 290 499.5 291.5Q493 293 488 295L350 350L196 306Q206 270 236 247Q266 224 304 224Q304 224 304 224Q304 224 304 224ZM281 832 172 366 323 409 379 832ZM580 832H444L387 404L512 354L637 404ZM743 832H645L701 409L852 366Z"/></symbol><symbol id="i-romantic" viewBox="0 0 1024 1024"><path d="M712 160Q650 160 598 185.5Q546 211 512 256Q478 211 426 185.5Q374 160 312 160Q261 160 216 180Q170 199 136.5 232.5Q103 266 84 312Q64 357 64 408Q64 513 129 605Q194 698 273.5 767.5Q353 837 422 879Q490 920 497 924Q500 926 504 927Q508 928 512 928Q516 928 520 927Q524 926 527 924Q534 920 602 879Q671 837 750.5 767.5Q830 698 895 605Q960 513 960 408Q960 357 940 312Q921 266 887.5 232.5Q854 199 808 180Q763 160 712 160ZM512 859Q485 843 421 801Q358 759 292.5 698.5Q227 638 178 563Q128 489 128 408Q128 332 182 278Q236 224 312 224Q370 224 416 253Q462 282 482 332Q486 341 494 346.5Q502 352 512 352Q522 352 530 346.5Q538 341 542 332Q562 282 608 253Q654 224 712 224Q788 224 842 278Q896 332 896 408Q896 488 846 563Q797 638 731.5 698.5Q666 759 603 801Q539 843 512 859Z"/></symbol><symbol id="i-shieldCheck" viewBox="0 0 1024 1024"><path d="M832 160H192Q165 160 146.5 178.5Q128 197 128 224V448Q128 527 145 591Q163 655 190 705Q217 755 250 793Q284 830 316 857Q385 913 443 935.5Q501 958 504 959Q506 959 508 959.5Q510 960 512 960Q514 960 516.5 959.5Q519 959 521 959Q524 958 581.5 935.5Q639 913 709 857Q741 830 774 793Q807 755 834 705Q861 655 879 591Q896 527 896 448V224Q896 197 877.5 178.5Q859 160 832 160ZM832 448Q832 504 822 554Q812 604 791.5 649Q771 694 740 733Q710 772 670 806Q636 834 597 856Q558 878 516 893L512 894Q467 879 428 856.5Q389 834 355 807H356Q315 774 285 734Q254 695 233.5 650Q213 605 202 555Q192 504 192 448V224H832ZM329 567Q325 562 322.5 556.5Q320 551 320 544Q320 531 329.5 521.5Q339 512 352 512Q359 512 364.5 514.5Q370 517 375 521L448 595L649 393Q654 389 659.5 386.5Q665 384 672 384Q685 384 694.5 393.5Q704 403 704 416Q704 423 701.5 428.5Q699 434 695 439L471 663Q466 667 460.5 669.5Q455 672 448 672Q441 672 435.5 669.5Q430 667 425 663Z"/></symbol><symbol id="i-suspense" viewBox="0 0 1024 1024"><path d="M512 160Q432 160 363 190Q293 220 240.5 272.5Q188 325 158 395Q128 464 128 544Q128 624 158 693Q188 763 240.5 815.5Q293 868 363 898Q432 928 512 928Q592 928 661 898Q731 868 783.5 815.5Q836 763 866 693Q896 624 896 544Q896 465 866 395Q836 325 783.5 272.5Q731 220 661 190Q592 160 512 160ZM512 864Q446 864 387 839Q329 814 285.5 770.5Q242 727 217 669Q192 610 192 544Q192 478 217 419Q242 361 285.5 317.5Q329 274 387 249Q446 224 512 224Q578 224 637 249Q695 274 738.5 317.5Q782 361 807 419Q832 478 832 544Q832 610 807 668Q782 727 738.5 770.5Q695 814 637 839Q578 864 512 864ZM695 361Q699 366 701.5 371.5Q704 377 704 384Q704 391 701.5 396.5Q699 402 695 407L535 567Q530 571 524.5 573.5Q519 576 512 576Q499 576 489.5 566.5Q480 557 480 544Q480 537 482.5 531.5Q485 526 489 521L649 361Q654 357 659.5 354.5Q665 352 672 352Q679 352 684.5 354.5Q690 357 695 361ZM384 64Q384 51 393.5 41.5Q403 32 416 32H608Q621 32 630.5 41.5Q640 51 640 64Q640 77 630.5 86.5Q621 96 608 96H416Q403 96 393.5 86.5Q384 77 384 64Z"/></symbol><symbol id="i-translate" viewBox="0 0 1024 1024"><path d="M989 850 765 402Q761 394 753 389Q745 384 736 384Q727 384 719 389Q711 394 707 401V402L621 575Q567 572 519 554.5Q471 537 431 507L432 508Q479 458 508 394Q537 330 543 257V256H640Q653 256 662.5 246.5Q672 237 672 224Q672 211 662.5 201.5Q653 192 640 192H416V128Q416 115 406.5 105.5Q397 96 384 96Q371 96 361.5 105.5Q352 115 352 128V192H128Q115 192 105.5 201.5Q96 211 96 224Q96 237 105.5 246.5Q115 256 128 256H479Q473 317 448 370.5Q423 424 384 466V465Q359 440 340 409Q321 378 309 344L308 341Q305 332 296.5 326Q288 320 278 320Q264 320 255 329Q246 338 246 352Q246 355 246.5 357.5Q247 360 248 363Q263 405 285.5 441.5Q308 478 336 508Q293 540 240 558Q187 576 129 576Q128 576 128 576Q128 576 128 576Q115 576 105.5 585.5Q96 595 96 608Q96 621 105.5 630.5Q115 640 128 640Q128 640 128 640Q128 640 128 640Q201 640 266.5 616.5Q332 593 385 551L384 552Q427 585 478.5 607Q530 629 588 637H590L483 850Q482 853 481 856.5Q480 860 480 864Q480 877 489.5 886.5Q499 896 512 896Q521 896 529 891Q537 886 541 879V878L596 768H876L931 878Q935 886 943 891Q951 896 960 896Q960 896 960 896Q960 896 960 896Q973 896 982.5 886.5Q992 877 992 864Q992 860 991 856.5Q990 853 989 849V850ZM628 704 736 488 844 704Z"/></symbol><symbol id="i-unwind" viewBox="0 0 1024 1024"><path d="M991 192Q990 179 981.5 170.5Q973 162 961 161H960Q883 157 814 166Q745 175 687.5 197Q630 219 586 253Q543 286 516 330Q480 389 480 457.5Q480 526 515 593Q496 616 481.5 643Q467 670 459 699L458 701L393 636Q417 587 416 537.5Q415 488 389 446Q370 413 337 388Q305 364 263 347.5Q221 331 171 325Q120 318 63 321Q51 322 42.5 330.5Q34 339 33 351Q30 408 37 458Q44 509 60 551Q76 593 101 625Q126 657 158 677Q179 690 203 697Q227 704 254 704Q280 704 304 698Q328 692 349 681H348L448 781V896Q448 909 457.5 918.5Q467 928 480 928Q493 928 502.5 918.5Q512 909 512 896V778Q512 778 512 778Q512 778 512 777Q512 738 525 702Q538 666 561 638Q590 653 624 662Q658 671 694 672Q694 672 694.5 672Q695 672 695 672Q730 672 762.5 662.5Q795 653 823 636H822Q866 609 899 566Q933 522 955 464.5Q977 407 986 338Q995 269 991 192ZM191 622Q145 595 120 532Q95 469 96 384Q181 383 244 408Q307 433 334 479Q349 503 351.5 530.5Q354 558 344 587L247 489Q242 485 236.5 483Q231 481 225 481Q211 481 202 490Q193 499 193 513Q193 519 195 524.5Q197 530 201 535L299 632Q270 642 242.5 639.5Q215 637 191 622ZM788 582Q748 606 702 608Q656 610 608 590L823 375Q827 370 829 364.5Q831 359 831 353Q831 339 822 330Q813 321 799 321Q793 321 787.5 323Q782 325 777 329L563 544Q542 496 544 450Q546 404 571 363Q592 329 626 302Q661 276 707 258Q753 240 808 231Q864 223 928 224Q929 288 921 344Q912 399 894 445Q876 491 850 526Q823 561 788 582Z"/></symbol><symbol id="i-userCircleDashed" viewBox="0 0 1024 1024"><path d="M385 148Q385 146 384.5 144Q384 142 384 140Q384 129 391 120.5Q398 112 408 109Q431 103 457.5 99.5Q484 96 512 96Q540 96 566.5 99.5Q593 103 619 110L616 109Q626 112 633 120.5Q640 129 640 140Q640 153 630.5 162.5Q621 172 608 172Q608 172 608 172Q608 172 608 172Q606 172 604 172Q602 172 600 171Q580 166 557.5 163Q535 160 512 160Q489 160 466 163Q443 166 422 172L424 171Q422 172 420 172Q418 172 416 172Q405 172 396.5 165.5Q388 159 385 148ZM133 440Q135 441 137.5 441Q140 441 142 441Q153 441 161.5 434.5Q170 428 173 418Q185 373 207.5 334.5Q230 296 261 265Q265 261 267 255.5Q269 250 269 244Q269 231 259.5 221.5Q250 212 237 212Q231 212 225 214.5Q219 217 215 221Q179 257 152.5 302Q126 347 112 398L111 401Q111 402 110.5 404.5Q110 407 110 409Q110 420 116.5 428.5Q123 437 133 440ZM600 853Q580 858 557.5 861Q535 864 512 864Q489 864 466 861Q443 858 422 852L424 853Q422 852 420 852Q418 852 416 852Q403 852 393.5 861.5Q384 871 384 884Q384 895 391 903.5Q398 912 408 915Q431 921 457.5 924.5Q484 928 512 928Q540 928 566.5 924.5Q593 921 619 914L616 915Q626 912 633 903.5Q640 895 640 884Q640 871 630.5 861.5Q621 852 608 852Q606 852 604 852Q602 852 600 853ZM851 418Q854 428 862.5 434.5Q871 441 882 441Q895 441 904.5 431.5Q914 422 914 409Q914 407 913.5 405Q913 403 913 400V401Q898 348 871.5 302.5Q845 257 809 221Q804 216 798 213.5Q792 211 786 211Q772 211 763 220Q754 229 754 243Q754 249 756.5 255Q759 261 763 266Q794 296 816 334Q838 372 851 415V418ZM913 623Q896 683 865 732.5Q834 782 791 821H790Q786 825 780.5 827Q775 829 769 829Q760 829 752 824.5Q744 820 740 812Q708 749 647 710.5Q586 672 512 672Q438 672 377 710.5Q316 749 284 811V812Q280 820 272 824.5Q264 829 255 829Q249 829 243.5 827Q238 825 234 821Q191 782 159.5 732.5Q128 683 112 626L111 623Q111 621 110.5 619Q110 617 110 615Q110 602 119.5 592.5Q129 583 142 583Q153 583 161.5 589.5Q170 596 173 606Q184 647 203.5 682Q223 717 249 746Q276 707 312 678Q348 649 391 631H393Q360 604 340 565Q320 526 320 480Q320 400 376 344Q432 288 512 288Q591 288 647.5 344Q704 400 704 480Q704 526 684 565Q664 604 631 630V631Q675 649 711.5 678Q748 707 774 745L775 746Q801 717 820 682Q839 647 850 609L851 606Q854 596 862.5 589.5Q871 583 882 583Q895 583 904.5 592.5Q914 602 914 615Q914 617 913.5 619Q913 621 913 624V623ZM512 608Q565 608 602.5 570.5Q640 533 640 480Q640 427 602.5 389.5Q565 352 512 352Q459 352 421.5 389.5Q384 427 384 480Q384 533 421.5 570.5Q459 608 512 608Z"/></symbol><symbol id="i-x" viewBox="0 0 1024 1024"><path d="M823 777Q827 782 829.5 787.5Q832 793 832 800Q832 813 822.5 822.5Q813 832 800 832Q793 832 787.5 829.5Q782 827 777 823L512 557L247 823Q242 827 236.5 829.5Q231 832 224 832Q211 832 201.5 822.5Q192 813 192 800Q192 793 194.5 787.5Q197 782 201 777L467 512L201 247Q197 242 194.5 236.5Q192 231 192 224Q192 211 201.5 201.5Q211 192 224 192Q231 192 236.5 194.5Q242 197 247 201L512 467L777 201Q782 197 787.5 194.5Q793 192 800 192Q813 192 822.5 201.5Q832 211 832 224Q832 231 829.5 236.5Q827 242 823 247L557 512Z"/></symbol></defs></svg>
+<a class="skip" href="#main">Przejdź do treści</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="/pl/" aria-label="Moodcorn"><img src="/logo.svg" width="32" height="32" alt=""><span class="word">Mood<b>corn</b></span></a>
+    <nav class="links" aria-label="Menu">
+      <a href="#features">Funkcje</a>
+      <a href="#moods">Nastroje</a>
+      <a href="#lists">Listy</a>
+      <a class="nav-try" href="/app/">Wypróbuj</a>
+    </nav>
+    <div class="tools">
+      <div class="styles" role="group" aria-label="Wygląd" id="styles"><button type="button" class="sty" data-style="cinema" aria-pressed="false" title="Kino"><span class="sw" aria-hidden="true"></span><span class="lbl">Kino</span></button><button type="button" class="sty" data-style="clean" aria-pressed="false" title="Prosty"><span class="sw" aria-hidden="true"></span><span class="lbl">Prosty</span></button><button type="button" class="sty" data-style="sweet" aria-pressed="false" title="Słodki"><span class="sw" aria-hidden="true"></span><span class="lbl">Słodki</span></button></div>
+      <button type="button" class="icon-btn" id="modeBtn" aria-label="Jasny / ciemny motyw" title="Jasny / ciemny motyw">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <details class="langs"><summary aria-label="Język">PL</summary><ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/pl/" hreflang="pl" lang="pl" aria-current="true">Polski</a></li><li><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li></ul></details>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap grid">
+      <div class="copy">
+        <span class="kicker">Za darmo · Bez konta · Języki: 9</span>
+        <h1>Nie 14 minut przewijania. Jedno zdanie.</h1>
+        <p class="lead">Powiedz Mısırowi, jak się czujesz, a on znajdzie film lub serial na dzisiejszy wieczór spośród 1 900+ starannie wybranych tytułów.</p>
+        <p class="hook">Przeciętnie wybór tego, co obejrzeć, zajmuje 14 minut. <cite>(Badanie Gracenote, 2025)</cite></p>
+        <div class="btns">
+          <a class="btn primary big" href="/app/"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-play"/></svg>Wypróbuj od razu w przeglądarce</a>
+        </div>
+        <p class="note"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-checkCircle"/></svg><span>Bez pobierania i rejestracji: otwiera się od razu w przeglądarce.</span></p>
+        <p class="note"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-androidLogo"/></svg><span>Android: wkrótce w Google Play.</span></p>
+        <ul class="stats"><li>Filmy i seriale: 1 900+</li><li>Nastroje: 13</li><li>Tematy: 64</li><li>Języki: 9</li></ul>
+      </div>
+      <div class="demo">
+        <div class="device">
+          <div class="screen" id="screen">
+            <a class="poster" id="demoPoster" href="/app/" aria-describedby="demoHint" data-frame-title="Aplikacja Moodcorn (demo na żywo)">
+              <span class="pbrand" aria-hidden="true">Mood<b>corn</b></span>
+              <span class="pbubble">Cześć! Jestem Mısır. Jak chcesz się dziś czuć wieczorem?</span>
+              <span class="pmisir" data-misir="happy" aria-hidden="true"></span>
+              <span class="ptap"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-handTap"/></svg>Dotknij i wypróbuj</span>
+            </a>
+            <div class="loading" aria-live="polite"><span class="lmisir" data-misir="excited" aria-hidden="true"></span>Mısır się szykuje…</div>
+          </div>
+        </div>
+        <p class="demo-hint" id="demoHint"><span class="d-desk">Prawdziwa aplikacja otwiera się w tej ramce.</span><span class="d-mob">Aplikacja otwiera się na pełnym ekranie.</span> Wersja internetowa ma wszystko poza funkcją „Pokaż Mısırowi”, która jest tylko w aplikacji na Androida.</p>
+        <div class="demo-ctl">
+          <a class="btn ghost" href="/app/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrowSquareOut"/></svg>Otwórz w nowej karcie</a>
+          <button type="button" class="btn ghost" id="demoClose"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-x"/></svg>Zamknij</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="features">
+    <div class="wrap feat">
+      <div class="reveal">
+        <span class="eyebrow">Serce Moodcorn</span>
+        <h2>Napisz do Mısıra własnymi słowami</h2>
+        <p class="sub">Opisz swój wieczór tak, jak opowiedziałoby się go komuś bliskiemu. Mısır wychwyci nastrój, gatunek, długość, towarzystwo, kraj i to, czego wolisz uniknąć, a potem pokaże, co zrozumiał. Jeśli coś się nie zgadza, poprawisz to jednym dotknięciem.</p>
+        <ul class="examples"><li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chatCircleText"/></svg><span>“koreański serial, przy którym nie będę płakać”</span></li><li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chatCircleText"/></svg><span>“mam godzinę, rozbaw mnie”</span></li><li><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-chatCircleText"/></svg><span>“coś zakręcającego w głowie jak Interstellar, bez horroru”</span></li></ul>
+        <div class="noai"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-shieldCheck"/></svg><div><strong>Bez generatywnej AI</strong><p>Mısır rozumie to, co piszesz, według jasnych reguł i niczego nie zmyśla. To, co wpiszesz, nie trafia na żaden serwer.</p></div></div>
+      </div>
+      <div class="shots reveal"><figure class="shot"><img src="/assets/shots/smart.webp" width="390" height="844" loading="lazy" decoding="async" alt="Napisz do Mısıra: prośba o śmieszny, romantyczny film krótszy niż dwie godziny i znalezione propozycje"></figure></div>
+    </div>
+  </section>
+
+  <section class="block" id="moods">
+    <div class="wrap feat rev">
+      <div class="shots reveal"><figure class="shot"><img src="/assets/shots/moods.webp" width="390" height="844" loading="lazy" decoding="async" alt="Wybór nastroju w aplikacji Moodcorn: 13 nastrojów w 5 grupach"></figure></div>
+      <div class="reveal">
+        <span class="eyebrow">Wybierz według nastroju</span>
+        <h2>Wybierz maksymalnie dwa z 13 nastrojów</h2>
+        <p class="sub">Wybierz, jak chcesz się poczuć: od śmiechu do rozpuku po dobry płacz. Wybierz dwa, a Mısır umieści na górze tytuły pasujące do obu. Każdy nastrój poniżej otwiera krótką listę naszych najlepszych propozycji.</p>
+        <div class="moods">
+          <div class="mascot-side">
+            <div class="bubble" id="moodBubble" aria-live="polite" data-default="Najedź na nastrój i zobacz, jak reaguję!">Najedź na nastrój i zobacz, jak reaguję!</div>
+            <div class="mid" id="moodMisir" data-misir="happy" aria-hidden="true"></div>
+          </div>
+          <div><div class="mgroup"><h3>Radość</h3><ul class="chips"><li><a class="chip" href="/pl/nastroj/dobry-humor/" data-face="happy"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-happy"/></svg><span data-m>Dobry humor</span></a></li><li><a class="chip" href="/pl/nastroj/smieszne/" data-face="laughing"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-laugh"/></svg><span data-m>Śmiech</span></a></li><li><a class="chip" href="/pl/nastroj/cieplo-na-sercu/" data-face="loving"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-heartwarming"/></svg><span data-m>Ciepło na sercu</span></a></li></ul></div><div class="mgroup"><h3>Uczucia</h3><ul class="chips"><li><a class="chip" href="/pl/nastroj/wzruszajace/" data-face="teary"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-cry"/></svg><span data-m>Na łzy</span></a></li><li><a class="chip" href="/pl/nastroj/romantyczne/" data-face="loving"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-romantic"/></svg><span data-m>Romantycznie</span></a></li><li><a class="chip" href="/pl/nastroj/nostalgiczne/" data-face="calm"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-nostalgia"/></svg><span data-m>Nostalgia</span></a></li></ul></div><div class="mgroup"><h3>Dreszczyk</h3><ul class="chips"><li><a class="chip" href="/pl/nastroj/adrenalina/" data-face="excited"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-adrenaline"/></svg><span data-m>Adrenalina</span></a></li><li><a class="chip" href="/pl/nastroj/przygodowe/" data-face="excited"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-adventure"/></svg><span data-m>Przygoda</span></a></li><li><a class="chip" href="/pl/nastroj/trzymajace-w-napieciu/" data-face="scared"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-suspense"/></svg><span data-m>Napięcie</span></a></li><li><a class="chip" href="/pl/nastroj/dreszcze/" data-face="scared"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-horror"/></svg><span data-m>Dreszcze</span></a></li></ul></div><div class="mgroup"><h3>Umysł</h3><ul class="chips"><li><a class="chip" href="/pl/nastroj/zagwozdki/" data-face="thinking"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-mindBending"/></svg><span data-m>Zagwozdka</span></a></li><li><a class="chip" href="/pl/nastroj/inspirujace/" data-face="inspired"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-inspiring"/></svg><span data-m>Inspiracja</span></a></li></ul></div><div class="mgroup"><h3>Spokój</h3><ul class="chips"><li><a class="chip" href="/pl/nastroj/na-odprezenie/" data-face="calm"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-unwind"/></svg><span data-m>Odprężenie</span></a></li></ul></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="why">
+    <div class="wrap feat">
+      <div class="reveal">
+        <span class="eyebrow">Każda propozycja się tłumaczy</span>
+        <h2>Dowiedz się dlaczego, zanim wciśniesz play</h2>
+        <p class="sub">Przy każdej propozycji zobaczysz, jak pasuje do twojego nastroju, naszą własną ocenę Moodcorn i uzasadnienie w jednym zdaniu. Otwórz tytuł, by przeczytać opis bez spoilerów, obsadę i godzinę zakończenia, jeśli zaczniesz teraz.</p>
+      </div>
+      <div class="shots two reveal"><figure class="shot"><img src="/assets/shots/results.webp" width="390" height="844" loading="lazy" decoding="async" alt="Propozycje na nastrój „Ciepło na sercu”, każda z dopasowaniem do nastroju i uzasadnieniem"></figure><figure class="shot"><img src="/assets/shots/detail.webp" width="390" height="844" loading="lazy" decoding="async" alt="Strona tytułu w Moodcorn z powodem propozycji, dopasowaniem do nastroju i opisem bez spoilerów"></figure></div>
+    </div>
+  </section>
+
+  <section class="block" id="together">
+    <div class="wrap feat rev">
+      <div class="shots reveal"><figure class="shot"><img src="/assets/shots/together.webp" width="390" height="844" loading="lazy" decoding="async" alt="Wspólne oglądanie w Moodcorn: na jednym telefonie albo z kimś z daleka"></figure></div>
+      <div class="reveal">
+        <span class="eyebrow">Oglądajcie razem, nawet z daleka</span>
+        <h2>Wyślij link i wybierzcie razem</h2>
+        <p class="sub">Dziś nie siedzicie na tej samej kanapie? Wybierz nastrój i wyślij link. Druga osoba też wybiera, a Mısır znajduje to, co pasuje wam obojgu. Bez konta, bez pobierania. Na jednym telefonie od dwóch do czterech osób może wybierać po kolei w tajemnicy.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="foryou">
+    <div class="wrap feat">
+      <div class="reveal">
+        <span class="eyebrow">Dla ciebie</span>
+        <h2>Półki, kolekcje i serie filmowe</h2>
+        <p class="sub">Wybór dnia od Mısıra, tematy tygodnia, półka z łatwymi tytułami na zmęczone wieczory, gotowe kolekcje (w sumie 4) i serie filmowe w kolejności oglądania (w sumie 78). Wskaż pięć ulubionych filmów, a Mısır znajdzie podobne.</p>
+        <a class="arrow-link" href="/pl/kolekcje/">Przeglądaj kolekcje i serie filmowe<svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrowRight"/></svg></a>
+      </div>
+      <div class="shots reveal"><figure class="shot"><img src="/assets/shots/foryou.webp" width="390" height="844" loading="lazy" decoding="async" alt="Zakładka Dla ciebie w Moodcorn z półkami tematów tygodnia"></figure></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap cards3 reveal">
+      <article class="card"><span class="cicon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-photo"/></svg></span><span class="badge">W aplikacji na Androida</span><h3>Pokaż Mısırowi</h3><p>Zrób zdjęcie pokoju, deszczu za oknem albo swojego kota. Mısır odczyta scenę na twoim telefonie i wybierze film do tego zdjęcia. Zdjęcia nie są zapisywane ani wysyłane.</p></article>
+      <article class="card"><span class="cicon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-translate"/></svg></span><h3>Aplikacja w 9 językach, także „Napisz do Mısıra”</h3><p>Wszystko działa w każdym języku, nawet to, jak Mısır rozumie, co piszesz.</p><ul class="langlist"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li></ul></article>
+      <article class="card"><span class="cicon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-popcorn"/></svg></span><h3>W aplikacji znajdziesz też</h3><ul class="more"><li>Rzut kością</li><li>Przesuwanie kart</li><li>Wybór przekąski</li><li>Moja lista</li><li>Dziennik nastrojów</li><li>Karty do udostępniania</li><li>Odznaki</li></ul></article>
+    </div>
+  </section>
+
+  <section class="block alt" id="privacy">
+    <div class="wrap reveal">
+      <p class="trust">Bez konta. Twoje dane zostają na twoim urządzeniu. Podstawowe funkcje zawsze są za darmo.</p>
+      <ul class="privacy"><li><span class="pico"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-userCircleDashed"/></svg></span><strong>Bez konta</strong><p>Bez rejestracji. Twoje imię, lista i ustawienia zostają na twoim urządzeniu.</p></li><li><span class="pico"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-cameraSlash"/></svg></span><strong>Zdjęcia zostają w telefonie</strong><p>„Pokaż Mısırowi” analizuje zdjęcia na twoim telefonie. Nie są zapisywane ani wysyłane, a nikt nie jest rozpoznawany.</p></li><li><span class="pico"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-gift"/></svg></span><strong>Z natury za darmo</strong><p>Wybieranie według nastroju, pisanie do Mısıra i wspólne oglądanie zawsze będą za darmo.</p></li></ul>
+      <a class="arrow-link" href="/privacy.html#pl">Przeczytaj pełną politykę prywatności<svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrowRight"/></svg></a>
+    </div>
+  </section>
+
+  <section class="block" id="lists">
+    <div class="wrap reveal">
+      <h2>Przeglądaj listy</h2>
+      <p class="sub">Jeszcze nie chcesz otwierać aplikacji? Zacznij od listy: według nastroju, według tematu albo całej serii filmowej w dobrej kolejności.</p>
+      <ul class="browse"><li><a href="/pl/nastroje/">Filmy i seriale według nastroju<svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrowRight"/></svg></a></li><li><a href="/pl/tematy/">Filmy i seriale według tematu<svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrowRight"/></svg></a></li><li><a href="/pl/kolekcje/">Kolekcje i serie filmowe<svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrowRight"/></svg></a></li></ul>
+    </div>
+  </section>
+
+  <section class="block" id="try" style="padding-top:0">
+    <div class="wrap">
+      <div class="final reveal">
+        <div class="mid" data-misir="loving" aria-hidden="true"></div>
+        <h2>Film na dziś wieczór dzieli cię od jednego zdania</h2>
+        <div class="btns"><a class="btn primary big" href="/app/"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-play"/></svg>Wypróbuj od razu w przeglądarce</a></div>
+        <p class="note"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-checkCircle"/></svg><span>Bez pobierania i rejestracji: otwiera się od razu w przeglądarce.</span></p>
+      </div>
+      <div class="test reveal" id="test">
+        <span class="ticon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-androidLogo"/></svg></span>
+        <div>
+          <h2>Wypróbuj aplikację na Androida przed wszystkimi</h2>
+          <p>Aplikacja na Androida jest w testach zamkniętych. Jeśli masz telefon z Androidem i adres Gmail, dołącz do grupy testowej, miej aplikację na telefonie przez 14 dni i napisz nam, co o niej myślisz.</p>
+          <p class="mail">Pytania lub pomysły: <a href="mailto:moodcorn.app@gmail.com">moodcorn.app@gmail.com</a></p>
+        </div>
+        <a class="btn ghost" href="https://groups.google.com/g/moodcorn-testers" target="_blank" rel="noopener">Dołącz do grupy testowej<svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrowSquareOut"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap row">
+    <span>© 2026 Moodcorn · Z miłością od Mısıra</span>
+    <nav aria-label="Footer">
+      <a href="/app/">Wypróbuj</a>
+      <a href="/pl/nastroje/">Nastroje</a><a href="/pl/tematy/">Tematy</a><a href="/pl/kolekcje/">Kolekcje</a>
+      <a href="/privacy.html#pl">Polityka prywatności</a>
+      <a href="mailto:moodcorn.app@gmail.com">Kontakt</a>
+    </nav>
+    <ul class="flangs"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li></ul>
+  </div>
+</footer>
+
+<script>
+const root = document.documentElement;
+root.classList.add('js');
+const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* ---------- Mısır: uygulamadaki çizimin (lib/widgets/misir_mascot.dart) SVG ikizi ---------- */
+const MI = { yellow: '#F2C14E', cream: '#FFF3D6', shade: '#F0DAA8', ink: '#16121A', edge: '#E3C98A', blue: '#8FD0F0', blush: '#F59AA6', rose: '#E0526A', gold: '#F4B840' };
+const CLOUD = [[50,50,19],[50,32,12.5],[36.5,37,11.5],[63.5,37,11.5],[30.5,50,11.5],[69.5,50,11.5],[38,61,11],[62,61,11]]
+  .map(([x, y, r]) => [50 + (x - 50) * 1.04, 50 + (y - 50) * 1.04 - 4, r * 1.04]);
+const n2 = (v) => Math.round(v * 100) / 100;
+const cloud = (dx = 0, dy = 0, g = 0) => CLOUD.map(([x, y, r]) => `<circle cx="${n2(x + dx)}" cy="${n2(y + dy)}" r="${n2(r + g)}"/>`).join('');
+const C = (x, y, r, c) => `<circle cx="${n2(x)}" cy="${n2(y)}" r="${n2(r)}" fill="${c}"/>`;
+const E = (x, y, rx, ry, c, rot) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${c}"${rot ? ` transform="rotate(${rot} ${x} ${y})"` : ''}/>`;
+const P = (d, w, c = MI.ink) => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const Q = (a, c, b, w) => P(`M${n2(a[0])},${n2(a[1])} Q${n2(c[0])},${n2(c[1])} ${n2(b[0])},${n2(b[1])}`, w);
+const LN = (x0, y0, x1, y1, w) => P(`M${n2(x0)},${n2(y0)} L${n2(x1)},${n2(y1)}`, w);
+const LX = 41.5, RX = 58.5, EY = 44.5;
+function dots(r, blink, dx = 0, dy = 0) {
+  let o = '';
+  for (const x of [LX, RX]) {
+    if (blink) { o += LN(x + dx - 3.4, EY + dy, x + dx + 3.4, EY + dy, 2.6); continue; }
+    o += C(x + dx, EY + dy, r, MI.ink) + C(x + dx + r * .32, EY + dy - r * .34, r * .3, '#fff');
+  }
+  return o;
+}
+const closedEyes = (smiling, depth = 5) => [LX, RX].map((x) => smiling ? Q([x - 3.8, 46.2], [x, 40.6], [x + 3.8, 46.2], 3) : Q([x - 3.9, 44.2], [x, 44.2 + depth], [x + 3.9, 44.2], 3)).join('');
+const brow = (a, b, bend = 0, w = 1.7) => Q(a, [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2 - bend], b, w);
+const brows = (y, bend = 1.6) => [LX, RX].map((x) => brow([x - 4.5, y], [x + 4.5, y], bend)).join('');
+const smile = () => Q([43.5, 53.5], [50, 59.2], [56.5, 53.5], 3.1);
+function mouth(id, top = 51.5, bottom = 64.5, hw = 7.5) {
+  const s = hw - 1.5, d = `M${50 - hw},${top} L${50 + hw},${top} Q${50 + s},${bottom} 50,${bottom} Q${50 - s},${bottom} ${50 - hw},${top} Z`;
+  return `<clipPath id="${id}m"><path d="${d}"/></clipPath><path d="${d}" fill="${MI.ink}"/><g clip-path="url(#${id}m)">${E(50, bottom - .7, 5, 3.4, '#F27A8A')}</g>`;
+}
+const heart = (x, y, s, c) => `<path fill="${c}" d="M${n2(x)},${n2(y + s * .55)} C${n2(x - s * 1.2)},${n2(y - s * .2)} ${n2(x - s * .5)},${n2(y - s)} ${n2(x)},${n2(y - s * .35)} C${n2(x + s * .5)},${n2(y - s)} ${n2(x + s * 1.2)},${n2(y - s * .2)} ${n2(x)},${n2(y + s * .55)} Z"/>`;
+function star(x, y, o, c) {
+  let d = '';
+  for (let i = 0; i < 8; i++) { const r = i % 2 ? o * .38 : o, a = -Math.PI / 2 + i * Math.PI / 4; d += (i ? 'L' : 'M') + n2(x + Math.cos(a) * r) + ',' + n2(y + Math.sin(a) * r); }
+  return `<path fill="${c}" d="${d}Z"/>`;
+}
+function faceSvg(f, blink, id) {
+  switch (f) {
+    case 'laughing': return closedEyes(true) + mouth(id) + brows(36.4, 2.0);
+    case 'loving': return heart(LX, EY, 4.3, MI.rose) + heart(RX, EY, 4.3, MI.rose) + Q([44.5, 53.8], [50, 58.2], [55.5, 53.8], 3.0) + brows(37.6, 1.8)
+      + heart(81, 24, 3.4, MI.blush) + heart(86, 36, 2.0, MI.blush);
+    case 'teary': return dots(3.6, blink, 0, .4) + Q([44, 58.3], [50, 53.2], [56, 58.3], 3.0)
+      + brow([LX - 5.2, 40.6], [LX + 4.4, 37.4], 0, 1.9) + brow([RX + 5.2, 40.6], [RX - 4.4, 37.4], 0, 1.9)
+      + `<path fill="${MI.blue}" d="M45.2,47.3 L42.8,51.3 L47.6,51.3 Z"/>` + C(45.2, 52.5, 2.5, MI.blue) + C(44.5, 52.1, .7, '#fff');
+    case 'excited': return dots(4.8, blink) + (blink ? '' : C(LX - 1.5, EY + 1.8, .9, '#fff') + C(RX - 1.5, EY + 1.8, .9, '#fff'))
+      + mouth(id, 52.2, 63.2, 6.5) + brows(35.8, 2.2) + star(82, 20, 5.5, MI.gold) + star(17, 30, 3.4, MI.gold);
+    case 'scared': return (blink ? dots(4.5, false) : C(LX, EY, 4.5, MI.ink) + C(LX + 1.4, EY - 1.5, 1.4, '#fff') + C(RX, EY, 4.5, MI.ink) + C(RX + 1.4, EY - 1.5, 1.4, '#fff'))
+      + E(50, 57.6, 2.4, 3.5, MI.ink) + brow([LX - 5, 38.2], [LX + 4.6, 34.8], 0, 1.9) + brow([RX + 5, 38.2], [RX - 4.6, 34.8], 0, 1.9)
+      + `<path fill="${MI.blue}" d="M70,31 L67.6,35 L72.4,35 Z"/>` + C(70, 36, 2.4, MI.blue);
+    case 'thinking': return dots(3.4, blink, 1.3, -1.0) + LN(45.5, 57.4, 54.5, 55.4, 2.9) + brow([LX - 4.6, 39.4], [LX + 4.2, 39.8], 0, 1.9) + brow([RX - 4.2, 36.4], [RX + 4.6, 35.0], .6, 1.9);
+    case 'calm': return closedEyes(false, 3.6) + Q([45.5, 53.6], [50, 57.2], [54.5, 53.6], 2.8) + brows(39.0, .6);
+    case 'inspired': return (blink ? dots(3.6, true) : star(LX, EY, 5.4, MI.ink) + C(LX - 1, EY - 1, 1, '#fff') + star(RX, EY, 5.4, MI.ink) + C(RX - 1, EY - 1, 1, '#fff'))
+      + smile() + brows(37.2, 2.0) + star(82, 18, 5.5, MI.gold) + star(17, 26, 3.6, MI.gold);
+    default: return dots(3.6, blink) + smile() + brows(38.6);
+  }
+}
+let misirN = 0;
+function misirSvg(face, blink) {
+  const id = 'ms' + (++misirN), st = root.dataset.style, light = root.dataset.mode === 'light';
+  const plain = st === 'clean', cin = st === 'cinema', sweet = st === 'sweet';
+  let o = `<svg viewBox="9 0 82 82" width="100%" height="100%" overflow="visible" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">`;
+  o += `<rect x="33" y="68" width="34" height="9" rx="4.5" fill="${plain ? MI.shade : MI.yellow}"/>`;
+  if (light && !cin) o += `<g fill="${MI.edge}">${cloud(0, 0, 1.15)}</g>`;
+  if (plain) o += `<g fill="${MI.cream}">${cloud()}</g>`;
+  else o += `<clipPath id="${id}c">${cloud()}</clipPath><g fill="${cin ? '#EAD29A' : '#F5DCA6'}">${cloud()}</g><g clip-path="url(#${id}c)" fill="${MI.cream}">${cloud(0, -3.2)}</g>`;
+  if (cin) o += `<mask id="${id}r" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100"><g fill="#fff">${cloud()}</g><g fill="#000">${cloud(1.3, 1.6)}</g></mask><rect width="100" height="100" fill="${MI.yellow}" fill-opacity=".95" mask="url(#${id}r)"/>`;
+  if (!plain) {
+    const [cx, cy, r] = CLOUD[2]; let d = '';
+    for (let a = 200; a < 262; a += 3) d += (a === 200 ? 'M' : 'L') + n2(cx + (r - 3.2) * Math.cos(a * Math.PI / 180)) + ',' + n2(cy + (r - 3.2) * Math.sin(a * Math.PI / 180));
+    o += P(d, 1.9, 'rgba(255,255,255,.8)');
+  }
+  if (sweet) {
+    for (const [x, rot] of [[35, -28], [65, 28]]) o += E(x, 66.5, 4.2, 2.4, '#E8AE34', rot) + E(x, 66, 3.4, 1.7, MI.yellow, rot);
+    if (face !== 'scared') o += `<g fill="${MI.blush}" fill-opacity=".62">${E(34.5, 52.5, 4.4, 2.7, MI.blush)}${E(65.5, 52.5, 4.4, 2.7, MI.blush)}</g>`;
+  }
+  return o + faceSvg(face, blink, id) + '</svg>';
+}
+const BLINKS = ['happy', 'teary', 'excited', 'thinking', 'scared', 'inspired'];
+const allMisir = () => document.querySelectorAll('[data-misir]');
+function draw(el, blink) { el.innerHTML = misirSvg(el.dataset.misir, blink); }
+function drawAll() { allMisir().forEach((el) => draw(el, false)); }
+drawAll();
+if (!REDUCED) setInterval(() => {
+  const els = [...allMisir()].filter((el) => BLINKS.includes(el.dataset.misir));
+  els.forEach((el) => draw(el, true));
+  setTimeout(() => els.forEach((el) => draw(el, false)), 140);
+}, 3200);
+function hop(el) { if (REDUCED) return; el.classList.remove('hop'); void el.offsetWidth; el.classList.add('hop'); }
+
+function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+function load(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+
+/* ---------- Mod bağlantıları: Mısır üzerine gelinen moda tepki verir ---------- */
+(function () {
+  const mm = document.getElementById('moodMisir'), b = document.getElementById('moodBubble');
+  const set = (c) => {
+    mm.dataset.misir = c ? c.dataset.face : 'happy'; draw(mm, false);
+    b.textContent = c ? c.querySelector('[data-m]').textContent : b.dataset.default;
+    if (c) hop(mm);
+  };
+  document.querySelectorAll('.chip[data-face]').forEach((c) => {
+    c.addEventListener('mouseenter', () => set(c));
+    c.addEventListener('focus', () => set(c));
+  });
+})();
+
+/* ---------- Tarz + açık/koyu seçici ---------- */
+const sysDark = () => matchMedia('(prefers-color-scheme: dark)').matches;
+function setLook(style, mode, explicitMode) {
+  root.classList.add('tx');
+  clearTimeout(setLook.t); setLook.t = setTimeout(() => root.classList.remove('tx'), 400);
+  root.dataset.style = style; root.dataset.mode = mode;
+  store('moodcorn-style', style);
+  if (explicitMode) store('moodcorn-mode', mode);
+  document.querySelectorAll('.sty').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.style === style)));
+  const tc = document.querySelector('meta[name="theme-color"]');
+  if (tc) tc.content = mode === 'dark' ? ({ cinema: '#0F0F13', clean: '#141416', sweet: '#181220' })[style] : ({ cinema: '#FBF8F1', clean: '#FAFAF8', sweet: '#FAF7FD' })[style];
+  drawAll();
+}
+document.querySelectorAll('.sty').forEach((b) => b.addEventListener('click', () => {
+  const s = b.dataset.style, saved = load('moodcorn-mode');
+  const m = saved === 'light' || saved === 'dark' ? saved : (s === 'cinema' ? 'dark' : (sysDark() ? 'dark' : 'light'));
+  setLook(s, m, false);
+}));
+document.getElementById('modeBtn').addEventListener('click', () => setLook(root.dataset.style, root.dataset.mode === 'dark' ? 'light' : 'dark', true));
+setLook(root.dataset.style, root.dataset.mode, false);
+
+/* ---------- Canlı deneme ----------
+   Büyük ekran + fare: kapak tıklanınca uygulama (/app/) bu çerçevede yüklenir; tıklanmadan hiçbir şey yüklenmez.
+   Telefon/tablet ya da JS yok: kapak normal bağlantıdır, uygulama tam ekran açılır.
+   Sorun olursa (çerçeve kurulamaz, başka köken yüklenir): uygulama yeni sekmede açılır.
+   Müzik: uygulama, çerçevenin içindeki ilk dokunuşta başlar (web davranışı aynen korunur). */
+(function () {
+  const poster = document.getElementById('demoPoster'), screen = document.getElementById('screen');
+  const fallback = () => { window.open('/app/', '_blank', 'noopener'); };
+  function stop() {
+    const fr = screen.querySelector('iframe'); if (fr) fr.remove();
+    root.classList.remove('live', 'loadingapp');
+    poster.focus();
+  }
+  poster.addEventListener('click', (e) => {
+    if (!root.classList.contains('embed')) return;
+    e.preventDefault();
+    if (screen.querySelector('iframe')) return;
+    try {
+      const fr = document.createElement('iframe');
+      fr.src = '/app/';
+      fr.title = poster.dataset.frameTitle;
+      fr.allow = 'autoplay; fullscreen; web-share; clipboard-write';
+      fr.setAttribute('allowfullscreen', '');
+      root.classList.add('live', 'loadingapp');
+      fr.addEventListener('load', () => {
+        root.classList.remove('loadingapp');
+        let ok = false;
+        try { ok = !!fr.contentWindow.location.href; } catch (err) { ok = false; }
+        if (!ok) { stop(); fallback(); return; }
+        const hero = document.querySelector('.hero'), x = scrollX, y = scrollY;
+        fr.focus({ preventScroll: true });
+        scrollTo(x, y); hero.scrollLeft = 0;
+        screen.closest('.device').scrollIntoView({ block: 'nearest', behavior: REDUCED ? 'auto' : 'smooth' });
+      });
+      screen.appendChild(fr);
+    } catch (err) { stop(); fallback(); }
+  });
+  document.getElementById('demoClose').addEventListener('click', stop);
+})();
+
+/* ---------- Kaydırınca yumuşakça beliren bölümler ---------- */
+(function () {
+  const els = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window) || REDUCED) return;
+  root.classList.add('rv');
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }),
+    { rootMargin: '0px 0px -8% 0px', threshold: 0.06 });
+  els.forEach((el) => io.observe(el));
+  setTimeout(() => els.forEach((el) => el.classList.add('in')), 4000);
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b40b697d6cf1476b8112e23d9787aaa1"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
