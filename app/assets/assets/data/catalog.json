@@ -1,6 +1,6 @@
 {
- "version": 17,
- "updated": "2026-12-02",
+ "version": 18,
+ "updated": "2026-12-04",
  "items": [
   {
    "id": "paddington-2",
@@ -106426,6 +106426,8353 @@
    },
    "easy": true,
    "director": "Hiroyuki Morita"
+  },
+  {
+   "id": "pl-mis",
+   "type": "film",
+   "title": "Miś",
+   "titles": {
+    "en": "Teddy Bear",
+    "es": "Oso de peluche",
+    "ru": "Медвежонок"
+   },
+   "year": 1981,
+   "genres": [
+    "comedy"
+   ],
+   "runtime": 110,
+   "age": 13,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 3.5,
+    "laugh": 5,
+    "heartwarming": 2,
+    "cry": 0.5,
+    "romantic": 1,
+    "nostalgia": 4.5,
+    "adrenaline": 1,
+    "adventure": 2,
+    "suspense": 1.5,
+    "horror": 0,
+    "mind_bending": 1.5,
+    "inspiring": 1,
+    "unwind": 4
+   },
+   "score": 7.7,
+   "scale": "mid",
+   "topics": [
+    "politics"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 3,
+    "pace": 3,
+    "violence": 1
+   },
+   "director": "Stanisław Bareja",
+   "cast": [
+    "Stanisław Tym",
+    "Barbara Burska",
+    "Krzysztof Kowalewski"
+   ]
+  },
+  {
+   "id": "pl-seksmisja",
+   "type": "film",
+   "title": "Seksmisja",
+   "titles": {
+    "tr": "Sexmission",
+    "en": "Sexmission",
+    "es": "Sex Mission: Misión en el futuro",
+    "fr": "Sexmission",
+    "ru": "Сексмиссия",
+    "de": "Sexmission"
+   },
+   "year": 1984,
+   "genres": [
+    "comedy",
+    "sci_fi"
+   ],
+   "runtime": 117,
+   "age": 16,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 3.5,
+    "laugh": 5,
+    "heartwarming": 1.5,
+    "cry": 0,
+    "romantic": 1.5,
+    "nostalgia": 4,
+    "adrenaline": 1.5,
+    "adventure": 3.5,
+    "suspense": 1.5,
+    "horror": 0,
+    "mind_bending": 2.5,
+    "inspiring": 1,
+    "unwind": 4
+   },
+   "score": 7.6,
+   "scale": "mid",
+   "topics": [
+    "dystopia",
+    "friendship"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 1,
+    "pace": 3,
+    "violence": 1
+   },
+   "director": "Juliusz Machulski",
+   "cast": [
+    "Olgierd Łukaszewicz",
+    "Jerzy Stuhr",
+    "Bożena Stryjkówna"
+   ]
+  },
+  {
+   "id": "pl-vabank",
+   "type": "film",
+   "title": "Vabank",
+   "titles": {
+    "ru": "Ва-банк",
+    "de": "Alles auf eine Karte"
+   },
+   "year": 1981,
+   "genres": [
+    "comedy",
+    "crime"
+   ],
+   "runtime": 104,
+   "age": 7,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 4,
+    "laugh": 4,
+    "heartwarming": 2.5,
+    "cry": 0.5,
+    "romantic": 0.5,
+    "nostalgia": 4,
+    "adrenaline": 2,
+    "adventure": 2.5,
+    "suspense": 3.5,
+    "horror": 0,
+    "mind_bending": 2.5,
+    "inspiring": 1.5,
+    "unwind": 4
+   },
+   "score": 7.5,
+   "scale": "mid",
+   "topics": [
+    "heist",
+    "revenge",
+    "con_artists"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 2,
+    "pace": 3,
+    "violence": 1
+   },
+   "director": "Juliusz Machulski",
+   "cast": [
+    "Jan Machulski",
+    "Leonard Pietraszak",
+    "Witold Pyrkosz"
+   ]
+  },
+  {
+   "id": "pl-rejs",
+   "type": "film",
+   "title": "Rejs",
+   "titles": {
+    "en": "The Cruise"
+   },
+   "year": 1970,
+   "genres": [
+    "comedy"
+   ],
+   "runtime": 65,
+   "age": 7,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 2.5,
+    "laugh": 4.5,
+    "heartwarming": 1,
+    "cry": 0,
+    "romantic": 0.5,
+    "nostalgia": 4.5,
+    "adrenaline": 0,
+    "adventure": 2,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 3,
+    "inspiring": 0.5,
+    "unwind": 3.5
+   },
+   "score": 7.3,
+   "scale": "indie",
+   "topics": [
+    "politics",
+    "single_location"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 3,
+    "pace": 1,
+    "violence": 1
+   },
+   "director": "Marek Piwowski",
+   "cast": [
+    "Stanisław Tym",
+    "Jan Himilsbach",
+    "Zdzisław Maklakiewicz"
+   ]
+  },
+  {
+   "id": "pl-sami-swoi",
+   "type": "film",
+   "title": "Sami swoi",
+   "titles": {
+    "en": "Our Folks",
+    "ru": "Все свои"
+   },
+   "year": 1967,
+   "genres": [
+    "comedy"
+   ],
+   "runtime": 81,
+   "age": 7,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 4,
+    "laugh": 4.5,
+    "heartwarming": 4,
+    "cry": 1,
+    "romantic": 1.5,
+    "nostalgia": 4.5,
+    "adrenaline": 0.5,
+    "adventure": 1.5,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 1.5,
+    "unwind": 4.5
+   },
+   "score": 7.6,
+   "scale": "mid",
+   "topics": [
+    "family_ties",
+    "small_town",
+    "happy_ending"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 3,
+    "pace": 2,
+    "violence": 1
+   },
+   "easy": true,
+   "director": "Sylwester Chęciński",
+   "cast": [
+    "Wacław Kowalski",
+    "Władysław Hańcza",
+    "Zdzisław Karczewski"
+   ]
+  },
+  {
+   "id": "pl-kiler",
+   "type": "film",
+   "title": "Kiler",
+   "titles": {
+    "tr": "Katil",
+    "en": "Killer",
+    "ru": "Киллер",
+    "de": "Killer"
+   },
+   "year": 1997,
+   "genres": [
+    "comedy",
+    "crime"
+   ],
+   "runtime": 104,
+   "age": 13,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 4,
+    "laugh": 5,
+    "heartwarming": 2,
+    "cry": 0,
+    "romantic": 2,
+    "nostalgia": 3.5,
+    "adrenaline": 3,
+    "adventure": 2.5,
+    "suspense": 2.5,
+    "horror": 0,
+    "mind_bending": 1.5,
+    "inspiring": 0.5,
+    "unwind": 4.5
+   },
+   "score": 7.4,
+   "scale": "mid",
+   "topics": [
+    "mafia",
+    "police"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 1,
+    "pace": 4,
+    "violence": 2
+   },
+   "easy": true,
+   "director": "Juliusz Machulski",
+   "cast": [
+    "Cezary Pazura",
+    "Małgorzata Kożuchowska",
+    "Jerzy Stuhr"
+   ]
+  },
+  {
+   "id": "pl-chlopaki-nie-placza",
+   "type": "film",
+   "title": "Chłopaki nie płaczą",
+   "titles": {
+    "en": "Boys Don't Cry",
+    "ru": "Пацаны не плачут"
+   },
+   "year": 2000,
+   "genres": [
+    "comedy",
+    "crime"
+   ],
+   "runtime": 100,
+   "age": 16,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 3.5,
+    "laugh": 5,
+    "heartwarming": 1.5,
+    "cry": 0,
+    "romantic": 1.5,
+    "nostalgia": 4,
+    "adrenaline": 3,
+    "adventure": 2.5,
+    "suspense": 2,
+    "horror": 0,
+    "mind_bending": 1,
+    "inspiring": 0.5,
+    "unwind": 4
+   },
+   "score": 7.3,
+   "scale": "mid",
+   "topics": [
+    "mafia",
+    "friendship"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 1,
+    "pace": 4,
+    "violence": 3
+   },
+   "director": "Olaf Lubaszenko",
+   "cast": [
+    "Maciej Stuhr",
+    "Cezary Pazura",
+    "Michał Milowicz"
+   ]
+  },
+  {
+   "id": "pl-dzien-swira",
+   "type": "film",
+   "title": "Dzień świra",
+   "titles": {
+    "tr": "Kaçığın Günü",
+    "en": "Day of the Wacko",
+    "ru": "День психа",
+    "de": "Der Tag eines Spinners"
+   },
+   "year": 2002,
+   "genres": [
+    "comedy",
+    "drama"
+   ],
+   "runtime": 93,
+   "age": 16,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 1.5,
+    "laugh": 4.5,
+    "heartwarming": 1,
+    "cry": 2.5,
+    "romantic": 0.5,
+    "nostalgia": 3,
+    "adrenaline": 0.5,
+    "adventure": 0.5,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 2.5,
+    "inspiring": 1,
+    "unwind": 2
+   },
+   "score": 7.6,
+   "scale": "indie",
+   "topics": [
+    "loneliness"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 4,
+    "pace": 3,
+    "violence": 1
+   },
+   "director": "Marek Koterski",
+   "cast": [
+    "Marek Kondrat",
+    "Janina Traczykówna",
+    "Andrzej Grabowski"
+   ]
+  },
+  {
+   "id": "pl-nigdy-w-zyciu",
+   "type": "film",
+   "title": "Nigdy w życiu!",
+   "titles": {
+    "en": "Never in My Life!",
+    "ru": "Никогда в жизни!"
+   },
+   "year": 2004,
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "runtime": 100,
+   "age": 13,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 4,
+    "laugh": 3.5,
+    "heartwarming": 4,
+    "cry": 1.5,
+    "romantic": 4,
+    "nostalgia": 2,
+    "adrenaline": 0,
+    "adventure": 1,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 2.5,
+    "unwind": 4.5
+   },
+   "score": 6.9,
+   "scale": "mid",
+   "topics": [
+    "breakup",
+    "second_chance",
+    "female_lead",
+    "happy_ending"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 3,
+    "pace": 2,
+    "violence": 1
+   },
+   "easy": true,
+   "director": "Ryszard Zatorski",
+   "cast": [
+    "Danuta Stenka",
+    "Artur Żmijewski",
+    "Joanna Brodzik"
+   ]
+  },
+  {
+   "id": "pl-listy-do-m",
+   "type": "film",
+   "title": "Listy do M.",
+   "titles": {
+    "en": "Letters to Santa",
+    "ru": "Письма к М.",
+    "it": "Letters to Santa"
+   },
+   "year": 2011,
+   "genres": [
+    "romance",
+    "comedy"
+   ],
+   "runtime": 116,
+   "age": 13,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 4.5,
+    "laugh": 3.5,
+    "heartwarming": 5,
+    "cry": 2,
+    "romantic": 4,
+    "nostalgia": 2.5,
+    "adrenaline": 0,
+    "adventure": 1,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 2.5,
+    "unwind": 4.5
+   },
+   "score": 7.0,
+   "scale": "mid",
+   "topics": [
+    "winter_snow",
+    "happy_ending",
+    "family_ties"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 2,
+    "pace": 3,
+    "violence": 1
+   },
+   "easy": true,
+   "occasions": [
+    "christmas"
+   ],
+   "director": "Mitja Okorn",
+   "cast": [
+    "Maciej Stuhr",
+    "Roma Gąsiorowska",
+    "Tomasz Karolak"
+   ]
+  },
+  {
+   "id": "pl-popiol-i-diament",
+   "type": "film",
+   "title": "Popiół i diament",
+   "titles": {
+    "tr": "Küller ve Elmaslar",
+    "en": "Ashes and Diamonds",
+    "es": "Cenizas y diamantes",
+    "pt": "Cinzas e Diamantes",
+    "fr": "Cendres et Diamant",
+    "ru": "Пепел и алмаз",
+    "de": "Asche und Diamant",
+    "it": "Cenere e diamanti"
+   },
+   "year": 1958,
+   "genres": [
+    "drama",
+    "history_war"
+   ],
+   "runtime": 103,
+   "age": 13,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 0.5,
+    "heartwarming": 1,
+    "cry": 4,
+    "romantic": 3,
+    "nostalgia": 3,
+    "adrenaline": 2,
+    "adventure": 1,
+    "suspense": 3.5,
+    "horror": 0,
+    "mind_bending": 1.5,
+    "inspiring": 1.5,
+    "unwind": 0.5
+   },
+   "score": 8.0,
+   "scale": "indie",
+   "topics": [
+    "world_war",
+    "politics"
+   ],
+   "levels": {
+    "dark": 5,
+    "real": 4,
+    "pace": 2,
+    "violence": 3
+   },
+   "visual": true,
+   "director": "Andrzej Wajda",
+   "cast": [
+    "Zbigniew Cybulski",
+    "Ewa Krzyżewska",
+    "Wacław Zastrzeżyński"
+   ]
+  },
+  {
+   "id": "pl-noz-w-wodzie",
+   "type": "film",
+   "title": "Nóż w wodzie",
+   "titles": {
+    "tr": "Sudaki Bıçak",
+    "en": "Knife in the Water",
+    "es": "El cuchillo en el agua",
+    "pt": "A Faca na Água",
+    "fr": "Le Couteau dans l'eau",
+    "ru": "Нож в воде",
+    "de": "Das Messer im Wasser",
+    "it": "Il coltello nell'acqua"
+   },
+   "year": 1962,
+   "genres": [
+    "thriller",
+    "drama"
+   ],
+   "runtime": 94,
+   "age": 13,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 0.5,
+    "heartwarming": 0.5,
+    "cry": 1,
+    "romantic": 1.5,
+    "nostalgia": 2,
+    "adrenaline": 1.5,
+    "adventure": 2,
+    "suspense": 4,
+    "horror": 0.5,
+    "mind_bending": 3,
+    "inspiring": 0.5,
+    "unwind": 1.5
+   },
+   "score": 7.5,
+   "scale": "indie",
+   "topics": [
+    "single_location",
+    "sea"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 4,
+    "pace": 2,
+    "violence": 2
+   },
+   "visual": true,
+   "director": "Roman Polanski",
+   "cast": [
+    "Leon Niemczyk",
+    "Jolanta Umecka",
+    "Zygmunt Malanowicz"
+   ]
+  },
+  {
+   "id": "pl-czlowiek-z-marmuru",
+   "type": "film",
+   "title": "Człowiek z marmuru",
+   "titles": {
+    "en": "Man of Marble",
+    "es": "El hombre de mármol",
+    "fr": "L'Homme de marbre",
+    "ru": "Человек из мрамора",
+    "de": "Der Mann aus Marmor",
+    "it": "L'uomo di marmo"
+   },
+   "year": 1977,
+   "genres": [
+    "drama"
+   ],
+   "runtime": 153,
+   "age": 13,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 1,
+    "laugh": 1,
+    "heartwarming": 1.5,
+    "cry": 3,
+    "romantic": 0.5,
+    "nostalgia": 3.5,
+    "adrenaline": 1,
+    "adventure": 1.5,
+    "suspense": 3,
+    "horror": 0,
+    "mind_bending": 2,
+    "inspiring": 4,
+    "unwind": 0.5
+   },
+   "score": 7.7,
+   "scale": "indie",
+   "topics": [
+    "politics",
+    "female_lead"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 4,
+    "pace": 2,
+    "violence": 1
+   },
+   "director": "Andrzej Wajda",
+   "cast": [
+    "Krystyna Janda",
+    "Jerzy Radziwiłowicz",
+    "Tadeusz Łomnicki"
+   ]
+  },
+  {
+   "id": "pl-wolyn",
+   "type": "film",
+   "title": "Wołyń",
+   "titles": {
+    "tr": "Volyn",
+    "en": "Hatred",
+    "ru": "Волынь",
+    "de": "Sommer 1943"
+   },
+   "year": 2016,
+   "genres": [
+    "history_war",
+    "drama"
+   ],
+   "runtime": 150,
+   "age": 18,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 0,
+    "laugh": 0,
+    "heartwarming": 0.5,
+    "cry": 4.5,
+    "romantic": 2,
+    "nostalgia": 1,
+    "adrenaline": 3,
+    "adventure": 1,
+    "suspense": 4,
+    "horror": 3,
+    "mind_bending": 0.5,
+    "inspiring": 1,
+    "unwind": 0
+   },
+   "score": 7.6,
+   "scale": "mid",
+   "topics": [
+    "world_war",
+    "survival",
+    "female_lead"
+   ],
+   "levels": {
+    "dark": 5,
+    "real": 5,
+    "pace": 3,
+    "violence": 5
+   },
+   "director": "Wojciech Smarzowski",
+   "cast": [
+    "Michalina Łabacz",
+    "Arkadiusz Jakubik",
+    "Adrian Zaremba"
+   ]
+  },
+  {
+   "id": "pl-bogowie",
+   "type": "film",
+   "title": "Bogowie",
+   "titles": {
+    "tr": "Tanrılar",
+    "en": "Gods",
+    "es": "Dioses",
+    "pt": "Deuses",
+    "ru": "Боги"
+   },
+   "year": 2014,
+   "genres": [
+    "drama",
+    "true_story"
+   ],
+   "runtime": 121,
+   "age": 13,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 2.5,
+    "laugh": 2,
+    "heartwarming": 3,
+    "cry": 3,
+    "romantic": 0.5,
+    "nostalgia": 2.5,
+    "adrenaline": 2,
+    "adventure": 1,
+    "suspense": 3,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 5,
+    "unwind": 1
+   },
+   "score": 7.8,
+   "scale": "mid",
+   "topics": [
+    "hospital",
+    "illness",
+    "workplace"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 5,
+    "pace": 3,
+    "violence": 1
+   },
+   "director": "Łukasz Palkowski",
+   "cast": [
+    "Tomasz Kot",
+    "Piotr Głowacki",
+    "Szymon Piotr Warszawski"
+   ]
+  },
+  {
+   "id": "pl-sala-samobojcow",
+   "type": "film",
+   "title": "Sala samobójców",
+   "titles": {
+    "tr": "İntihar Odası",
+    "en": "Suicide Room",
+    "es": "Suicide Room",
+    "ru": "Зал самоубийц",
+    "de": "Suicide Room"
+   },
+   "year": 2011,
+   "genres": [
+    "drama"
+   ],
+   "runtime": 116,
+   "age": 16,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 0.5,
+    "heartwarming": 0.5,
+    "cry": 4.5,
+    "romantic": 1,
+    "nostalgia": 0.5,
+    "adrenaline": 1,
+    "adventure": 1,
+    "suspense": 3,
+    "horror": 1,
+    "mind_bending": 2.5,
+    "inspiring": 0.5,
+    "unwind": 0
+   },
+   "score": 7.3,
+   "scale": "indie",
+   "topics": [
+    "loneliness",
+    "school",
+    "video_games",
+    "coming_of_age"
+   ],
+   "levels": {
+    "dark": 5,
+    "real": 4,
+    "pace": 3,
+    "violence": 2
+   },
+   "director": "Jan Komasa",
+   "cast": [
+    "Jakub Gierszał",
+    "Roma Gąsiorowska",
+    "Agata Kulesza"
+   ]
+  },
+  {
+   "id": "pl-miasto-44",
+   "type": "film",
+   "title": "Miasto 44",
+   "titles": {
+    "tr": "Varşova 1944",
+    "en": "Warsaw 44",
+    "es": "Varsovia 1944",
+    "fr": "Insurrection",
+    "ru": "Город 44",
+    "de": "Warschau 44"
+   },
+   "year": 2014,
+   "genres": [
+    "history_war",
+    "drama",
+    "action"
+   ],
+   "runtime": 127,
+   "age": 16,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 0.5,
+    "heartwarming": 1.5,
+    "cry": 4.5,
+    "romantic": 3,
+    "nostalgia": 1.5,
+    "adrenaline": 4,
+    "adventure": 2,
+    "suspense": 4,
+    "horror": 1.5,
+    "mind_bending": 0.5,
+    "inspiring": 2.5,
+    "unwind": 0
+   },
+   "score": 7.1,
+   "scale": "mid",
+   "topics": [
+    "world_war",
+    "military",
+    "coming_of_age"
+   ],
+   "levels": {
+    "dark": 5,
+    "real": 4,
+    "pace": 4,
+    "violence": 5
+   },
+   "director": "Jan Komasa",
+   "cast": [
+    "Józef Pawłowski",
+    "Zofia Wichłacz",
+    "Anna Próchniak"
+   ]
+  },
+  {
+   "id": "pl-psy",
+   "type": "film",
+   "title": "Psy",
+   "titles": {
+    "en": "The Pigs",
+    "ru": "Псы",
+    "de": "Hunde"
+   },
+   "year": 1992,
+   "genres": [
+    "crime",
+    "thriller",
+    "action"
+   ],
+   "runtime": 104,
+   "age": 18,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 1.5,
+    "heartwarming": 0.5,
+    "cry": 1.5,
+    "romantic": 1,
+    "nostalgia": 2.5,
+    "adrenaline": 4,
+    "adventure": 1,
+    "suspense": 3.5,
+    "horror": 0,
+    "mind_bending": 1,
+    "inspiring": 0.5,
+    "unwind": 0.5
+   },
+   "score": 7.4,
+   "scale": "mid",
+   "topics": [
+    "police",
+    "politics",
+    "revenge"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 4,
+    "pace": 4,
+    "violence": 4
+   },
+   "director": "Władysław Pasikowski",
+   "cast": [
+    "Bogusław Linda",
+    "Marek Kondrat",
+    "Cezary Pazura"
+   ]
+  },
+  {
+   "id": "pl-znachor",
+   "type": "film",
+   "title": "Znachor",
+   "titles": {
+    "tr": "Unutulmuş Sevgi",
+    "en": "Forgotten Love",
+    "es": "El curandero",
+    "pt": "O Curandeiro",
+    "fr": "Le Remède à l'oubli",
+    "ru": "Знахарь",
+    "de": "Der Kurpfuscher",
+    "it": "L'amore dimenticato"
+   },
+   "year": 2023,
+   "genres": [
+    "drama",
+    "romance"
+   ],
+   "runtime": 140,
+   "age": 13,
+   "platform": "netflix",
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 3,
+    "laugh": 1,
+    "heartwarming": 4.5,
+    "cry": 4,
+    "romantic": 3.5,
+    "nostalgia": 3.5,
+    "adrenaline": 0.5,
+    "adventure": 2,
+    "suspense": 2,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 4,
+    "unwind": 2
+   },
+   "score": 7.6,
+   "scale": "mid",
+   "topics": [
+    "family_ties",
+    "small_town",
+    "based_on_book",
+    "second_chance"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 3,
+    "pace": 2,
+    "violence": 2
+   },
+   "visual": true,
+   "director": "Michał Gazda",
+   "cast": [
+    "Leszek Lichota",
+    "Maria Kowalska",
+    "Ignacy Liss"
+   ]
+  },
+  {
+   "id": "pl-ostatnia-rodzina",
+   "type": "film",
+   "title": "Ostatnia rodzina",
+   "titles": {
+    "tr": "Baba-Oğul",
+    "en": "The Last Family",
+    "ru": "Последняя семья",
+    "de": "Die letzte Familie"
+   },
+   "year": 2016,
+   "genres": [
+    "drama",
+    "true_story"
+   ],
+   "runtime": 124,
+   "age": 16,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 1,
+    "laugh": 2.5,
+    "heartwarming": 2,
+    "cry": 4,
+    "romantic": 0.5,
+    "nostalgia": 3,
+    "adrenaline": 0.5,
+    "adventure": 0.5,
+    "suspense": 2,
+    "horror": 1,
+    "mind_bending": 2.5,
+    "inspiring": 1.5,
+    "unwind": 0.5
+   },
+   "score": 7.5,
+   "scale": "indie",
+   "topics": [
+    "family_ties",
+    "art",
+    "grief_loss"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 5,
+    "pace": 2,
+    "violence": 2
+   },
+   "director": "Jan P. Matuszyński",
+   "cast": [
+    "Andrzej Seweryn",
+    "Dawid Ogrodnik",
+    "Aleksandra Konieczna"
+   ]
+  },
+  {
+   "id": "pl-czterej-pancerni-i-pies",
+   "type": "series",
+   "title": "Czterej pancerni i pies",
+   "titles": {
+    "en": "Four Tank-Men and a Dog",
+    "ru": "Четыре танкиста и собака",
+    "de": "Vier Panzersoldaten und ein Hund"
+   },
+   "year": 1966,
+   "genres": [
+    "adventure",
+    "history_war",
+    "family"
+   ],
+   "runtime": 55,
+   "seasons": 3,
+   "age": 7,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 3,
+    "laugh": 2.5,
+    "heartwarming": 4,
+    "cry": 1.5,
+    "romantic": 1,
+    "nostalgia": 4.5,
+    "adrenaline": 3,
+    "adventure": 4,
+    "suspense": 2.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 3,
+    "unwind": 3
+   },
+   "score": 7.6,
+   "scale": "mid",
+   "topics": [
+    "world_war",
+    "military",
+    "dogs",
+    "friendship"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 2,
+    "pace": 3,
+    "violence": 2
+   },
+   "easy": true,
+   "status": "ended",
+   "director": "Konrad Nałęcki",
+   "cast": [
+    "Janusz Gajos",
+    "Franciszek Pieczka",
+    "Włodzimierz Press"
+   ]
+  },
+  {
+   "id": "pl-stawka-wieksza-niz-zycie",
+   "type": "series",
+   "title": "Stawka większa niż życie",
+   "titles": {
+    "en": "More Than Life at Stake",
+    "ru": "Ставка больше, чем жизнь",
+    "de": "Sekunden entscheiden"
+   },
+   "year": 1968,
+   "genres": [
+    "history_war",
+    "thriller",
+    "adventure"
+   ],
+   "runtime": 55,
+   "seasons": 1,
+   "age": 13,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 2,
+    "laugh": 1.5,
+    "heartwarming": 1.5,
+    "cry": 1,
+    "romantic": 1,
+    "nostalgia": 4.5,
+    "adrenaline": 3.5,
+    "adventure": 3.5,
+    "suspense": 4,
+    "horror": 0,
+    "mind_bending": 1.5,
+    "inspiring": 2,
+    "unwind": 2
+   },
+   "score": 7.8,
+   "scale": "mid",
+   "topics": [
+    "spy",
+    "world_war"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 2,
+    "pace": 3,
+    "violence": 2
+   },
+   "status": "ended",
+   "director": "Andrzej Konic",
+   "cast": [
+    "Stanisław Mikulski",
+    "Leon Niemczyk",
+    "Emil Karewicz"
+   ]
+  },
+  {
+   "id": "pl-alternatywy-4",
+   "type": "series",
+   "title": "Alternatywy 4",
+   "titles": {
+    "en": "4 Alternative Street"
+   },
+   "year": 1986,
+   "genres": [
+    "comedy"
+   ],
+   "runtime": 60,
+   "seasons": 1,
+   "age": 7,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 3.5,
+    "laugh": 5,
+    "heartwarming": 2.5,
+    "cry": 0,
+    "romantic": 1,
+    "nostalgia": 4.5,
+    "adrenaline": 0.5,
+    "adventure": 0.5,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 1,
+    "inspiring": 1,
+    "unwind": 4.5
+   },
+   "score": 8.0,
+   "scale": "mid",
+   "topics": [
+    "politics"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 3,
+    "pace": 3,
+    "violence": 1
+   },
+   "easy": true,
+   "status": "mini",
+   "director": "Stanisław Bareja",
+   "cast": [
+    "Roman Wilhelmi",
+    "Bożena Dykiel",
+    "Jerzy Bończak"
+   ]
+  },
+  {
+   "id": "pl-ranczo",
+   "type": "series",
+   "title": "Ranczo",
+   "year": 2006,
+   "genres": [
+    "comedy",
+    "drama"
+   ],
+   "runtime": 50,
+   "seasons": 10,
+   "age": 7,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 4.5,
+    "laugh": 4,
+    "heartwarming": 4.5,
+    "cry": 1,
+    "romantic": 2.5,
+    "nostalgia": 3.5,
+    "adrenaline": 0,
+    "adventure": 1,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 2,
+    "unwind": 5
+   },
+   "score": 7.8,
+   "scale": "mid",
+   "topics": [
+    "small_town",
+    "politics",
+    "happy_ending"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 3,
+    "pace": 2,
+    "violence": 1
+   },
+   "easy": true,
+   "status": "ongoing",
+   "director": "Wojciech Adamczyk",
+   "cast": [
+    "Ilona Ostrowska",
+    "Cezary Żak",
+    "Paweł Królikowski"
+   ]
+  },
+  {
+   "id": "pl-miodowe-lata",
+   "type": "series",
+   "title": "Miodowe lata",
+   "year": 1998,
+   "genres": [
+    "comedy"
+   ],
+   "runtime": 25,
+   "seasons": 6,
+   "age": 7,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 4.5,
+    "laugh": 5,
+    "heartwarming": 3.5,
+    "cry": 0,
+    "romantic": 1.5,
+    "nostalgia": 4,
+    "adrenaline": 0,
+    "adventure": 0.5,
+    "suspense": 0,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 0.5,
+    "unwind": 5
+   },
+   "score": 7.3,
+   "scale": "mid",
+   "topics": [
+    "friendship",
+    "family_ties"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 2,
+    "pace": 3,
+    "violence": 1
+   },
+   "easy": true,
+   "status": "ended",
+   "director": "Maciej Wojtyszko",
+   "cast": [
+    "Cezary Żak",
+    "Artur Barciś",
+    "Agnieszka Pilaszewska"
+   ]
+  },
+  {
+   "id": "pl-wielka-woda",
+   "type": "series",
+   "title": "Wielka woda",
+   "titles": {
+    "tr": "High Water",
+    "en": "High Water",
+    "es": "La gran inundación",
+    "pt": "Enchente",
+    "fr": "La Crue",
+    "ru": "Высокая вода",
+    "de": "Hochwasser",
+    "it": "L'alluvione"
+   },
+   "year": 2022,
+   "genres": [
+    "drama",
+    "thriller"
+   ],
+   "runtime": 45,
+   "seasons": 1,
+   "age": 13,
+   "platform": "netflix",
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 0.5,
+    "heartwarming": 2.5,
+    "cry": 3,
+    "romantic": 1,
+    "nostalgia": 1.5,
+    "adrenaline": 3.5,
+    "adventure": 1.5,
+    "suspense": 4.5,
+    "horror": 0.5,
+    "mind_bending": 0.5,
+    "inspiring": 3.5,
+    "unwind": 0
+   },
+   "score": 7.4,
+   "scale": "mid",
+   "topics": [
+    "disaster",
+    "female_lead",
+    "politics"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 4,
+    "pace": 3,
+    "violence": 2
+   },
+   "status": "mini",
+   "director": "Jan Holoubek",
+   "cast": [
+    "Agnieszka Żulewska",
+    "Tomasz Schuchardt",
+    "Ireneusz Czop"
+   ]
+  },
+  {
+   "id": "pl-krol",
+   "type": "series",
+   "title": "Król",
+   "titles": {
+    "en": "The King of Warsaw",
+    "es": "El Rey de Varsovia",
+    "ru": "Король",
+    "it": "The King of Warsaw"
+   },
+   "year": 2020,
+   "genres": [
+    "crime",
+    "drama",
+    "history_war"
+   ],
+   "runtime": 65,
+   "seasons": 1,
+   "age": 18,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 0,
+    "laugh": 0.5,
+    "heartwarming": 0.5,
+    "cry": 2.5,
+    "romantic": 1.5,
+    "nostalgia": 1.5,
+    "adrenaline": 3.5,
+    "adventure": 1.5,
+    "suspense": 4,
+    "horror": 0.5,
+    "mind_bending": 1.5,
+    "inspiring": 0.5,
+    "unwind": 0
+   },
+   "score": 7.4,
+   "scale": "mid",
+   "topics": [
+    "mafia",
+    "politics",
+    "based_on_book",
+    "sports"
+   ],
+   "levels": {
+    "dark": 5,
+    "real": 3,
+    "pace": 3,
+    "violence": 5
+   },
+   "status": "mini",
+   "director": "Jan P. Matuszyński",
+   "cast": [
+    "Michał Żurawski",
+    "Arkadiusz Jakubik",
+    "Borys Szyc"
+   ]
+  },
+  {
+   "id": "pl-slepnac-od-swiatel",
+   "type": "series",
+   "title": "Ślepnąc od świateł",
+   "titles": {
+    "en": "Blinded by the Lights",
+    "es": "Cegado por la luz",
+    "ru": "Ослепленные огнями"
+   },
+   "year": 2018,
+   "genres": [
+    "crime",
+    "drama",
+    "thriller"
+   ],
+   "runtime": 55,
+   "seasons": 1,
+   "age": 18,
+   "platform": "hbo_max",
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 0,
+    "laugh": 1.5,
+    "heartwarming": 0,
+    "cry": 2,
+    "romantic": 0.5,
+    "nostalgia": 0.5,
+    "adrenaline": 3.5,
+    "adventure": 1,
+    "suspense": 4,
+    "horror": 1,
+    "mind_bending": 2.5,
+    "inspiring": 0,
+    "unwind": 0
+   },
+   "score": 7.6,
+   "scale": "mid",
+   "topics": [
+    "based_on_book",
+    "mafia"
+   ],
+   "levels": {
+    "dark": 5,
+    "real": 4,
+    "pace": 3,
+    "violence": 4
+   },
+   "visual": true,
+   "status": "mini",
+   "director": "Krzysztof Skonieczny",
+   "cast": [
+    "Kamil Nożyński",
+    "Jan Frycz",
+    "Robert Więckiewicz"
+   ]
+  },
+  {
+   "id": "pl-rojst",
+   "type": "series",
+   "title": "Rojst",
+   "titles": {
+    "tr": "The Mire",
+    "en": "The Mire",
+    "es": "En la ciénaga",
+    "fr": "The Mire",
+    "ru": "Болото",
+    "de": "Im Sumpf",
+    "it": "Pantano"
+   },
+   "year": 2018,
+   "genres": [
+    "crime",
+    "mystery",
+    "drama"
+   ],
+   "runtime": 50,
+   "seasons": 3,
+   "age": 16,
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 0,
+    "laugh": 0.5,
+    "heartwarming": 0.5,
+    "cry": 2,
+    "romantic": 0.5,
+    "nostalgia": 3,
+    "adrenaline": 1.5,
+    "adventure": 1.5,
+    "suspense": 5,
+    "horror": 1.5,
+    "mind_bending": 3,
+    "inspiring": 0.5,
+    "unwind": 0
+   },
+   "score": 7.6,
+   "scale": "mid",
+   "topics": [
+    "small_town",
+    "politics"
+   ],
+   "levels": {
+    "dark": 5,
+    "real": 3,
+    "pace": 2,
+    "violence": 3
+   },
+   "status": "ended",
+   "director": "Jan Holoubek",
+   "cast": [
+    "Andrzej Seweryn",
+    "Dawid Ogrodnik",
+    "Magdalena Różczka"
+   ]
+  },
+  {
+   "id": "pl-wataha",
+   "type": "series",
+   "title": "Wataha",
+   "titles": {
+    "en": "The Border",
+    "fr": "The Pack"
+   },
+   "year": 2014,
+   "genres": [
+    "crime",
+    "thriller",
+    "drama"
+   ],
+   "runtime": 45,
+   "seasons": 3,
+   "age": 16,
+   "platform": "hbo_max",
+   "country": "PL",
+   "language": "pl",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 0.5,
+    "heartwarming": 1,
+    "cry": 2,
+    "romantic": 1,
+    "nostalgia": 1,
+    "adrenaline": 3.5,
+    "adventure": 2.5,
+    "suspense": 4.5,
+    "horror": 0.5,
+    "mind_bending": 2,
+    "inspiring": 1,
+    "unwind": 0.5
+   },
+   "score": 7.5,
+   "scale": "mid",
+   "topics": [
+    "police",
+    "mafia"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 3,
+    "pace": 3,
+    "violence": 3
+   },
+   "status": "ended",
+   "director": "Kasia Adamik",
+   "cast": [
+    "Leszek Lichota",
+    "Aleksandra Popławska",
+    "Bartłomiej Topa"
+   ]
+  },
+  {
+   "id": "once-upon-a-time-in-the-west",
+   "type": "film",
+   "title": "C'era una volta il West",
+   "titles": {
+    "en": "Once Upon a Time in the West",
+    "tr": "Batıda Kan Var",
+    "es": "Hasta que llegó su hora",
+    "pt": "Aconteceu no Oeste",
+    "fr": "Il était une fois dans l'Ouest",
+    "ru": "Однажды на Диком Западе",
+    "de": "Spiel mir das Lied vom Tod",
+    "pl": "Pewnego razu na Dzikim Zachodzie"
+   },
+   "year": 1968,
+   "genres": [
+    "action",
+    "drama"
+   ],
+   "runtime": 166,
+   "age": 16,
+   "country": "IT",
+   "language": "it",
+   "moods": {
+    "happy": 1,
+    "laugh": 0.5,
+    "heartwarming": 1,
+    "cry": 2,
+    "romantic": 1,
+    "nostalgia": 4.5,
+    "adrenaline": 3,
+    "adventure": 4,
+    "suspense": 4.5,
+    "horror": 0.5,
+    "mind_bending": 1.5,
+    "inspiring": 2,
+    "unwind": 1
+   },
+   "score": 8.6,
+   "scale": "big",
+   "topics": [
+    "western",
+    "revenge"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 2,
+    "pace": 1,
+    "violence": 4
+   },
+   "visual": true,
+   "director": "Sergio Leone",
+   "cast": [
+    "Claudia Cardinale",
+    "Henry Fonda",
+    "Charles Bronson"
+   ]
+  },
+  {
+   "id": "amarcord",
+   "type": "film",
+   "title": "Amarcord",
+   "titles": {
+    "tr": "Hatırlıyorum",
+    "ru": "Амаркорд"
+   },
+   "year": 1973,
+   "genres": [
+    "comedy",
+    "drama"
+   ],
+   "runtime": 123,
+   "age": 16,
+   "country": "IT",
+   "language": "it",
+   "moods": {
+    "happy": 3,
+    "laugh": 3.5,
+    "heartwarming": 3,
+    "cry": 2,
+    "romantic": 1.5,
+    "nostalgia": 5,
+    "adrenaline": 0.5,
+    "adventure": 1.5,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 2,
+    "inspiring": 2,
+    "unwind": 3
+   },
+   "score": 7.9,
+   "scale": "mid",
+   "topics": [
+    "coming_of_age",
+    "small_town",
+    "family_ties"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 3,
+    "pace": 2,
+    "violence": 1
+   },
+   "visual": true,
+   "director": "Federico Fellini",
+   "cast": [
+    "Bruno Zanin",
+    "Pupella Maggio",
+    "Armando Brancia"
+   ]
+  },
+  {
+   "id": "i-soliti-ignoti",
+   "type": "film",
+   "title": "I soliti ignoti",
+   "titles": {
+    "en": "Big Deal on Madonna Street",
+    "es": "Rufufú",
+    "pt": "Gangsters Falhados",
+    "fr": "Le Pigeon",
+    "ru": "Злоумышленники, как всегда, остались неизвестны",
+    "de": "Diebe haben's schwer",
+    "pl": "Sprawcy nieznani"
+   },
+   "year": 1958,
+   "genres": [
+    "comedy",
+    "crime"
+   ],
+   "runtime": 106,
+   "age": 7,
+   "country": "IT",
+   "language": "it",
+   "moods": {
+    "happy": 4,
+    "laugh": 5,
+    "heartwarming": 3,
+    "cry": 0.5,
+    "romantic": 1,
+    "nostalgia": 4,
+    "adrenaline": 1,
+    "adventure": 2,
+    "suspense": 2,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 1,
+    "unwind": 4
+   },
+   "score": 8.0,
+   "scale": "mid",
+   "topics": [
+    "heist",
+    "friendship"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 3,
+    "pace": 2,
+    "violence": 1
+   },
+   "easy": true,
+   "director": "Mario Monicelli",
+   "cast": [
+    "Vittorio Gassman",
+    "Marcello Mastroianni",
+    "Renato Salvatori"
+   ]
+  },
+  {
+   "id": "amici-miei",
+   "type": "film",
+   "title": "Amici miei",
+   "titles": {
+    "en": "My Friends",
+    "tr": "Arkadaşlarım",
+    "es": "Habitación para cuatro",
+    "pt": "Meus Caros Amigos",
+    "fr": "Mes chers amis",
+    "ru": "Мои друзья",
+    "de": "Ein irres Klassentreffen"
+   },
+   "year": 1975,
+   "genres": [
+    "comedy"
+   ],
+   "runtime": 140,
+   "age": 13,
+   "country": "IT",
+   "language": "it",
+   "moods": {
+    "happy": 3.5,
+    "laugh": 5,
+    "heartwarming": 2.5,
+    "cry": 2,
+    "romantic": 1,
+    "nostalgia": 3.5,
+    "adrenaline": 1,
+    "adventure": 2.5,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 1,
+    "unwind": 3.5
+   },
+   "score": 7.9,
+   "scale": "mid",
+   "topics": [
+    "friendship"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 3,
+    "pace": 3,
+    "violence": 1
+   },
+   "easy": true,
+   "director": "Mario Monicelli",
+   "cast": [
+    "Ugo Tognazzi",
+    "Philippe Noiret",
+    "Gastone Moschin"
+   ]
+  },
+  {
+   "id": "fantozzi",
+   "type": "film",
+   "title": "Fantozzi",
+   "titles": {
+    "es": "Desventuras de un funcionario",
+    "ru": "Фантоцци",
+    "de": "Das größte Rindvieh weit und breit"
+   },
+   "year": 1975,
+   "genres": [
+    "comedy"
+   ],
+   "runtime": 108,
+   "age": 7,
+   "country": "IT",
+   "language": "it",
+   "moods": {
+    "happy": 3.5,
+    "laugh": 5,
+    "heartwarming": 1.5,
+    "cry": 1,
+    "romantic": 0.5,
+    "nostalgia": 4,
+    "adrenaline": 0.5,
+    "adventure": 1,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 0.5,
+    "unwind": 4
+   },
+   "score": 7.6,
+   "scale": "mid",
+   "topics": [
+    "workplace"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 1,
+    "pace": 3,
+    "violence": 1
+   },
+   "easy": true,
+   "director": "Luciano Salce",
+   "cast": [
+    "Paolo Villaggio",
+    "Anna Mazzamauro",
+    "Gigi Reder"
+   ]
+  },
+  {
+   "id": "lo-chiamavano-trinita",
+   "type": "film",
+   "title": "Lo chiamavano Trinità...",
+   "titles": {
+    "en": "They Call Me Trinity",
+    "tr": "Bana Trinity Derler",
+    "es": "Le llamaban Trinidad",
+    "pt": "Trinitá - Cowboy Insolente",
+    "fr": "On l'appelle Trinita",
+    "ru": "Меня зовут Троица",
+    "de": "Die Rechte und die Linke Hand des Teufels",
+    "pl": "Nazywają mnie Trinity"
+   },
+   "year": 1970,
+   "genres": [
+    "comedy",
+    "action"
+   ],
+   "runtime": 115,
+   "age": 7,
+   "country": "IT",
+   "language": "it",
+   "moods": {
+    "happy": 4,
+    "laugh": 4.5,
+    "heartwarming": 2.5,
+    "cry": 0.5,
+    "romantic": 0.5,
+    "nostalgia": 4,
+    "adrenaline": 2.5,
+    "adventure": 3.5,
+    "suspense": 1,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 1,
+    "unwind": 4.5
+   },
+   "score": 7.4,
+   "scale": "mid",
+   "topics": [
+    "western",
+    "family_ties"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 1,
+    "pace": 3,
+    "violence": 2
+   },
+   "easy": true,
+   "director": "Enzo Barboni",
+   "cast": [
+    "Terence Hill",
+    "Bud Spencer",
+    "Farley Granger"
+   ]
+  },
+  {
+   "id": "benvenuti-al-sud",
+   "type": "film",
+   "title": "Benvenuti al Sud",
+   "titles": {
+    "en": "Welcome to the South",
+    "es": "Bienvenidos al sur",
+    "pt": "Bem-Vindo ao Sul",
+    "fr": "Bienvenue dans le sud",
+    "ru": "Добро пожаловать на Юг",
+    "de": "Willkommen im Süden",
+    "pl": "Witaj na południu"
+   },
+   "year": 2010,
+   "genres": [
+    "comedy"
+   ],
+   "runtime": 102,
+   "age": 7,
+   "country": "IT",
+   "language": "it",
+   "moods": {
+    "happy": 4.5,
+    "laugh": 4.5,
+    "heartwarming": 4,
+    "cry": 1,
+    "romantic": 2,
+    "nostalgia": 1.5,
+    "adrenaline": 0.5,
+    "adventure": 2,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 1.5,
+    "unwind": 5
+   },
+   "score": 7.0,
+   "scale": "mid",
+   "topics": [
+    "workplace",
+    "small_town",
+    "friendship"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 2,
+    "pace": 3,
+    "violence": 1
+   },
+   "easy": true,
+   "director": "Luca Miniero",
+   "cast": [
+    "Claudio Bisio",
+    "Alessandro Siani",
+    "Angela Finocchiaro"
+   ]
+  },
+  {
+   "id": "mine-vaganti",
+   "type": "film",
+   "title": "Mine vaganti",
+   "titles": {
+    "en": "Loose Cannons",
+    "tr": "Serseri Mayınlar",
+    "es": "Tengo algo que deciros",
+    "pt": "O Primeiro que Disse",
+    "fr": "Le premier qui l'a dit",
+    "ru": "Холостые выстрелы",
+    "de": "Männer al dente",
+    "pl": "Mine vaganti. O miłości i makaronach"
+   },
+   "year": 2010,
+   "genres": [
+    "comedy",
+    "drama"
+   ],
+   "runtime": 108,
+   "age": 13,
+   "country": "IT",
+   "language": "it",
+   "moods": {
+    "happy": 3,
+    "laugh": 4,
+    "heartwarming": 3.5,
+    "cry": 2.5,
+    "romantic": 2,
+    "nostalgia": 2,
+    "adrenaline": 0.5,
+    "adventure": 1,
+    "suspense": 1,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 2.5,
+    "unwind": 3
+   },
+   "score": 7.2,
+   "scale": "indie",
+   "topics": [
+    "family_ties",
+    "food"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 3,
+    "pace": 2,
+    "violence": 1
+   },
+   "director": "Ferzan Özpetek",
+   "cast": [
+    "Riccardo Scamarcio",
+    "Nicole Grimaudo",
+    "Ennio Fantastichini"
+   ]
+  },
+  {
+   "id": "la-pazza-gioia",
+   "type": "film",
+   "title": "La pazza gioia",
+   "titles": {
+    "en": "Like Crazy",
+    "tr": "Deli Dolu",
+    "es": "Locas de alegría",
+    "pt": "Loucamente",
+    "fr": "Folles de joie",
+    "ru": "Как чокнутые",
+    "de": "Die Überglücklichen",
+    "pl": "Zwariować ze szczęścia"
+   },
+   "year": 2016,
+   "genres": [
+    "comedy",
+    "drama"
+   ],
+   "runtime": 116,
+   "age": 13,
+   "country": "IT",
+   "language": "it",
+   "moods": {
+    "happy": 3,
+    "laugh": 3.5,
+    "heartwarming": 4,
+    "cry": 3.5,
+    "romantic": 0.5,
+    "nostalgia": 1,
+    "adrenaline": 1.5,
+    "adventure": 3,
+    "suspense": 1,
+    "horror": 0,
+    "mind_bending": 1,
+    "inspiring": 3.5,
+    "unwind": 2
+   },
+   "score": 7.4,
+   "scale": "indie",
+   "topics": [
+    "friendship",
+    "road_trip",
+    "illness"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 4,
+    "pace": 3,
+    "violence": 1
+   },
+   "director": "Paolo Virzì",
+   "cast": [
+    "Valeria Bruni Tedeschi",
+    "Micaela Ramazzotti",
+    "Valentina Carnelutti"
+   ]
+  },
+  {
+   "id": "e-stata-la-mano-di-dio",
+   "type": "film",
+   "title": "È stata la mano di Dio",
+   "titles": {
+    "en": "The Hand of God",
+    "es": "Fue la mano de Dios",
+    "pt": "A mão de Deus",
+    "fr": "La Main de Dieu",
+    "ru": "Рука Бога",
+    "de": "Die Hand Gottes"
+   },
+   "year": 2021,
+   "genres": [
+    "drama",
+    "comedy"
+   ],
+   "runtime": 130,
+   "age": 16,
+   "platform": "netflix",
+   "country": "IT",
+   "language": "it",
+   "moods": {
+    "happy": 2,
+    "laugh": 2.5,
+    "heartwarming": 3,
+    "cry": 4,
+    "romantic": 1,
+    "nostalgia": 4.5,
+    "adrenaline": 0.5,
+    "adventure": 1.5,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 1.5,
+    "inspiring": 3,
+    "unwind": 1.5
+   },
+   "score": 7.5,
+   "scale": "mid",
+   "topics": [
+    "coming_of_age",
+    "family_ties",
+    "grief_loss"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 4,
+    "pace": 2,
+    "violence": 1
+   },
+   "visual": true,
+   "director": "Paolo Sorrentino",
+   "cast": [
+    "Filippo Scotti",
+    "Toni Servillo",
+    "Teresa Saponangelo"
+   ]
+  },
+  {
+   "id": "c-e-ancora-domani",
+   "type": "film",
+   "title": "C'è ancora domani",
+   "titles": {
+    "en": "There's Still Tomorrow",
+    "tr": "Hâlâ Umut Var",
+    "es": "Siempre nos quedará mañana",
+    "pt": "Ainda Temos o Amanhã",
+    "fr": "Il reste encore demain",
+    "ru": "Всегда есть завтра",
+    "de": "Morgen ist auch noch ein Tag",
+    "pl": "Jutro będzie nasze"
+   },
+   "year": 2023,
+   "genres": [
+    "drama",
+    "comedy"
+   ],
+   "runtime": 118,
+   "age": 13,
+   "country": "IT",
+   "language": "it",
+   "moods": {
+    "happy": 2,
+    "laugh": 3,
+    "heartwarming": 3.5,
+    "cry": 4,
+    "romantic": 1,
+    "nostalgia": 4,
+    "adrenaline": 0.5,
+    "adventure": 1,
+    "suspense": 2,
+    "horror": 0,
+    "mind_bending": 1.5,
+    "inspiring": 5,
+    "unwind": 1
+   },
+   "score": 8.0,
+   "scale": "mid",
+   "topics": [
+    "female_lead",
+    "family_ties",
+    "politics"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 4,
+    "pace": 2,
+    "violence": 3
+   },
+   "director": "Paola Cortellesi",
+   "cast": [
+    "Paola Cortellesi",
+    "Valerio Mastandrea",
+    "Romana Maggiora Vergano"
+   ]
+  },
+  {
+   "id": "io-capitano",
+   "type": "film",
+   "title": "Io capitano",
+   "titles": {
+    "tr": "Kaptan Benim",
+    "es": "Yo capitán",
+    "pt": "Eu Capitão",
+    "fr": "Moi capitaine",
+    "ru": "Я – капитан",
+    "de": "Ich Capitano",
+    "pl": "Ja, kapitan"
+   },
+   "year": 2023,
+   "genres": [
+    "drama",
+    "adventure"
+   ],
+   "runtime": 121,
+   "age": 13,
+   "country": "IT",
+   "language": "fr",
+   "moods": {
+    "happy": 1,
+    "laugh": 0.5,
+    "heartwarming": 3,
+    "cry": 4.5,
+    "romantic": 0,
+    "nostalgia": 0.5,
+    "adrenaline": 3,
+    "adventure": 4.5,
+    "suspense": 4,
+    "horror": 0.5,
+    "mind_bending": 0.5,
+    "inspiring": 4.5,
+    "unwind": 0
+   },
+   "score": 7.8,
+   "scale": "mid",
+   "topics": [
+    "survival",
+    "road_trip",
+    "sea"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 5,
+    "pace": 3,
+    "violence": 3
+   },
+   "visual": true,
+   "director": "Matteo Garrone",
+   "cast": [
+    "Seydou Sarr",
+    "Moustapha Fall",
+    "Issaka Sawadogo"
+   ]
+  },
+  {
+   "id": "la-leggenda-del-pianista",
+   "type": "film",
+   "title": "La leggenda del pianista sull'oceano",
+   "titles": {
+    "en": "The Legend of 1900",
+    "tr": "1900 Efsanesi",
+    "es": "La leyenda del pianista en el océano",
+    "pt": "A Lenda de 1900",
+    "fr": "La Légende du pianiste sur l'océan",
+    "ru": "Легенда о пианисте",
+    "de": "Die Legende vom Ozeanpianisten",
+    "pl": "1900 Człowiek legenda"
+   },
+   "year": 1998,
+   "genres": [
+    "drama",
+    "music"
+   ],
+   "runtime": 170,
+   "age": 13,
+   "country": "IT",
+   "language": "en",
+   "moods": {
+    "happy": 2,
+    "laugh": 2,
+    "heartwarming": 4,
+    "cry": 4,
+    "romantic": 2,
+    "nostalgia": 4.5,
+    "adrenaline": 0.5,
+    "adventure": 2.5,
+    "suspense": 1,
+    "horror": 0,
+    "mind_bending": 2,
+    "inspiring": 3.5,
+    "unwind": 2
+   },
+   "score": 8.1,
+   "scale": "big",
+   "topics": [
+    "sea",
+    "friendship",
+    "loneliness"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 2,
+    "pace": 1,
+    "violence": 1
+   },
+   "visual": true,
+   "director": "Giuseppe Tornatore",
+   "cast": [
+    "Tim Roth",
+    "Pruitt Taylor Vince",
+    "Mélanie Thierry"
+   ]
+  },
+  {
+   "id": "sole-a-catinelle",
+   "type": "film",
+   "title": "Sole a catinelle",
+   "titles": {
+    "en": "Sun in Buckets"
+   },
+   "year": 2013,
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "runtime": 90,
+   "age": 7,
+   "country": "IT",
+   "language": "it",
+   "moods": {
+    "happy": 4.5,
+    "laugh": 5,
+    "heartwarming": 3.5,
+    "cry": 1,
+    "romantic": 1,
+    "nostalgia": 1,
+    "adrenaline": 0.5,
+    "adventure": 2.5,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 1.5,
+    "unwind": 5
+   },
+   "score": 6.6,
+   "scale": "mid",
+   "topics": [
+    "family_ties",
+    "summer"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 2,
+    "pace": 3,
+    "violence": 1
+   },
+   "easy": true,
+   "director": "Gennaro Nunziante",
+   "cast": [
+    "Checco Zalone",
+    "Robert Dancs",
+    "Miriam Dalmazio"
+   ]
+  },
+  {
+   "id": "mare-fuori",
+   "type": "series",
+   "title": "Mare fuori",
+   "titles": {
+    "en": "The Sea Beyond",
+    "pt": "O Mar Lá Fora",
+    "ru": "Море Свободы",
+    "de": "Mare Fuori – Zelle mit Aussicht",
+    "pl": "Przed nami morze"
+   },
+   "year": 2020,
+   "genres": [
+    "drama",
+    "crime"
+   ],
+   "runtime": 55,
+   "seasons": 6,
+   "age": 16,
+   "country": "IT",
+   "language": "it",
+   "moods": {
+    "happy": 1,
+    "laugh": 1,
+    "heartwarming": 3,
+    "cry": 4,
+    "romantic": 3,
+    "nostalgia": 0.5,
+    "adrenaline": 3,
+    "adventure": 1.5,
+    "suspense": 3.5,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 3,
+    "unwind": 0.5
+   },
+   "score": 7.8,
+   "scale": "mid",
+   "topics": [
+    "prison",
+    "coming_of_age",
+    "mafia"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 4,
+    "pace": 3,
+    "violence": 4
+   },
+   "status": "ongoing",
+   "director": "Cristiana Farina",
+   "cast": [
+    "Carmine Recano",
+    "Nicolas Maupas",
+    "Massimiliano Caiazzo"
+   ]
+  },
+  {
+   "id": "boris",
+   "type": "series",
+   "title": "Boris",
+   "year": 2007,
+   "genres": [
+    "comedy"
+   ],
+   "runtime": 25,
+   "seasons": 4,
+   "age": 13,
+   "country": "IT",
+   "language": "it",
+   "moods": {
+    "happy": 3.5,
+    "laugh": 5,
+    "heartwarming": 1.5,
+    "cry": 0.5,
+    "romantic": 0.5,
+    "nostalgia": 2,
+    "adrenaline": 0.5,
+    "adventure": 0.5,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 1,
+    "inspiring": 1,
+    "unwind": 4
+   },
+   "score": 8.4,
+   "scale": "indie",
+   "topics": [
+    "workplace"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 3,
+    "pace": 4,
+    "violence": 1
+   },
+   "easy": true,
+   "status": "ended",
+   "director": "Luca Vendruscolo",
+   "cast": [
+    "Francesco Pannofino",
+    "Alessandro Tiberi",
+    "Pietro Sermonti"
+   ]
+  },
+  {
+   "id": "don-matteo",
+   "type": "series",
+   "title": "Don Matteo",
+   "titles": {
+    "en": "Father Matteo",
+    "fr": "Un sacré détective",
+    "ru": "Дон Маттео"
+   },
+   "year": 2000,
+   "genres": [
+    "crime",
+    "comedy",
+    "mystery"
+   ],
+   "runtime": 50,
+   "seasons": 15,
+   "age": 7,
+   "country": "IT",
+   "language": "it",
+   "moods": {
+    "happy": 3.5,
+    "laugh": 3,
+    "heartwarming": 4,
+    "cry": 1,
+    "romantic": 1.5,
+    "nostalgia": 2,
+    "adrenaline": 0.5,
+    "adventure": 1,
+    "suspense": 2.5,
+    "horror": 0,
+    "mind_bending": 1,
+    "inspiring": 2,
+    "unwind": 4.5
+   },
+   "score": 7.0,
+   "scale": "mid",
+   "topics": [
+    "detective",
+    "small_town",
+    "police"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 2,
+    "pace": 2,
+    "violence": 1
+   },
+   "easy": true,
+   "status": "ongoing",
+   "director": "Enrico Oldoini",
+   "cast": [
+    "Terence Hill",
+    "Nino Frassica",
+    "Nathalie Guetta"
+   ]
+  },
+  {
+   "id": "strappare-lungo-i-bordi",
+   "type": "series",
+   "title": "Strappare lungo i bordi",
+   "titles": {
+    "en": "Tear Along the Dotted Line",
+    "es": "Cortar por la línea de puntos",
+    "pt": "Entrelinhas Pontilhadas",
+    "fr": "À découper suivant les pointillés",
+    "ru": "Линия отрыва",
+    "de": "An der perforierten Linie abreißen",
+    "pl": "Oderwij wzdłuż linii"
+   },
+   "year": 2021,
+   "genres": [
+    "animation",
+    "comedy",
+    "drama"
+   ],
+   "runtime": 20,
+   "seasons": 1,
+   "age": 13,
+   "platform": "netflix",
+   "country": "IT",
+   "language": "it",
+   "moods": {
+    "happy": 2,
+    "laugh": 4,
+    "heartwarming": 3,
+    "cry": 4,
+    "romantic": 1.5,
+    "nostalgia": 3.5,
+    "adrenaline": 0.5,
+    "adventure": 1.5,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 2.5,
+    "inspiring": 2.5,
+    "unwind": 2
+   },
+   "score": 8.3,
+   "scale": "indie",
+   "topics": [
+    "friendship",
+    "grief_loss",
+    "road_trip"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 4,
+    "pace": 4,
+    "violence": 1
+   },
+   "status": "mini",
+   "director": "Zerocalcare",
+   "cast": [
+    "Zerocalcare",
+    "Valerio Mastandrea"
+   ]
+  },
+  {
+   "id": "summertime",
+   "type": "series",
+   "title": "Summertime",
+   "year": 2020,
+   "genres": [
+    "romance",
+    "drama"
+   ],
+   "runtime": 42,
+   "seasons": 3,
+   "age": 13,
+   "platform": "netflix",
+   "country": "IT",
+   "language": "it",
+   "moods": {
+    "happy": 3,
+    "laugh": 1.5,
+    "heartwarming": 3,
+    "cry": 2.5,
+    "romantic": 5,
+    "nostalgia": 2,
+    "adrenaline": 1.5,
+    "adventure": 2,
+    "suspense": 1,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 2,
+    "unwind": 3.5
+   },
+   "score": 6.8,
+   "scale": "mid",
+   "topics": [
+    "summer",
+    "coming_of_age",
+    "sea"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 3,
+    "pace": 3,
+    "violence": 1
+   },
+   "occasions": [
+    "valentines"
+   ],
+   "status": "ended",
+   "director": "Mirko Cetrangolo",
+   "cast": [
+    "Coco Rebecca Edogamhe",
+    "Ludovico Tersigni",
+    "Amanda Campana"
+   ]
+  },
+  {
+   "id": "tutto-chiede-salvezza",
+   "type": "series",
+   "title": "Tutto chiede salvezza",
+   "titles": {
+    "en": "Everything Calls for Salvation",
+    "es": "Todos quieren salvarse",
+    "pt": "Tudo Pede Salvação",
+    "fr": "Nous voulons tous être sauvés",
+    "ru": "Всё просит о спасении",
+    "de": "Für die Kämpfer, für die Verrückten",
+    "pl": "Pragnienie Wybawienia"
+   },
+   "year": 2022,
+   "genres": [
+    "drama"
+   ],
+   "runtime": 47,
+   "seasons": 2,
+   "age": 16,
+   "platform": "netflix",
+   "country": "IT",
+   "language": "it",
+   "moods": {
+    "happy": 1.5,
+    "laugh": 2,
+    "heartwarming": 4,
+    "cry": 4.5,
+    "romantic": 2,
+    "nostalgia": 1,
+    "adrenaline": 1,
+    "adventure": 1,
+    "suspense": 1.5,
+    "horror": 0,
+    "mind_bending": 1.5,
+    "inspiring": 4,
+    "unwind": 1
+   },
+   "score": 7.6,
+   "scale": "mid",
+   "topics": [
+    "hospital",
+    "illness",
+    "friendship"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 5,
+    "pace": 2,
+    "violence": 2
+   },
+   "status": "ended",
+   "director": "Francesco Bruni",
+   "cast": [
+    "Federico Cesari",
+    "Andrea Pennacchi",
+    "Fotinì Peluso"
+   ]
+  },
+  {
+   "id": "der-schuh-des-manitu",
+   "type": "film",
+   "title": "Der Schuh des Manitu",
+   "titles": {
+    "en": "Manitou's Shoe",
+    "tr": "Ulu Manitu",
+    "es": "El tesoro de Manitu",
+    "fr": "Qui peut sauver le Far West ?",
+    "ru": "Мокасины Маниту",
+    "pl": "But Manitou"
+   },
+   "year": 2001,
+   "genres": [
+    "comedy",
+    "adventure"
+   ],
+   "runtime": 85,
+   "age": 7,
+   "country": "DE",
+   "language": "de",
+   "moods": {
+    "happy": 4.5,
+    "laugh": 5,
+    "heartwarming": 2,
+    "cry": 0.5,
+    "romantic": 0.5,
+    "nostalgia": 2.5,
+    "adrenaline": 1.5,
+    "adventure": 3.5,
+    "suspense": 1,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 0.5,
+    "unwind": 5
+   },
+   "score": 7.0,
+   "scale": "mid",
+   "topics": [
+    "western",
+    "friendship"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 1,
+    "pace": 4,
+    "violence": 1
+   },
+   "easy": true,
+   "director": "Michael Herbig",
+   "cast": [
+    "Michael Herbig",
+    "Christian Tramitz",
+    "Sky du Mont"
+   ]
+  },
+  {
+   "id": "keinohrhasen",
+   "type": "film",
+   "title": "Keinohrhasen",
+   "titles": {
+    "en": "Rabbit Without Ears",
+    "tr": "Kulaksız Tavşan",
+    "es": "Un conejo sin orejas",
+    "pt": "Aprendendo a Amar",
+    "ru": "Красавчик",
+    "it": "300 ore per innamorarsi",
+    "pl": "Miłość z przedszkola"
+   },
+   "year": 2007,
+   "genres": [
+    "comedy",
+    "romance"
+   ],
+   "runtime": 116,
+   "age": 13,
+   "country": "DE",
+   "language": "de",
+   "moods": {
+    "happy": 4,
+    "laugh": 4,
+    "heartwarming": 3,
+    "cry": 1,
+    "romantic": 4.5,
+    "nostalgia": 1,
+    "adrenaline": 0.5,
+    "adventure": 1,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 1,
+    "unwind": 4.5
+   },
+   "score": 6.5,
+   "scale": "mid",
+   "topics": [
+    "enemies_to_lovers",
+    "workplace"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 2,
+    "pace": 3,
+    "violence": 1
+   },
+   "easy": true,
+   "occasions": [
+    "valentines"
+   ],
+   "director": "Til Schweiger",
+   "cast": [
+    "Til Schweiger",
+    "Nora Tschirner",
+    "Matthias Schweighöfer"
+   ]
+  },
+  {
+   "id": "honig-im-kopf",
+   "type": "film",
+   "title": "Honig im Kopf",
+   "titles": {
+    "en": "Head Full of Honey",
+    "tr": "Kafadaki Bal",
+    "pt": "Mel na Cabeça",
+    "ru": "Мёд в голове"
+   },
+   "year": 2014,
+   "genres": [
+    "comedy",
+    "drama",
+    "family"
+   ],
+   "runtime": 139,
+   "age": 7,
+   "country": "DE",
+   "language": "de",
+   "moods": {
+    "happy": 3,
+    "laugh": 3,
+    "heartwarming": 5,
+    "cry": 4,
+    "romantic": 0.5,
+    "nostalgia": 2.5,
+    "adrenaline": 0.5,
+    "adventure": 3,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 3,
+    "unwind": 3
+   },
+   "score": 7.2,
+   "scale": "mid",
+   "topics": [
+    "illness",
+    "family_ties",
+    "road_trip"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 3,
+    "pace": 2,
+    "violence": 1
+   },
+   "director": "Til Schweiger",
+   "cast": [
+    "Dieter Hallervorden",
+    "Emma Schweiger",
+    "Til Schweiger"
+   ]
+  },
+  {
+   "id": "willkommen-bei-den-hartmanns",
+   "type": "film",
+   "title": "Willkommen bei den Hartmanns",
+   "titles": {
+    "en": "Welcome to Hartmanns",
+    "es": "Bienvenidos a Alemania",
+    "fr": "Bienvenue aux Hartmanns",
+    "ru": "Добро пожаловать к Хартманам",
+    "it": "Benvenuto in Germania!",
+    "pl": "Witamy u Hartmannów"
+   },
+   "year": 2016,
+   "genres": [
+    "comedy",
+    "drama"
+   ],
+   "runtime": 113,
+   "age": 13,
+   "country": "DE",
+   "language": "de",
+   "moods": {
+    "happy": 4,
+    "laugh": 4.5,
+    "heartwarming": 4,
+    "cry": 1.5,
+    "romantic": 1.5,
+    "nostalgia": 0.5,
+    "adrenaline": 0.5,
+    "adventure": 1,
+    "suspense": 1,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 2.5,
+    "unwind": 4
+   },
+   "score": 6.6,
+   "scale": "mid",
+   "topics": [
+    "family_ties",
+    "politics"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 3,
+    "pace": 3,
+    "violence": 1
+   },
+   "easy": true,
+   "director": "Simon Verhoeven",
+   "cast": [
+    "Senta Berger",
+    "Heiner Lauterbach",
+    "Eric Kabongo"
+   ]
+  },
+  {
+   "id": "er-ist-wieder-da",
+   "type": "film",
+   "title": "Er ist wieder da",
+   "titles": {
+    "en": "Look Who's Back",
+    "tr": "Bak Kim Döndü",
+    "es": "Ha vuelto",
+    "pt": "Ele Está de Volta",
+    "fr": "Il est de retour",
+    "ru": "Он снова здесь",
+    "it": "Lui è tornato",
+    "pl": "On wrócił"
+   },
+   "year": 2015,
+   "genres": [
+    "comedy"
+   ],
+   "runtime": 116,
+   "age": 13,
+   "country": "DE",
+   "language": "de",
+   "moods": {
+    "happy": 1.5,
+    "laugh": 4,
+    "heartwarming": 0.5,
+    "cry": 0.5,
+    "romantic": 0,
+    "nostalgia": 0.5,
+    "adrenaline": 1,
+    "adventure": 1.5,
+    "suspense": 2,
+    "horror": 0.5,
+    "mind_bending": 3.5,
+    "inspiring": 0.5,
+    "unwind": 1.5
+   },
+   "score": 6.9,
+   "scale": "mid",
+   "topics": [
+    "politics",
+    "time_travel",
+    "based_on_book"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 3,
+    "pace": 3,
+    "violence": 2
+   },
+   "director": "David Wnendt",
+   "cast": [
+    "Oliver Masucci",
+    "Fabian Busch",
+    "Christoph Maria Herbst"
+   ]
+  },
+  {
+   "id": "phoenix-2014",
+   "type": "film",
+   "title": "Phoenix",
+   "titles": {
+    "tr": "Yüzündeki Sır",
+    "ru": "Феникс",
+    "it": "Il segreto del suo volto",
+    "pl": "Feniks"
+   },
+   "year": 2014,
+   "genres": [
+    "drama",
+    "thriller",
+    "history_war"
+   ],
+   "runtime": 98,
+   "age": 13,
+   "country": "DE",
+   "language": "de",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 0,
+    "heartwarming": 1.5,
+    "cry": 3.5,
+    "romantic": 2,
+    "nostalgia": 2.5,
+    "adrenaline": 1,
+    "adventure": 0.5,
+    "suspense": 4,
+    "horror": 0,
+    "mind_bending": 2.5,
+    "inspiring": 2,
+    "unwind": 0.5
+   },
+   "score": 7.3,
+   "scale": "indie",
+   "topics": [
+    "female_lead",
+    "world_war",
+    "twist_ending"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 4,
+    "pace": 2,
+    "violence": 2
+   },
+   "director": "Christian Petzold",
+   "cast": [
+    "Nina Hoss",
+    "Ronald Zehrfeld",
+    "Nina Kunzendorf"
+   ]
+  },
+  {
+   "id": "aus-dem-nichts",
+   "type": "film",
+   "title": "Aus dem Nichts",
+   "titles": {
+    "en": "In the Fade",
+    "tr": "Paramparça",
+    "es": "En la sombra",
+    "pt": "Uma Mulher Não Chora",
+    "fr": "In the Fade",
+    "ru": "На пределе",
+    "it": "Oltre la notte",
+    "pl": "W ułamku sekundy"
+   },
+   "year": 2017,
+   "genres": [
+    "drama",
+    "thriller",
+    "crime"
+   ],
+   "runtime": 106,
+   "age": 16,
+   "country": "DE",
+   "language": "de",
+   "moods": {
+    "happy": 0,
+    "laugh": 0,
+    "heartwarming": 0.5,
+    "cry": 4.5,
+    "romantic": 0.5,
+    "nostalgia": 0.5,
+    "adrenaline": 2.5,
+    "adventure": 0.5,
+    "suspense": 4,
+    "horror": 0.5,
+    "mind_bending": 1,
+    "inspiring": 1,
+    "unwind": 0
+   },
+   "score": 7.1,
+   "scale": "mid",
+   "topics": [
+    "female_lead",
+    "grief_loss",
+    "revenge",
+    "courtroom"
+   ],
+   "levels": {
+    "dark": 5,
+    "real": 5,
+    "pace": 3,
+    "violence": 3
+   },
+   "director": "Fatih Akin",
+   "cast": [
+    "Diane Kruger",
+    "Denis Moschitto",
+    "Numan Acar"
+   ]
+  },
+  {
+   "id": "das-lehrerzimmer",
+   "type": "film",
+   "title": "Das Lehrerzimmer",
+   "titles": {
+    "en": "The Teachers' Lounge",
+    "tr": "Öğretmenler Odası",
+    "es": "Sala de profesores",
+    "pt": "A Sala de Professores",
+    "fr": "La Salle des profs",
+    "ru": "Учительская",
+    "it": "La sala professori",
+    "pl": "Pokój nauczycielski"
+   },
+   "year": 2023,
+   "genres": [
+    "drama",
+    "thriller"
+   ],
+   "runtime": 98,
+   "age": 13,
+   "country": "DE",
+   "language": "de",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 0.5,
+    "heartwarming": 1,
+    "cry": 2.5,
+    "romantic": 0,
+    "nostalgia": 0.5,
+    "adrenaline": 2,
+    "adventure": 0.5,
+    "suspense": 5,
+    "horror": 0,
+    "mind_bending": 2.5,
+    "inspiring": 2,
+    "unwind": 0
+   },
+   "score": 7.5,
+   "scale": "indie",
+   "topics": [
+    "school",
+    "workplace",
+    "female_lead"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 5,
+    "pace": 4,
+    "violence": 1
+   },
+   "director": "İlker Çatak",
+   "cast": [
+    "Leonie Benesch",
+    "Leonard Stettnisch",
+    "Eva Löbau"
+   ]
+  },
+  {
+   "id": "m-eine-stadt-sucht-einen-morder",
+   "type": "film",
+   "title": "M – Eine Stadt sucht einen Mörder",
+   "titles": {
+    "en": "M",
+    "tr": "M - Bir Şehir Katilini Arıyor",
+    "es": "M, el vampiro de Düsseldorf",
+    "fr": "M le maudit",
+    "ru": "М убийца",
+    "it": "M - Il mostro di Düsseldorf",
+    "pl": "M - Morderca"
+   },
+   "year": 1931,
+   "genres": [
+    "thriller",
+    "crime"
+   ],
+   "runtime": 110,
+   "age": 13,
+   "country": "DE",
+   "language": "de",
+   "moods": {
+    "happy": 0,
+    "laugh": 0,
+    "heartwarming": 0.5,
+    "cry": 2,
+    "romantic": 0,
+    "nostalgia": 3,
+    "adrenaline": 1.5,
+    "adventure": 0.5,
+    "suspense": 4.5,
+    "horror": 2,
+    "mind_bending": 2.5,
+    "inspiring": 1,
+    "unwind": 0
+   },
+   "score": 8.3,
+   "scale": "mid",
+   "topics": [
+    "serial_killer",
+    "police",
+    "courtroom"
+   ],
+   "levels": {
+    "dark": 5,
+    "real": 4,
+    "pace": 2,
+    "violence": 2
+   },
+   "visual": true,
+   "director": "Fritz Lang",
+   "cast": [
+    "Peter Lorre",
+    "Otto Wernicke",
+    "Gustaf Gründgens"
+   ]
+  },
+  {
+   "id": "sissi",
+   "type": "film",
+   "title": "Sissi",
+   "titles": {
+    "it": "La principessa Sissi"
+   },
+   "year": 1955,
+   "genres": [
+    "romance",
+    "drama",
+    "family"
+   ],
+   "runtime": 102,
+   "age": 0,
+   "country": "AT",
+   "language": "de",
+   "moods": {
+    "happy": 3.5,
+    "laugh": 2,
+    "heartwarming": 4.5,
+    "cry": 1.5,
+    "romantic": 5,
+    "nostalgia": 4.5,
+    "adrenaline": 0.5,
+    "adventure": 2,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 2.5,
+    "unwind": 3.5
+   },
+   "score": 7.2,
+   "scale": "mid",
+   "topics": [
+    "royalty",
+    "female_lead",
+    "happy_ending"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 2,
+    "pace": 2,
+    "violence": 1
+   },
+   "visual": true,
+   "easy": true,
+   "occasions": [
+    "christmas"
+   ],
+   "director": "Ernst Marischka",
+   "cast": [
+    "Romy Schneider",
+    "Karlheinz Böhm",
+    "Magda Schneider"
+   ]
+  },
+  {
+   "id": "stromberg",
+   "type": "series",
+   "title": "Stromberg",
+   "year": 2004,
+   "genres": [
+    "comedy"
+   ],
+   "runtime": 25,
+   "seasons": 5,
+   "age": 13,
+   "country": "DE",
+   "language": "de",
+   "moods": {
+    "happy": 2.5,
+    "laugh": 5,
+    "heartwarming": 1,
+    "cry": 0.5,
+    "romantic": 1,
+    "nostalgia": 1.5,
+    "adrenaline": 0.5,
+    "adventure": 0.5,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 0.5,
+    "unwind": 4
+   },
+   "score": 7.9,
+   "scale": "mid",
+   "topics": [
+    "workplace"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 3,
+    "pace": 3,
+    "violence": 1
+   },
+   "easy": true,
+   "status": "ended",
+   "director": "Ralf Husmann",
+   "cast": [
+    "Christoph Maria Herbst",
+    "Bjarne Mädel",
+    "Oliver Wnuk"
+   ]
+  },
+  {
+   "id": "der-tatortreiniger",
+   "type": "series",
+   "title": "Der Tatortreiniger",
+   "titles": {
+    "en": "Crime Scene Cleaner",
+    "ru": "Чистильщик"
+   },
+   "year": 2011,
+   "genres": [
+    "comedy"
+   ],
+   "runtime": 27,
+   "seasons": 7,
+   "age": 13,
+   "country": "DE",
+   "language": "de",
+   "moods": {
+    "happy": 2.5,
+    "laugh": 4.5,
+    "heartwarming": 2.5,
+    "cry": 1,
+    "romantic": 0.5,
+    "nostalgia": 1,
+    "adrenaline": 0.5,
+    "adventure": 1,
+    "suspense": 1,
+    "horror": 0.5,
+    "mind_bending": 3,
+    "inspiring": 2,
+    "unwind": 3.5
+   },
+   "score": 8.3,
+   "scale": "indie",
+   "topics": [
+    "workplace"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 3,
+    "pace": 2,
+    "violence": 1
+   },
+   "easy": true,
+   "status": "ended",
+   "director": "Arne Feldhusen",
+   "cast": [
+    "Bjarne Mädel"
+   ]
+  },
+  {
+   "id": "die-kaiserin",
+   "type": "series",
+   "title": "Die Kaiserin",
+   "titles": {
+    "en": "The Empress",
+    "es": "La emperatriz",
+    "pt": "A Imperatriz",
+    "fr": "L'Impératrice",
+    "ru": "Императрица",
+    "it": "L'imperatrice",
+    "pl": "Cesarzowa Sisi"
+   },
+   "year": 2022,
+   "genres": [
+    "drama",
+    "romance",
+    "history_war"
+   ],
+   "runtime": 57,
+   "seasons": 3,
+   "age": 16,
+   "platform": "netflix",
+   "country": "DE",
+   "language": "de",
+   "moods": {
+    "happy": 1.5,
+    "laugh": 0.5,
+    "heartwarming": 2,
+    "cry": 3,
+    "romantic": 4,
+    "nostalgia": 3.5,
+    "adrenaline": 1,
+    "adventure": 2,
+    "suspense": 3,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 3,
+    "unwind": 1.5
+   },
+   "score": 7.5,
+   "scale": "big",
+   "topics": [
+    "royalty",
+    "female_lead",
+    "politics"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 3,
+    "pace": 2,
+    "violence": 2
+   },
+   "visual": true,
+   "status": "ended",
+   "director": "Katharina Eyssen",
+   "cast": [
+    "Devrim Lingnau",
+    "Philip Froissant",
+    "Melika Foroutan"
+   ]
+  },
+  {
+   "id": "der-pass",
+   "type": "series",
+   "title": "Der Pass",
+   "titles": {
+    "en": "Pagan Peak",
+    "ru": "Перевал",
+    "pl": "Granica zbrodni"
+   },
+   "year": 2019,
+   "genres": [
+    "crime",
+    "thriller",
+    "mystery"
+   ],
+   "runtime": 52,
+   "seasons": 3,
+   "age": 16,
+   "country": "DE",
+   "language": "de",
+   "moods": {
+    "happy": 0,
+    "laugh": 0,
+    "heartwarming": 0.5,
+    "cry": 1.5,
+    "romantic": 0.5,
+    "nostalgia": 0.5,
+    "adrenaline": 3,
+    "adventure": 1.5,
+    "suspense": 5,
+    "horror": 2.5,
+    "mind_bending": 2.5,
+    "inspiring": 0.5,
+    "unwind": 0
+   },
+   "score": 7.5,
+   "scale": "mid",
+   "topics": [
+    "serial_killer",
+    "police",
+    "detective",
+    "winter_snow"
+   ],
+   "levels": {
+    "dark": 5,
+    "real": 3,
+    "pace": 3,
+    "violence": 4
+   },
+   "visual": true,
+   "status": "ended",
+   "director": "Cyrill Boss",
+   "cast": [
+    "Julia Jentsch",
+    "Nicholas Ofczarek",
+    "Lucas Gregorowicz"
+   ]
+  },
+  {
+   "id": "kommissar-rex",
+   "type": "series",
+   "title": "Kommissar Rex",
+   "titles": {
+    "en": "Inspector Rex",
+    "es": "Rex, un policía diferente",
+    "pt": "Rex - O Cão Polícia",
+    "fr": "Rex, chien flic",
+    "ru": "Комиссар Рекс",
+    "it": "Il commissario Rex",
+    "pl": "Komisarz Rex"
+   },
+   "year": 1994,
+   "genres": [
+    "crime",
+    "family"
+   ],
+   "runtime": 45,
+   "seasons": 10,
+   "age": 7,
+   "country": "AT",
+   "language": "de",
+   "moods": {
+    "happy": 3,
+    "laugh": 2,
+    "heartwarming": 4,
+    "cry": 1.5,
+    "romantic": 1,
+    "nostalgia": 4,
+    "adrenaline": 2,
+    "adventure": 1.5,
+    "suspense": 3,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 1.5,
+    "unwind": 3.5
+   },
+   "score": 7.3,
+   "scale": "mid",
+   "topics": [
+    "dogs",
+    "police",
+    "detective"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 2,
+    "pace": 3,
+    "violence": 2
+   },
+   "easy": true,
+   "status": "ended",
+   "director": "Peter Hajek",
+   "cast": [
+    "Tobias Moretti",
+    "Gedeon Burkhard",
+    "Karl Markovics"
+   ]
+  },
+  {
+   "id": "a-cancao-de-lisboa",
+   "type": "film",
+   "title": "A Canção de Lisboa",
+   "titles": {
+    "en": "A Song of Lisbon"
+   },
+   "year": 1933,
+   "genres": [
+    "comedy",
+    "music"
+   ],
+   "runtime": 85,
+   "age": 0,
+   "country": "PT",
+   "language": "pt",
+   "moods": {
+    "happy": 4,
+    "laugh": 4.5,
+    "heartwarming": 3,
+    "cry": 0.5,
+    "romantic": 2.5,
+    "nostalgia": 4.5,
+    "adrenaline": 0,
+    "adventure": 1,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 1,
+    "unwind": 4
+   },
+   "score": 7.3,
+   "scale": "indie",
+   "topics": [
+    "family_ties",
+    "happy_ending",
+    "art"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 2,
+    "pace": 3,
+    "violence": 1
+   },
+   "easy": true,
+   "director": "José Cottinelli Telmo",
+   "cast": [
+    "Vasco Santana",
+    "Beatriz Costa",
+    "António Silva"
+   ]
+  },
+  {
+   "id": "o-patio-das-cantigas",
+   "type": "film",
+   "title": "O Pátio das Cantigas",
+   "titles": {
+    "en": "The Courtyard of the Ballads"
+   },
+   "year": 1942,
+   "genres": [
+    "comedy",
+    "music"
+   ],
+   "runtime": 125,
+   "age": 0,
+   "country": "PT",
+   "language": "pt",
+   "moods": {
+    "happy": 4,
+    "laugh": 4.5,
+    "heartwarming": 3.5,
+    "cry": 0.5,
+    "romantic": 2.5,
+    "nostalgia": 4.5,
+    "adrenaline": 0,
+    "adventure": 0.5,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 1,
+    "unwind": 4
+   },
+   "score": 7.4,
+   "scale": "indie",
+   "topics": [
+    "friendship",
+    "happy_ending",
+    "summer"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 2,
+    "pace": 3,
+    "violence": 1
+   },
+   "easy": true,
+   "director": "Francisco Ribeiro",
+   "cast": [
+    "António Silva",
+    "Vasco Santana",
+    "Maria das Neves"
+   ]
+  },
+  {
+   "id": "aniki-bobo",
+   "type": "film",
+   "title": "Aniki-Bóbó",
+   "year": 1942,
+   "genres": [
+    "drama",
+    "family"
+   ],
+   "runtime": 71,
+   "age": 0,
+   "country": "PT",
+   "language": "pt",
+   "moods": {
+    "happy": 3,
+    "laugh": 2,
+    "heartwarming": 4,
+    "cry": 2,
+    "romantic": 1.5,
+    "nostalgia": 4.5,
+    "adrenaline": 0.5,
+    "adventure": 2.5,
+    "suspense": 1.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 2,
+    "unwind": 3
+   },
+   "score": 7.3,
+   "scale": "indie",
+   "topics": [
+    "friendship",
+    "coming_of_age"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 4,
+    "pace": 2,
+    "violence": 1
+   },
+   "easy": true,
+   "director": "Manoel de Oliveira",
+   "cast": [
+    "Horácio Silva",
+    "Fernanda Matos",
+    "António Santos"
+   ]
+  },
+  {
+   "id": "capitaes-de-abril",
+   "type": "film",
+   "title": "Capitães de Abril",
+   "titles": {
+    "en": "April Captains",
+    "es": "Capitanes de Abril",
+    "it": "Capitani d'aprile",
+    "de": "Nelken für die Freiheit",
+    "pl": "Kapitanowie kwietnia",
+    "ru": "Капитаны апреля"
+   },
+   "year": 2000,
+   "genres": [
+    "drama",
+    "history_war",
+    "true_story"
+   ],
+   "runtime": 123,
+   "age": 13,
+   "country": "PT",
+   "language": "pt",
+   "moods": {
+    "happy": 3,
+    "laugh": 1,
+    "heartwarming": 3,
+    "cry": 2,
+    "romantic": 1.5,
+    "nostalgia": 3.5,
+    "adrenaline": 2.5,
+    "adventure": 2,
+    "suspense": 3.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 4.5,
+    "unwind": 1
+   },
+   "score": 6.9,
+   "scale": "mid",
+   "topics": [
+    "military",
+    "politics"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 5,
+    "pace": 3,
+    "violence": 2
+   },
+   "director": "Maria de Medeiros",
+   "cast": [
+    "Stefano Accorsi",
+    "Maria de Medeiros",
+    "Joaquim de Almeida"
+   ]
+  },
+  {
+   "id": "variacoes",
+   "type": "film",
+   "title": "Variações",
+   "titles": {
+    "en": "Variações: Guardian Angel"
+   },
+   "year": 2019,
+   "genres": [
+    "drama",
+    "music",
+    "true_story"
+   ],
+   "runtime": 109,
+   "age": 13,
+   "country": "PT",
+   "language": "pt",
+   "moods": {
+    "happy": 2.5,
+    "laugh": 1.5,
+    "heartwarming": 3,
+    "cry": 3.5,
+    "romantic": 1.5,
+    "nostalgia": 4,
+    "adrenaline": 1,
+    "adventure": 1,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 4.5,
+    "unwind": 1.5
+   },
+   "score": 7.0,
+   "scale": "indie",
+   "topics": [
+    "art",
+    "small_town"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 5,
+    "pace": 2,
+    "violence": 1
+   },
+   "director": "João Maia",
+   "cast": [
+    "Sérgio Praia",
+    "Filipe Duarte",
+    "Victoria Guerra"
+   ]
+  },
+  {
+   "id": "os-gatos-nao-tem-vertigens",
+   "type": "film",
+   "title": "Os Gatos Não Têm Vertigens",
+   "titles": {
+    "en": "Cats Don't Have Vertigo"
+   },
+   "year": 2014,
+   "genres": [
+    "comedy",
+    "drama"
+   ],
+   "runtime": 124,
+   "age": 13,
+   "country": "PT",
+   "language": "pt",
+   "moods": {
+    "happy": 3,
+    "laugh": 2.5,
+    "heartwarming": 4.5,
+    "cry": 3,
+    "romantic": 1.5,
+    "nostalgia": 1.5,
+    "adrenaline": 0.5,
+    "adventure": 0.5,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 3.5,
+    "unwind": 2.5
+   },
+   "score": 7.0,
+   "scale": "indie",
+   "topics": [
+    "friendship",
+    "grief_loss",
+    "loneliness"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 4,
+    "pace": 2,
+    "violence": 2
+   },
+   "director": "António-Pedro Vasconcelos",
+   "cast": [
+    "Maria do Céu Guerra",
+    "João Jesus",
+    "Nicolau Breyner"
+   ]
+  },
+  {
+   "id": "rabo-de-peixe",
+   "type": "series",
+   "title": "Rabo de Peixe",
+   "titles": {
+    "en": "Turn of the Tide",
+    "tr": "En Büyük Balık",
+    "fr": "Pêche interdite",
+    "it": "Neve alle Azzorre",
+    "pl": "Przypływ"
+   },
+   "year": 2023,
+   "genres": [
+    "crime",
+    "drama"
+   ],
+   "runtime": 50,
+   "seasons": 3,
+   "age": 16,
+   "platform": "netflix",
+   "country": "PT",
+   "language": "pt",
+   "moods": {
+    "happy": 2.5,
+    "laugh": 2.5,
+    "heartwarming": 2.5,
+    "cry": 1.5,
+    "romantic": 2,
+    "nostalgia": 1,
+    "adrenaline": 3.5,
+    "adventure": 4,
+    "suspense": 4,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 1.5,
+    "unwind": 2
+   },
+   "score": 7.4,
+   "scale": "mid",
+   "topics": [
+    "sea",
+    "friendship",
+    "small_town"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 3,
+    "pace": 4,
+    "violence": 3
+   },
+   "status": "ended",
+   "director": "Augusto Fraga",
+   "cast": [
+    "José Condessa",
+    "Helena Caldeira",
+    "Rodrigo Tomás"
+   ]
+  },
+  {
+   "id": "pt-gloria",
+   "type": "series",
+   "title": "Glória",
+   "year": 2021,
+   "genres": [
+    "drama",
+    "thriller",
+    "history_war"
+   ],
+   "runtime": 45,
+   "seasons": 1,
+   "age": 16,
+   "platform": "netflix",
+   "country": "PT",
+   "language": "pt",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 0.5,
+    "heartwarming": 1,
+    "cry": 2,
+    "romantic": 2,
+    "nostalgia": 2.5,
+    "adrenaline": 3,
+    "adventure": 1.5,
+    "suspense": 4.5,
+    "horror": 0,
+    "mind_bending": 1.5,
+    "inspiring": 1,
+    "unwind": 0.5
+   },
+   "score": 6.9,
+   "scale": "mid",
+   "topics": [
+    "spy",
+    "politics",
+    "small_town"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 4,
+    "pace": 3,
+    "violence": 3
+   },
+   "status": "mini",
+   "director": "Pedro Lopes",
+   "cast": [
+    "Miguel Nunes",
+    "Victoria Guerra",
+    "Joana Ribeiro"
+   ]
+  },
+  {
+   "id": "se-eu-fosse-voce",
+   "type": "film",
+   "title": "Se Eu Fosse Você",
+   "titles": {
+    "en": "If I Were You",
+    "de": "Wenn ich Du wäre"
+   },
+   "year": 2006,
+   "genres": [
+    "comedy",
+    "fantasy",
+    "romance"
+   ],
+   "runtime": 108,
+   "age": 13,
+   "country": "BR",
+   "language": "pt",
+   "moods": {
+    "happy": 4,
+    "laugh": 4.5,
+    "heartwarming": 3,
+    "cry": 0.5,
+    "romantic": 3,
+    "nostalgia": 1,
+    "adrenaline": 0.5,
+    "adventure": 1,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 1.5,
+    "inspiring": 1,
+    "unwind": 4.5
+   },
+   "score": 6.6,
+   "scale": "mid",
+   "topics": [
+    "family_ties",
+    "workplace",
+    "happy_ending"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 2,
+    "pace": 3,
+    "violence": 1
+   },
+   "easy": true,
+   "director": "Daniel Filho",
+   "cast": [
+    "Tony Ramos",
+    "Glória Pires",
+    "Thiago Lacerda"
+   ]
+  },
+  {
+   "id": "o-palhaco",
+   "type": "film",
+   "title": "O Palhaço",
+   "titles": {
+    "en": "The Clown",
+    "es": "El payaso"
+   },
+   "year": 2011,
+   "genres": [
+    "comedy",
+    "drama"
+   ],
+   "runtime": 90,
+   "age": 7,
+   "country": "BR",
+   "language": "pt",
+   "moods": {
+    "happy": 3,
+    "laugh": 3,
+    "heartwarming": 4.5,
+    "cry": 2.5,
+    "romantic": 1,
+    "nostalgia": 4,
+    "adrenaline": 0.5,
+    "adventure": 2.5,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 3.5,
+    "unwind": 3
+   },
+   "score": 7.3,
+   "scale": "indie",
+   "topics": [
+    "road_trip",
+    "family_ties",
+    "art"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 3,
+    "pace": 2,
+    "violence": 1
+   },
+   "visual": true,
+   "easy": true,
+   "director": "Selton Mello",
+   "cast": [
+    "Selton Mello",
+    "Paulo José",
+    "Larissa Manoela"
+   ]
+  },
+  {
+   "id": "lisbela-e-o-prisioneiro",
+   "type": "film",
+   "title": "Lisbela e o Prisioneiro",
+   "titles": {
+    "en": "Lisbela and the Prisoner",
+    "ru": "Лисбела и преступник"
+   },
+   "year": 2003,
+   "genres": [
+    "comedy",
+    "romance"
+   ],
+   "runtime": 106,
+   "age": 13,
+   "country": "BR",
+   "language": "pt",
+   "moods": {
+    "happy": 4,
+    "laugh": 4,
+    "heartwarming": 3,
+    "cry": 1,
+    "romantic": 4.5,
+    "nostalgia": 2,
+    "adrenaline": 2,
+    "adventure": 3,
+    "suspense": 1.5,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 1.5,
+    "unwind": 3.5
+   },
+   "score": 7.5,
+   "scale": "mid",
+   "topics": [
+    "small_town",
+    "con_artists",
+    "happy_ending"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 2,
+    "pace": 3,
+    "violence": 2
+   },
+   "visual": true,
+   "easy": true,
+   "director": "Guel Arraes",
+   "cast": [
+    "Selton Mello",
+    "Débora Falabella",
+    "Virginia Cavendish"
+   ]
+  },
+  {
+   "id": "o-ano-em-que-meus-pais-sairam-de-ferias",
+   "type": "film",
+   "title": "O Ano em Que Meus Pais Saíram de Férias",
+   "titles": {
+    "en": "The Year My Parents Went on Vacation",
+    "tr": "Annemler Tatilde",
+    "es": "El año que mis padres se fueron de vacaciones",
+    "fr": "L'Année où mes parents sont partis en vacances",
+    "de": "Das Jahr, als meine Eltern im Urlaub waren",
+    "it": "L'anno in cui i miei genitori andarono in vacanza",
+    "ru": "Год, когда мои родители уехали в отпуск",
+    "pl": "Rok, w którym moi rodzice wyjechali na wakacje"
+   },
+   "year": 2006,
+   "genres": [
+    "drama",
+    "family"
+   ],
+   "runtime": 103,
+   "age": 7,
+   "country": "BR",
+   "language": "pt",
+   "moods": {
+    "happy": 2.5,
+    "laugh": 2,
+    "heartwarming": 4.5,
+    "cry": 3,
+    "romantic": 0.5,
+    "nostalgia": 4.5,
+    "adrenaline": 0.5,
+    "adventure": 1.5,
+    "suspense": 1.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 3,
+    "unwind": 2
+   },
+   "score": 7.3,
+   "scale": "indie",
+   "topics": [
+    "coming_of_age",
+    "sports",
+    "politics"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 4,
+    "pace": 2,
+    "violence": 1
+   },
+   "director": "Cao Hamburger",
+   "cast": [
+    "Michel Joelsas",
+    "Germano Haiut",
+    "Paulo Autran"
+   ]
+  },
+  {
+   "id": "coisa-mais-linda",
+   "type": "series",
+   "title": "Coisa Mais Linda",
+   "titles": {
+    "en": "Girls from Ipanema",
+    "de": "Girls from Ipanema",
+    "it": "La cosa più bella",
+    "pl": "W rytmie bossa novy"
+   },
+   "year": 2019,
+   "genres": [
+    "drama",
+    "romance",
+    "music"
+   ],
+   "runtime": 45,
+   "seasons": 2,
+   "age": 16,
+   "platform": "netflix",
+   "country": "BR",
+   "language": "pt",
+   "moods": {
+    "happy": 3,
+    "laugh": 1.5,
+    "heartwarming": 3,
+    "cry": 3,
+    "romantic": 3.5,
+    "nostalgia": 4,
+    "adrenaline": 0.5,
+    "adventure": 1,
+    "suspense": 1.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 4.5,
+    "unwind": 2
+   },
+   "score": 7.1,
+   "scale": "mid",
+   "topics": [
+    "friendship",
+    "female_lead",
+    "art"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 3,
+    "pace": 3,
+    "violence": 2
+   },
+   "visual": true,
+   "status": "ended",
+   "director": "Giuliano Cedroni, Heather Roth",
+   "cast": [
+    "Maria Casadevall",
+    "Pathy Dejesus",
+    "Mel Lisboa"
+   ]
+  },
+  {
+   "id": "sob-pressao",
+   "type": "series",
+   "title": "Sob Pressão",
+   "titles": {
+    "en": "Under Pressure",
+    "es": "Bajo presión"
+   },
+   "year": 2017,
+   "genres": [
+    "drama"
+   ],
+   "runtime": 45,
+   "seasons": 5,
+   "age": 16,
+   "country": "BR",
+   "language": "pt",
+   "moods": {
+    "happy": 1,
+    "laugh": 0.5,
+    "heartwarming": 3,
+    "cry": 3.5,
+    "romantic": 2,
+    "nostalgia": 0.5,
+    "adrenaline": 4,
+    "adventure": 1,
+    "suspense": 3.5,
+    "horror": 0.5,
+    "mind_bending": 0.5,
+    "inspiring": 4,
+    "unwind": 0.5
+   },
+   "score": 7.6,
+   "scale": "mid",
+   "topics": [
+    "hospital",
+    "workplace"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 5,
+    "pace": 4,
+    "violence": 3
+   },
+   "status": "ended",
+   "director": "Jorge Furtado",
+   "cast": [
+    "Júlio Andrade",
+    "Marjorie Estiano",
+    "Pablo Sanábio"
+   ]
+  },
+  {
+   "id": "a-grande-familia",
+   "type": "series",
+   "title": "A Grande Família",
+   "year": 2001,
+   "genres": [
+    "comedy",
+    "family"
+   ],
+   "runtime": 30,
+   "seasons": 14,
+   "age": 7,
+   "country": "BR",
+   "language": "pt",
+   "moods": {
+    "happy": 4.5,
+    "laugh": 4.5,
+    "heartwarming": 3.5,
+    "cry": 1,
+    "romantic": 1.5,
+    "nostalgia": 3,
+    "adrenaline": 0,
+    "adventure": 0.5,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 1.5,
+    "unwind": 5
+   },
+   "score": 8.0,
+   "scale": "mid",
+   "topics": [
+    "family_ties",
+    "friendship"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 3,
+    "pace": 3,
+    "violence": 1
+   },
+   "easy": true,
+   "status": "ended",
+   "director": "Cláudio Paiva",
+   "cast": [
+    "Marco Nanini",
+    "Marieta Severo",
+    "Pedro Cardoso"
+   ]
+  },
+  {
+   "id": "belle-epoque",
+   "type": "film",
+   "title": "Belle Époque",
+   "titles": {
+    "tr": "Güzellik Çağı",
+    "pt": "Belle Époque - A Bela Época",
+    "de": "Belle Époque - Saison der Liebe",
+    "ru": "Изящная эпоха"
+   },
+   "year": 1992,
+   "genres": [
+    "comedy",
+    "romance"
+   ],
+   "runtime": 109,
+   "age": 13,
+   "country": "ES",
+   "language": "es",
+   "moods": {
+    "happy": 4,
+    "laugh": 3.5,
+    "heartwarming": 3,
+    "cry": 1,
+    "romantic": 4.5,
+    "nostalgia": 3.5,
+    "adrenaline": 0.5,
+    "adventure": 1.5,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 1.5,
+    "unwind": 4
+   },
+   "score": 7.0,
+   "scale": "mid",
+   "topics": [
+    "small_town",
+    "family_ties",
+    "happy_ending"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 3,
+    "pace": 2,
+    "violence": 1
+   },
+   "visual": true,
+   "easy": true,
+   "director": "Fernando Trueba",
+   "cast": [
+    "Jorge Sanz",
+    "Penélope Cruz",
+    "Ariadna Gil"
+   ]
+  },
+  {
+   "id": "el-dia-de-la-bestia",
+   "type": "film",
+   "title": "El día de la bestia",
+   "titles": {
+    "en": "The Day of the Beast",
+    "tr": "Şeytanın Günü",
+    "pt": "O Dia da Besta",
+    "fr": "Le Jour de la bête",
+    "it": "Il giorno della bestia",
+    "ru": "День зверя",
+    "pl": "Dzień bestii"
+   },
+   "year": 1995,
+   "genres": [
+    "horror",
+    "comedy",
+    "action"
+   ],
+   "runtime": 104,
+   "age": 16,
+   "country": "ES",
+   "language": "es",
+   "moods": {
+    "happy": 1.5,
+    "laugh": 4,
+    "heartwarming": 0.5,
+    "cry": 0,
+    "romantic": 0,
+    "nostalgia": 2,
+    "adrenaline": 3.5,
+    "adventure": 2.5,
+    "suspense": 3,
+    "horror": 3,
+    "mind_bending": 2,
+    "inspiring": 0,
+    "unwind": 1.5
+   },
+   "score": 7.3,
+   "scale": "mid",
+   "topics": [
+    "friendship"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 1,
+    "pace": 4,
+    "violence": 4
+   },
+   "occasions": [
+    "halloween"
+   ],
+   "director": "Álex de la Iglesia",
+   "cast": [
+    "Álex Angulo",
+    "Santiago Segura",
+    "Armando De Razza"
+   ]
+  },
+  {
+   "id": "la-lengua-de-las-mariposas",
+   "type": "film",
+   "title": "La lengua de las mariposas",
+   "titles": {
+    "en": "Butterfly",
+    "pt": "A Língua das Mariposas",
+    "fr": "La langue des papillons",
+    "it": "La lingua delle farfalle",
+    "ru": "Язык бабочек",
+    "tr": "Kovana Uzanan Kelebeğin Dili"
+   },
+   "year": 1999,
+   "genres": [
+    "drama",
+    "history_war"
+   ],
+   "runtime": 96,
+   "age": 13,
+   "country": "ES",
+   "language": "es",
+   "moods": {
+    "happy": 2.5,
+    "laugh": 1.5,
+    "heartwarming": 4.5,
+    "cry": 4,
+    "romantic": 0.5,
+    "nostalgia": 4.5,
+    "adrenaline": 0.5,
+    "adventure": 1.5,
+    "suspense": 1.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 3.5,
+    "unwind": 1
+   },
+   "score": 7.5,
+   "scale": "indie",
+   "topics": [
+    "school",
+    "coming_of_age",
+    "small_town",
+    "based_on_book"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 5,
+    "pace": 2,
+    "violence": 2
+   },
+   "director": "José Luis Cuerda",
+   "cast": [
+    "Fernando Fernán Gómez",
+    "Manuel Lozano",
+    "Uxía Blanco"
+   ]
+  },
+  {
+   "id": "los-lunes-al-sol",
+   "type": "film",
+   "title": "Los lunes al sol",
+   "titles": {
+    "en": "Mondays in the Sun",
+    "tr": "Güneşli Pazartesiler",
+    "pt": "Segunda-Feira ao Sol",
+    "fr": "Les Lundis au soleil",
+    "de": "Montags in der Sonne",
+    "it": "I lunedì al sole",
+    "ru": "Солнечные понедельники",
+    "pl": "Poniedziałki w słońcu"
+   },
+   "year": 2002,
+   "genres": [
+    "drama",
+    "comedy"
+   ],
+   "runtime": 113,
+   "age": 13,
+   "country": "ES",
+   "language": "es",
+   "moods": {
+    "happy": 1.5,
+    "laugh": 2.5,
+    "heartwarming": 3,
+    "cry": 4,
+    "romantic": 0.5,
+    "nostalgia": 1.5,
+    "adrenaline": 0.5,
+    "adventure": 0.5,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 2.5,
+    "unwind": 1
+   },
+   "score": 7.3,
+   "scale": "mid",
+   "topics": [
+    "friendship",
+    "sea"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 5,
+    "pace": 1,
+    "violence": 1
+   },
+   "director": "Fernando León de Aranoa",
+   "cast": [
+    "Javier Bardem",
+    "Luis Tosar",
+    "José Ángel Egido"
+   ]
+  },
+  {
+   "id": "las-aventuras-de-tadeo-jones",
+   "type": "film",
+   "title": "Las aventuras de Tadeo Jones",
+   "titles": {
+    "en": "Tad, the Lost Explorer",
+    "tr": "Hazine Avcısının Maceraları",
+    "pt": "As Fantásticas Aventuras de Tad",
+    "fr": "Tad l'explorateur : À la recherche de la cité perdue",
+    "de": "Tad Stones - Der verlorene Jäger des Schatzes!",
+    "it": "Le avventure di Taddeo l'esploratore",
+    "ru": "Тэд Джонс и Затерянный город",
+    "pl": "Tedi i poszukiwacze zaginionego miasta"
+   },
+   "year": 2012,
+   "genres": [
+    "animation",
+    "family",
+    "adventure"
+   ],
+   "runtime": 92,
+   "age": 0,
+   "country": "ES",
+   "language": "es",
+   "moods": {
+    "happy": 4.5,
+    "laugh": 4,
+    "heartwarming": 3,
+    "cry": 0.5,
+    "romantic": 1.5,
+    "nostalgia": 1,
+    "adrenaline": 3,
+    "adventure": 5,
+    "suspense": 1.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 2,
+    "unwind": 4
+   },
+   "score": 6.4,
+   "scale": "mid",
+   "topics": [
+    "friendship",
+    "animals",
+    "happy_ending"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 1,
+    "pace": 4,
+    "violence": 1
+   },
+   "easy": true,
+   "director": "Enrique Gato",
+   "cast": [
+    "Óscar Barberán",
+    "Michelle Jenner",
+    "José Mota"
+   ]
+  },
+  {
+   "id": "el-buen-patron",
+   "type": "film",
+   "title": "El buen patrón",
+   "titles": {
+    "en": "The Good Boss",
+    "tr": "İyi Patron",
+    "pt": "O Bom Patrão",
+    "de": "Der perfekte Chef",
+    "it": "Il capo perfetto",
+    "ru": "Самый лучший босс",
+    "pl": "Szef roku"
+   },
+   "year": 2021,
+   "genres": [
+    "comedy",
+    "drama"
+   ],
+   "runtime": 120,
+   "age": 13,
+   "country": "ES",
+   "language": "es",
+   "moods": {
+    "happy": 1.5,
+    "laugh": 4,
+    "heartwarming": 1,
+    "cry": 0.5,
+    "romantic": 1,
+    "nostalgia": 0.5,
+    "adrenaline": 1,
+    "adventure": 0.5,
+    "suspense": 2,
+    "horror": 0,
+    "mind_bending": 1.5,
+    "inspiring": 0.5,
+    "unwind": 2.5
+   },
+   "score": 7.1,
+   "scale": "mid",
+   "topics": [
+    "workplace"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 4,
+    "pace": 3,
+    "violence": 1
+   },
+   "director": "Fernando León de Aranoa",
+   "cast": [
+    "Javier Bardem",
+    "Manolo Solo",
+    "Almudena Amor"
+   ]
+  },
+  {
+   "id": "aqui-no-hay-quien-viva",
+   "type": "series",
+   "title": "Aquí no hay quien viva",
+   "year": 2003,
+   "genres": [
+    "comedy"
+   ],
+   "runtime": 50,
+   "seasons": 5,
+   "age": 13,
+   "country": "ES",
+   "language": "es",
+   "moods": {
+    "happy": 4.5,
+    "laugh": 5,
+    "heartwarming": 3,
+    "cry": 0.5,
+    "romantic": 2.5,
+    "nostalgia": 4,
+    "adrenaline": 0.5,
+    "adventure": 0.5,
+    "suspense": 1,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 0.5,
+    "unwind": 5
+   },
+   "score": 8.3,
+   "scale": "mid",
+   "topics": [
+    "friendship",
+    "single_location"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 2,
+    "pace": 4,
+    "violence": 1
+   },
+   "easy": true,
+   "status": "ended",
+   "director": "Alberto Caballero",
+   "cast": [
+    "José Luis Gil",
+    "Malena Alterio",
+    "Fernando Tejero"
+   ]
+  },
+  {
+   "id": "patria",
+   "type": "series",
+   "title": "Patria",
+   "titles": {
+    "pt": "Pátria",
+    "ru": "Отчизна"
+   },
+   "year": 2020,
+   "genres": [
+    "drama",
+    "history_war"
+   ],
+   "runtime": 60,
+   "seasons": 1,
+   "age": 16,
+   "platform": "hbo_max",
+   "country": "ES",
+   "language": "es",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 0.5,
+    "heartwarming": 2,
+    "cry": 4.5,
+    "romantic": 0.5,
+    "nostalgia": 2,
+    "adrenaline": 1.5,
+    "adventure": 0.5,
+    "suspense": 3,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 2.5,
+    "unwind": 0
+   },
+   "score": 7.7,
+   "scale": "mid",
+   "topics": [
+    "family_ties",
+    "politics",
+    "grief_loss",
+    "based_on_book"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 5,
+    "pace": 2,
+    "violence": 3
+   },
+   "status": "mini",
+   "director": "Aitor Gabilondo",
+   "cast": [
+    "Elena Irureta",
+    "Ane Gabarain",
+    "José Ramón Soroiz"
+   ]
+  },
+  {
+   "id": "un-cuento-chino",
+   "type": "film",
+   "title": "Un cuento chino",
+   "titles": {
+    "en": "Chinese Take-Away",
+    "tr": "Zoraki Misafir",
+    "pt": "Um Conto Chinês",
+    "fr": "El Chino",
+    "de": "Chinese zum Mitnehmen",
+    "it": "Cosa piove dal cielo?",
+    "ru": "Китайская сказка",
+    "pl": "Chińczyk na wynos"
+   },
+   "year": 2011,
+   "genres": [
+    "comedy",
+    "drama"
+   ],
+   "runtime": 93,
+   "age": 7,
+   "country": "AR",
+   "language": "es",
+   "moods": {
+    "happy": 3.5,
+    "laugh": 4,
+    "heartwarming": 4.5,
+    "cry": 2,
+    "romantic": 1.5,
+    "nostalgia": 1,
+    "adrenaline": 0.5,
+    "adventure": 1,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 2.5,
+    "unwind": 3.5
+   },
+   "score": 7.4,
+   "scale": "mid",
+   "topics": [
+    "friendship",
+    "loneliness",
+    "happy_ending"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 3,
+    "pace": 2,
+    "violence": 1
+   },
+   "easy": true,
+   "director": "Sebastián Borensztein",
+   "cast": [
+    "Ricardo Darín",
+    "Ignacio Huang",
+    "Muriel Santa Ana"
+   ]
+  },
+  {
+   "id": "el-ciudadano-ilustre",
+   "type": "film",
+   "title": "El ciudadano ilustre",
+   "titles": {
+    "en": "The Distinguished Citizen",
+    "tr": "Saygın Vatandaş",
+    "pt": "O Ilustre Cidadão",
+    "fr": "Citoyen d'honneur",
+    "de": "Der Nobelpreisträger",
+    "it": "Il cittadino illustre",
+    "ru": "Почётный гражданин",
+    "pl": "Honorowy obywatel"
+   },
+   "year": 2016,
+   "genres": [
+    "comedy",
+    "drama"
+   ],
+   "runtime": 118,
+   "age": 13,
+   "country": "AR",
+   "language": "es",
+   "moods": {
+    "happy": 1.5,
+    "laugh": 4,
+    "heartwarming": 1.5,
+    "cry": 1,
+    "romantic": 1,
+    "nostalgia": 3,
+    "adrenaline": 1,
+    "adventure": 1.5,
+    "suspense": 2.5,
+    "horror": 0,
+    "mind_bending": 1.5,
+    "inspiring": 1,
+    "unwind": 1.5
+   },
+   "score": 7.4,
+   "scale": "mid",
+   "topics": [
+    "small_town",
+    "art"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 4,
+    "pace": 2,
+    "violence": 2
+   },
+   "director": "Mariano Cohn, Gastón Duprat",
+   "cast": [
+    "Oscar Martínez",
+    "Dady Brieva",
+    "Andrea Frigerio"
+   ]
+  },
+  {
+   "id": "la-dictadura-perfecta",
+   "type": "film",
+   "title": "La dictadura perfecta",
+   "titles": {
+    "en": "The Perfect Dictatorship",
+    "pt": "A Ditadura Perfeita",
+    "it": "La dittatura perfetta",
+    "ru": "Идеальная диктатура"
+   },
+   "year": 2014,
+   "genres": [
+    "comedy",
+    "drama"
+   ],
+   "runtime": 143,
+   "age": 16,
+   "country": "MX",
+   "language": "es",
+   "moods": {
+    "happy": 1.5,
+    "laugh": 4,
+    "heartwarming": 0.5,
+    "cry": 0.5,
+    "romantic": 0.5,
+    "nostalgia": 0.5,
+    "adrenaline": 2,
+    "adventure": 1,
+    "suspense": 2.5,
+    "horror": 0,
+    "mind_bending": 2,
+    "inspiring": 0.5,
+    "unwind": 2
+   },
+   "score": 7.2,
+   "scale": "mid",
+   "topics": [
+    "politics"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 3,
+    "pace": 3,
+    "violence": 3
+   },
+   "director": "Luis Estrada",
+   "cast": [
+    "Damián Alcázar",
+    "Alfonso Herrera",
+    "Joaquín Cosío"
+   ]
+  },
+  {
+   "id": "una-pelicula-de-huevos",
+   "type": "film",
+   "title": "Una película de huevos",
+   "titles": {
+    "en": "A Movie of Eggs",
+    "pt": "Um Filme de Ovos"
+   },
+   "year": 2006,
+   "genres": [
+    "animation",
+    "family",
+    "comedy"
+   ],
+   "runtime": 90,
+   "age": 0,
+   "country": "MX",
+   "language": "es",
+   "moods": {
+    "happy": 4.5,
+    "laugh": 4.5,
+    "heartwarming": 3.5,
+    "cry": 1,
+    "romantic": 0.5,
+    "nostalgia": 2,
+    "adrenaline": 2,
+    "adventure": 4,
+    "suspense": 1,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 2.5,
+    "unwind": 4.5
+   },
+   "score": 6.8,
+   "scale": "mid",
+   "topics": [
+    "friendship",
+    "animals",
+    "happy_ending"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 1,
+    "pace": 4,
+    "violence": 1
+   },
+   "easy": true,
+   "director": "Gabriel Riva Palacio Alatriste, Rodolfo Riva Palacio Alatriste",
+   "cast": [
+    "Bruno Bichir",
+    "Carlos Espejel",
+    "Angélica Vale"
+   ]
+  },
+  {
+   "id": "la-estrategia-del-caracol",
+   "type": "film",
+   "title": "La estrategia del caracol",
+   "titles": {
+    "en": "The Strategy of the Snail",
+    "de": "Die Strategie der Schnecke",
+    "it": "La strategia della lumaca"
+   },
+   "year": 1993,
+   "genres": [
+    "comedy",
+    "drama"
+   ],
+   "runtime": 116,
+   "age": 13,
+   "country": "CO",
+   "language": "es",
+   "moods": {
+    "happy": 3.5,
+    "laugh": 3.5,
+    "heartwarming": 4,
+    "cry": 1.5,
+    "romantic": 0.5,
+    "nostalgia": 3,
+    "adrenaline": 1,
+    "adventure": 2,
+    "suspense": 2.5,
+    "horror": 0,
+    "mind_bending": 1.5,
+    "inspiring": 4.5,
+    "unwind": 2.5
+   },
+   "score": 7.6,
+   "scale": "indie",
+   "topics": [
+    "friendship",
+    "con_artists"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 3,
+    "pace": 3,
+    "violence": 1
+   },
+   "director": "Sergio Cabrera",
+   "cast": [
+    "Frank Ramírez",
+    "Fausto Cabrera",
+    "Florina Lemaitre"
+   ]
+  },
+  {
+   "id": "el-marginal",
+   "type": "series",
+   "title": "El marginal",
+   "titles": {
+    "tr": "Marjinal",
+    "ru": "Маргинал"
+   },
+   "year": 2016,
+   "genres": [
+    "crime",
+    "drama",
+    "thriller"
+   ],
+   "runtime": 60,
+   "seasons": 5,
+   "age": 18,
+   "country": "AR",
+   "language": "es",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 1.5,
+    "heartwarming": 1,
+    "cry": 1.5,
+    "romantic": 1,
+    "nostalgia": 0,
+    "adrenaline": 4.5,
+    "adventure": 1.5,
+    "suspense": 4.5,
+    "horror": 0.5,
+    "mind_bending": 1.5,
+    "inspiring": 1,
+    "unwind": 0
+   },
+   "score": 8.2,
+   "scale": "mid",
+   "topics": [
+    "prison",
+    "police"
+   ],
+   "levels": {
+    "dark": 5,
+    "real": 4,
+    "pace": 4,
+    "violence": 5
+   },
+   "status": "ended",
+   "director": "Sebastián Ortega, Adrián Caetano",
+   "cast": [
+    "Juan Minujín",
+    "Claudio Rissi",
+    "Nicolás Furtado"
+   ]
+  },
+  {
+   "id": "el-encargado",
+   "type": "series",
+   "title": "El encargado",
+   "titles": {
+    "en": "The Boss",
+    "pt": "Meu Querido Zelador",
+    "it": "Il Boss del condominio",
+    "pl": "Szara eminencja",
+    "ru": "Управляющий"
+   },
+   "year": 2022,
+   "genres": [
+    "comedy",
+    "drama"
+   ],
+   "runtime": 30,
+   "seasons": 4,
+   "age": 13,
+   "platform": "disney_plus",
+   "country": "AR",
+   "language": "es",
+   "moods": {
+    "happy": 2.5,
+    "laugh": 4.5,
+    "heartwarming": 1,
+    "cry": 0.5,
+    "romantic": 0.5,
+    "nostalgia": 0.5,
+    "adrenaline": 1,
+    "adventure": 0.5,
+    "suspense": 2.5,
+    "horror": 0,
+    "mind_bending": 1.5,
+    "inspiring": 0.5,
+    "unwind": 3.5
+   },
+   "score": 8.0,
+   "scale": "mid",
+   "topics": [
+    "workplace",
+    "con_artists"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 3,
+    "pace": 3,
+    "violence": 1
+   },
+   "status": "ongoing",
+   "director": "Mariano Cohn, Gastón Duprat",
+   "cast": [
+    "Guillermo Francella",
+    "Gabriel Goity",
+    "Darío Barassi"
+   ]
+  },
+  {
+   "id": "la-grande-vadrouille",
+   "type": "film",
+   "title": "La Grande Vadrouille",
+   "titles": {
+    "tr": "Şahane Oyun",
+    "en": "Don't Look Now... We're Being Shot At!",
+    "es": "La gran juerga",
+    "pt": "A Grande Paródia",
+    "ru": "Большая прогулка",
+    "de": "Drei Bruchpiloten in Paris",
+    "it": "Tre uomini in fuga",
+    "pl": "Wielka włóczęga"
+   },
+   "year": 1966,
+   "genres": [
+    "comedy",
+    "history_war",
+    "adventure"
+   ],
+   "runtime": 132,
+   "age": 7,
+   "country": "FR",
+   "language": "fr",
+   "moods": {
+    "happy": 4.5,
+    "laugh": 5,
+    "heartwarming": 3,
+    "cry": 0.5,
+    "romantic": 1,
+    "nostalgia": 3.5,
+    "adrenaline": 2.5,
+    "adventure": 3.5,
+    "suspense": 2,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 1.5,
+    "unwind": 4.5
+   },
+   "score": 7.9,
+   "scale": "big",
+   "topics": [
+    "world_war",
+    "friendship",
+    "happy_ending"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 2,
+    "pace": 4,
+    "violence": 2
+   },
+   "easy": true,
+   "director": "Gérard Oury",
+   "cast": [
+    "Bourvil",
+    "Louis de Funès",
+    "Terry-Thomas"
+   ]
+  },
+  {
+   "id": "les-aventures-de-rabbi-jacob",
+   "type": "film",
+   "title": "Les Aventures de Rabbi Jacob",
+   "titles": {
+    "tr": "Papaz Kaçtı",
+    "en": "The Mad Adventures of Rabbi Jacob",
+    "es": "Las locas aventuras de Rabbi Jacob",
+    "pt": "As Aventuras do Rabi Jacob",
+    "ru": "Приключения раввина Якова",
+    "de": "Die Abenteuer des Rabbi Jacob",
+    "it": "Le folli avventure di Rabbi Jacob",
+    "pl": "Przygody rabina Jakuba"
+   },
+   "year": 1973,
+   "genres": [
+    "comedy",
+    "adventure"
+   ],
+   "runtime": 100,
+   "age": 7,
+   "country": "FR",
+   "language": "fr",
+   "moods": {
+    "happy": 4.5,
+    "laugh": 5,
+    "heartwarming": 2.5,
+    "cry": 0,
+    "romantic": 1,
+    "nostalgia": 3.5,
+    "adrenaline": 2.5,
+    "adventure": 3,
+    "suspense": 1.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 1,
+    "unwind": 4.5
+   },
+   "score": 7.4,
+   "scale": "big",
+   "topics": [
+    "friendship",
+    "wedding"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 2,
+    "pace": 4,
+    "violence": 2
+   },
+   "easy": true,
+   "director": "Gérard Oury",
+   "cast": [
+    "Louis de Funès",
+    "Claude Giraud",
+    "Suzy Delair"
+   ]
+  },
+  {
+   "id": "cyrano-de-bergerac",
+   "type": "film",
+   "title": "Cyrano de Bergerac",
+   "titles": {
+    "ru": "Сирано де Бержерак",
+    "de": "Cyrano von Bergerac"
+   },
+   "year": 1990,
+   "genres": [
+    "romance",
+    "drama"
+   ],
+   "runtime": 137,
+   "age": 7,
+   "country": "FR",
+   "language": "fr",
+   "moods": {
+    "happy": 2,
+    "laugh": 2.5,
+    "heartwarming": 3,
+    "cry": 4.5,
+    "romantic": 5,
+    "nostalgia": 3,
+    "adrenaline": 1.5,
+    "adventure": 2,
+    "suspense": 1,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 3,
+    "unwind": 1.5
+   },
+   "score": 7.6,
+   "scale": "mid",
+   "topics": [
+    "based_on_book",
+    "art"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 2,
+    "pace": 2,
+    "violence": 2
+   },
+   "visual": true,
+   "occasions": [
+    "valentines"
+   ],
+   "director": "Jean-Paul Rappeneau",
+   "cast": [
+    "Gérard Depardieu",
+    "Anne Brochet",
+    "Vincent Perez"
+   ]
+  },
+  {
+   "id": "au-revoir-les-enfants",
+   "type": "film",
+   "title": "Au revoir les enfants",
+   "titles": {
+    "tr": "Elveda Çocuklar",
+    "es": "Adiós, muchachos",
+    "pt": "Adeus, Rapazes",
+    "ru": "До свидания, дети",
+    "de": "Auf Wiedersehen, Kinder",
+    "it": "Arrivederci ragazzi",
+    "pl": "Do zobaczenia, chłopcy"
+   },
+   "year": 1987,
+   "genres": [
+    "drama",
+    "history_war",
+    "true_story"
+   ],
+   "runtime": 105,
+   "age": 13,
+   "country": "FR",
+   "language": "fr",
+   "moods": {
+    "happy": 1,
+    "laugh": 1,
+    "heartwarming": 3,
+    "cry": 4.5,
+    "romantic": 0,
+    "nostalgia": 3.5,
+    "adrenaline": 0.5,
+    "adventure": 0.5,
+    "suspense": 2.5,
+    "horror": 0,
+    "mind_bending": 1,
+    "inspiring": 2,
+    "unwind": 0.5
+   },
+   "score": 8.0,
+   "scale": "mid",
+   "topics": [
+    "world_war",
+    "school",
+    "friendship",
+    "coming_of_age"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 5,
+    "pace": 1,
+    "violence": 2
+   },
+   "director": "Louis Malle",
+   "cast": [
+    "Gaspard Manesse",
+    "Raphael Fejtö",
+    "Francine Racette"
+   ]
+  },
+  {
+   "id": "ne-le-dis-a-personne",
+   "type": "film",
+   "title": "Ne le dis à personne",
+   "titles": {
+    "tr": "Kimseye Söyleme",
+    "en": "Tell No One",
+    "es": "No se lo digas a nadie",
+    "ru": "Не говори никому",
+    "de": "Kein Sterbenswort",
+    "it": "Non dirlo a nessuno",
+    "pl": "Nie mów nikomu"
+   },
+   "year": 2006,
+   "genres": [
+    "thriller",
+    "mystery",
+    "crime"
+   ],
+   "runtime": 131,
+   "age": 16,
+   "country": "FR",
+   "language": "fr",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 0.5,
+    "heartwarming": 1.5,
+    "cry": 2.5,
+    "romantic": 2.5,
+    "nostalgia": 0.5,
+    "adrenaline": 4,
+    "adventure": 1,
+    "suspense": 5,
+    "horror": 0.5,
+    "mind_bending": 3.5,
+    "inspiring": 0.5,
+    "unwind": 0
+   },
+   "score": 7.5,
+   "scale": "mid",
+   "topics": [
+    "based_on_book",
+    "grief_loss",
+    "twist_ending"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 4,
+    "pace": 4,
+    "violence": 3
+   },
+   "director": "Guillaume Canet",
+   "cast": [
+    "François Cluzet",
+    "Marie-Josée Croze",
+    "André Dussollier"
+   ]
+  },
+  {
+   "id": "le-sens-de-la-fete",
+   "type": "film",
+   "title": "Le Sens de la fête",
+   "titles": {
+    "tr": "Düğünümüz Var",
+    "en": "C'est la vie!",
+    "es": "C'est la vie",
+    "pt": "Assim É a Vida",
+    "ru": "Праздничный переполох",
+    "de": "Das Leben ist ein Fest",
+    "it": "C'est la vie - Prendila come viene",
+    "pl": "Nasze najlepsze wesele"
+   },
+   "year": 2017,
+   "genres": [
+    "comedy"
+   ],
+   "runtime": 115,
+   "age": 7,
+   "country": "FR",
+   "language": "fr",
+   "moods": {
+    "happy": 4.5,
+    "laugh": 4.5,
+    "heartwarming": 3.5,
+    "cry": 1,
+    "romantic": 1.5,
+    "nostalgia": 1,
+    "adrenaline": 1,
+    "adventure": 0.5,
+    "suspense": 1,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 1.5,
+    "unwind": 4.5
+   },
+   "score": 7.1,
+   "scale": "mid",
+   "topics": [
+    "wedding",
+    "workplace",
+    "single_location"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 3,
+    "pace": 4,
+    "violence": 1
+   },
+   "easy": true,
+   "director": "Éric Toledano, Olivier Nakache",
+   "cast": [
+    "Jean-Pierre Bacri",
+    "Gilles Lellouche",
+    "Jean-Paul Rouve"
+   ]
+  },
+  {
+   "id": "le-comte-de-monte-cristo-2024",
+   "type": "film",
+   "title": "Le Comte de Monte-Cristo",
+   "titles": {
+    "tr": "Monte Cristo Kontu",
+    "en": "The Count of Monte Cristo",
+    "es": "El conde de Montecristo",
+    "pt": "O Conde de Monte Cristo",
+    "ru": "Граф Монте-Кристо",
+    "de": "Der Graf von Monte Christo",
+    "it": "Il conte di Montecristo",
+    "pl": "Hrabia Monte Christo"
+   },
+   "year": 2024,
+   "genres": [
+    "adventure",
+    "drama",
+    "action"
+   ],
+   "runtime": 178,
+   "age": 13,
+   "country": "FR",
+   "language": "fr",
+   "moods": {
+    "happy": 2,
+    "laugh": 0.5,
+    "heartwarming": 1.5,
+    "cry": 2.5,
+    "romantic": 2.5,
+    "nostalgia": 1,
+    "adrenaline": 3.5,
+    "adventure": 4.5,
+    "suspense": 4,
+    "horror": 0,
+    "mind_bending": 2,
+    "inspiring": 3,
+    "unwind": 1
+   },
+   "score": 7.7,
+   "scale": "big",
+   "topics": [
+    "revenge",
+    "prison",
+    "based_on_book"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 2,
+    "pace": 3,
+    "violence": 3
+   },
+   "visual": true,
+   "director": "Alexandre de La Patellière, Matthieu Delaporte",
+   "cast": [
+    "Pierre Niney",
+    "Bastien Bouillon",
+    "Anaïs Demoustier"
+   ]
+  },
+  {
+   "id": "engrenages",
+   "type": "series",
+   "title": "Engrenages",
+   "titles": {
+    "en": "Spiral",
+    "es": "Espiral",
+    "de": "Spiral - Im Fadenkreuz der Justiz"
+   },
+   "year": 2005,
+   "genres": [
+    "crime",
+    "drama",
+    "thriller"
+   ],
+   "runtime": 54,
+   "seasons": 8,
+   "age": 16,
+   "country": "FR",
+   "language": "fr",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 0.5,
+    "heartwarming": 1,
+    "cry": 2,
+    "romantic": 0.5,
+    "nostalgia": 0.5,
+    "adrenaline": 3.5,
+    "adventure": 0.5,
+    "suspense": 4.5,
+    "horror": 0.5,
+    "mind_bending": 2,
+    "inspiring": 0.5,
+    "unwind": 0
+   },
+   "score": 8.3,
+   "scale": "mid",
+   "topics": [
+    "police",
+    "courtroom",
+    "detective"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 5,
+    "pace": 3,
+    "violence": 4
+   },
+   "status": "ended",
+   "director": "Alexandra Clert",
+   "cast": [
+    "Caroline Proust",
+    "Audrey Fleurot",
+    "Thierry Godard"
+   ]
+  },
+  {
+   "id": "en-therapie",
+   "type": "series",
+   "title": "En thérapie",
+   "titles": {
+    "en": "In Treatment",
+    "de": "In Therapie"
+   },
+   "year": 2021,
+   "genres": [
+    "drama"
+   ],
+   "runtime": 26,
+   "seasons": 2,
+   "age": 16,
+   "country": "FR",
+   "language": "fr",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 0.5,
+    "heartwarming": 2.5,
+    "cry": 3.5,
+    "romantic": 1,
+    "nostalgia": 0.5,
+    "adrenaline": 0.5,
+    "adventure": 0,
+    "suspense": 2.5,
+    "horror": 0,
+    "mind_bending": 4,
+    "inspiring": 2.5,
+    "unwind": 0.5
+   },
+   "score": 8.0,
+   "scale": "mid",
+   "topics": [
+    "single_location",
+    "illness"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 5,
+    "pace": 1,
+    "violence": 1
+   },
+   "status": "ended",
+   "director": "Éric Toledano, Olivier Nakache",
+   "cast": [
+    "Frédéric Pierrot",
+    "Pio Marmaï",
+    "Clémence Poésy"
+   ]
+  },
+  {
+   "id": "asterix-le-combat-des-chefs",
+   "type": "series",
+   "title": "Astérix & Obélix : Le Combat des chefs",
+   "titles": {
+    "tr": "Asteriks ve Oburiks: Şefler Savaşı",
+    "en": "Asterix & Obelix: The Big Fight",
+    "es": "Astérix y Obélix: El combate de los jefes",
+    "pt": "Astérix & Obélix: O Combate dos Chefes",
+    "ru": "Астерикс и Обеликс: поединок вождей",
+    "de": "Asterix & Obelix: Der Kampf der Häuptlinge",
+    "it": "Asterix & Obelix: Il duello dei capi",
+    "pl": "Asteriks i Obeliks: Walka wodzów"
+   },
+   "year": 2025,
+   "genres": [
+    "animation",
+    "comedy",
+    "adventure"
+   ],
+   "runtime": 31,
+   "seasons": 1,
+   "age": 7,
+   "platform": "netflix",
+   "country": "FR",
+   "language": "fr",
+   "moods": {
+    "happy": 4.5,
+    "laugh": 4.5,
+    "heartwarming": 2.5,
+    "cry": 0.5,
+    "romantic": 0.5,
+    "nostalgia": 2.5,
+    "adrenaline": 2.5,
+    "adventure": 3.5,
+    "suspense": 1,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 1,
+    "unwind": 4.5
+   },
+   "score": 7.5,
+   "scale": "mid",
+   "topics": [
+    "friendship",
+    "magic",
+    "based_on_book"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 1,
+    "pace": 4,
+    "violence": 2
+   },
+   "easy": true,
+   "status": "mini",
+   "director": "Alain Chabat",
+   "cast": [
+    "Alain Chabat",
+    "Gilles Lellouche",
+    "Anaïs Demoustier"
+   ]
+  },
+  {
+   "id": "sut-kardesler",
+   "type": "film",
+   "title": "Süt Kardeşler",
+   "titles": {
+    "en": "The Foster Brothers",
+    "ru": "Молочные братья"
+   },
+   "year": 1976,
+   "genres": [
+    "comedy"
+   ],
+   "runtime": 80,
+   "age": 7,
+   "country": "TR",
+   "language": "tr",
+   "moods": {
+    "happy": 3.5,
+    "laugh": 5,
+    "heartwarming": 2.5,
+    "cry": 0,
+    "romantic": 1.5,
+    "nostalgia": 5,
+    "adrenaline": 0.5,
+    "adventure": 1.5,
+    "suspense": 0.5,
+    "horror": 0.5,
+    "mind_bending": 0,
+    "inspiring": 0.5,
+    "unwind": 5
+   },
+   "score": 8.4,
+   "scale": "mid",
+   "topics": [
+    "friendship",
+    "happy_ending"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 2,
+    "pace": 4,
+    "violence": 1
+   },
+   "easy": true,
+   "director": "Ertem Eğilmez",
+   "cast": [
+    "Kemal Sunal",
+    "Halit Akçatepe",
+    "Adile Naşit"
+   ]
+  },
+  {
+   "id": "copculer-krali",
+   "type": "film",
+   "title": "Çöpçüler Kralı",
+   "titles": {
+    "en": "The King of the Street Cleaners"
+   },
+   "year": 1977,
+   "genres": [
+    "comedy",
+    "romance"
+   ],
+   "runtime": 80,
+   "age": 7,
+   "country": "TR",
+   "language": "tr",
+   "moods": {
+    "happy": 3.5,
+    "laugh": 4.5,
+    "heartwarming": 3.5,
+    "cry": 1,
+    "romantic": 3,
+    "nostalgia": 5,
+    "adrenaline": 0,
+    "adventure": 0.5,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 1.5,
+    "unwind": 4.5
+   },
+   "score": 8.0,
+   "scale": "mid",
+   "topics": [
+    "workplace",
+    "happy_ending"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 3,
+    "pace": 3,
+    "violence": 1
+   },
+   "easy": true,
+   "director": "Zeki Ökten",
+   "cast": [
+    "Kemal Sunal",
+    "Şener Şen",
+    "Ayşen Gruda"
+   ]
+  },
+  {
+   "id": "her-sey-cok-guzel-olacak",
+   "type": "film",
+   "title": "Her Şey Çok Güzel Olacak",
+   "titles": {
+    "en": "Everything's Gonna Be Great"
+   },
+   "year": 1998,
+   "genres": [
+    "comedy",
+    "crime"
+   ],
+   "runtime": 109,
+   "age": 13,
+   "country": "TR",
+   "language": "tr",
+   "moods": {
+    "happy": 4,
+    "laugh": 4.5,
+    "heartwarming": 3.5,
+    "cry": 1.5,
+    "romantic": 1.5,
+    "nostalgia": 3.5,
+    "adrenaline": 2,
+    "adventure": 3,
+    "suspense": 1.5,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 2,
+    "unwind": 4
+   },
+   "score": 8.1,
+   "scale": "mid",
+   "topics": [
+    "road_trip",
+    "family_ties"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 3,
+    "pace": 3,
+    "violence": 2
+   },
+   "easy": true,
+   "director": "Ömer Vargı",
+   "cast": [
+    "Cem Yılmaz",
+    "Mazhar Alanson",
+    "Ceyda Düvenci"
+   ]
+  },
+  {
+   "id": "tr-miracle-cell",
+   "type": "film",
+   "title": "7. Koğuştaki Mucize",
+   "titles": {
+    "en": "Miracle in Cell No. 7 (2019)",
+    "es": "Milagro en la celda 7",
+    "pt": "Milagre na Cela 7",
+    "ru": "Чудо в камере № 7",
+    "de": "Miracle in Cell No. 7 (2019)",
+    "it": "Miracle in Cell No. 7 (2019)",
+    "pl": "Cud w celi nr 7"
+   },
+   "year": 2019,
+   "genres": [
+    "drama",
+    "family"
+   ],
+   "runtime": 132,
+   "age": 13,
+   "country": "TR",
+   "language": "tr",
+   "moods": {
+    "happy": 1.5,
+    "laugh": 1.5,
+    "heartwarming": 4.5,
+    "cry": 5,
+    "romantic": 0,
+    "nostalgia": 2,
+    "adrenaline": 0.5,
+    "adventure": 0,
+    "suspense": 2.5,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 3,
+    "unwind": 0.5
+   },
+   "score": 8.2,
+   "scale": "big",
+   "topics": [
+    "prison",
+    "family_ties"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 3,
+    "pace": 2,
+    "violence": 2
+   },
+   "director": "Mehmet Ada Öztekin",
+   "cast": [
+    "Aras Bulut İynemli",
+    "Nisa Sofiya Aksongur",
+    "İlker Aksum"
+   ]
+  },
+  {
+   "id": "muslum",
+   "type": "film",
+   "title": "Müslüm",
+   "titles": {
+    "ru": "Мюслюм"
+   },
+   "year": 2018,
+   "genres": [
+    "drama",
+    "music",
+    "true_story"
+   ],
+   "runtime": 136,
+   "age": 13,
+   "country": "TR",
+   "language": "tr",
+   "moods": {
+    "happy": 1,
+    "laugh": 0.5,
+    "heartwarming": 3,
+    "cry": 4.5,
+    "romantic": 3,
+    "nostalgia": 4.5,
+    "adrenaline": 0.5,
+    "adventure": 0,
+    "suspense": 1,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 3.5,
+    "unwind": 0.5
+   },
+   "score": 7.6,
+   "scale": "mid",
+   "topics": [
+    "art",
+    "family_ties"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 4,
+    "pace": 2,
+    "violence": 3
+   },
+   "director": "Ketche, Can Ulkay",
+   "cast": [
+    "Timuçin Esen",
+    "Zerrin Tekindor",
+    "Ayça Bingöl"
+   ]
+  },
+  {
+   "id": "av-mevsimi",
+   "type": "film",
+   "title": "Av Mevsimi",
+   "titles": {
+    "en": "Hunting Season",
+    "fr": "La Saison de la chasse",
+    "ru": "Охотничий сезон",
+    "de": "Av mevsimi - Zeit der Jagd"
+   },
+   "year": 2010,
+   "genres": [
+    "crime",
+    "thriller",
+    "drama"
+   ],
+   "runtime": 140,
+   "age": 16,
+   "country": "TR",
+   "language": "tr",
+   "moods": {
+    "happy": 1,
+    "laugh": 2.5,
+    "heartwarming": 1.5,
+    "cry": 1.5,
+    "romantic": 0.5,
+    "nostalgia": 0.5,
+    "adrenaline": 3,
+    "adventure": 1,
+    "suspense": 4.5,
+    "horror": 0.5,
+    "mind_bending": 2,
+    "inspiring": 0.5,
+    "unwind": 1
+   },
+   "score": 7.5,
+   "scale": "mid",
+   "topics": [
+    "police",
+    "detective"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 4,
+    "pace": 3,
+    "violence": 4
+   },
+   "director": "Yavuz Turgul",
+   "cast": [
+    "Şener Şen",
+    "Cem Yılmaz",
+    "Okan Yalabık"
+   ]
+  },
+  {
+   "id": "olumlu-dunya",
+   "type": "film",
+   "title": "Ölümlü Dünya",
+   "titles": {
+    "en": "Mortal World",
+    "ru": "Смертный мир"
+   },
+   "year": 2018,
+   "genres": [
+    "comedy",
+    "crime",
+    "action"
+   ],
+   "runtime": 102,
+   "age": 13,
+   "country": "TR",
+   "language": "tr",
+   "moods": {
+    "happy": 4,
+    "laugh": 4.5,
+    "heartwarming": 2.5,
+    "cry": 0.5,
+    "romantic": 1,
+    "nostalgia": 1.5,
+    "adrenaline": 3,
+    "adventure": 1.5,
+    "suspense": 2.5,
+    "horror": 0,
+    "mind_bending": 1,
+    "inspiring": 0.5,
+    "unwind": 4
+   },
+   "score": 7.3,
+   "scale": "mid",
+   "topics": [
+    "family_ties"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 2,
+    "pace": 4,
+    "violence": 3
+   },
+   "easy": true,
+   "director": "Ali Atay",
+   "cast": [
+    "Ahmet Mümtaz Taylan",
+    "Alper Kul",
+    "İrem Sak"
+   ]
+  },
+  {
+   "id": "tr-prens",
+   "type": "series",
+   "title": "Prens",
+   "titles": {
+    "en": "The Prince",
+    "ru": "Принц"
+   },
+   "year": 2023,
+   "genres": [
+    "comedy",
+    "fantasy"
+   ],
+   "runtime": 46,
+   "seasons": 3,
+   "age": 16,
+   "country": "TR",
+   "language": "tr",
+   "moods": {
+    "happy": 3.5,
+    "laugh": 5,
+    "heartwarming": 1,
+    "cry": 0.5,
+    "romantic": 1,
+    "nostalgia": 0.5,
+    "adrenaline": 2,
+    "adventure": 2.5,
+    "suspense": 1.5,
+    "horror": 0,
+    "mind_bending": 1.5,
+    "inspiring": 0.5,
+    "unwind": 4
+   },
+   "score": 8.3,
+   "scale": "mid",
+   "topics": [
+    "royalty",
+    "politics"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 1,
+    "pace": 4,
+    "violence": 3
+   },
+   "status": "ongoing",
+   "director": "Giray Altınok",
+   "cast": [
+    "Giray Altınok",
+    "Ceyda Düvenci",
+    "Serdar Orçin"
+   ]
+  },
+  {
+   "id": "kus-ucusu",
+   "type": "series",
+   "title": "Kuş Uçuşu",
+   "titles": {
+    "en": "As the Crow Flies",
+    "es": "Las alas de la ambición",
+    "fr": "Les Ailes de l'Ambition",
+    "ru": "Полет птицы",
+    "de": "Der Vogel und die Löwin",
+    "it": "Ambizione",
+    "pl": "Na skrzydłach ambicji"
+   },
+   "year": 2022,
+   "genres": [
+    "drama",
+    "thriller"
+   ],
+   "runtime": 48,
+   "seasons": 3,
+   "age": 16,
+   "platform": "netflix",
+   "country": "TR",
+   "language": "tr",
+   "moods": {
+    "happy": 1.5,
+    "laugh": 0.5,
+    "heartwarming": 1.5,
+    "cry": 2.5,
+    "romantic": 2.5,
+    "nostalgia": 0.5,
+    "adrenaline": 1.5,
+    "adventure": 0.5,
+    "suspense": 4,
+    "horror": 0,
+    "mind_bending": 2,
+    "inspiring": 2,
+    "unwind": 1.5
+   },
+   "score": 7.0,
+   "scale": "mid",
+   "topics": [
+    "workplace",
+    "female_lead"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 4,
+    "pace": 3,
+    "violence": 1
+   },
+   "status": "ended",
+   "director": "Meriç Acemi",
+   "cast": [
+    "Birce Akalay",
+    "Miray Daner",
+    "İbrahim Çelikkol"
+   ]
+  },
+  {
+   "id": "alef",
+   "type": "series",
+   "title": "Alef",
+   "titles": {
+    "en": "Aleph",
+    "ru": "Алеф"
+   },
+   "year": 2020,
+   "genres": [
+    "crime",
+    "mystery",
+    "thriller"
+   ],
+   "runtime": 53,
+   "seasons": 2,
+   "age": 16,
+   "country": "TR",
+   "language": "tr",
+   "moods": {
+    "happy": 0,
+    "laugh": 0.5,
+    "heartwarming": 0.5,
+    "cry": 1.5,
+    "romantic": 0.5,
+    "nostalgia": 0.5,
+    "adrenaline": 2.5,
+    "adventure": 1,
+    "suspense": 4.5,
+    "horror": 2,
+    "mind_bending": 4.5,
+    "inspiring": 0.5,
+    "unwind": 0
+   },
+   "score": 7.4,
+   "scale": "mid",
+   "topics": [
+    "serial_killer",
+    "detective",
+    "police"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 3,
+    "pace": 2,
+    "violence": 4
+   },
+   "status": "ended",
+   "director": "Emre Kayış",
+   "cast": [
+    "Kenan İmirzalıoğlu",
+    "Ahmet Mümtaz Taylan",
+    "Melisa Sözen"
+   ]
+  },
+  {
+   "id": "searching-for-sugar-man",
+   "type": "film",
+   "title": "Searching for Sugar Man",
+   "titles": {
+    "tr": "Bir Şarkının Peşinde",
+    "pt": "À Procura de Sugar Man",
+    "fr": "Sugar Man",
+    "ru": "В поисках Сахарного Человека",
+    "de": "Searching for Sugar Man - Die unglaubliche Geschichte des Sixto Rodriguez",
+    "it": "Sugar Man",
+    "pl": "Sugar Man"
+   },
+   "year": 2012,
+   "genres": [
+    "documentary",
+    "music",
+    "true_story"
+   ],
+   "runtime": 85,
+   "age": 7,
+   "country": "SE",
+   "language": "en",
+   "moods": {
+    "happy": 3.5,
+    "laugh": 0.5,
+    "heartwarming": 4.5,
+    "cry": 3,
+    "romantic": 0,
+    "nostalgia": 4,
+    "adrenaline": 0,
+    "adventure": 2,
+    "suspense": 3,
+    "horror": 0,
+    "mind_bending": 2.5,
+    "inspiring": 5,
+    "unwind": 2.5
+   },
+   "score": 8.1,
+   "scale": "indie",
+   "topics": [
+    "art"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 5,
+    "pace": 2,
+    "violence": 1
+   },
+   "director": "Malik Bendjelloul",
+   "cast": [
+    "Sixto Rodriguez"
+   ]
+  },
+  {
+   "id": "man-on-wire",
+   "type": "film",
+   "title": "Man on Wire",
+   "titles": {
+    "tr": "Teldeki Adam",
+    "pt": "Homem no Arame",
+    "fr": "Le Funambule",
+    "ru": "Канатоходец",
+    "de": "Man on Wire – Der Drahtseilakt",
+    "it": "Man on Wire - Un uomo tra le torri",
+    "pl": "Człowiek na linie"
+   },
+   "year": 2008,
+   "genres": [
+    "documentary",
+    "true_story",
+    "adventure"
+   ],
+   "runtime": 94,
+   "age": 7,
+   "country": "GB",
+   "language": "en",
+   "moods": {
+    "happy": 3.5,
+    "laugh": 2,
+    "heartwarming": 2.5,
+    "cry": 1,
+    "romantic": 0.5,
+    "nostalgia": 3,
+    "adrenaline": 3.5,
+    "adventure": 3.5,
+    "suspense": 4.5,
+    "horror": 0,
+    "mind_bending": 1.5,
+    "inspiring": 4.5,
+    "unwind": 1.5
+   },
+   "score": 7.8,
+   "scale": "indie",
+   "topics": [
+    "heist",
+    "art"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 5,
+    "pace": 3,
+    "violence": 1
+   },
+   "director": "James Marsh",
+   "cast": [
+    "Philippe Petit"
+   ]
+  },
+  {
+   "id": "wont-you-be-my-neighbor",
+   "type": "film",
+   "title": "Won't You Be My Neighbor?",
+   "titles": {
+    "tr": "Komşum Olmaz mısın?",
+    "es": "¿Quieres ser mi vecino?",
+    "ru": "Будешь моим соседом?",
+    "it": "Mister Rogers: un vicino straordinario",
+    "pl": "W odwiedzinach u pana Rogersa"
+   },
+   "year": 2018,
+   "genres": [
+    "documentary",
+    "true_story"
+   ],
+   "runtime": 95,
+   "age": 7,
+   "country": "US",
+   "language": "en",
+   "moods": {
+    "happy": 3.5,
+    "laugh": 1.5,
+    "heartwarming": 5,
+    "cry": 3.5,
+    "romantic": 0,
+    "nostalgia": 4.5,
+    "adrenaline": 0,
+    "adventure": 0,
+    "suspense": 0,
+    "horror": 0,
+    "mind_bending": 1,
+    "inspiring": 5,
+    "unwind": 3.5
+   },
+   "score": 8.1,
+   "scale": "indie",
+   "topics": [
+    "art"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 5,
+    "pace": 1,
+    "violence": 1
+   },
+   "easy": true,
+   "director": "Morgan Neville",
+   "cast": [
+    "Fred Rogers"
+   ]
+  },
+  {
+   "id": "jiro-dreams-of-sushi",
+   "type": "film",
+   "title": "Jiro Dreams of Sushi",
+   "titles": {
+    "pt": "O Sushi dos Sonhos de Jiro",
+    "ru": "Сны Дзиро о суши",
+    "de": "Jiro und das beste Sushi der Welt",
+    "it": "Jiro e l'arte del sushi",
+    "pl": "Jiro śni o sushi"
+   },
+   "year": 2011,
+   "genres": [
+    "documentary"
+   ],
+   "runtime": 82,
+   "age": 0,
+   "country": "US",
+   "language": "ja",
+   "moods": {
+    "happy": 3,
+    "laugh": 1,
+    "heartwarming": 3,
+    "cry": 1.5,
+    "romantic": 0,
+    "nostalgia": 2,
+    "adrenaline": 0,
+    "adventure": 0.5,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 1,
+    "inspiring": 5,
+    "unwind": 4.5
+   },
+   "score": 7.8,
+   "scale": "indie",
+   "topics": [
+    "food",
+    "family_ties"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 5,
+    "pace": 1,
+    "violence": 1
+   },
+   "visual": true,
+   "easy": true,
+   "director": "David Gelb",
+   "cast": [
+    "Jiro Ono"
+   ]
+  },
+  {
+   "id": "apollo-11",
+   "type": "film",
+   "title": "Apollo 11",
+   "titles": {
+    "es": "Apolo 11",
+    "ru": "Аполлон-11"
+   },
+   "year": 2019,
+   "genres": [
+    "documentary",
+    "true_story"
+   ],
+   "runtime": 93,
+   "age": 0,
+   "country": "US",
+   "language": "en",
+   "moods": {
+    "happy": 3.5,
+    "laugh": 0,
+    "heartwarming": 2,
+    "cry": 1.5,
+    "romantic": 0,
+    "nostalgia": 3.5,
+    "adrenaline": 3,
+    "adventure": 4.5,
+    "suspense": 4,
+    "horror": 0,
+    "mind_bending": 2.5,
+    "inspiring": 5,
+    "unwind": 2
+   },
+   "score": 8.1,
+   "scale": "mid",
+   "topics": [
+    "space"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 5,
+    "pace": 3,
+    "violence": 1
+   },
+   "visual": true,
+   "director": "Todd Douglas Miller",
+   "cast": [
+    "Neil Armstrong",
+    "Buzz Aldrin",
+    "Michael Collins"
+   ]
+  },
+  {
+   "id": "the-biggest-little-farm",
+   "type": "film",
+   "title": "The Biggest Little Farm",
+   "titles": {
+    "es": "Mi gran pequeña granja",
+    "pt": "A Pequena Grande Quinta",
+    "fr": "Tout est possible (The Biggest Little Farm)",
+    "de": "Unsere große kleine Farm",
+    "it": "La fattoria dei nostri sogni",
+    "pl": "Nasze miejsce na Ziemi"
+   },
+   "year": 2018,
+   "genres": [
+    "documentary",
+    "family"
+   ],
+   "runtime": 91,
+   "age": 0,
+   "country": "US",
+   "language": "en",
+   "moods": {
+    "happy": 3.5,
+    "laugh": 1.5,
+    "heartwarming": 4.5,
+    "cry": 2,
+    "romantic": 1,
+    "nostalgia": 1,
+    "adrenaline": 0.5,
+    "adventure": 2,
+    "suspense": 1,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 5,
+    "unwind": 4.5
+   },
+   "score": 7.9,
+   "scale": "indie",
+   "topics": [
+    "animals",
+    "dogs"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 5,
+    "pace": 2,
+    "violence": 2
+   },
+   "visual": true,
+   "easy": true,
+   "director": "John Chester",
+   "cast": [
+    "John Chester",
+    "Molly Chester"
+   ]
+  },
+  {
+   "id": "the-tinder-swindler",
+   "type": "film",
+   "title": "The Tinder Swindler",
+   "titles": {
+    "tr": "Tinder Avcısı",
+    "es": "El timador de Tinder",
+    "fr": "L'Arnaqueur de Tinder",
+    "ru": "Аферист из Tinder",
+    "de": "Der Tinder-Schwindler",
+    "it": "Il truffatore di Tinder",
+    "pl": "Oszust z Tindera"
+   },
+   "year": 2022,
+   "genres": [
+    "documentary",
+    "crime",
+    "true_story"
+   ],
+   "runtime": 114,
+   "age": 13,
+   "platform": "netflix",
+   "country": "GB",
+   "language": "en",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 1,
+    "heartwarming": 1.5,
+    "cry": 2,
+    "romantic": 1,
+    "nostalgia": 0,
+    "adrenaline": 2,
+    "adventure": 0.5,
+    "suspense": 4,
+    "horror": 0.5,
+    "mind_bending": 2.5,
+    "inspiring": 2.5,
+    "unwind": 1
+   },
+   "score": 7.1,
+   "scale": "mid",
+   "topics": [
+    "con_artists"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 5,
+    "pace": 3,
+    "violence": 1
+   },
+   "director": "Felicity Morris",
+   "cast": [
+    "Cecilie Fjellhøy",
+    "Pernilla Sjöholm",
+    "Ayleen Charlotte"
+   ]
+  },
+  {
+   "id": "welcome-to-wrexham",
+   "type": "series",
+   "title": "Welcome to Wrexham",
+   "titles": {
+    "es": "Bienvenidos al Wrexham Football Club",
+    "pt": "Bem-vindos ao Wrexham",
+    "fr": "Bienvenue à Wrexham",
+    "ru": "Добро пожаловать в Рексэм",
+    "pl": "Witamy we Wrexham"
+   },
+   "year": 2022,
+   "genres": [
+    "documentary",
+    "comedy"
+   ],
+   "runtime": 40,
+   "seasons": 5,
+   "age": 16,
+   "country": "US",
+   "language": "en",
+   "moods": {
+    "happy": 4.5,
+    "laugh": 3.5,
+    "heartwarming": 4.5,
+    "cry": 2.5,
+    "romantic": 0,
+    "nostalgia": 1.5,
+    "adrenaline": 2.5,
+    "adventure": 1,
+    "suspense": 3,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 5,
+    "unwind": 3.5
+   },
+   "score": 8.4,
+   "scale": "mid",
+   "topics": [
+    "sports",
+    "small_town"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 5,
+    "pace": 3,
+    "violence": 1
+   },
+   "easy": true,
+   "status": "ongoing",
+   "cast": [
+    "Ryan Reynolds",
+    "Rob McElhenney"
+   ]
+  },
+  {
+   "id": "cosmos-a-spacetime-odyssey",
+   "type": "series",
+   "title": "Cosmos: A Spacetime Odyssey",
+   "titles": {
+    "es": "Cosmos. Una odisea en el espacio y tiempo",
+    "fr": "Cosmos: Une odyssée à travers l'univers",
+    "de": "Unser Kosmos: Die Reise geht weiter",
+    "it": "Cosmos - Odissea nello spazio"
+   },
+   "year": 2014,
+   "genres": [
+    "documentary"
+   ],
+   "runtime": 43,
+   "seasons": 2,
+   "age": 7,
+   "country": "US",
+   "language": "en",
+   "moods": {
+    "happy": 2.5,
+    "laugh": 0.5,
+    "heartwarming": 2,
+    "cry": 1,
+    "romantic": 0,
+    "nostalgia": 1.5,
+    "adrenaline": 1,
+    "adventure": 3.5,
+    "suspense": 1,
+    "horror": 0,
+    "mind_bending": 5,
+    "inspiring": 5,
+    "unwind": 3
+   },
+   "score": 9.0,
+   "scale": "mid",
+   "topics": [
+    "space"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 4,
+    "pace": 2,
+    "violence": 1
+   },
+   "visual": true,
+   "status": "ended",
+   "director": "Ann Druyan",
+   "cast": [
+    "Neil deGrasse Tyson"
+   ]
+  },
+  {
+   "id": "frozen-planet",
+   "type": "series",
+   "title": "Frozen Planet",
+   "titles": {
+    "tr": "Donmuş Gezegen",
+    "es": "Planeta helado",
+    "pt": "Planeta Gelado",
+    "fr": "Terres de glace",
+    "ru": "Замёрзшая планета",
+    "de": "Eisige Welten",
+    "pl": "Lodowa planeta"
+   },
+   "year": 2011,
+   "genres": [
+    "documentary"
+   ],
+   "runtime": 59,
+   "seasons": 1,
+   "age": 0,
+   "country": "GB",
+   "language": "en",
+   "moods": {
+    "happy": 3,
+    "laugh": 0.5,
+    "heartwarming": 3,
+    "cry": 1.5,
+    "romantic": 0,
+    "nostalgia": 2,
+    "adrenaline": 1.5,
+    "adventure": 4.5,
+    "suspense": 2,
+    "horror": 0,
+    "mind_bending": 2,
+    "inspiring": 4.5,
+    "unwind": 5
+   },
+   "score": 9.1,
+   "scale": "big",
+   "topics": [
+    "animals",
+    "winter_snow",
+    "survival"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 5,
+    "pace": 2,
+    "violence": 2
+   },
+   "visual": true,
+   "easy": true,
+   "status": "mini",
+   "director": "Alastair Fothergill",
+   "cast": [
+    "David Attenborough"
+   ]
+  },
+  {
+   "id": "the-gorge",
+   "type": "film",
+   "title": "The Gorge",
+   "titles": {
+    "tr": "Uçurum",
+    "es": "El abismo secreto",
+    "pt": "O Desfiladeiro",
+    "ru": "Ущелье",
+    "it": "Misteri dal profondo",
+    "pl": "Wąwóz"
+   },
+   "year": 2025,
+   "genres": [
+    "sci_fi",
+    "action",
+    "romance"
+   ],
+   "runtime": 128,
+   "age": 13,
+   "platform": "apple_tv",
+   "country": "US",
+   "language": "en",
+   "moods": {
+    "happy": 1.5,
+    "laugh": 1.5,
+    "heartwarming": 2,
+    "cry": 1.5,
+    "romantic": 4,
+    "nostalgia": 0.5,
+    "adrenaline": 4,
+    "adventure": 3,
+    "suspense": 4,
+    "horror": 2.5,
+    "mind_bending": 2,
+    "inspiring": 1.5,
+    "unwind": 1
+   },
+   "score": 7.0,
+   "scale": "big",
+   "topics": [
+    "monsters",
+    "survival",
+    "military"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 1,
+    "pace": 4,
+    "violence": 4
+   },
+   "visual": true,
+   "director": "Scott Derrickson",
+   "cast": [
+    "Miles Teller",
+    "Anya Taylor-Joy",
+    "Sigourney Weaver"
+   ]
+  },
+  {
+   "id": "predator-badlands",
+   "type": "film",
+   "title": "Predator: Badlands",
+   "titles": {
+    "tr": "Predator: Vahşi Topraklar",
+    "pt": "Predador - Badlands",
+    "ru": "Хищник: Планета смерти",
+    "pl": "Predator: Strefa zagrożenia"
+   },
+   "year": 2025,
+   "genres": [
+    "sci_fi",
+    "action",
+    "adventure"
+   ],
+   "runtime": 107,
+   "age": 13,
+   "country": "US",
+   "language": "en",
+   "moods": {
+    "happy": 1.5,
+    "laugh": 2,
+    "heartwarming": 2.5,
+    "cry": 1,
+    "romantic": 0,
+    "nostalgia": 1,
+    "adrenaline": 5,
+    "adventure": 4.5,
+    "suspense": 3,
+    "horror": 1.5,
+    "mind_bending": 1,
+    "inspiring": 2.5,
+    "unwind": 0.5
+   },
+   "score": 7.4,
+   "scale": "big",
+   "topics": [
+    "aliens",
+    "robots_ai",
+    "survival"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 1,
+    "pace": 5,
+    "violence": 4
+   },
+   "visual": true,
+   "director": "Dan Trachtenberg",
+   "cast": [
+    "Elle Fanning",
+    "Dimitrius Schuster-Koloamatangi"
+   ]
+  },
+  {
+   "id": "the-housemaid-2025",
+   "type": "film",
+   "title": "The Housemaid",
+   "titles": {
+    "tr": "Hizmetçi",
+    "es": "La asistenta",
+    "fr": "La Femme de ménage",
+    "ru": "Горничная",
+    "de": "The Housemaid - Wenn sie wüsste",
+    "it": "Una di famiglia - The Housemaid",
+    "pl": "Pomoc domowa"
+   },
+   "year": 2025,
+   "genres": [
+    "thriller",
+    "mystery"
+   ],
+   "runtime": 131,
+   "age": 16,
+   "country": "US",
+   "language": "en",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 1,
+    "heartwarming": 0.5,
+    "cry": 1.5,
+    "romantic": 1,
+    "nostalgia": 0,
+    "adrenaline": 2.5,
+    "adventure": 0.5,
+    "suspense": 5,
+    "horror": 1.5,
+    "mind_bending": 3.5,
+    "inspiring": 1,
+    "unwind": 0.5
+   },
+   "score": 7.0,
+   "scale": "mid",
+   "topics": [
+    "based_on_book",
+    "twist_ending",
+    "female_lead"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 3,
+    "pace": 3,
+    "violence": 3
+   },
+   "director": "Paul Feig",
+   "cast": [
+    "Sydney Sweeney",
+    "Amanda Seyfried",
+    "Brandon Sklenar"
+   ]
+  },
+  {
+   "id": "ballerina-2025",
+   "type": "film",
+   "title": "Ballerina",
+   "titles": {
+    "ru": "Балерина",
+    "de": "From the World of John Wick: Ballerina",
+    "pl": "Ballerina. Z uniwersum Johna Wicka"
+   },
+   "year": 2025,
+   "genres": [
+    "action",
+    "thriller",
+    "crime"
+   ],
+   "runtime": 125,
+   "age": 18,
+   "country": "US",
+   "language": "en",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 1,
+    "heartwarming": 1,
+    "cry": 2,
+    "romantic": 0,
+    "nostalgia": 0.5,
+    "adrenaline": 5,
+    "adventure": 3,
+    "suspense": 3,
+    "horror": 0.5,
+    "mind_bending": 0.5,
+    "inspiring": 1.5,
+    "unwind": 0
+   },
+   "score": 7.0,
+   "scale": "big",
+   "topics": [
+    "revenge",
+    "mafia",
+    "martial_arts",
+    "female_lead"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 1,
+    "pace": 5,
+    "violence": 5
+   },
+   "visual": true,
+   "director": "Len Wiseman",
+   "cast": [
+    "Ana de Armas",
+    "Keanu Reeves",
+    "Ian McShane"
+   ]
+  },
+  {
+   "id": "demon-slayer-infinity-castle",
+   "type": "film",
+   "title": "Demon Slayer: Kimetsu no Yaiba Infinity Castle",
+   "titles": {
+    "tr": "Demon Slayer: Sonsuzluk Kalesi",
+    "es": "Guardianes de la noche: Kimetsu no Yaiba La fortaleza infinita",
+    "pt": "Demon Slayer: Kimetsu no Yaiba Castelo Infinito",
+    "fr": "Demon Slayer : Kimetsu no Yaiba La Forteresse Infinie",
+    "ru": "Истребитель демонов: Бесконечный замок",
+    "it": "Demon Slayer: Il Castello dell'Infinito - Parte 1"
+   },
+   "year": 2025,
+   "genres": [
+    "anime",
+    "action",
+    "fantasy"
+   ],
+   "runtime": 156,
+   "age": 16,
+   "country": "JP",
+   "language": "ja",
+   "moods": {
+    "happy": 1,
+    "laugh": 1.5,
+    "heartwarming": 3,
+    "cry": 4,
+    "romantic": 0,
+    "nostalgia": 1.5,
+    "adrenaline": 5,
+    "adventure": 3.5,
+    "suspense": 3.5,
+    "horror": 2,
+    "mind_bending": 1,
+    "inspiring": 4.5,
+    "unwind": 0.5
+   },
+   "score": 8.4,
+   "scale": "big",
+   "topics": [
+    "magic",
+    "friendship",
+    "martial_arts"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 1,
+    "pace": 5,
+    "violence": 5
+   },
+   "visual": true,
+   "director": "Haruo Sotozaki"
+  },
+  {
+   "id": "chainsaw-man-reze-arc",
+   "type": "film",
+   "title": "Chainsaw Man – The Movie: Reze Arc",
+   "titles": {
+    "es": "Chainsaw Man - La película: El arco de Reze",
+    "pt": "Chainsaw Man - O Filme: Reze Arc",
+    "fr": "Chainsaw Man – Le Film : L'arc de Reze",
+    "ru": "Человек-бензопила. Фильм: История Резе",
+    "it": "Chainsaw Man: La storia di Reze"
+   },
+   "year": 2025,
+   "genres": [
+    "anime",
+    "action",
+    "romance"
+   ],
+   "runtime": 100,
+   "age": 16,
+   "country": "JP",
+   "language": "ja",
+   "moods": {
+    "happy": 1.5,
+    "laugh": 2.5,
+    "heartwarming": 2,
+    "cry": 3.5,
+    "romantic": 3.5,
+    "nostalgia": 1,
+    "adrenaline": 4.5,
+    "adventure": 2,
+    "suspense": 3,
+    "horror": 2.5,
+    "mind_bending": 1.5,
+    "inspiring": 1,
+    "unwind": 0.5
+   },
+   "score": 8.2,
+   "scale": "mid",
+   "topics": [
+    "monsters",
+    "summer"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 1,
+    "pace": 4,
+    "violence": 5
+   },
+   "visual": true,
+   "director": "Tatsuya Yoshihara"
+  },
+  {
+   "id": "kr-no-other-choice",
+   "type": "film",
+   "title": "No Other Choice",
+   "titles": {
+    "tr": "Başka Yolu Yok",
+    "es": "No hay otra opción",
+    "pt": "Sem Alternativa",
+    "fr": "Aucun autre choix",
+    "ru": "Метод исключения",
+    "it": "No Other Choice - Non c'è altra scelta",
+    "pl": "Bez wyjścia"
+   },
+   "year": 2025,
+   "genres": [
+    "comedy",
+    "crime",
+    "thriller"
+   ],
+   "runtime": 139,
+   "age": 16,
+   "country": "KR",
+   "language": "ko",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 3,
+    "heartwarming": 1,
+    "cry": 2,
+    "romantic": 0.5,
+    "nostalgia": 0.5,
+    "adrenaline": 2,
+    "adventure": 0.5,
+    "suspense": 4,
+    "horror": 0.5,
+    "mind_bending": 2.5,
+    "inspiring": 0.5,
+    "unwind": 0.5
+   },
+   "score": 7.5,
+   "scale": "mid",
+   "topics": [
+    "family_ties",
+    "workplace",
+    "based_on_book"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 3,
+    "pace": 3,
+    "violence": 4
+   },
+   "visual": true,
+   "director": "Park Chan-wook",
+   "cast": [
+    "Lee Byung-hun",
+    "Son Ye-jin",
+    "Park Hee-soon"
+   ]
+  },
+  {
+   "id": "no-the-ugly-stepsister",
+   "type": "film",
+   "title": "Den stygge stesøsteren",
+   "titles": {
+    "en": "The Ugly Stepsister",
+    "tr": "Çirkin Üvey Kardeş",
+    "es": "La hermanastra fea",
+    "pt": "A Meia-Irmã Feia",
+    "fr": "The Ugly Stepsister",
+    "ru": "Гадкая сестра",
+    "de": "The Ugly Stepsister",
+    "it": "The Ugly Stepsister",
+    "pl": "Brzydka siostra"
+   },
+   "year": 2025,
+   "genres": [
+    "horror",
+    "comedy",
+    "fantasy"
+   ],
+   "runtime": 109,
+   "age": 18,
+   "country": "NO",
+   "language": "no",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 2.5,
+    "heartwarming": 0.5,
+    "cry": 1.5,
+    "romantic": 1,
+    "nostalgia": 0.5,
+    "adrenaline": 1.5,
+    "adventure": 1,
+    "suspense": 3,
+    "horror": 4,
+    "mind_bending": 2.5,
+    "inspiring": 0.5,
+    "unwind": 0
+   },
+   "score": 7.0,
+   "scale": "indie",
+   "topics": [
+    "royalty",
+    "female_lead",
+    "family_ties"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 1,
+    "pace": 3,
+    "violence": 4
+   },
+   "visual": true,
+   "occasions": [
+    "halloween"
+   ],
+   "director": "Emilie Blichfeldt",
+   "cast": [
+    "Lea Myren",
+    "Ane Dahl Torp",
+    "Thea Sofie Loch Næss"
+   ]
+  },
+  {
+   "id": "sisu-road-to-revenge",
+   "type": "film",
+   "title": "Sisu: Road to Revenge",
+   "titles": {
+    "tr": "Sisu: İntikam Yolu",
+    "es": "Sisu: Camino a la venganza",
+    "pt": "Sisu: Estrada da Vingança",
+    "fr": "Sisu : Le Chemin de la vengeance",
+    "ru": "Бессмертный: Кровавая дорога домой",
+    "it": "Sisu: Il vendicatore",
+    "pl": "Sisu: Droga do zemsty"
+   },
+   "year": 2025,
+   "genres": [
+    "action",
+    "history_war"
+   ],
+   "runtime": 89,
+   "age": 18,
+   "country": "FI",
+   "language": "fi",
+   "moods": {
+    "happy": 1,
+    "laugh": 2,
+    "heartwarming": 1,
+    "cry": 1.5,
+    "romantic": 0,
+    "nostalgia": 0.5,
+    "adrenaline": 5,
+    "adventure": 3.5,
+    "suspense": 3,
+    "horror": 0.5,
+    "mind_bending": 0.5,
+    "inspiring": 2.5,
+    "unwind": 0
+   },
+   "score": 7.0,
+   "scale": "mid",
+   "topics": [
+    "revenge",
+    "world_war",
+    "road_trip"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 1,
+    "pace": 5,
+    "violence": 5
+   },
+   "visual": true,
+   "director": "Jalmari Helander",
+   "cast": [
+    "Jorma Tommila",
+    "Stephen Lang",
+    "Richard Brake"
+   ]
+  },
+  {
+   "id": "warfare-2025",
+   "type": "film",
+   "title": "Warfare",
+   "titles": {
+    "tr": "Çatışma",
+    "es": "Warfare: Tiempo de guerra",
+    "ru": "Под огнём",
+    "it": "Warfare - Tempo di guerra",
+    "pl": "Wojna"
+   },
+   "year": 2025,
+   "genres": [
+    "history_war",
+    "action",
+    "true_story"
+   ],
+   "runtime": 95,
+   "age": 16,
+   "country": "US",
+   "language": "en",
+   "moods": {
+    "happy": 0,
+    "laugh": 0,
+    "heartwarming": 0.5,
+    "cry": 2.5,
+    "romantic": 0,
+    "nostalgia": 0.5,
+    "adrenaline": 5,
+    "adventure": 1,
+    "suspense": 5,
+    "horror": 1,
+    "mind_bending": 0.5,
+    "inspiring": 1.5,
+    "unwind": 0
+   },
+   "score": 7.2,
+   "scale": "mid",
+   "topics": [
+    "military",
+    "single_location"
+   ],
+   "levels": {
+    "dark": 5,
+    "real": 5,
+    "pace": 5,
+    "violence": 5
+   },
+   "director": "Ray Mendoza, Alex Garland",
+   "cast": [
+    "D'Pharaoh Woon-A-Tai",
+    "Will Poulter",
+    "Cosmo Jarvis"
+   ]
+  },
+  {
+   "id": "train-dreams",
+   "type": "film",
+   "title": "Train Dreams",
+   "titles": {
+    "tr": "Tren Düşleri",
+    "es": "Sueños de trenes",
+    "pt": "Sonhos e Comboios",
+    "ru": "Сны поездов",
+    "pl": "Sny o pociągach"
+   },
+   "year": 2025,
+   "genres": [
+    "drama"
+   ],
+   "runtime": 102,
+   "age": 13,
+   "platform": "netflix",
+   "country": "US",
+   "language": "en",
+   "moods": {
+    "happy": 1,
+    "laugh": 0.5,
+    "heartwarming": 2.5,
+    "cry": 4,
+    "romantic": 2,
+    "nostalgia": 4,
+    "adrenaline": 0.5,
+    "adventure": 1.5,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 1,
+    "inspiring": 2.5,
+    "unwind": 2.5
+   },
+   "score": 7.4,
+   "scale": "indie",
+   "topics": [
+    "grief_loss",
+    "loneliness",
+    "based_on_book"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 4,
+    "pace": 1,
+    "violence": 2
+   },
+   "visual": true,
+   "director": "Clint Bentley",
+   "cast": [
+    "Joel Edgerton",
+    "Felicity Jones"
+   ]
+  },
+  {
+   "id": "rental-family",
+   "type": "film",
+   "title": "Rental Family",
+   "titles": {
+    "tr": "Kiralık Aile",
+    "es": "Rental Family (Familia de alquiler)",
+    "pt": "Família de Aluguer",
+    "ru": "Семья в аренду",
+    "it": "Rental Family - Nelle vite degli altri",
+    "pl": "Rodzina do wynajęcia"
+   },
+   "year": 2025,
+   "genres": [
+    "comedy",
+    "drama"
+   ],
+   "runtime": 110,
+   "age": 7,
+   "country": "US",
+   "language": "en",
+   "moods": {
+    "happy": 3,
+    "laugh": 2.5,
+    "heartwarming": 4.5,
+    "cry": 3,
+    "romantic": 0.5,
+    "nostalgia": 1,
+    "adrenaline": 0,
+    "adventure": 1,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 1,
+    "inspiring": 3,
+    "unwind": 3
+   },
+   "score": 7.4,
+   "scale": "mid",
+   "topics": [
+    "loneliness",
+    "family_ties",
+    "workplace"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 4,
+    "pace": 2,
+    "violence": 1
+   },
+   "easy": true,
+   "director": "Hikari",
+   "cast": [
+    "Brendan Fraser",
+    "Takehiro Hira",
+    "Mari Yamamoto"
+   ]
+  },
+  {
+   "id": "nuremberg-2025",
+   "type": "film",
+   "title": "Nuremberg",
+   "titles": {
+    "tr": "Nürnberg",
+    "es": "Núremberg",
+    "pt": "Nuremberga",
+    "ru": "Нюрнберг",
+    "de": "Nürnberg",
+    "it": "Norimberga",
+    "pl": "Norymberga"
+   },
+   "year": 2025,
+   "genres": [
+    "drama",
+    "history_war",
+    "true_story"
+   ],
+   "runtime": 149,
+   "age": 13,
+   "country": "US",
+   "language": "en",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 1,
+    "heartwarming": 1,
+    "cry": 2.5,
+    "romantic": 0,
+    "nostalgia": 1,
+    "adrenaline": 1,
+    "adventure": 0.5,
+    "suspense": 4,
+    "horror": 0.5,
+    "mind_bending": 3,
+    "inspiring": 3,
+    "unwind": 0
+   },
+   "score": 7.4,
+   "scale": "mid",
+   "topics": [
+    "world_war",
+    "courtroom",
+    "based_on_book"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 5,
+    "pace": 2,
+    "violence": 2
+   },
+   "director": "James Vanderbilt",
+   "cast": [
+    "Rami Malek",
+    "Russell Crowe",
+    "Michael Shannon"
+   ]
+  },
+  {
+   "id": "eternity-2025",
+   "type": "film",
+   "title": "Eternity",
+   "titles": {
+    "tr": "Sonsuza Dek",
+    "pt": "Eternity - Para Sempre",
+    "fr": "Pour l'éternité",
+    "ru": "Вечность",
+    "pl": "Eternity. Wybieram Ciebie"
+   },
+   "year": 2025,
+   "genres": [
+    "romance",
+    "comedy",
+    "fantasy"
+   ],
+   "runtime": 114,
+   "age": 13,
+   "country": "US",
+   "language": "en",
+   "moods": {
+    "happy": 3,
+    "laugh": 3.5,
+    "heartwarming": 3.5,
+    "cry": 2.5,
+    "romantic": 4.5,
+    "nostalgia": 2.5,
+    "adrenaline": 0,
+    "adventure": 1.5,
+    "suspense": 1,
+    "horror": 0,
+    "mind_bending": 1.5,
+    "inspiring": 2,
+    "unwind": 3
+   },
+   "score": 7.2,
+   "scale": "mid",
+   "topics": [
+    "second_chance",
+    "female_lead"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 1,
+    "pace": 3,
+    "violence": 1
+   },
+   "easy": true,
+   "occasions": [
+    "valentines"
+   ],
+   "director": "David Freyne",
+   "cast": [
+    "Elizabeth Olsen",
+    "Miles Teller",
+    "Callum Turner"
+   ]
+  },
+  {
+   "id": "the-sheep-detectives",
+   "type": "film",
+   "title": "The Sheep Detectives",
+   "titles": {
+    "tr": "Bir Koyun Polisiyesi",
+    "es": "Las ovejas detectives",
+    "pt": "As Ovelhas Detetives",
+    "fr": "Les Moutons détectives",
+    "ru": "Следствие ведут овечки",
+    "de": "Glennkill: Ein Schafskrimi",
+    "it": "Pecore sotto copertura",
+    "pl": "Sprawiedliwość owiec"
+   },
+   "year": 2026,
+   "genres": [
+    "comedy",
+    "mystery",
+    "family"
+   ],
+   "runtime": 109,
+   "age": 7,
+   "country": "GB",
+   "language": "en",
+   "moods": {
+    "happy": 3.5,
+    "laugh": 4,
+    "heartwarming": 4,
+    "cry": 1.5,
+    "romantic": 0,
+    "nostalgia": 1.5,
+    "adrenaline": 1,
+    "adventure": 2,
+    "suspense": 2.5,
+    "horror": 0,
+    "mind_bending": 1.5,
+    "inspiring": 2.5,
+    "unwind": 4
+   },
+   "score": 7.4,
+   "scale": "mid",
+   "topics": [
+    "detective",
+    "animals",
+    "small_town",
+    "based_on_book"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 1,
+    "pace": 3,
+    "violence": 1
+   },
+   "easy": true,
+   "director": "Kyle Balda",
+   "cast": [
+    "Hugh Jackman",
+    "Nicholas Braun",
+    "Nicholas Galitzine"
+   ]
+  },
+  {
+   "id": "the-studio",
+   "type": "series",
+   "title": "The Studio",
+   "titles": {
+    "tr": "Stüdyo",
+    "ru": "Киностудия",
+    "pl": "Studio"
+   },
+   "year": 2025,
+   "genres": [
+    "comedy"
+   ],
+   "runtime": 30,
+   "seasons": 1,
+   "age": 16,
+   "platform": "apple_tv",
+   "country": "US",
+   "language": "en",
+   "moods": {
+    "happy": 2.5,
+    "laugh": 5,
+    "heartwarming": 1.5,
+    "cry": 0.5,
+    "romantic": 0.5,
+    "nostalgia": 1.5,
+    "adrenaline": 1.5,
+    "adventure": 0.5,
+    "suspense": 1.5,
+    "horror": 0,
+    "mind_bending": 1,
+    "inspiring": 1,
+    "unwind": 3
+   },
+   "score": 8.0,
+   "scale": "mid",
+   "topics": [
+    "workplace",
+    "art"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 3,
+    "pace": 4,
+    "violence": 1
+   },
+   "easy": true,
+   "status": "ongoing",
+   "director": "Seth Rogen",
+   "cast": [
+    "Seth Rogen",
+    "Catherine O'Hara",
+    "Ike Barinholtz"
+   ]
+  },
+  {
+   "id": "task-2025",
+   "type": "series",
+   "title": "Task",
+   "titles": {
+    "ru": "Задание",
+    "pl": "Grupa zadaniowa"
+   },
+   "year": 2025,
+   "genres": [
+    "crime",
+    "drama",
+    "thriller"
+   ],
+   "runtime": 60,
+   "seasons": 1,
+   "age": 16,
+   "platform": "hbo_max",
+   "country": "US",
+   "language": "en",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 0.5,
+    "heartwarming": 1.5,
+    "cry": 3,
+    "romantic": 0,
+    "nostalgia": 0.5,
+    "adrenaline": 3,
+    "adventure": 0.5,
+    "suspense": 4.5,
+    "horror": 0.5,
+    "mind_bending": 1.5,
+    "inspiring": 1.5,
+    "unwind": 0
+   },
+   "score": 7.6,
+   "scale": "mid",
+   "topics": [
+    "police",
+    "family_ties",
+    "heist"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 5,
+    "pace": 3,
+    "violence": 4
+   },
+   "status": "ongoing",
+   "director": "Brad Ingelsby",
+   "cast": [
+    "Mark Ruffalo",
+    "Tom Pelphrey",
+    "Emilia Jones"
+   ]
+  },
+  {
+   "id": "the-residence",
+   "type": "series",
+   "title": "The Residence",
+   "titles": {
+    "es": "La residencia",
+    "pt": "A Residência",
+    "fr": "La Résidence",
+    "ru": "Резиденция",
+    "pl": "Rezydencja"
+   },
+   "year": 2025,
+   "genres": [
+    "comedy",
+    "mystery",
+    "crime"
+   ],
+   "runtime": 55,
+   "seasons": 1,
+   "age": 13,
+   "platform": "netflix",
+   "country": "US",
+   "language": "en",
+   "moods": {
+    "happy": 3,
+    "laugh": 4,
+    "heartwarming": 2,
+    "cry": 0.5,
+    "romantic": 0.5,
+    "nostalgia": 0.5,
+    "adrenaline": 1,
+    "adventure": 1,
+    "suspense": 3.5,
+    "horror": 0,
+    "mind_bending": 2.5,
+    "inspiring": 1,
+    "unwind": 3.5
+   },
+   "score": 7.3,
+   "scale": "mid",
+   "topics": [
+    "detective",
+    "politics",
+    "workplace",
+    "female_lead"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 2,
+    "pace": 3,
+    "violence": 1
+   },
+   "easy": true,
+   "status": "ended",
+   "director": "Paul William Davies",
+   "cast": [
+    "Uzo Aduba",
+    "Giancarlo Esposito",
+    "Randall Park"
+   ]
+  },
+  {
+   "id": "american-primeval",
+   "type": "series",
+   "title": "American Primeval",
+   "titles": {
+    "es": "Érase una vez el Oeste",
+    "pt": "O Despertar do Oeste Americano",
+    "fr": "À l'aube de l'Amérique",
+    "ru": "Первозданная Америка",
+    "pl": "Świt Ameryki"
+   },
+   "year": 2025,
+   "genres": [
+    "drama",
+    "action",
+    "history_war"
+   ],
+   "runtime": 55,
+   "seasons": 1,
+   "age": 18,
+   "platform": "netflix",
+   "country": "US",
+   "language": "en",
+   "moods": {
+    "happy": 0,
+    "laugh": 0,
+    "heartwarming": 1.5,
+    "cry": 3,
+    "romantic": 0.5,
+    "nostalgia": 0.5,
+    "adrenaline": 4,
+    "adventure": 3,
+    "suspense": 4,
+    "horror": 1.5,
+    "mind_bending": 0.5,
+    "inspiring": 1,
+    "unwind": 0
+   },
+   "score": 7.5,
+   "scale": "big",
+   "topics": [
+    "western",
+    "survival",
+    "family_ties"
+   ],
+   "levels": {
+    "dark": 5,
+    "real": 4,
+    "pace": 4,
+    "violence": 5
+   },
+   "visual": true,
+   "status": "mini",
+   "director": "Mark L. Smith",
+   "cast": [
+    "Taylor Kitsch",
+    "Betty Gilpin",
+    "Dane DeHaan"
+   ]
+  },
+  {
+   "id": "all-her-fault",
+   "type": "series",
+   "title": "All Her Fault",
+   "titles": {
+    "tr": "Hepsi Onun Suçu",
+    "es": "Su peor pesadilla",
+    "ru": "Во всём виновата она",
+    "pl": "To jej wina"
+   },
+   "year": 2025,
+   "genres": [
+    "thriller",
+    "mystery",
+    "drama"
+   ],
+   "runtime": 55,
+   "seasons": 1,
+   "age": 16,
+   "country": "GB",
+   "language": "en",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 0.5,
+    "heartwarming": 1,
+    "cry": 3,
+    "romantic": 0.5,
+    "nostalgia": 0,
+    "adrenaline": 2.5,
+    "adventure": 0.5,
+    "suspense": 5,
+    "horror": 0.5,
+    "mind_bending": 3,
+    "inspiring": 1,
+    "unwind": 0
+   },
+   "score": 7.7,
+   "scale": "mid",
+   "topics": [
+    "family_ties",
+    "female_lead",
+    "twist_ending",
+    "based_on_book"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 4,
+    "pace": 3,
+    "violence": 2
+   },
+   "status": "mini",
+   "director": "Megan Gallagher",
+   "cast": [
+    "Sarah Snook",
+    "Dakota Fanning",
+    "Jake Lacy"
+   ]
+  },
+  {
+   "id": "kr-bon-appetit-your-majesty",
+   "type": "series",
+   "title": "Bon Appétit, Your Majesty",
+   "titles": {
+    "es": "Bon appétit, majestad",
+    "pt": "Bon Appétit, Vossa Majestade!",
+    "ru": "Приятного аппетита, Ваше Величество",
+    "it": "Bon appétit, Maestà",
+    "pl": "Bon appetit, Wasza Wysokość"
+   },
+   "year": 2025,
+   "genres": [
+    "romance",
+    "comedy",
+    "fantasy"
+   ],
+   "runtime": 80,
+   "seasons": 1,
+   "age": 13,
+   "country": "KR",
+   "language": "ko",
+   "moods": {
+    "happy": 3.5,
+    "laugh": 3.5,
+    "heartwarming": 3.5,
+    "cry": 2,
+    "romantic": 4.5,
+    "nostalgia": 1.5,
+    "adrenaline": 1.5,
+    "adventure": 2.5,
+    "suspense": 2,
+    "horror": 0,
+    "mind_bending": 1,
+    "inspiring": 2.5,
+    "unwind": 3.5
+   },
+   "score": 8.2,
+   "scale": "mid",
+   "topics": [
+    "food",
+    "time_travel",
+    "royalty",
+    "female_lead"
+   ],
+   "levels": {
+    "dark": 2,
+    "real": 1,
+    "pace": 3,
+    "violence": 2
+   },
+   "easy": true,
+   "status": "ended",
+   "director": "Jang Tae-yoo",
+   "cast": [
+    "Yoona",
+    "Lee Chae-min",
+    "Kang Han-na"
+   ]
+  },
+  {
+   "id": "last-samurai-standing",
+   "type": "series",
+   "title": "Ikusagami",
+   "titles": {
+    "en": "Last Samurai Standing",
+    "tr": "Last Samurai Standing",
+    "es": "El último samurái en pie",
+    "pt": "A Batalha dos Samurais",
+    "fr": "Last Samurai Standing",
+    "ru": "Икусагами: Последний самурай",
+    "de": "Last Samurai Standing",
+    "it": "Ikusagami - Last Samurai Standing",
+    "pl": "Bitwa samurajów"
+   },
+   "year": 2025,
+   "genres": [
+    "action",
+    "drama",
+    "adventure"
+   ],
+   "runtime": 55,
+   "seasons": 1,
+   "age": 16,
+   "platform": "netflix",
+   "country": "JP",
+   "language": "ja",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 0.5,
+    "heartwarming": 2,
+    "cry": 2.5,
+    "romantic": 0.5,
+    "nostalgia": 1,
+    "adrenaline": 5,
+    "adventure": 3.5,
+    "suspense": 4,
+    "horror": 1,
+    "mind_bending": 1,
+    "inspiring": 2.5,
+    "unwind": 0
+   },
+   "score": 7.7,
+   "scale": "big",
+   "topics": [
+    "martial_arts",
+    "survival",
+    "based_on_book"
+   ],
+   "levels": {
+    "dark": 4,
+    "real": 2,
+    "pace": 5,
+    "violence": 5
+   },
+   "visual": true,
+   "status": "ongoing",
+   "director": "Michihito Fujii",
+   "cast": [
+    "Junichi Okada",
+    "Yumia Fujisaki",
+    "Kaya Kiyohara"
+   ]
+  },
+  {
+   "id": "the-fragrant-flower-blooms-with-dignity",
+   "type": "series",
+   "title": "Kaoru Hana wa Rin to Saku",
+   "titles": {
+    "en": "The Fragrant Flower Blooms with Dignity",
+    "pt": "The Fragrant Flower Blooms with Dignity",
+    "de": "Kaoru und Rin",
+    "es": "La nobleza de las flores",
+    "ru": "Благоухающий цветок расцветает с достоинством",
+    "it": "The Fragrant Flower Blooms with Dignity",
+    "pl": "Kaoru i Rin: Rozkwitając z tobą"
+   },
+   "year": 2025,
+   "genres": [
+    "anime",
+    "romance",
+    "drama"
+   ],
+   "runtime": 24,
+   "seasons": 1,
+   "age": 7,
+   "country": "JP",
+   "language": "ja",
+   "moods": {
+    "happy": 3.5,
+    "laugh": 3,
+    "heartwarming": 5,
+    "cry": 1.5,
+    "romantic": 5,
+    "nostalgia": 2,
+    "adrenaline": 0,
+    "adventure": 0.5,
+    "suspense": 0.5,
+    "horror": 0,
+    "mind_bending": 0,
+    "inspiring": 2.5,
+    "unwind": 4.5
+   },
+   "score": 8.5,
+   "scale": "mid",
+   "topics": [
+    "school",
+    "friendship",
+    "coming_of_age",
+    "food"
+   ],
+   "levels": {
+    "dark": 1,
+    "real": 3,
+    "pace": 2,
+    "violence": 1
+   },
+   "easy": true,
+   "status": "ended",
+   "director": "Miyuki Kuroki"
+  },
+  {
+   "id": "takopis-original-sin",
+   "type": "series",
+   "title": "Takopī no Genzai",
+   "titles": {
+    "en": "Takopi's Original Sin",
+    "tr": "Takopi's Original Sin",
+    "es": "Takopi's Original Sin",
+    "pt": "Takopi's Original Sin",
+    "fr": "Takopi's Original Sin",
+    "ru": "Первородный грех Такопи",
+    "de": "Takopi und die Sache mit dem Glück",
+    "it": "Takopi's Original Sin",
+    "pl": "Pierwszy grzech Takopiiego"
+   },
+   "year": 2025,
+   "genres": [
+    "anime",
+    "drama",
+    "sci_fi"
+   ],
+   "runtime": 25,
+   "seasons": 1,
+   "age": 16,
+   "country": "JP",
+   "language": "ja",
+   "moods": {
+    "happy": 0.5,
+    "laugh": 0.5,
+    "heartwarming": 2,
+    "cry": 5,
+    "romantic": 0,
+    "nostalgia": 0.5,
+    "adrenaline": 1,
+    "adventure": 1,
+    "suspense": 3.5,
+    "horror": 1.5,
+    "mind_bending": 3.5,
+    "inspiring": 1.5,
+    "unwind": 0
+   },
+   "score": 8.3,
+   "scale": "mid",
+   "topics": [
+    "aliens",
+    "school",
+    "friendship",
+    "time_travel"
+   ],
+   "levels": {
+    "dark": 5,
+    "real": 2,
+    "pace": 3,
+    "violence": 3
+   },
+   "status": "mini",
+   "director": "Shinya Iino"
+  },
+  {
+   "id": "boots-2025",
+   "type": "series",
+   "title": "Boots",
+   "titles": {
+    "es": "Reclutas",
+    "pt": "Jovens Recrutas",
+    "ru": "Салаги",
+    "pl": "Rekruci"
+   },
+   "year": 2025,
+   "genres": [
+    "comedy",
+    "drama"
+   ],
+   "runtime": 50,
+   "seasons": 1,
+   "age": 16,
+   "platform": "netflix",
+   "country": "US",
+   "language": "en",
+   "moods": {
+    "happy": 2.5,
+    "laugh": 3,
+    "heartwarming": 4,
+    "cry": 3,
+    "romantic": 1,
+    "nostalgia": 1.5,
+    "adrenaline": 1.5,
+    "adventure": 1.5,
+    "suspense": 1.5,
+    "horror": 0,
+    "mind_bending": 0.5,
+    "inspiring": 4,
+    "unwind": 1.5
+   },
+   "score": 7.6,
+   "scale": "mid",
+   "topics": [
+    "military",
+    "friendship",
+    "coming_of_age",
+    "based_on_book"
+   ],
+   "levels": {
+    "dark": 3,
+    "real": 4,
+    "pace": 3,
+    "violence": 2
+   },
+   "status": "ended",
+   "director": "Andy Parker",
+   "cast": [
+    "Miles Heizer",
+    "Max Parker",
+    "Vera Farmiga"
+   ]
   }
  ]
 }
