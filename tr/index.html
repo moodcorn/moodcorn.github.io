@@ -240,6 +240,11 @@ h2 { font-size: clamp(1.9rem, 4vw, 2.75rem); line-height: 1.12; margin: 0 0 16px
 }
 
 /* Mısır'a göster + diller + daha fazlası */
+.quizcard { display: flex; align-items: center; gap: 32px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 32px 36px; }
+.quizcard .qmisir { width: 132px; height: 132px; flex: none; }
+.quizcard h2 { margin-bottom: 8px; }
+.quizcard .sub { margin-bottom: 18px; }
+@media (max-width: 640px) { .quizcard { flex-direction: column; text-align: center; padding: 26px 20px; gap: 12px; } .quizcard .qmisir { width: 104px; height: 104px; } }
 .cards3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 26px 24px; }
 .card h3 { font-size: 1.3rem; margin: 0 0 8px; }
@@ -420,18 +425,29 @@ html.rv .reveal.in { opacity: 1; transform: none; }
       <div class="reveal">
         <span class="eyebrow">Sana özel</span>
         <h2>Raflar, koleksiyonlar ve film serileri</h2>
-        <p class="sub">Mısır’ın günün seçimi, haftalık konular, yorgun akşamlar için Kafa yormaz rafı, 4 hazır koleksiyon ve izleme sırasıyla 78 film serisi. Sevdiğin 5 filmi seç, Mısır onlara benzeyenleri bulsun.</p>
+        <p class="sub">Mısır’ın günün seçimi, haftalık konular, yorgun akşamlar için Kafa yormaz rafı, 4 hazır koleksiyon ve izleme sırasıyla 78 film serisi. Sevdiğin 5 filmi seç, Mısır onlara benzeyenleri bulsun. Letterboxd ya da IMDb kullanıyorsan dosyanı içe aktar, öneriler ilk günden sana göre olsun.</p>
         <a class="arrow-link" href="/tr/koleksiyonlar/">Koleksiyonlara ve film serilerine göz at<svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrowRight"/></svg></a>
       </div>
       <div class="shots reveal"><figure class="shot"><img src="/assets/shots/foryou.webp" width="390" height="844" loading="lazy" decoding="async" alt="Moodcorn’da Sana özel sekmesi ve haftalık konu rafları"></figure></div>
     </div>
   </section>
 
-  <section class="block">
+  <section class="block" id="quiz">
+    <div class="wrap" style="margin-bottom:20px">
+      <div class="quizcard reveal">
+        <div class="qmisir" data-misir="thinking" aria-hidden="true"></div>
+        <div>
+          <span class="eyebrow">İzleyici tipi testi</span>
+          <h2>Hangi izleyici tipisin?</h2>
+          <p class="sub">7 kısa soru, 78 tip. Mısır sana en çok uyanı söylesin; sonucu arkadaşlarına gönderebilirsin.</p>
+          <a class="btn primary" href="/tr/izleyici-tipi/">Testi çöz<svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrowRight"/></svg></a>
+        </div>
+      </div>
+    </div>
     <div class="wrap cards3 reveal">
       <article class="card"><span class="cicon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-photo"/></svg></span><span class="badge">Android uygulamasında</span><h3>Mısır’a göster</h3><p>Odanın, dışarıdaki yağmurun ya da kedinin fotoğrafını çek. Mısır sahneyi doğrudan telefonunda okur ve o fotoğrafın filmini seçer. Fotoğraflar kaydedilmez, gönderilmez.</p></article>
       <article class="card"><span class="cicon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-translate"/></svg></span><h3>9 dil, Mısır’a sor dahil</h3><p>Her şey her dilde çalışır; Mısır’ın yazdığını anlaması bile.</p><ul class="langlist"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li></ul></article>
-      <article class="card"><span class="cicon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-popcorn"/></svg></span><h3>Uygulamada ayrıca</h3><ul class="more"><li>Zar at</li><li>Kartları kaydır</li><li>Atıştırmalığını seç</li><li>Listem</li><li>Mod günlüğü</li><li>Paylaşım kartları</li><li>Rozetler</li><li>Platformlarım</li><li>Oyuncuyla ara</li><li>Yedekle ve geri yükle</li></ul></article>
+      <article class="card"><span class="cicon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-popcorn"/></svg></span><h3>Uygulamada ayrıca</h3><ul class="more"><li>Zar at</li><li>Kartları kaydır</li><li>Atıştırmalığını seç</li><li>Listem</li><li>Mod günlüğü</li><li>Paylaşım kartları</li><li>Rozetler</li><li>Platformlarım</li><li>Oyuncuyla ara</li><li>Yedekle ve geri yükle</li><li>Letterboxd / IMDb’den içe aktar</li></ul></article>
     </div>
   </section>
 
@@ -477,7 +493,7 @@ html.rv .reveal.in { opacity: 1; transform: none; }
     <span>© 2026 Moodcorn · Mısır’dan sevgilerle</span>
     <nav aria-label="Footer">
       <a href="/app/">Dene</a>
-      <a href="/tr/modlar/">Modlar</a><a href="/tr/konular/">Konular</a><a href="/tr/koleksiyonlar/">Koleksiyonlar</a>
+      <a href="/tr/modlar/">Modlar</a><a href="/tr/konular/">Konular</a><a href="/tr/koleksiyonlar/">Koleksiyonlar</a><a href="/tr/izleyici-tipi/">Hangi izleyici tipisin?</a>
       <a href="/privacy.html#tr">Gizlilik politikası</a>
       <a href="mailto:moodcorn.app@gmail.com">İletişim</a>
     </nav>

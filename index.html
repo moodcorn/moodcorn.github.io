@@ -240,6 +240,11 @@ h2 { font-size: clamp(1.9rem, 4vw, 2.75rem); line-height: 1.12; margin: 0 0 16px
 }
 
 /* Mısır'a göster + diller + daha fazlası */
+.quizcard { display: flex; align-items: center; gap: 32px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 32px 36px; }
+.quizcard .qmisir { width: 132px; height: 132px; flex: none; }
+.quizcard h2 { margin-bottom: 8px; }
+.quizcard .sub { margin-bottom: 18px; }
+@media (max-width: 640px) { .quizcard { flex-direction: column; text-align: center; padding: 26px 20px; gap: 12px; } .quizcard .qmisir { width: 104px; height: 104px; } }
 .cards3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 26px 24px; }
 .card h3 { font-size: 1.3rem; margin: 0 0 8px; }
@@ -420,18 +425,29 @@ html.rv .reveal.in { opacity: 1; transform: none; }
       <div class="reveal">
         <span class="eyebrow">For you</span>
         <h2>Shelves, collections and film series</h2>
-        <p class="sub">Mısır&#x27;s pick of the day, weekly themes, an Easy watch shelf for tired evenings, 4 ready-made collections and 78 film series in watch order. Pick your five favourite films and Mısır finds more like them.</p>
+        <p class="sub">Mısır&#x27;s pick of the day, weekly themes, an Easy watch shelf for tired evenings, 4 ready-made collections and 78 film series in watch order. Pick your five favourite films and Mısır finds more like them. Already track films on Letterboxd or IMDb? Import your file and picks fit you from day one.</p>
         <a class="arrow-link" href="/en/collections/">Browse collections and film series<svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrowRight"/></svg></a>
       </div>
       <div class="shots reveal"><figure class="shot"><img src="/assets/shots/foryou.webp" width="390" height="844" loading="lazy" decoding="async" alt="The For you tab in Moodcorn with weekly theme shelves"></figure></div>
     </div>
   </section>
 
-  <section class="block">
+  <section class="block" id="quiz">
+    <div class="wrap" style="margin-bottom:20px">
+      <div class="quizcard reveal">
+        <div class="qmisir" data-misir="thinking" aria-hidden="true"></div>
+        <div>
+          <span class="eyebrow">Viewer type quiz</span>
+          <h2>What kind of viewer are you?</h2>
+          <p class="sub">7 quick questions, 78 types. Let Mısır tell you which one fits best, then send the result to your friends.</p>
+          <a class="btn primary" href="/viewer-type/">Take the quiz<svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrowRight"/></svg></a>
+        </div>
+      </div>
+    </div>
     <div class="wrap cards3 reveal">
       <article class="card"><span class="cicon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-photo"/></svg></span><span class="badge">In the Android app</span><h3>Show Mısır</h3><p>Snap your room, the rain outside or your cat. Mısır reads the scene right on your phone and picks the movie for that photo. Photos are never saved or sent.</p></article>
       <article class="card"><span class="cicon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-translate"/></svg></span><h3>9 languages, Ask Mısır included</h3><p>Everything works in each language, down to the way Mısır understands what you type.</p><ul class="langlist"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li></ul></article>
-      <article class="card"><span class="cicon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-popcorn"/></svg></span><h3>Also in the app</h3><ul class="more"><li>Roll the dice</li><li>Swipe the cards</li><li>Pick your snack</li><li>My list</li><li>Mood journal</li><li>Share cards</li><li>Badges</li><li>My platforms</li><li>Search by actor</li><li>Backup &amp; restore</li></ul></article>
+      <article class="card"><span class="cicon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-popcorn"/></svg></span><h3>Also in the app</h3><ul class="more"><li>Roll the dice</li><li>Swipe the cards</li><li>Pick your snack</li><li>My list</li><li>Mood journal</li><li>Share cards</li><li>Badges</li><li>My platforms</li><li>Search by actor</li><li>Backup &amp; restore</li><li>Import from Letterboxd / IMDb</li></ul></article>
     </div>
   </section>
 
@@ -477,7 +493,7 @@ html.rv .reveal.in { opacity: 1; transform: none; }
     <span>© 2026 Moodcorn · Made with love by Mısır</span>
     <nav aria-label="Footer">
       <a href="/app/">Try it</a>
-      <a href="/en/moods/">Moods</a><a href="/en/topics/">Topics</a><a href="/en/collections/">Collections</a>
+      <a href="/en/moods/">Moods</a><a href="/en/topics/">Topics</a><a href="/en/collections/">Collections</a><a href="/viewer-type/">What kind of viewer are you?</a>
       <a href="/privacy.html#en">Privacy policy</a>
       <a href="mailto:moodcorn.app@gmail.com">Contact</a>
     </nav>

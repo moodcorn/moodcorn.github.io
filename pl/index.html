@@ -240,6 +240,11 @@ h2 { font-size: clamp(1.9rem, 4vw, 2.75rem); line-height: 1.12; margin: 0 0 16px
 }
 
 /* Mısır'a göster + diller + daha fazlası */
+.quizcard { display: flex; align-items: center; gap: 32px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 32px 36px; }
+.quizcard .qmisir { width: 132px; height: 132px; flex: none; }
+.quizcard h2 { margin-bottom: 8px; }
+.quizcard .sub { margin-bottom: 18px; }
+@media (max-width: 640px) { .quizcard { flex-direction: column; text-align: center; padding: 26px 20px; gap: 12px; } .quizcard .qmisir { width: 104px; height: 104px; } }
 .cards3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 26px 24px; }
 .card h3 { font-size: 1.3rem; margin: 0 0 8px; }
@@ -346,7 +351,7 @@ html.rv .reveal.in { opacity: 1; transform: none; }
           <div class="screen" id="screen">
             <a class="poster" id="demoPoster" href="/app/" aria-describedby="demoHint" data-frame-title="Aplikacja Moodcorn (demo na żywo)">
               <span class="pbrand" aria-hidden="true">Mood<b>corn</b></span>
-              <span class="pbubble">Cześć! Jestem Mısır. Jak chcesz się dziś czuć wieczorem?</span>
+              <span class="pbubble">Cześć! Jestem Mısır. Jak chcesz się poczuć dziś wieczorem?</span>
               <span class="pmisir" data-misir="happy" aria-hidden="true"></span>
               <span class="ptap"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-handTap"/></svg>Dotknij i wypróbuj</span>
             </a>
@@ -380,7 +385,7 @@ html.rv .reveal.in { opacity: 1; transform: none; }
       <div class="shots reveal"><figure class="shot"><img src="/assets/shots/moods.webp" width="390" height="844" loading="lazy" decoding="async" alt="Wybór nastroju w aplikacji Moodcorn: 13 nastrojów w 5 grupach"></figure></div>
       <div class="reveal">
         <span class="eyebrow">Wybierz według nastroju</span>
-        <h2>Wybierz maksymalnie dwa z 13 nastrojów</h2>
+        <h2>13 nastrojów, wybierz najwyżej dwa</h2>
         <p class="sub">Wybierz, jak chcesz się poczuć: od śmiechu do rozpuku po dobry płacz. Wybierz dwa, a Mısır umieści na górze tytuły pasujące do obu. Każdy nastrój poniżej otwiera krótką listę naszych najlepszych propozycji.</p>
         <div class="moods">
           <div class="mascot-side">
@@ -398,7 +403,7 @@ html.rv .reveal.in { opacity: 1; transform: none; }
       <div class="reveal">
         <span class="eyebrow">Każda propozycja się tłumaczy</span>
         <h2>Dowiedz się dlaczego, zanim wciśniesz play</h2>
-        <p class="sub">Przy każdej propozycji zobaczysz, jak pasuje do twojego nastroju, naszą własną ocenę Moodcorn i uzasadnienie w jednym zdaniu. Otwórz tytuł, by przeczytać opis bez spoilerów, obsadę, miejsce, gdzie obejrzysz go w twoim kraju, i godzinę zakończenia, jeśli zaczniesz teraz.</p>
+        <p class="sub">Przy każdej propozycji widać, jak pasuje do twojego nastroju. Obok jest nasza własna ocena Moodcorn i powód w jednym zdaniu. Otwórz tytuł, a zobaczysz opis bez spoilerów, obsadę i miejsca, w których obejrzysz go w swoim kraju. Podpowiemy też, o której skończysz, jeśli zaczniesz teraz.</p>
       </div>
       <div class="shots two reveal"><figure class="shot"><img src="/assets/shots/results.webp" width="390" height="844" loading="lazy" decoding="async" alt="Propozycje na nastrój „Ciepło na sercu”, każda z dopasowaniem do nastroju i uzasadnieniem"></figure><figure class="shot"><img src="/assets/shots/detail.webp" width="390" height="844" loading="lazy" decoding="async" alt="Strona tytułu w Moodcorn z powodem propozycji, dopasowaniem do nastroju i opisem bez spoilerów"></figure></div>
     </div>
@@ -420,25 +425,36 @@ html.rv .reveal.in { opacity: 1; transform: none; }
       <div class="reveal">
         <span class="eyebrow">Dla ciebie</span>
         <h2>Półki, kolekcje i serie filmowe</h2>
-        <p class="sub">Wybór dnia od Mısıra, tematy tygodnia, półka z łatwymi tytułami na zmęczone wieczory, gotowe kolekcje (w sumie 4) i serie filmowe w kolejności oglądania (w sumie 78). Wskaż pięć ulubionych filmów, a Mısır znajdzie podobne.</p>
+        <p class="sub">Wybór dnia od Mısıra, tematy tygodnia, półka z łatwymi tytułami na zmęczone wieczory, gotowe kolekcje (w sumie 4) i serie filmowe w kolejności oglądania (w sumie 78). Wskaż pięć ulubionych filmów, a Mısır znajdzie podobne. Korzystasz z Letterboxd lub IMDb? Zaimportuj swój plik, a propozycje będą pasować do ciebie od pierwszego dnia.</p>
         <a class="arrow-link" href="/pl/kolekcje/">Przeglądaj kolekcje i serie filmowe<svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrowRight"/></svg></a>
       </div>
       <div class="shots reveal"><figure class="shot"><img src="/assets/shots/foryou.webp" width="390" height="844" loading="lazy" decoding="async" alt="Zakładka Dla ciebie w Moodcorn z półkami tematów tygodnia"></figure></div>
     </div>
   </section>
 
-  <section class="block">
+  <section class="block" id="quiz">
+    <div class="wrap" style="margin-bottom:20px">
+      <div class="quizcard reveal">
+        <div class="qmisir" data-misir="thinking" aria-hidden="true"></div>
+        <div>
+          <span class="eyebrow">Quiz</span>
+          <h2>Jakim typem widza jesteś?</h2>
+          <p class="sub">Siedem krótkich pytań, 78 typów i werdykt Mısıra.</p>
+          <a class="btn primary" href="/pl/typ-widza/">Rozwiąż quiz<svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrowRight"/></svg></a>
+        </div>
+      </div>
+    </div>
     <div class="wrap cards3 reveal">
       <article class="card"><span class="cicon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-photo"/></svg></span><span class="badge">W aplikacji na Androida</span><h3>Pokaż Mısırowi</h3><p>Zrób zdjęcie pokoju, deszczu za oknem albo swojego kota. Mısır odczyta scenę na twoim telefonie i wybierze film do tego zdjęcia. Zdjęcia nie są zapisywane ani wysyłane.</p></article>
       <article class="card"><span class="cicon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-translate"/></svg></span><h3>Aplikacja w 9 językach, także „Zapytaj Mısıra”</h3><p>Wszystko działa w każdym języku, nawet to, jak Mısır rozumie, co piszesz.</p><ul class="langlist"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li></ul></article>
-      <article class="card"><span class="cicon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-popcorn"/></svg></span><h3>W aplikacji znajdziesz też</h3><ul class="more"><li>Rzut kością</li><li>Przesuwanie kart</li><li>Wybór przekąski</li><li>Moja lista</li><li>Dziennik nastrojów</li><li>Karty do udostępniania</li><li>Odznaki</li><li>Moje platformy</li><li>Szukaj po aktorze</li><li>Kopia zapasowa</li></ul></article>
+      <article class="card"><span class="cicon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-popcorn"/></svg></span><h3>W aplikacji znajdziesz też</h3><ul class="more"><li>Rzut kością</li><li>Przesuwanie kart</li><li>Wybór przekąski</li><li>Moja lista</li><li>Dziennik nastrojów</li><li>Karty do udostępniania</li><li>Odznaki</li><li>Moje platformy</li><li>Szukaj po aktorze</li><li>Kopia i przywracanie</li><li>Import z Letterboxd / IMDb</li></ul></article>
     </div>
   </section>
 
   <section class="block alt" id="privacy">
     <div class="wrap reveal">
       <p class="trust">Bez konta. Twoje dane zostają na twoim urządzeniu. Podstawowe funkcje zawsze są za darmo.</p>
-      <ul class="privacy"><li><span class="pico"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-userCircleDashed"/></svg></span><strong>Bez konta</strong><p>Bez rejestracji. Twoje imię, lista i ustawienia zostają na twoim urządzeniu.</p></li><li><span class="pico"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-cameraSlash"/></svg></span><strong>Zdjęcia zostają w telefonie</strong><p>„Pokaż Mısırowi” analizuje zdjęcia na twoim telefonie. Nie są zapisywane ani wysyłane, a nikt nie jest rozpoznawany.</p></li><li><span class="pico"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-gift"/></svg></span><strong>Z natury za darmo</strong><p>Wybieranie według nastroju, pytanie Mısıra i wspólne oglądanie zawsze będą za darmo.</p></li></ul>
+      <ul class="privacy"><li><span class="pico"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-userCircleDashed"/></svg></span><strong>Bez konta</strong><p>Bez rejestracji. Twoje imię, lista i ustawienia zostają na twoim urządzeniu.</p></li><li><span class="pico"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-cameraSlash"/></svg></span><strong>Zdjęcia zostają w telefonie</strong><p>„Pokaż Mısırowi” analizuje zdjęcia na twoim telefonie. Nie są zapisywane ani wysyłane, a nikt nie jest rozpoznawany.</p></li><li><span class="pico"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-gift"/></svg></span><strong>Najważniejsze zawsze za darmo</strong><p>Wybieranie według nastroju, pytanie Mısıra i wspólne oglądanie zawsze będą za darmo.</p></li></ul>
       <a class="arrow-link" href="/privacy.html#pl">Przeczytaj pełną politykę prywatności<svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrowRight"/></svg></a>
     </div>
   </section>
@@ -477,7 +493,7 @@ html.rv .reveal.in { opacity: 1; transform: none; }
     <span>© 2026 Moodcorn · Z miłością od Mısıra</span>
     <nav aria-label="Footer">
       <a href="/app/">Wypróbuj</a>
-      <a href="/pl/nastroje/">Nastroje</a><a href="/pl/tematy/">Tematy</a><a href="/pl/kolekcje/">Kolekcje</a>
+      <a href="/pl/nastroje/">Nastroje</a><a href="/pl/tematy/">Tematy</a><a href="/pl/kolekcje/">Kolekcje</a><a href="/pl/typ-widza/">Jakim typem widza jesteś?</a>
       <a href="/privacy.html#pl">Polityka prywatności</a>
       <a href="mailto:moodcorn.app@gmail.com">Kontakt</a>
     </nav>

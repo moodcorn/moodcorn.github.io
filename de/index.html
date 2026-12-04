@@ -240,6 +240,11 @@ h2 { font-size: clamp(1.9rem, 4vw, 2.75rem); line-height: 1.12; margin: 0 0 16px
 }
 
 /* Mısır'a göster + diller + daha fazlası */
+.quizcard { display: flex; align-items: center; gap: 32px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 32px 36px; }
+.quizcard .qmisir { width: 132px; height: 132px; flex: none; }
+.quizcard h2 { margin-bottom: 8px; }
+.quizcard .sub { margin-bottom: 18px; }
+@media (max-width: 640px) { .quizcard { flex-direction: column; text-align: center; padding: 26px 20px; gap: 12px; } .quizcard .qmisir { width: 104px; height: 104px; } }
 .cards3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 26px 24px; }
 .card h3 { font-size: 1.3rem; margin: 0 0 8px; }
@@ -420,18 +425,29 @@ html.rv .reveal.in { opacity: 1; transform: none; }
       <div class="reveal">
         <span class="eyebrow">Für dich</span>
         <h2>Regale, Sammlungen und Filmreihen</h2>
-        <p class="sub">Mısırs Tipp des Tages, Wochenthemen, ein Regal für müde Abende, 4 fertige Sammlungen und 78 Filmreihen in der richtigen Reihenfolge. Wähl deine fünf Lieblingsfilme, und Mısır findet ähnliche.</p>
+        <p class="sub">Mısırs Tipp des Tages, Wochenthemen, ein Regal für müde Abende, 4 fertige Sammlungen und 78 Filmreihen in der richtigen Reihenfolge. Wähl deine fünf Lieblingsfilme, und Mısır findet ähnliche. Du nutzt Letterboxd oder IMDb? Importiere deine Datei, und die Tipps passen von Anfang an zu dir.</p>
         <a class="arrow-link" href="/de/sammlungen/">Sammlungen und Filmreihen ansehen<svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrowRight"/></svg></a>
       </div>
       <div class="shots reveal"><figure class="shot"><img src="/assets/shots/foryou.webp" width="390" height="844" loading="lazy" decoding="async" alt="Der Bereich „Für dich“ in Moodcorn mit Regalen zu Wochenthemen"></figure></div>
     </div>
   </section>
 
-  <section class="block">
+  <section class="block" id="quiz">
+    <div class="wrap" style="margin-bottom:20px">
+      <div class="quizcard reveal">
+        <div class="qmisir" data-misir="thinking" aria-hidden="true"></div>
+        <div>
+          <span class="eyebrow">Quiz</span>
+          <h2>Welcher Zuschauertyp bist du?</h2>
+          <p class="sub">Sieben kurze Fragen, 78 Typen und ein Urteil von Mısır.</p>
+          <a class="btn primary" href="/de/zuschauertyp/">Quiz starten<svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrowRight"/></svg></a>
+        </div>
+      </div>
+    </div>
     <div class="wrap cards3 reveal">
       <article class="card"><span class="cicon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-photo"/></svg></span><span class="badge">In der Android-App</span><h3>Zeig es Mısır</h3><p>Fotografier dein Zimmer, den Regen draußen oder deine Katze. Mısır liest die Szene direkt auf deinem Handy und sucht den passenden Film zum Foto aus. Fotos werden weder gespeichert noch verschickt.</p></article>
       <article class="card"><span class="cicon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-translate"/></svg></span><h3>9 Sprachen, „Frag Mısır“ inklusive</h3><p>Alles funktioniert in jeder Sprache, sogar wie Mısır versteht, was du schreibst.</p><ul class="langlist"><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li><li><a href="/pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="/it/" hreflang="it" lang="it">Italiano</a></li><li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li><li><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li></ul></article>
-      <article class="card"><span class="cicon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-popcorn"/></svg></span><h3>Außerdem in der App</h3><ul class="more"><li>Würfeln</li><li>Karten wischen</li><li>Snack wählen</li><li>Meine Liste</li><li>Stimmungstagebuch</li><li>Teilen-Karten</li><li>Abzeichen</li><li>Meine Plattformen</li><li>Nach Schauspielern suchen</li><li>Sichern &amp; Wiederherstellen</li></ul></article>
+      <article class="card"><span class="cicon"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-popcorn"/></svg></span><h3>Außerdem in der App</h3><ul class="more"><li>Würfeln</li><li>Karten wischen</li><li>Snack wählen</li><li>Meine Liste</li><li>Stimmungstagebuch</li><li>Teilen-Karten</li><li>Abzeichen</li><li>Meine Plattformen</li><li>Nach Schauspielern suchen</li><li>Sichern &amp; Wiederherstellen</li><li>Import aus Letterboxd / IMDb</li></ul></article>
     </div>
   </section>
 
@@ -477,7 +493,7 @@ html.rv .reveal.in { opacity: 1; transform: none; }
     <span>© 2026 Moodcorn · Mit Liebe gemacht von Mısır</span>
     <nav aria-label="Footer">
       <a href="/app/">Ausprobieren</a>
-      <a href="/de/stimmungen/">Stimmungen</a><a href="/de/themen/">Themen</a><a href="/de/sammlungen/">Sammlungen</a>
+      <a href="/de/stimmungen/">Stimmungen</a><a href="/de/themen/">Themen</a><a href="/de/sammlungen/">Sammlungen</a><a href="/de/zuschauertyp/">Welcher Zuschauertyp bist du?</a>
       <a href="/privacy.html#de">Datenschutz</a>
       <a href="mailto:moodcorn.app@gmail.com">Kontakt</a>
     </nav>
