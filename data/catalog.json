@@ -1,6 +1,6 @@
 {
- "version": 18,
- "updated": "2026-12-04",
+ "version": 19,
+ "updated": "2026-12-10",
  "items": [
   {
    "id": "paddington-2",
@@ -52,7 +52,10 @@
     "Ben Whishaw",
     "Hugh Grant",
     "Sally Hawkins"
-   ]
+   ],
+   "titles": {
+    "ru": "Приключения Паддингтона 2"
+   }
   },
   {
    "id": "paddington",
@@ -155,7 +158,10 @@
    ],
    "titles": {
     "it": "Grand Budapest Hotel",
-    "pl": "Grand Budapest Hotel"
+    "pl": "Grand Budapest Hotel",
+    "tr": "Büyük Budapeşte Oteli",
+    "es": "El gran hotel Budapest",
+    "ru": "Отель «Гранд Будапешт»"
    }
   },
   {
@@ -166,7 +172,9 @@
     "tr": "Amelie",
     "de": "Die fabelhafte Welt der Amélie",
     "it": "Il favoloso mondo di Amélie",
-    "pl": "Amelia"
+    "pl": "Amelia",
+    "pt": "O Fabuloso Destino de Amélie",
+    "ru": "Амели"
    },
    "year": 2001,
    "genres": [
@@ -223,7 +231,10 @@
     "en": "The Intouchables",
     "de": "Ziemlich beste Freunde",
     "it": "Quasi amici",
-    "pl": "Nietykalni"
+    "pl": "Nietykalni",
+    "tr": "Can Dostum",
+    "es": "Intocable",
+    "pt": "Amigos Improváveis"
    },
    "year": 2011,
    "genres": [
@@ -317,7 +328,10 @@
     "Tom Hanks",
     "Robin Wright",
     "Gary Sinise"
-   ]
+   ],
+   "titles": {
+    "ru": "Форрест Гамп"
+   }
   },
   {
    "id": "groundhog-day",
@@ -327,7 +341,10 @@
     "tr": "Bugün Aslında Dündü",
     "de": "Und täglich grüßt das Murmeltier",
     "it": "Ricomincio da capo",
-    "pl": "Dzień świstaka"
+    "pl": "Dzień świstaka",
+    "es": "Atrapado en el tiempo",
+    "pt": "O Feitiço do Tempo",
+    "fr": "Un jour sans fin"
    },
    "year": 1993,
    "genres": [
@@ -424,7 +441,10 @@
     "Joan Cusack"
    ],
    "titles": {
-    "pl": "Szkoła rocka"
+    "pl": "Szkoła rocka",
+    "tr": "Rock Okulu",
+    "es": "Escuela de rock",
+    "pt": "Escola de Rock"
    }
   },
   {
@@ -434,7 +454,11 @@
    "titles": {
     "de": "Die Braut des Prinzen",
     "it": "La storia fantastica",
-    "pl": "Narzeczona dla księcia"
+    "pl": "Narzeczona dla księcia",
+    "tr": "Prenses Gelin",
+    "es": "La princesa prometida",
+    "pt": "A Princesa Prometida",
+    "fr": "Princess Bride"
    },
    "year": 1987,
    "genres": [
@@ -533,7 +557,12 @@
     "Abigail Breslin",
     "Toni Collette",
     "Steve Carell"
-   ]
+   ],
+   "titles": {
+    "tr": "Küçük Gün Işığım",
+    "pt": "Uma Família à Beira de um Ataque de Nervos",
+    "pl": "Mała Miss"
+   }
   },
   {
    "id": "hunt-for-the-wilderpeople",
@@ -541,7 +570,8 @@
    "title": "Hunt for the Wilderpeople",
    "titles": {
     "de": "Wo die wilden Menschen jagen",
-    "it": "Selvaggi in fuga"
+    "it": "Selvaggi in fuga",
+    "fr": "À la poursuite de Ricky Baker"
    },
    "year": 2016,
    "genres": [
@@ -598,7 +628,10 @@
     "tr": "Walter Mitty'nin Gizli Yaşamı",
     "de": "Das erstaunliche Leben des Walter Mitty",
     "it": "I sogni segreti di Walter Mitty",
-    "pl": "Sekretne życie Waltera Mitty"
+    "pl": "Sekretne życie Waltera Mitty",
+    "es": "La vida secreta de Walter Mitty",
+    "pt": "A Vida Secreta de Walter Mitty",
+    "fr": "La Vie rêvée de Walter Mitty"
    },
    "year": 2013,
    "genres": [
@@ -654,7 +687,9 @@
     "tr": "Evde Tek Başına",
     "de": "Kevin – Allein zu Haus",
     "it": "Mamma, ho perso l'aereo",
-    "pl": "Kevin sam w domu"
+    "pl": "Kevin sam w domu",
+    "es": "Solo en casa",
+    "fr": "Maman, j'ai raté l'avion !"
    },
    "year": 1990,
    "genres": [
@@ -755,7 +790,10 @@
     "Mike Myers",
     "Eddie Murphy",
     "Cameron Diaz"
-   ]
+   ],
+   "titles": {
+    "de": "Shrek – Der tollkühne Held"
+   }
   },
   {
    "id": "mamma-mia",
@@ -816,7 +854,9 @@
    "type": "film",
    "title": "The Truman Show",
    "titles": {
-    "de": "Die Truman Show"
+    "de": "Die Truman Show",
+    "es": "El show de Truman",
+    "ru": "Шоу Трумана"
    },
    "year": 1998,
    "genres": [
@@ -920,7 +960,10 @@
     "tr": "Ferris Bueller'la Bir Gün",
     "de": "Ferris macht blau",
     "it": "Una pazza giornata di vacanza",
-    "pl": "Wolny dzień Ferrisa Buellera"
+    "pl": "Wolny dzień Ferrisa Buellera",
+    "es": "Todo en un día",
+    "pt": "O Rei dos Gazeteiros",
+    "fr": "La Folle Journée de Ferris Bueller"
    },
    "year": 1986,
    "genres": [
@@ -1027,7 +1070,9 @@
     "tr": "Bıçaklar Çekildi",
     "de": "Knives Out – Mord ist Familiensache",
     "it": "Cena con delitto - Knives Out",
-    "pl": "Na noże"
+    "pl": "Na noże",
+    "es": "Puñales por la espalda",
+    "fr": "À couteaux tirés"
    },
    "year": 2019,
    "genres": [
@@ -1252,7 +1297,11 @@
     "tr": "Ruhların Kaçışı",
     "de": "Chihiros Reise ins Zauberland",
     "it": "La città incantata",
-    "pl": "Spirited Away: W krainie bogów"
+    "pl": "Spirited Away: W krainie bogów",
+    "es": "El viaje de Chihiro",
+    "pt": "A Viagem de Chihiro",
+    "fr": "Le Voyage de Chihiro",
+    "ru": "Унесённые призраками"
    },
    "year": 2001,
    "genres": [
@@ -1304,7 +1353,11 @@
     "tr": "Komşum Totoro",
     "de": "Mein Nachbar Totoro",
     "it": "Il mio vicino Totoro",
-    "pl": "Mój sąsiad Totoro"
+    "pl": "Mój sąsiad Totoro",
+    "es": "Mi vecino Totoro",
+    "pt": "O Meu Vizinho Totoro",
+    "fr": "Mon voisin Totoro",
+    "ru": "Мой сосед Тоторо"
    },
    "year": 1988,
    "genres": [
@@ -1359,7 +1412,11 @@
     "tr": "Yürüyen Şato",
     "de": "Das wandelnde Schloss",
     "it": "Il castello errante di Howl",
-    "pl": "Ruchomy zamek Hauru"
+    "pl": "Ruchomy zamek Hauru",
+    "es": "El castillo ambulante",
+    "pt": "O Castelo Andante",
+    "fr": "Le Château ambulant",
+    "ru": "Ходячий замок"
    },
    "year": 2004,
    "genres": [
@@ -1411,7 +1468,9 @@
     "tr": "Küçük Cadı Kiki",
     "de": "Kikis kleiner Lieferservice",
     "it": "Kiki - Consegne a domicilio",
-    "pl": "Podniebna poczta Kiki"
+    "pl": "Podniebna poczta Kiki",
+    "es": "Nicky, la aprendiz de bruja",
+    "fr": "Kiki la petite sorcière"
    },
    "year": 1989,
    "genres": [
@@ -1463,7 +1522,8 @@
    "type": "film",
    "title": "Your Name",
    "titles": {
-    "de": "Your Name. – Gestern, heute und für immer"
+    "de": "Your Name. – Gestern, heute und für immer",
+    "ru": "Твоё имя"
    },
    "year": 2016,
    "genres": [
@@ -1518,7 +1578,11 @@
     "tr": "Ateş Böceklerinin Mezarı",
     "de": "Die letzten Glühwürmchen",
     "it": "Una tomba per le lucciole",
-    "pl": "Grób świetlików"
+    "pl": "Grób świetlików",
+    "es": "La tumba de las luciérnagas",
+    "pt": "O Túmulo dos Pirilampos",
+    "fr": "Le Tombeau des lucioles",
+    "ru": "Могила светлячков"
    },
    "year": 1988,
    "genres": [
@@ -1570,7 +1634,11 @@
     "tr": "Prenses Mononoke",
     "de": "Prinzessin Mononoke",
     "it": "Principessa Mononoke",
-    "pl": "Księżniczka Mononoke"
+    "pl": "Księżniczka Mononoke",
+    "es": "La princesa Mononoke",
+    "pt": "A Princesa Mononoke",
+    "fr": "Princesse Mononoké",
+    "ru": "Принцесса Мононоке"
    },
    "year": 1997,
    "genres": [
@@ -1657,7 +1725,8 @@
    },
    "director": "Naoko Yamada",
    "titles": {
-    "it": "La forma della voce"
+    "it": "La forma della voce",
+    "ru": "Форма голоса"
    }
   },
   {
@@ -1667,7 +1736,10 @@
    "titles": {
     "tr": "Yukarı Bak",
     "de": "Oben",
-    "pl": "Odlot"
+    "pl": "Odlot",
+    "pt": "Up - Altamente!",
+    "fr": "Là-haut",
+    "ru": "Вверх"
    },
    "year": 2009,
    "genres": [
@@ -1722,7 +1794,11 @@
    "titles": {
     "tr": "Ters Yüz",
     "de": "Alles steht Kopf",
-    "pl": "W głowie się nie mieści"
+    "pl": "W głowie się nie mieści",
+    "es": "Del revés",
+    "pt": "Divertida-Mente",
+    "fr": "Vice-versa",
+    "ru": "Головоломка"
    },
    "year": 2015,
    "genres": [
@@ -1775,7 +1851,8 @@
    "type": "film",
    "title": "Coco",
    "titles": {
-    "de": "Coco – Lebendiger als das Leben!"
+    "de": "Coco – Lebendiger als das Leben!",
+    "ru": "Тайна Коко"
    },
    "year": 2017,
    "genres": [
@@ -1829,7 +1906,8 @@
    "title": "Toy Story",
    "titles": {
     "tr": "Oyuncak Hikayesi",
-    "it": "Toy Story - Il mondo dei giocattoli"
+    "it": "Toy Story - Il mondo dei giocattoli",
+    "ru": "История игрушек"
    },
    "year": 1995,
    "genres": [
@@ -1883,7 +1961,11 @@
     "tr": "Kayıp Balık Nemo",
     "de": "Findet Nemo",
     "it": "Alla ricerca di Nemo",
-    "pl": "Gdzie jest Nemo?"
+    "pl": "Gdzie jest Nemo?",
+    "es": "Buscando a Nemo",
+    "pt": "À Procura de Nemo",
+    "fr": "Le Monde de Nemo",
+    "ru": "В поисках Немо"
    },
    "year": 2003,
    "genres": [
@@ -1938,7 +2020,8 @@
    "type": "film",
    "title": "WALL-E",
    "titles": {
-    "de": "WALL·E – Der Letzte räumt die Erde auf"
+    "de": "WALL·E – Der Letzte räumt die Erde auf",
+    "ru": "ВАЛЛ-И"
    },
    "year": 2008,
    "genres": [
@@ -1995,7 +2078,8 @@
    "type": "film",
    "title": "Ratatouille",
    "titles": {
-    "tr": "Ratatuy"
+    "tr": "Ratatuy",
+    "pl": "Ratatuj"
    },
    "year": 2007,
    "genres": [
@@ -2052,7 +2136,11 @@
     "tr": "Aslan Kral",
     "de": "Der König der Löwen",
     "it": "Il re leone",
-    "pl": "Król Lew"
+    "pl": "Król Lew",
+    "es": "El rey león",
+    "pt": "O Rei Leão",
+    "fr": "Le Roi lion",
+    "ru": "Король Лев"
    },
    "year": 1994,
    "genres": [
@@ -2109,7 +2197,10 @@
     "tr": "Örümcek-Adam: Örümcek Evreninde",
     "de": "Spider-Man: A New Universe",
     "it": "Spider-Man - Un nuovo universo",
-    "pl": "Spider-Man Uniwersum"
+    "pl": "Spider-Man Uniwersum",
+    "es": "Spider-Man: Un nuevo universo",
+    "fr": "Spider-Man : New Generation",
+    "ru": "Человек-паук: Через вселенные"
    },
    "year": 2018,
    "genres": [
@@ -2165,7 +2256,11 @@
     "tr": "Ejderhanı Nasıl Eğitirsin",
     "de": "Drachenzähmen leicht gemacht",
     "it": "Dragon Trainer",
-    "pl": "Jak wytresować smoka"
+    "pl": "Jak wytresować smoka",
+    "es": "Cómo entrenar a tu dragón",
+    "pt": "Como Treinares o Teu Dragão",
+    "fr": "Dragons",
+    "ru": "Как приручить дракона"
    },
    "year": 2010,
    "genres": [
@@ -2222,7 +2317,10 @@
     "tr": "Zootropolis: Hayvanlar Şehri",
     "de": "Zoomania",
     "it": "Zootropolis",
-    "pl": "Zwierzogród"
+    "pl": "Zwierzogród",
+    "es": "Zootrópolis",
+    "pt": "Zootrópolis",
+    "fr": "Zootopie"
    },
    "year": 2016,
    "genres": [
@@ -2327,7 +2425,8 @@
     "Rashida Jones"
    ],
    "titles": {
-    "it": "Klaus - I segreti del Natale"
+    "it": "Klaus - I segreti del Natale",
+    "ru": "Клаус"
    }
   },
   {
@@ -2337,7 +2436,9 @@
    "titles": {
     "de": "Die Mitchells gegen die Maschinen",
     "it": "I Mitchell contro le macchine",
-    "pl": "Mitchellowie kontra maszyny"
+    "pl": "Mitchellowie kontra maszyny",
+    "es": "Los Mitchell contra las máquinas",
+    "fr": "Les Mitchell contre les machines"
    },
    "year": 2021,
    "genres": [
@@ -2394,7 +2495,9 @@
    "titles": {
     "de": "Wallace & Gromit – Auf der Jagd nach dem Riesenkaninchen",
     "it": "Wallace & Gromit - La maledizione del coniglio mannaro",
-    "pl": "Wallace i Gromit: Klątwa królika"
+    "pl": "Wallace i Gromit: Klątwa królika",
+    "es": "Wallace & Gromit: La maldición de las verduras",
+    "fr": "Wallace et Gromit : Le Mystère du lapin-garou"
    },
    "year": 2005,
    "genres": [
@@ -2494,7 +2597,10 @@
     "Stephanie Beatriz",
     "John Leguizamo",
     "María Cecilia Botero"
-   ]
+   ],
+   "titles": {
+    "fr": "Encanto : La Fantastique Famille Madrigal"
+   }
   },
   {
    "id": "soul",
@@ -2601,7 +2707,8 @@
    ],
    "titles": {
     "it": "Coraline e la porta magica",
-    "pl": "Koralina i tajemnicze drzwi"
+    "pl": "Koralina i tajemnicze drzwi",
+    "es": "Los mundos de Coraline"
    }
   },
   {
@@ -2668,7 +2775,11 @@
     "tr": "Not Defteri",
     "de": "Wie ein einziger Tag",
     "it": "Le pagine della nostra vita",
-    "pl": "Pamiętnik"
+    "pl": "Pamiętnik",
+    "es": "El diario de Noa",
+    "pt": "O Diário da Nossa Paixão",
+    "fr": "N'oublie jamais",
+    "ru": "Дневник памяти"
    },
    "year": 2004,
    "genres": [
@@ -2779,7 +2890,9 @@
    "titles": {
     "tr": "Gün Doğmadan",
     "it": "Prima dell'alba",
-    "pl": "Przed wschodem słońca"
+    "pl": "Przed wschodem słońca",
+    "es": "Antes del amanecer",
+    "pt": "Antes do Amanhecer"
    },
    "year": 1995,
    "genres": [
@@ -2834,7 +2947,10 @@
     "tr": "Aşk ve Gurur",
     "de": "Stolz und Vorurteil",
     "it": "Orgoglio e pregiudizio",
-    "pl": "Duma i uprzedzenie"
+    "pl": "Duma i uprzedzenie",
+    "es": "Orgullo y prejuicio",
+    "pt": "Orgulho e Preconceito",
+    "fr": "Orgueil et Préjugés"
    },
    "year": 2005,
    "genres": [
@@ -2892,7 +3008,9 @@
     "tr": "Aşk Zamanı",
     "de": "Alles eine Frage der Zeit",
     "it": "Questione di tempo",
-    "pl": "Czas na miłość"
+    "pl": "Czas na miłość",
+    "es": "Una cuestión de tiempo",
+    "fr": "Il était temps"
    },
    "year": 2013,
    "genres": [
@@ -3000,7 +3118,10 @@
     "tr": "Harry Sally ile Tanışınca",
     "de": "Harry und Sally",
     "it": "Harry, ti presento Sally...",
-    "pl": "Kiedy Harry poznał Sally"
+    "pl": "Kiedy Harry poznał Sally",
+    "es": "Cuando Harry encontró a Sally",
+    "pt": "Um Amor Inevitável",
+    "fr": "Quand Harry rencontre Sally"
    },
    "year": 1989,
    "genres": [
@@ -3056,7 +3177,10 @@
     "tr": "Sil Baştan",
     "de": "Vergiss mein nicht!",
     "it": "Se mi lasci ti cancello",
-    "pl": "Zakochany bez pamięci"
+    "pl": "Zakochany bez pamięci",
+    "es": "¡Olvídate de mí!",
+    "pt": "O Despertar da Mente",
+    "ru": "Вечное сияние чистого разума"
    },
    "year": 2004,
    "genres": [
@@ -3110,7 +3234,10 @@
    "title": "Past Lives",
    "titles": {
     "de": "Past Lives – In einem anderen Leben",
-    "pl": "Poprzednie życie"
+    "pl": "Poprzednie życie",
+    "es": "Vidas pasadas",
+    "pt": "Vidas Passadas",
+    "fr": "Past Lives : Nos vies d'avant"
    },
    "year": 2023,
    "genres": [
@@ -3203,7 +3330,10 @@
    ],
    "titles": {
     "it": "(500) giorni insieme",
-    "pl": "500 dni miłości"
+    "pl": "500 dni miłości",
+    "es": "(500) días juntos",
+    "pt": "500 Dias com Summer",
+    "fr": "(500) jours ensemble"
    }
   },
   {
@@ -3259,7 +3389,8 @@
     "Julianne Moore"
    ],
    "titles": {
-    "pl": "Kocha, lubi, szanuje"
+    "pl": "Kocha, lubi, szanuje",
+    "tr": "Çılgın Aptal Aşk"
    }
   },
   {
@@ -3270,7 +3401,11 @@
     "tr": "Esaretin Bedeli",
     "de": "Die Verurteilten",
     "it": "Le ali della libertà",
-    "pl": "Skazani na Shawshank"
+    "pl": "Skazani na Shawshank",
+    "es": "Cadena perpetua",
+    "pt": "Os Condenados de Shawshank",
+    "fr": "Les Évadés",
+    "ru": "Побег из Шоушенка"
    },
    "year": 1994,
    "genres": [
@@ -3323,7 +3458,11 @@
    "titles": {
     "tr": "Yeşil Yol",
     "it": "Il miglio verde",
-    "pl": "Zielona mila"
+    "pl": "Zielona mila",
+    "es": "La milla verde",
+    "pt": "À Espera de um Milagre",
+    "fr": "La Ligne verte",
+    "ru": "Зелёная миля"
    },
    "year": 1999,
    "genres": [
@@ -3377,7 +3516,11 @@
     "tr": "Schindler'in Listesi",
     "de": "Schindlers Liste",
     "it": "Schindler's List - La lista di Schindler",
-    "pl": "Lista Schindlera"
+    "pl": "Lista Schindlera",
+    "es": "La lista de Schindler",
+    "pt": "A Lista de Schindler",
+    "fr": "La Liste de Schindler",
+    "ru": "Список Шиндлера"
    },
    "year": 1993,
    "genres": [
@@ -3432,7 +3575,11 @@
     "tr": "Hayat Güzeldir",
     "en": "Life Is Beautiful",
     "de": "Das Leben ist schön",
-    "pl": "Życie jest piękne"
+    "pl": "Życie jest piękne",
+    "es": "La vida es bella",
+    "pt": "A Vida É Bela",
+    "fr": "La vie est belle",
+    "ru": "Жизнь прекрасна"
    },
    "year": 1997,
    "genres": [
@@ -3486,7 +3633,10 @@
     "tr": "Umudunu Kaybetme",
     "de": "Das Streben nach Glück",
     "it": "La ricerca della felicità",
-    "pl": "W pogoni za szczęściem"
+    "pl": "W pogoni za szczęściem",
+    "es": "En busca de la felicidad",
+    "pt": "Em Busca da Felicidade",
+    "fr": "À la recherche du bonheur"
    },
    "year": 2006,
    "genres": [
@@ -3593,7 +3743,9 @@
     "tr": "Hachiko: Bir Köpeğin Hikayesi",
     "de": "Hachiko – Eine wunderbare Freundschaft",
     "it": "Hachiko - Il tuo migliore amico",
-    "pl": "Mój przyjaciel Hachiko"
+    "pl": "Mój przyjaciel Hachiko",
+    "es": "Siempre a tu lado",
+    "fr": "Hatchi"
    },
    "year": 2009,
    "genres": [
@@ -3739,7 +3891,11 @@
    ],
    "titles": {
     "it": "Will Hunting - Genio ribelle",
-    "pl": "Buntownik z wyboru"
+    "pl": "Buntownik z wyboru",
+    "es": "El indomable Will Hunting",
+    "pt": "O Bom Rebelde",
+    "fr": "Will Hunting",
+    "ru": "Умница Уилл Хантинг"
    }
   },
   {
@@ -3750,7 +3906,10 @@
     "tr": "Ölü Ozanlar Derneği",
     "de": "Der Club der toten Dichter",
     "it": "L'attimo fuggente",
-    "pl": "Stowarzyszenie Umarłych Poetów"
+    "pl": "Stowarzyszenie Umarłych Poetów",
+    "es": "El club de los poetas muertos",
+    "pt": "O Clube dos Poetas Mortos",
+    "fr": "Le Cercle des poètes disparus"
    },
    "year": 1989,
    "genres": [
@@ -3802,7 +3961,9 @@
     "tr": "Marley ve Ben",
     "de": "Marley & ich",
     "it": "Io & Marley",
-    "pl": "Marley i ja"
+    "pl": "Marley i ja",
+    "es": "Una pareja de tres",
+    "pt": "Marley e Eu"
    },
    "year": 2008,
    "genres": [
@@ -3859,7 +4020,10 @@
     "tr": "Aynı Yıldızın Altında",
     "de": "Das Schicksal ist ein mieser Verräter",
     "it": "Colpa delle stelle",
-    "pl": "Gwiazd naszych wina"
+    "pl": "Gwiazd naszych wina",
+    "es": "Bajo la misma estrella",
+    "pt": "A Culpa É das Estrelas",
+    "fr": "Nos étoiles contraires"
    },
    "year": 2014,
    "genres": [
@@ -3912,7 +4076,10 @@
    "titles": {
     "tr": "Akıl Oyunları",
     "de": "A Beautiful Mind – Genie und Wahnsinn",
-    "pl": "Piękny umysł"
+    "pl": "Piękny umysł",
+    "es": "Una mente maravillosa",
+    "pt": "Uma Mente Brilhante",
+    "fr": "Un homme d'exception"
    },
    "year": 2001,
    "genres": [
@@ -4118,7 +4285,10 @@
    "titles": {
     "tr": "Cennet Sineması",
     "en": "Cinema Paradiso",
-    "de": "Cinema Paradiso"
+    "de": "Cinema Paradiso",
+    "pt": "Cinema Paraíso",
+    "fr": "Cinema Paradiso",
+    "ru": "Новый кинотеатр «Парадизо»"
    },
    "year": 1988,
    "genres": [
@@ -4225,7 +4395,11 @@
     "tr": "Geleceğe Dönüş",
     "de": "Zurück in die Zukunft",
     "it": "Ritorno al futuro",
-    "pl": "Powrót do przyszłości"
+    "pl": "Powrót do przyszłości",
+    "es": "Regreso al futuro",
+    "pt": "Regresso ao Futuro",
+    "fr": "Retour vers le futur",
+    "ru": "Назад в будущее"
    },
    "year": 1985,
    "genres": [
@@ -4282,7 +4456,10 @@
     "tr": "E.T.",
     "de": "E.T. – Der Außerirdische",
     "it": "E.T. l'extra-terrestre",
-    "pl": "E.T."
+    "pl": "E.T.",
+    "es": "E.T., el extraterrestre",
+    "pt": "E.T. - O Extraterrestre",
+    "fr": "E.T. l'extra-terrestre"
    },
    "year": 1982,
    "genres": [
@@ -4334,7 +4511,10 @@
    "title": "The Goonies",
    "titles": {
     "de": "Die Goonies",
-    "it": "I Goonies"
+    "it": "I Goonies",
+    "es": "Los Goonies",
+    "pt": "Os Goonies",
+    "fr": "Les Goonies"
    },
    "year": 1985,
    "genres": [
@@ -4389,7 +4569,8 @@
     "tr": "Benimle Kal",
     "de": "Stand by Me – Das Geheimnis eines Sommers",
     "it": "Stand by Me - Ricordo di un'estate",
-    "pl": "Stań przy mnie"
+    "pl": "Stań przy mnie",
+    "es": "Cuenta conmigo"
    },
    "year": 1986,
    "genres": [
@@ -4447,7 +4628,10 @@
     "tr": "Hayalet Avcıları",
     "de": "Ghostbusters – Die Geisterjäger",
     "it": "Ghostbusters - Acchiappafantasmi",
-    "pl": "Pogromcy duchów"
+    "pl": "Pogromcy duchów",
+    "es": "Los cazafantasmas",
+    "pt": "Os Caça-Fantasmas",
+    "fr": "SOS Fantômes"
    },
    "year": 1984,
    "genres": [
@@ -4557,7 +4741,10 @@
     "tr": "Neşeli Günler",
     "de": "Meine Lieder – meine Träume",
     "it": "Tutti insieme appassionatamente",
-    "pl": "Dźwięki muzyki"
+    "pl": "Dźwięki muzyki",
+    "es": "Sonrisas y lágrimas",
+    "pt": "Música no Coração",
+    "fr": "La Mélodie du bonheur"
    },
    "year": 1965,
    "genres": [
@@ -4612,7 +4799,10 @@
    "title": "Mad Max: Fury Road",
    "titles": {
     "tr": "Mad Max: Öfkeli Yollar",
-    "pl": "Mad Max: Na drodze gniewu"
+    "pl": "Mad Max: Na drodze gniewu",
+    "es": "Mad Max: Furia en la carretera",
+    "pt": "Mad Max: Estrada da Fúria",
+    "ru": "Безумный Макс: Дорога ярости"
    },
    "year": 2015,
    "genres": [
@@ -4668,7 +4858,11 @@
    "titles": {
     "tr": "Kara Şövalye",
     "it": "Il cavaliere oscuro",
-    "pl": "Mroczny Rycerz"
+    "pl": "Mroczny Rycerz",
+    "es": "El caballero oscuro",
+    "pt": "O Cavaleiro das Trevas",
+    "fr": "The Dark Knight : Le Chevalier noir",
+    "ru": "Тёмный рыцарь"
    },
    "year": 2008,
    "genres": [
@@ -4811,14 +5005,18 @@
     "Tom Cruise",
     "Miles Teller",
     "Jennifer Connelly"
-   ]
+   ],
+   "titles": {
+    "ru": "Топ Ган: Мэверик"
+   }
   },
   {
    "id": "mission-impossible-fallout",
    "type": "film",
    "title": "Mission: Impossible – Fallout",
    "titles": {
-    "tr": "Görevimiz Tehlike: Yansımalar"
+    "tr": "Görevimiz Tehlike: Yansımalar",
+    "es": "Misión: Imposible - Fallout"
    },
    "year": 2018,
    "genres": [
@@ -4873,7 +5071,11 @@
     "tr": "Zor Ölüm",
     "de": "Stirb langsam",
     "it": "Trappola di cristallo",
-    "pl": "Szklana pułapka"
+    "pl": "Szklana pułapka",
+    "es": "Jungla de cristal",
+    "pt": "Assalto ao Arranha-Céus",
+    "fr": "Piège de cristal",
+    "ru": "Крепкий орешек"
    },
    "year": 1988,
    "genres": [
@@ -4928,7 +5130,12 @@
    "titles": {
     "tr": "Matrix",
     "it": "Matrix",
-    "pl": "Matrix"
+    "pl": "Matrix",
+    "es": "Matrix",
+    "pt": "Matrix",
+    "fr": "Matrix",
+    "ru": "Матрица",
+    "de": "Matrix"
    },
    "year": 1999,
    "genres": [
@@ -4981,7 +5188,9 @@
    "title": "Gladiator",
    "titles": {
     "tr": "Gladyatör",
-    "it": "Il gladiatore"
+    "it": "Il gladiatore",
+    "pt": "Gladiador",
+    "ru": "Гладиатор"
    },
    "year": 2000,
    "genres": [
@@ -5035,7 +5244,10 @@
    "title": "Avengers: Endgame",
    "titles": {
     "tr": "Yenilmezler: Son Oyun",
-    "pl": "Avengers: Koniec gry"
+    "pl": "Avengers: Koniec gry",
+    "es": "Vengadores: Endgame",
+    "pt": "Vingadores: Endgame",
+    "ru": "Мстители: Финал"
    },
    "year": 2019,
    "genres": [
@@ -5090,7 +5302,9 @@
    "titles": {
     "tr": "Yarının Sınırında",
     "it": "Edge of Tomorrow - Senza domani",
-    "pl": "Na skraju jutra"
+    "pl": "Na skraju jutra",
+    "es": "Al filo del mañana",
+    "pt": "No Limite do Amanhã"
    },
    "year": 2014,
    "genres": [
@@ -5144,7 +5358,11 @@
     "tr": "Kutsal Hazine Avcıları",
     "de": "Jäger des verlorenen Schatzes",
     "it": "I predatori dell'arca perduta",
-    "pl": "Poszukiwacze zaginionej Arki"
+    "pl": "Poszukiwacze zaginionej Arki",
+    "es": "En busca del arca perdida",
+    "pt": "Os Salteadores da Arca Perdida",
+    "fr": "Les Aventuriers de l'arche perdue",
+    "ru": "Индиана Джонс: В поисках утраченного ковчега"
    },
    "year": 1981,
    "genres": [
@@ -5197,7 +5415,11 @@
     "tr": "Yüzüklerin Efendisi: Yüzük Kardeşliği",
     "de": "Der Herr der Ringe: Die Gefährten",
     "it": "Il Signore degli Anelli - La Compagnia dell'Anello",
-    "pl": "Władca Pierścieni: Drużyna Pierścienia"
+    "pl": "Władca Pierścieni: Drużyna Pierścienia",
+    "es": "El señor de los anillos: La comunidad del anillo",
+    "pt": "O Senhor dos Anéis: A Irmandade do Anel",
+    "fr": "Le Seigneur des anneaux : La Communauté de l'anneau",
+    "ru": "Властелин колец: Братство Кольца"
    },
    "year": 2001,
    "genres": [
@@ -5252,7 +5474,10 @@
     "tr": "Karayip Korsanları: Siyah İncinin Laneti",
     "de": "Fluch der Karibik",
     "it": "Pirati dei Caraibi - La maledizione della prima luna",
-    "pl": "Piraci z Karaibów: Klątwa Czarnej Perły"
+    "pl": "Piraci z Karaibów: Klątwa Czarnej Perły",
+    "es": "Piratas del Caribe: La maldición de la Perla Negra",
+    "pt": "Piratas das Caraíbas: A Maldição do Pérola Negra",
+    "fr": "Pirates des Caraïbes : La Malédiction du Black Pearl"
    },
    "year": 2003,
    "genres": [
@@ -5353,7 +5578,10 @@
     "Jeff Goldblum"
    ],
    "titles": {
-    "pl": "Park Jurajski"
+    "pl": "Park Jurajski",
+    "es": "Parque Jurásico",
+    "pt": "Parque Jurássico",
+    "ru": "Парк юрского периода"
    }
   },
   {
@@ -5364,7 +5592,10 @@
     "tr": "Harry Potter ve Felsefe Taşı",
     "de": "Harry Potter und der Stein der Weisen",
     "it": "Harry Potter e la pietra filosofale",
-    "pl": "Harry Potter i Kamień Filozoficzny"
+    "pl": "Harry Potter i Kamień Filozoficzny",
+    "es": "Harry Potter y la piedra filosofal",
+    "pt": "Harry Potter e a Pedra Filosofal",
+    "fr": "Harry Potter à l'école des sorciers"
    },
    "year": 2001,
    "genres": [
@@ -5424,7 +5655,10 @@
     "tr": "Pi'nin Yaşamı",
     "de": "Life of Pi: Schiffbruch mit Tiger",
     "it": "Vita di Pi",
-    "pl": "Życie Pi"
+    "pl": "Życie Pi",
+    "es": "La vida de Pi",
+    "pt": "A Vida de Pi",
+    "fr": "L'Odyssée de Pi"
    },
    "year": 2012,
    "genres": [
@@ -5481,7 +5715,8 @@
    "title": "Dune",
    "titles": {
     "tr": "Dune: Çöl Gezegeni",
-    "pl": "Diuna"
+    "pl": "Diuna",
+    "pt": "Duna"
    },
    "year": 2021,
    "genres": [
@@ -5537,7 +5772,9 @@
     "tr": "Marslı",
     "de": "Der Marsianer – Rettet Mark Watney",
     "it": "Sopravvissuto - The Martian",
-    "pl": "Marsjanin"
+    "pl": "Marsjanin",
+    "es": "Marte",
+    "fr": "Seul sur Mars"
    },
    "year": 2015,
    "genres": [
@@ -5592,7 +5829,9 @@
    "title": "Inception",
    "titles": {
     "tr": "Başlangıç",
-    "pl": "Incepcja"
+    "pl": "Incepcja",
+    "es": "Origen",
+    "ru": "Начало"
    },
    "year": 2010,
    "genres": [
@@ -5646,7 +5885,10 @@
    "titles": {
     "tr": "Yedi",
     "de": "Sieben",
-    "pl": "Siedem"
+    "pl": "Siedem",
+    "fr": "Seven",
+    "ru": "Семь",
+    "it": "Seven"
    },
    "year": 1995,
    "genres": [
@@ -5702,7 +5944,11 @@
     "tr": "Kuzuların Sessizliği",
     "de": "Das Schweigen der Lämmer",
     "it": "Il silenzio degli innocenti",
-    "pl": "Milczenie owiec"
+    "pl": "Milczenie owiec",
+    "es": "El silencio de los corderos",
+    "pt": "O Silêncio dos Inocentes",
+    "fr": "Le Silence des agneaux",
+    "ru": "Молчание ягнят"
    },
    "year": 1991,
    "genres": [
@@ -5758,7 +6004,9 @@
     "tr": "Kayıp Kız",
     "de": "Gone Girl – Das perfekte Opfer",
     "it": "L'amore bugiardo - Gone Girl",
-    "pl": "Zaginiona dziewczyna"
+    "pl": "Zaginiona dziewczyna",
+    "es": "Perdida",
+    "pt": "Em Parte Incerta"
    },
    "year": 2014,
    "genres": [
@@ -5811,7 +6059,11 @@
     "tr": "Arka Pencere",
     "de": "Das Fenster zum Hof",
     "it": "La finestra sul cortile",
-    "pl": "Okno na podwórze"
+    "pl": "Okno na podwórze",
+    "es": "La ventana indiscreta",
+    "pt": "A Janela Indiscreta",
+    "fr": "Fenêtre sur cour",
+    "ru": "Окно во двор"
    },
    "year": 1954,
    "genres": [
@@ -5864,7 +6116,11 @@
     "tr": "Parazit",
     "en": "Parasite",
     "de": "Parasite",
-    "it": "Parasite"
+    "it": "Parasite",
+    "es": "Parásitos",
+    "pt": "Parasitas",
+    "fr": "Parasite",
+    "ru": "Паразиты"
    },
    "year": 2019,
    "genres": [
@@ -5917,7 +6173,8 @@
    "title": "Shutter Island",
    "titles": {
     "tr": "Zindan Adası",
-    "pl": "Wyspa tajemnic"
+    "pl": "Wyspa tajemnic",
+    "ru": "Остров проклятых"
    },
    "year": 2010,
    "genres": [
@@ -5972,7 +6229,11 @@
     "tr": "Olağan Şüpheliler",
     "de": "Die üblichen Verdächtigen",
     "it": "I soliti sospetti",
-    "pl": "Podejrzani"
+    "pl": "Podejrzani",
+    "es": "Sospechosos habituales",
+    "pt": "Os Suspeitos do Costume",
+    "fr": "Usual Suspects",
+    "ru": "Подозрительные лица"
    },
    "year": 1995,
    "genres": [
@@ -6025,7 +6286,8 @@
    "titles": {
     "tr": "Kapan",
     "it": "Scappa - Get Out",
-    "pl": "Uciekaj!"
+    "pl": "Uciekaj!",
+    "es": "Déjame salir"
    },
    "year": 2017,
    "genres": [
@@ -6076,7 +6338,10 @@
    "titles": {
     "tr": "Sessiz Bir Yer",
     "it": "A Quiet Place - Un posto tranquillo",
-    "pl": "Ciche miejsce"
+    "pl": "Ciche miejsce",
+    "es": "Un lugar tranquilo",
+    "pt": "Um Lugar Silencioso",
+    "fr": "Sans un bruit"
    },
    "year": 2018,
    "genres": [
@@ -6133,7 +6398,9 @@
     "tr": "Korku Seansı",
     "de": "Conjuring – Die Heimsuchung",
     "it": "L'evocazione - The Conjuring",
-    "pl": "Obecność"
+    "pl": "Obecność",
+    "es": "Expediente Warren: The Conjuring",
+    "fr": "Conjuring : Les Dossiers Warren"
    },
    "year": 2013,
    "genres": [
@@ -6188,7 +6455,10 @@
     "tr": "Cinnet",
     "de": "Shining",
     "it": "Shining",
-    "pl": "Lśnienie"
+    "pl": "Lśnienie",
+    "es": "El resplandor",
+    "fr": "Shining",
+    "ru": "Сияние"
    },
    "year": 1980,
    "genres": [
@@ -6247,7 +6517,8 @@
     "en": "Train to Busan",
     "de": "Train to Busan",
     "it": "Train to Busan",
-    "pl": "Pociąg do Busan"
+    "pl": "Pociąg do Busan",
+    "fr": "Dernier train pour Busan"
    },
    "year": 2016,
    "genres": [
@@ -6301,7 +6572,11 @@
    "titles": {
     "tr": "Altıncı His",
     "it": "Il sesto senso",
-    "pl": "Szósty zmysł"
+    "pl": "Szósty zmysł",
+    "es": "El sexto sentido",
+    "pt": "O Sexto Sentido",
+    "fr": "Sixième Sens",
+    "ru": "Шестое чувство"
    },
    "year": 1999,
    "genres": [
@@ -6356,7 +6631,11 @@
    "title": "Alien",
    "titles": {
     "tr": "Yaratık",
-    "pl": "Obcy – 8. pasażer Nostromo"
+    "pl": "Obcy – 8. pasażer Nostromo",
+    "es": "Alien, el octavo pasajero",
+    "fr": "Alien, le huitième passager",
+    "ru": "Чужой",
+    "de": "Alien – Das unheimliche Wesen aus einer fremden Welt"
    },
    "year": 1979,
    "genres": [
@@ -6410,7 +6689,8 @@
    "type": "film",
    "title": "Interstellar",
    "titles": {
-    "tr": "Yıldızlararası"
+    "tr": "Yıldızlararası",
+    "ru": "Интерстеллар"
    },
    "year": 2014,
    "genres": [
@@ -6464,7 +6744,9 @@
    "title": "Arrival",
    "titles": {
     "tr": "Geliş",
-    "pl": "Nowy początek"
+    "pl": "Nowy początek",
+    "es": "La llegada",
+    "fr": "Premier Contact"
    },
    "year": 2016,
    "genres": [
@@ -6518,7 +6800,8 @@
    "type": "film",
    "title": "Memento",
    "titles": {
-    "tr": "Akıl Defteri"
+    "tr": "Akıl Defteri",
+    "ru": "Помни"
    },
    "year": 2000,
    "genres": [
@@ -6570,7 +6853,11 @@
    "titles": {
     "tr": "Prestij",
     "de": "Prestige – Die Meister der Magie",
-    "pl": "Prestiż"
+    "pl": "Prestiż",
+    "es": "El truco final",
+    "pt": "O Terceiro Passo",
+    "fr": "Le Prestige",
+    "ru": "Престиж"
    },
    "year": 2006,
    "genres": [
@@ -6623,7 +6910,10 @@
    "title": "Everything Everywhere All at Once",
    "titles": {
     "tr": "Her Şey Her Yerde Aynı Anda",
-    "pl": "Wszystko wszędzie naraz"
+    "pl": "Wszystko wszędzie naraz",
+    "es": "Todo a la vez en todas partes",
+    "pt": "Tudo em Todo o Lado ao Mesmo Tempo",
+    "ru": "Всё везде и сразу"
    },
    "year": 2022,
    "genres": [
@@ -6714,7 +7004,10 @@
    "cast": [
     "Sylvester Stallone",
     "Talia Shire"
-   ]
+   ],
+   "titles": {
+    "ru": "Рокки"
+   }
   },
   {
    "id": "hidden-figures",
@@ -6724,7 +7017,10 @@
     "tr": "Gizli Sayılar",
     "de": "Hidden Figures – Unerkannte Heldinnen",
     "it": "Il diritto di contare",
-    "pl": "Ukryte działania"
+    "pl": "Ukryte działania",
+    "es": "Figuras ocultas",
+    "pt": "Elementos Secretos",
+    "fr": "Les Figures de l'ombre"
    },
    "year": 2016,
    "genres": [
@@ -6816,7 +7112,10 @@
    "cast": [
     "Miles Teller",
     "J. K. Simmons"
-   ]
+   ],
+   "titles": {
+    "ru": "Одержимость"
+   }
   },
   {
    "id": "12-angry-men",
@@ -6826,7 +7125,11 @@
     "tr": "12 Kızgın Adam",
     "de": "Die zwölf Geschworenen",
     "it": "La parola ai giurati",
-    "pl": "12 gniewnych ludzi"
+    "pl": "12 gniewnych ludzi",
+    "es": "Doce hombres sin piedad",
+    "pt": "Doze Homens em Fúria",
+    "fr": "Douze Hommes en colère",
+    "ru": "12 разгневанных мужчин"
    },
    "year": 1957,
    "genres": [
@@ -6879,7 +7182,10 @@
     "tr": "Zoraki Kral",
     "de": "The King's Speech – Die Rede des Königs",
     "it": "Il discorso del re",
-    "pl": "Jak zostać królem"
+    "pl": "Jak zostać królem",
+    "es": "El discurso del rey",
+    "pt": "O Discurso do Rei",
+    "fr": "Le Discours d'un roi"
    },
    "year": 2010,
    "genres": [
@@ -6981,7 +7287,8 @@
     "tr": "Ahtapot Öğretmenim",
     "de": "Mein Lehrer, der Krake",
     "it": "Il mio amico in fondo al mare",
-    "pl": "Czego nauczyła mnie ośmiornica"
+    "pl": "Czego nauczyła mnie ośmiornica",
+    "fr": "La Sagesse de la pieuvre"
    },
    "year": 2020,
    "genres": [
@@ -7032,7 +7339,9 @@
     "en": "March of the Penguins",
     "de": "Die Reise der Pinguine",
     "it": "La marcia dei pinguini",
-    "pl": "Marsz pingwinów"
+    "pl": "Marsz pingwinów",
+    "es": "El viaje del emperador",
+    "pt": "A Marcha dos Pinguins"
    },
    "year": 2005,
    "genres": [
@@ -7131,7 +7440,11 @@
     "tr": "Er Ryan'ı Kurtarmak",
     "de": "Der Soldat James Ryan",
     "it": "Salvate il soldato Ryan",
-    "pl": "Szeregowiec Ryan"
+    "pl": "Szeregowiec Ryan",
+    "es": "Salvar al soldado Ryan",
+    "pt": "O Resgate do Soldado Ryan",
+    "fr": "Il faut sauver le soldat Ryan",
+    "ru": "Спасти рядового Райана"
    },
    "year": 1998,
    "genres": [
@@ -7232,7 +7545,8 @@
    "title": "Midnight in Paris",
    "titles": {
     "tr": "Paris'te Gece Yarısı",
-    "pl": "O północy w Paryżu"
+    "pl": "O północy w Paryżu",
+    "es": "Medianoche en París"
    },
    "year": 2011,
    "genres": [
@@ -7838,7 +8152,8 @@
    "title": "The Others",
    "titles": {
     "tr": "Diğerleri",
-    "pl": "Inni"
+    "pl": "Inni",
+    "fr": "Les Autres"
    },
    "year": 2001,
    "genres": [
@@ -7957,7 +8272,9 @@
    "titles": {
     "de": "Hereditary – Das Vermächtnis",
     "it": "Hereditary - Le radici del male",
-    "pl": "Dziedzictwo. Hereditary"
+    "pl": "Dziedzictwo. Hereditary",
+    "tr": "Ayin",
+    "pt": "Hereditário"
    },
    "year": 2018,
    "genres": [
@@ -8114,7 +8431,10 @@
     "Jason Sudeikis",
     "Hannah Waddingham",
     "Brett Goldstein"
-   ]
+   ],
+   "titles": {
+    "ru": "Тед Лассо"
+   }
   },
   {
    "id": "friends",
@@ -8166,7 +8486,8 @@
     "Matthew Perry"
    ],
    "titles": {
-    "pl": "Przyjaciele"
+    "pl": "Przyjaciele",
+    "ru": "Друзья"
    }
   },
   {
@@ -8216,7 +8537,10 @@
     "Steve Carell",
     "Rainn Wilson",
     "John Krasinski"
-   ]
+   ],
+   "titles": {
+    "ru": "Офис"
+   }
   },
   {
    "id": "brooklyn-nine-nine",
@@ -8270,7 +8594,10 @@
     "Andy Samberg",
     "Andre Braugher",
     "Terry Crews"
-   ]
+   ],
+   "titles": {
+    "ru": "Бруклин 9-9"
+   }
   },
   {
    "id": "parks-and-recreation",
@@ -8323,7 +8650,10 @@
     "Amy Poehler",
     "Nick Offerman",
     "Aubrey Plaza"
-   ]
+   ],
+   "titles": {
+    "ru": "Парки и зоны отдыха"
+   }
   },
   {
    "id": "schitts-creek",
@@ -8373,7 +8703,10 @@
     "Eugene Levy",
     "Catherine O'Hara",
     "Dan Levy"
-   ]
+   ],
+   "titles": {
+    "ru": "Шиттс Крик"
+   }
   },
   {
    "id": "the-good-place",
@@ -8426,7 +8759,8 @@
     "William Jackson Harper"
    ],
    "titles": {
-    "pl": "Dobre miejsce"
+    "pl": "Dobre miejsce",
+    "ru": "В лучшем мире"
    }
   },
   {
@@ -8479,7 +8813,9 @@
     "Ty Burrell"
    ],
    "titles": {
-    "pl": "Współczesna rodzina"
+    "pl": "Współczesna rodzina",
+    "pt": "Uma Família Moderna",
+    "ru": "Американская семейка"
    }
   },
   {
@@ -8532,7 +8868,11 @@
     "Alyson Hannigan"
    ],
    "titles": {
-    "pl": "Jak poznałem waszą matkę"
+    "pl": "Jak poznałem waszą matkę",
+    "tr": "Ben Annenizle Nasıl Tanıştım",
+    "es": "Cómo conocí a vuestra madre",
+    "ru": "Как я встретил вашу маму",
+    "it": "E alla fine arriva mamma"
    }
   },
   {
@@ -8633,7 +8973,11 @@
     "Steve Martin",
     "Martin Short",
     "Selena Gomez"
-   ]
+   ],
+   "titles": {
+    "es": "Solo asesinatos en el edificio",
+    "pl": "Zbrodnie po sąsiedzku"
+   }
   },
   {
    "id": "derry-girls",
@@ -8685,7 +9029,10 @@
     "Saoirse-Monica Jackson",
     "Nicola Coughlan",
     "Jamie-Lee O'Donnell"
-   ]
+   ],
+   "titles": {
+    "ru": "Девчонки из Дерри"
+   }
   },
   {
    "id": "seinfeld",
@@ -8733,7 +9080,11 @@
     "Jerry Seinfeld",
     "Julia Louis-Dreyfus",
     "Jason Alexander"
-   ]
+   ],
+   "titles": {
+    "ru": "Сайнфелд",
+    "pl": "Kroniki Seinfelda"
+   }
   },
   {
    "id": "never-have-i-ever",
@@ -8788,7 +9139,8 @@
     "Poorna Jagannathan"
    ],
    "titles": {
-    "it": "Non ho mai..."
+    "it": "Non ho mai...",
+    "de": "Noch nie in meinem Leben…"
    }
   },
   {
@@ -8842,7 +9194,8 @@
     "Lance Barber"
    ],
    "titles": {
-    "pl": "Młody Sheldon"
+    "pl": "Młody Sheldon",
+    "es": "El joven Sheldon"
    }
   },
   {
@@ -8899,7 +9252,9 @@
    ],
    "titles": {
     "it": "Una mamma per amica",
-    "pl": "Kochane kłopoty"
+    "pl": "Kochane kłopoty",
+    "es": "Las chicas Gilmore",
+    "ru": "Девочки Гилмор"
    }
   },
   {
@@ -8909,7 +9264,10 @@
    "titles": {
     "de": "Malcolm mittendrin",
     "it": "Malcolm",
-    "pl": "Zwariowany świat Malcolma"
+    "pl": "Zwariowany świat Malcolma",
+    "es": "Malcolm",
+    "fr": "Malcolm",
+    "ru": "Малкольм в центре внимания"
    },
    "year": 2000,
    "genres": [
@@ -8964,7 +9322,10 @@
    "titles": {
     "de": "Der Prinz von Bel-Air",
     "it": "Willy, il principe di Bel-Air",
-    "pl": "Bajer z Bel-Air"
+    "pl": "Bajer z Bel-Air",
+    "es": "El príncipe de Bel-Air",
+    "pt": "O Príncipe de Bel-Air",
+    "fr": "Le Prince de Bel-Air"
    },
    "year": 1990,
    "genres": [
@@ -9065,7 +9426,8 @@
     "Natasia Demetriou"
    ],
    "titles": {
-    "pl": "Co robimy w ukryciu"
+    "pl": "Co robimy w ukryciu",
+    "ru": "Чем мы заняты в тени"
    }
   },
   {
@@ -9116,7 +9478,11 @@
     "Milo Ventimiglia",
     "Mandy Moore",
     "Sterling K. Brown"
-   ]
+   ],
+   "titles": {
+    "ru": "Это мы",
+    "de": "This Is Us – Das ist Leben"
+   }
   },
   {
    "id": "the-crown",
@@ -9170,7 +9536,10 @@
     "Claire Foy",
     "Olivia Colman",
     "Imelda Staunton"
-   ]
+   ],
+   "titles": {
+    "ru": "Корона"
+   }
   },
   {
    "id": "anne-with-an-e",
@@ -9226,7 +9595,9 @@
     "R. H. Thomson"
    ],
    "titles": {
-    "it": "Chiamatemi Anna"
+    "it": "Chiamatemi Anna",
+    "ru": "Энн",
+    "pl": "Ania, nie Anna"
    }
   },
   {
@@ -9330,7 +9701,11 @@
     "Jeremy Allen White",
     "Ebon Moss-Bachrach",
     "Ayo Edebiri"
-   ]
+   ],
+   "titles": {
+    "ru": "Медведь",
+    "de": "The Bear: King of the Kitchen"
+   }
   },
   {
    "id": "normal-people",
@@ -9382,7 +9757,8 @@
     "Paul Mescal"
    ],
    "titles": {
-    "pl": "Normalni ludzie"
+    "pl": "Normalni ludzie",
+    "ru": "Нормальные люди"
    }
   },
   {
@@ -9433,7 +9809,10 @@
     "Hugh Bonneville",
     "Michelle Dockery",
     "Maggie Smith"
-   ]
+   ],
+   "titles": {
+    "ru": "Аббатство Даунтон"
+   }
   },
   {
    "id": "queens-gambit",
@@ -9443,7 +9822,11 @@
     "tr": "Vezir Gambiti",
     "de": "Das Damengambit",
     "it": "La regina degli scacchi",
-    "pl": "Gambit królowej"
+    "pl": "Gambit królowej",
+    "es": "Gambito de dama",
+    "pt": "Gambito de Dama",
+    "fr": "Le Jeu de la dame",
+    "ru": "Ход королевы"
    },
    "year": 2020,
    "genres": [
@@ -9549,7 +9932,8 @@
     "Jonathan Bailey"
    ],
    "titles": {
-    "pl": "Bridgertonowie"
+    "pl": "Bridgertonowie",
+    "es": "Los Bridgerton"
    }
   },
   {
@@ -9603,7 +9987,10 @@
    "cast": [
     "Joe Locke",
     "Kit Connor"
-   ]
+   ],
+   "titles": {
+    "ru": "Трепет сердца"
+   }
   },
   {
    "id": "crash-landing-on-you",
@@ -9658,7 +10045,11 @@
    "cast": [
     "Hyun Bin",
     "Son Ye-jin"
-   ]
+   ],
+   "titles": {
+    "es": "Aterrizaje de emergencia en tu corazón",
+    "ru": "Аварийная посадка любви"
+   }
   },
   {
    "id": "reply-1988",
@@ -9763,7 +10154,8 @@
     "Kang Tae-oh"
    ],
    "titles": {
-    "it": "Woo, avvocata straordinaria"
+    "it": "Woo, avvocata straordinaria",
+    "es": "Woo, una abogada extraordinaria"
    }
   },
   {
@@ -9773,7 +10165,10 @@
    "titles": {
     "de": "Wunderbare Jahre",
     "it": "Blue Jeans",
-    "pl": "Cudowne lata"
+    "pl": "Cudowne lata",
+    "es": "Aquellos maravillosos años",
+    "fr": "Les Années coup de cœur",
+    "ru": "Чудесные годы"
    },
    "year": 1988,
    "genres": [
@@ -9876,7 +10271,8 @@
    ],
    "titles": {
     "it": "Lezioni di chimica",
-    "pl": "Lekcje chemii"
+    "pl": "Lekcje chemii",
+    "es": "Lecciones de química"
    }
   },
   {
@@ -9927,7 +10323,10 @@
     "Bryan Cranston",
     "Aaron Paul",
     "Anna Gunn"
-   ]
+   ],
+   "titles": {
+    "ru": "Во все тяжкие"
+   }
   },
   {
    "id": "better-call-saul",
@@ -9977,7 +10376,10 @@
     "Bob Odenkirk",
     "Rhea Seehorn",
     "Jonathan Banks"
-   ]
+   ],
+   "titles": {
+    "ru": "Лучше звоните Солу"
+   }
   },
   {
    "id": "sherlock",
@@ -10026,7 +10428,10 @@
    "cast": [
     "Benedict Cumberbatch",
     "Martin Freeman"
-   ]
+   ],
+   "titles": {
+    "ru": "Шерлок"
+   }
   },
   {
    "id": "true-detective",
@@ -10079,7 +10484,8 @@
     "Woody Harrelson"
    ],
    "titles": {
-    "pl": "Detektyw"
+    "pl": "Detektyw",
+    "ru": "Настоящий детектив"
    }
   },
   {
@@ -10133,7 +10539,10 @@
     "Jonathan Groff",
     "Holt McCallany",
     "Anna Torv"
-   ]
+   ],
+   "titles": {
+    "ru": "Охотник за разумом"
+   }
   },
   {
    "id": "money-heist",
@@ -10144,7 +10553,8 @@
     "tr": "La Casa de Papel",
     "de": "Haus des Geldes",
     "it": "La casa di carta",
-    "pl": "Dom z papieru"
+    "pl": "Dom z papieru",
+    "ru": "Бумажный дом"
    },
    "year": 2017,
    "genres": [
@@ -10241,7 +10651,10 @@
     "Lee Jung-jae",
     "Park Hae-soo",
     "Wi Ha-joon"
-   ]
+   ],
+   "titles": {
+    "es": "El juego del calamar"
+   }
   },
   {
    "id": "mare-of-easttown",
@@ -10300,7 +10713,8 @@
    ],
    "titles": {
     "it": "Omicidio a Easttown",
-    "pl": "Mare z Easttown"
+    "pl": "Mare z Easttown",
+    "ru": "Мейр из Исттауна"
    }
   },
   {
@@ -10353,7 +10767,10 @@
    "cast": [
     "David Tennant",
     "Olivia Colman"
-   ]
+   ],
+   "titles": {
+    "ru": "Убийство на пляже"
+   }
   },
   {
    "id": "peaky-blinders",
@@ -10404,7 +10821,10 @@
     "Cillian Murphy",
     "Paul Anderson",
     "Helen McCrory"
-   ]
+   ],
+   "titles": {
+    "ru": "Острые козырьки"
+   }
   },
   {
    "id": "narcos",
@@ -10456,7 +10876,10 @@
     "Wagner Moura",
     "Boyd Holbrook",
     "Pedro Pascal"
-   ]
+   ],
+   "titles": {
+    "ru": "Нарко"
+   }
   },
   {
    "id": "lupin",
@@ -10562,7 +10985,10 @@
     "Billy Bob Thornton",
     "Martin Freeman",
     "Allison Tolman"
-   ]
+   ],
+   "titles": {
+    "ru": "Фарго"
+   }
   },
   {
    "id": "slow-horses",
@@ -10612,7 +11038,10 @@
     "Gary Oldman",
     "Jack Lowden",
     "Kristin Scott Thomas"
-   ]
+   ],
+   "titles": {
+    "ru": "Медленные лошади"
+   }
   },
   {
    "id": "haunting-of-hill-house",
@@ -10621,7 +11050,10 @@
    "titles": {
     "de": "Spuk in Hill House",
     "it": "Hill House",
-    "pl": "Nawiedzony dom na wzgórzu"
+    "pl": "Nawiedzony dom na wzgórzu",
+    "es": "La maldición de Hill House",
+    "pt": "A Maldição de Hill House",
+    "ru": "Призраки дома на холме"
    },
    "year": 2018,
    "genres": [
@@ -10730,7 +11162,8 @@
     "Hamish Linklater"
    ],
    "titles": {
-    "pl": "Nocna msza"
+    "pl": "Nocna msza",
+    "es": "Misa de medianoche"
    }
   },
   {
@@ -10787,7 +11220,10 @@
     "Ju Ji-hoon",
     "Bae Doona",
     "Ryu Seung-ryong"
-   ]
+   ],
+   "titles": {
+    "ru": "Королевство"
+   }
   },
   {
    "id": "stranger-things",
@@ -10843,7 +11279,10 @@
     "Millie Bobby Brown",
     "Winona Ryder",
     "David Harbour"
-   ]
+   ],
+   "titles": {
+    "ru": "Очень странные дела"
+   }
   },
   {
    "id": "game-of-thrones",
@@ -10902,7 +11341,11 @@
    ],
    "titles": {
     "it": "Il Trono di Spade",
-    "pl": "Gra o tron"
+    "pl": "Gra o tron",
+    "tr": "Taht Oyunları",
+    "es": "Juego de tronos",
+    "pt": "A Guerra dos Tronos",
+    "ru": "Игра престолов"
    }
   },
   {
@@ -10955,7 +11398,10 @@
     "Pedro Pascal",
     "Carl Weathers",
     "Gina Carano"
-   ]
+   ],
+   "titles": {
+    "ru": "Мандалорец"
+   }
   },
   {
    "id": "black-mirror",
@@ -11001,7 +11447,10 @@
     "violence": 3
    },
    "status": "ongoing",
-   "director": "Charlie Brooker"
+   "director": "Charlie Brooker",
+   "titles": {
+    "ru": "Чёрное зеркало"
+   }
   },
   {
    "id": "the-witcher",
@@ -11108,7 +11557,10 @@
     "David Tennant",
     "Matt Smith",
     "Jenna Coleman"
-   ]
+   ],
+   "titles": {
+    "ru": "Доктор Кто"
+   }
   },
   {
    "id": "arcane",
@@ -11162,7 +11614,10 @@
     "Hailee Steinfeld",
     "Ella Purnell",
     "Kevin Alejandro"
-   ]
+   ],
+   "titles": {
+    "ru": "Аркейн"
+   }
   },
   {
    "id": "the-last-of-us",
@@ -11216,7 +11671,10 @@
    "cast": [
     "Pedro Pascal",
     "Bella Ramsey"
-   ]
+   ],
+   "titles": {
+    "ru": "Одни из нас"
+   }
   },
   {
    "id": "andor",
@@ -11269,7 +11727,10 @@
     "Diego Luna",
     "Stellan Skarsgård",
     "Genevieve O'Reilly"
-   ]
+   ],
+   "titles": {
+    "ru": "Андор"
+   }
   },
   {
    "id": "wednesday",
@@ -11327,7 +11788,9 @@
     "Emma Myers"
    ],
    "titles": {
-    "it": "Mercoledì"
+    "it": "Mercoledì",
+    "es": "Miércoles",
+    "fr": "Mercredi"
    }
   },
   {
@@ -11380,7 +11843,10 @@
     "Josh Holloway"
    ],
    "titles": {
-    "pl": "Zagubieni"
+    "pl": "Zagubieni",
+    "es": "Perdidos",
+    "fr": "Lost : Les Disparus",
+    "ru": "Остаться в живых"
    }
   },
   {
@@ -11435,7 +11901,9 @@
    ],
    "titles": {
     "it": "Scissione",
-    "pl": "Rozdzielenie"
+    "pl": "Rozdzielenie",
+    "es": "Separación",
+    "ru": "Разделение"
    }
   },
   {
@@ -11488,7 +11956,10 @@
     "Louis Hofmann",
     "Lisa Vicari",
     "Oliver Masucci"
-   ]
+   ],
+   "titles": {
+    "ru": "Тьма"
+   }
   },
   {
    "id": "the-boys",
@@ -11538,7 +12009,10 @@
     "Karl Urban",
     "Jack Quaid",
     "Antony Starr"
-   ]
+   ],
+   "titles": {
+    "ru": "Пацаны"
+   }
   },
   {
    "id": "reacher",
@@ -11600,7 +12074,11 @@
     "tr": "Avatar: Son Hava Bükücü",
     "de": "Avatar – Der Herr der Elemente",
     "it": "Avatar - La leggenda di Aang",
-    "pl": "Awatar: Legenda Aanga"
+    "pl": "Awatar: Legenda Aanga",
+    "es": "Avatar: La leyenda de Aang",
+    "pt": "Avatar: A Lenda de Aang",
+    "fr": "Avatar, le dernier maître de l'air",
+    "ru": "Аватар: Легенда об Аанге"
    },
    "year": 2005,
    "genres": [
@@ -11659,7 +12137,9 @@
    "title": "Gravity Falls",
    "titles": {
     "de": "Willkommen in Gravity Falls",
-    "pl": "Wodogrzmoty Małe"
+    "pl": "Wodogrzmoty Małe",
+    "fr": "Souvenirs de Gravity Falls",
+    "ru": "Гравити Фолз"
    },
    "year": 2012,
    "genres": [
@@ -11760,7 +12240,10 @@
    },
    "easy": true,
    "status": "ongoing",
-   "director": "Joe Brumm"
+   "director": "Joe Brumm",
+   "titles": {
+    "ru": "Блуи"
+   }
   },
   {
    "id": "attack-on-titan",
@@ -11771,7 +12254,10 @@
     "tr": "Attack on Titan",
     "de": "Attack on Titan",
     "it": "L'attacco dei giganti",
-    "pl": "Atak Tytanów"
+    "pl": "Atak Tytanów",
+    "es": "Ataque a los titanes",
+    "fr": "L'Attaque des Titans",
+    "ru": "Атака титанов"
    },
    "year": 2013,
    "genres": [
@@ -11861,7 +12347,10 @@
     "violence": 4
    },
    "status": "ended",
-   "director": "Yasuhiro Irie"
+   "director": "Yasuhiro Irie",
+   "titles": {
+    "ru": "Стальной алхимик: Братство"
+   }
   },
   {
    "id": "death-note",
@@ -11907,7 +12396,10 @@
     "violence": 3
    },
    "status": "ended",
-   "director": "Tetsurō Araki"
+   "director": "Tetsurō Araki",
+   "titles": {
+    "ru": "Тетрадь смерти"
+   }
   },
   {
    "id": "demon-slayer",
@@ -11917,7 +12409,10 @@
     "en": "Demon Slayer",
     "tr": "Demon Slayer",
     "it": "Demon Slayer",
-    "pl": "Demon Slayer: Kimetsu no Yaiba"
+    "pl": "Demon Slayer: Kimetsu no Yaiba",
+    "es": "Guardianes de la noche",
+    "fr": "Demon Slayer",
+    "ru": "Клинок, рассекающий демонов"
    },
    "year": 2019,
    "genres": [
@@ -12003,7 +12498,10 @@
    },
    "easy": true,
    "status": "ongoing",
-   "director": "Kazuhiro Furuhashi"
+   "director": "Kazuhiro Furuhashi",
+   "titles": {
+    "ru": "Семья шпиона"
+   }
   },
   {
    "id": "one-piece-anime",
@@ -12048,7 +12546,10 @@
    },
    "easy": true,
    "status": "ongoing",
-   "director": "Kōnosuke Uda"
+   "director": "Kōnosuke Uda",
+   "titles": {
+    "ru": "Ван-Пис"
+   }
   },
   {
    "id": "haikyu",
@@ -12095,7 +12596,10 @@
    },
    "easy": true,
    "status": "ended",
-   "director": "Susumu Mitsunaka"
+   "director": "Susumu Mitsunaka",
+   "titles": {
+    "ru": "Волейбол!!"
+   }
   },
   {
    "id": "frieren",
@@ -12105,7 +12609,8 @@
     "en": "Frieren: Beyond Journey's End",
     "tr": "Frieren",
     "de": "Frieren – Nach dem Ende der Reise",
-    "it": "Frieren - Oltre la fine del viaggio"
+    "it": "Frieren - Oltre la fine del viaggio",
+    "fr": "Frieren"
    },
    "year": 2023,
    "genres": [
@@ -12158,7 +12663,9 @@
    "titles": {
     "en": "Your Lie in April",
     "tr": "Your Lie in April",
-    "de": "Your Lie in April"
+    "de": "Your Lie in April",
+    "fr": "Your Lie in April",
+    "ru": "Твоя апрельская ложь"
    },
    "year": 2014,
    "genres": [
@@ -12210,7 +12717,11 @@
    "titles": {
     "de": "Planet Erde II",
     "it": "Pianeta Terra II",
-    "pl": "Planeta Ziemia II"
+    "pl": "Planeta Ziemia II",
+    "es": "Planeta Tierra II",
+    "pt": "Planeta Terra II",
+    "fr": "Planète Terre II",
+    "ru": "Планета Земля 2"
    },
    "year": 2016,
    "genres": [
@@ -12261,7 +12772,11 @@
    "titles": {
     "de": "Unser Planet",
     "it": "Il nostro pianeta",
-    "pl": "Nasza planeta"
+    "pl": "Nasza planeta",
+    "es": "Nuestro planeta",
+    "pt": "O Nosso Planeta",
+    "fr": "Notre planète",
+    "ru": "Наша планета"
    },
    "year": 2019,
    "genres": [
@@ -12353,7 +12868,10 @@
    "director": "Jason Hehir",
    "cast": [
     "Michael Jordan"
-   ]
+   ],
+   "titles": {
+    "ru": "Последний танец"
+   }
   },
   {
    "id": "chefs-table",
@@ -13110,7 +13628,12 @@
     "Jared Padalecki",
     "Jensen Ackles",
     "Misha Collins"
-   ]
+   ],
+   "titles": {
+    "es": "Sobrenatural",
+    "ru": "Сверхъестественное",
+    "pl": "Nie z tego świata"
+   }
   },
   {
    "id": "fall-of-the-house-of-usher",
@@ -13119,7 +13642,9 @@
    "titles": {
     "de": "Der Untergang des Hauses Usher",
     "it": "La caduta della casa degli Usher",
-    "pl": "Zagłada domu Usherów"
+    "pl": "Zagłada domu Usherów",
+    "es": "La caída de la casa Usher",
+    "fr": "La Chute de la maison Usher"
    },
    "year": 2023,
    "genres": [
@@ -13220,7 +13745,10 @@
    "cast": [
     "Caitríona Balfe",
     "Sam Heughan"
-   ]
+   ],
+   "titles": {
+    "ru": "Чужестранка"
+   }
   },
   {
    "id": "jane-the-virgin",
@@ -13322,7 +13850,10 @@
    "cast": [
     "Natasha Lyonne",
     "Charlie Barnett"
-   ]
+   ],
+   "titles": {
+    "de": "Matrjoschka"
+   }
   },
   {
    "id": "les-quatre-cents-coups",
@@ -13332,7 +13863,9 @@
     "tr": "400 Darbe",
     "de": "Sie küssten und sie schlugen ihn",
     "it": "I 400 colpi",
-    "pl": "Czterysta batów"
+    "pl": "Czterysta batów",
+    "en": "The 400 Blows",
+    "es": "Los cuatrocientos golpes"
    },
    "year": 1959,
    "genres": [
@@ -13382,7 +13915,9 @@
    "titles": {
     "tr": "Cherbourg Şemsiyeleri",
     "de": "Die Regenschirme von Cherbourg",
-    "pl": "Parasolki z Cherbourga"
+    "pl": "Parasolki z Cherbourga",
+    "en": "The Umbrellas of Cherbourg",
+    "es": "Los paraguas de Cherburgo"
    },
    "year": 1964,
    "genres": [
@@ -13486,7 +14021,8 @@
     "tr": "Nefret",
     "de": "Hass – La Haine",
     "it": "L'odio",
-    "pl": "Nienawiść"
+    "pl": "Nienawiść",
+    "es": "El odio"
    },
    "year": 1995,
    "genres": [
@@ -13538,7 +14074,9 @@
     "tr": "Salaklarla Yemek",
     "de": "Dinner für Spinner",
     "it": "La cena dei cretini",
-    "pl": "Kolacja dla palantów"
+    "pl": "Kolacja dla palantów",
+    "en": "The Dinner Game",
+    "es": "La cena de los idiotas"
    },
    "year": 1998,
    "genres": [
@@ -13590,7 +14128,10 @@
     "tr": "Koro",
     "de": "Die Kinder des Monsieur Mathieu",
     "it": "I ragazzi del coro",
-    "pl": "Pan od muzyki"
+    "pl": "Pan od muzyki",
+    "en": "The Chorus",
+    "es": "Los chicos del coro",
+    "pt": "Os Coristas"
    },
    "year": 2004,
    "genres": [
@@ -13643,7 +14184,9 @@
     "tr": "Alev Almış Bir Genç Kızın Portresi",
     "de": "Porträt einer jungen Frau in Flammen",
     "it": "Ritratto della giovane in fiamme",
-    "pl": "Portret kobiety w ogniu"
+    "pl": "Portret kobiety w ogniu",
+    "en": "Portrait of a Lady on Fire",
+    "es": "Retrato de una mujer en llamas"
    },
    "year": 2019,
    "genres": [
@@ -13694,7 +14237,8 @@
    "title": "Dix pour cent",
    "titles": {
     "de": "Call My Agent!",
-    "it": "Chiami il mio agente!"
+    "it": "Chiami il mio agente!",
+    "en": "Call My Agent!"
    },
    "year": 2015,
    "genres": [
@@ -13790,7 +14334,9 @@
     "Sara Giraudeau"
    ],
    "titles": {
-    "it": "Le Bureau - Sotto copertura"
+    "it": "Le Bureau - Sotto copertura",
+    "en": "The Bureau",
+    "ru": "Бюро легенд"
    }
   },
   {
@@ -13841,7 +14387,10 @@
     "Anne Consigny",
     "Frédéric Pierrot",
     "Clotilde Hesme"
-   ]
+   ],
+   "titles": {
+    "en": "The Returned"
+   }
   },
   {
    "id": "abre-los-ojos",
@@ -13850,7 +14399,11 @@
    "titles": {
     "tr": "Gözlerini Aç",
     "it": "Apri gli occhi",
-    "pl": "Otwórz oczy"
+    "pl": "Otwórz oczy",
+    "en": "Open Your Eyes",
+    "pt": "Abre os Olhos",
+    "fr": "Ouvre les yeux",
+    "de": "Virtual Nightmare – Open Your Eyes"
    },
    "year": 1997,
    "genres": [
@@ -13902,7 +14455,9 @@
     "tr": "Annem Hakkında Her Şey",
     "de": "Alles über meine Mutter",
     "it": "Tutto su mia madre",
-    "pl": "Wszystko o mojej matce"
+    "pl": "Wszystko o mojej matce",
+    "en": "All About My Mother",
+    "fr": "Tout sur ma mère"
    },
    "year": 1999,
    "genres": [
@@ -13955,7 +14510,8 @@
     "tr": "Denizin İçinde",
     "de": "Das Meer in mir",
     "it": "Mare dentro",
-    "pl": "W stronę morza"
+    "pl": "W stronę morza",
+    "en": "The Sea Inside"
    },
    "year": 2004,
    "genres": [
@@ -14058,7 +14614,10 @@
     "tr": "Yetimhane",
     "de": "Das Waisenhaus",
     "it": "The Orphanage",
-    "pl": "Sierociniec"
+    "pl": "Sierociniec",
+    "en": "The Orphanage",
+    "pt": "O Orfanato",
+    "fr": "L'Orphelinat"
    },
    "year": 2007,
    "genres": [
@@ -14157,7 +14716,11 @@
     "Dani Rovira",
     "Clara Lago",
     "Karra Elejalde"
-   ]
+   ],
+   "titles": {
+    "en": "Spanish Affair",
+    "de": "8 Namen für die Liebe"
+   }
   },
   {
    "id": "campeones",
@@ -14165,7 +14728,8 @@
    "title": "Campeones",
    "titles": {
     "de": "Wir sind Champions",
-    "it": "Non ci resta che vincere"
+    "it": "Non ci resta che vincere",
+    "en": "Champions"
    },
    "year": 2018,
    "genres": [
@@ -14257,7 +14821,10 @@
     "Rodolfo Sancho",
     "Aura Garrido",
     "Nacho Fresneda"
-   ]
+   ],
+   "titles": {
+    "en": "The Ministry of Time"
+   }
   },
   {
    "id": "las-chicas-del-cable",
@@ -14310,7 +14877,9 @@
    ],
    "titles": {
     "it": "Le ragazze del centralino",
-    "pl": "Telefonistki"
+    "pl": "Telefonistki",
+    "en": "Cable Girls",
+    "fr": "Les Demoiselles du téléphone"
    }
   },
   {
@@ -14364,7 +14933,8 @@
     "Adriana Ozores"
    ],
    "titles": {
-    "it": "Grand Hotel - Intrighi e passioni"
+    "it": "Grand Hotel - Intrighi e passioni",
+    "en": "Grand Hotel"
    }
   },
   {
@@ -14415,7 +14985,10 @@
     "Cillian Murphy",
     "Emily Blunt",
     "Robert Downey Jr."
-   ]
+   ],
+   "titles": {
+    "ru": "Оппенгеймер"
+   }
   },
   {
    "id": "barbie",
@@ -14473,7 +15046,11 @@
    "titles": {
     "tr": "Dune: Çöl Gezegeni Bölüm İki",
     "it": "Dune - Parte due",
-    "pl": "Diuna: Część druga"
+    "pl": "Diuna: Część druga",
+    "es": "Dune: Parte dos",
+    "pt": "Duna: Parte Dois",
+    "fr": "Dune : Deuxième partie",
+    "ru": "Дюна: Часть вторая"
    },
    "year": 2024,
    "genres": [
@@ -14529,7 +15106,9 @@
    "title": "Spider-Man: Across the Spider-Verse",
    "titles": {
     "tr": "Örümcek-Adam: Örümcek-Evrene Geçiş",
-    "pl": "Spider-Man: Poprzez multiwersum"
+    "pl": "Spider-Man: Poprzez multiwersum",
+    "es": "Spider-Man: Cruzando el multiverso",
+    "ru": "Человек-паук: Паутина вселенных"
    },
    "year": 2023,
    "genres": [
@@ -14583,7 +15162,10 @@
    "titles": {
     "tr": "Ters Yüz 2",
     "de": "Alles steht Kopf 2",
-    "pl": "W głowie się nie mieści 2"
+    "pl": "W głowie się nie mieści 2",
+    "es": "Del revés 2",
+    "pt": "Divertida-Mente 2",
+    "fr": "Vice-versa 2"
    },
    "year": 2024,
    "genres": [
@@ -14740,7 +15322,10 @@
    "titles": {
     "tr": "Avatar: Suyun Yolu",
     "it": "Avatar - La via dell'acqua",
-    "pl": "Avatar: Istota wody"
+    "pl": "Avatar: Istota wody",
+    "es": "Avatar: El sentido del agua",
+    "pt": "Avatar: O Caminho da Água",
+    "fr": "Avatar : La Voie de l'eau"
    },
    "year": 2022,
    "genres": [
@@ -14853,7 +15438,10 @@
     "tr": "Çizmeli Kedi: Son Dilek",
     "de": "Der gestiefelte Kater: Der letzte Wunsch",
     "it": "Il gatto con gli stivali 2 - L'ultimo desiderio",
-    "pl": "Kot w butach: Ostatnie życzenie"
+    "pl": "Kot w butach: Ostatnie życzenie",
+    "es": "El Gato con Botas: El último deseo",
+    "pt": "O Gato das Botas: O Último Desejo",
+    "fr": "Le Chat potté 2 : La Dernière Quête"
    },
    "year": 2022,
    "genres": [
@@ -14910,7 +15498,8 @@
     "tr": "Süper Mario Kardeşler Filmi",
     "de": "Der Super Mario Bros. Film",
     "it": "Super Mario Bros. - Il film",
-    "pl": "Super Mario Bros. Film"
+    "pl": "Super Mario Bros. Film",
+    "pt": "Super Mario Bros.: O Filme"
    },
    "year": 2023,
    "genres": [
@@ -15068,7 +15657,9 @@
    "titles": {
     "tr": "Kırmızı",
     "it": "Red",
-    "pl": "To nie wypanda"
+    "pl": "To nie wypanda",
+    "pt": "Estranhamente Vermelho",
+    "de": "Rot"
    },
    "year": 2022,
    "genres": [
@@ -15178,7 +15769,11 @@
     "tr": "Vahşi Robot",
     "de": "Der wilde Roboter",
     "it": "Il robot selvaggio",
-    "pl": "Dziki robot"
+    "pl": "Dziki robot",
+    "es": "Robot salvaje",
+    "pt": "O Robô Selvagem",
+    "fr": "Le Robot sauvage",
+    "ru": "Дикий робот"
    },
    "year": 2024,
    "genres": [
@@ -15278,7 +15873,8 @@
     "Denzel Washington"
    ],
    "titles": {
-    "it": "Il gladiatore II"
+    "it": "Il gladiatore II",
+    "tr": "Gladyatör II"
    }
   },
   {
@@ -15341,7 +15937,9 @@
    "title": "Spider-Man: No Way Home",
    "titles": {
     "tr": "Örümcek-Adam: Eve Dönüş Yok",
-    "pl": "Spider-Man: Bez drogi do domu"
+    "pl": "Spider-Man: Bez drogi do domu",
+    "pt": "Homem-Aranha: Sem Volta a Casa",
+    "ru": "Человек-паук: Нет пути домой"
    },
    "year": 2021,
    "genres": [
@@ -15396,7 +15994,9 @@
    "titles": {
     "tr": "Galaksinin Koruyucuları 3",
     "it": "Guardiani della Galassia Vol. 3",
-    "pl": "Strażnicy Galaktyki: Volume 3"
+    "pl": "Strażnicy Galaktyki: Volume 3",
+    "es": "Guardianes de la galaxia Vol. 3",
+    "pt": "Guardiões da Galáxia Vol. 3"
    },
    "year": 2023,
    "genres": [
@@ -15600,7 +16200,10 @@
     "Daniel Kaluuya",
     "Keke Palmer",
     "Steven Yeun"
-   ]
+   ],
+   "titles": {
+    "es": "¡Nop!"
+   }
   },
   {
    "id": "barbarian",
@@ -15710,7 +16313,8 @@
     "tr": "Siyah Telefon",
     "de": "Black Phone",
     "it": "Black Phone",
-    "pl": "Czarny telefon"
+    "pl": "Czarny telefon",
+    "pt": "O Telefone Preto"
    },
    "year": 2021,
    "genres": [
@@ -15815,7 +16419,10 @@
    "title": "Don't Look Up",
    "titles": {
     "tr": "Sakın Yukarı Bakma",
-    "pl": "Nie patrz w górę"
+    "pl": "Nie patrz w górę",
+    "es": "No mires arriba",
+    "pt": "Não Olhem para Cima",
+    "fr": "Don't Look Up : Déni cosmique"
    },
    "year": 2021,
    "genres": [
@@ -16016,7 +16623,8 @@
     "Emily Blunt"
    ],
    "titles": {
-    "pl": "Kaskader"
+    "pl": "Kaskader",
+    "es": "El especialista"
    }
   },
   {
@@ -16119,7 +16727,10 @@
    "cast": [
     "Ryunosuke Kamiki",
     "Minami Hamabe"
-   ]
+   ],
+   "titles": {
+    "ru": "Годзилла: Минус один"
+   }
   },
   {
    "id": "anyone-but-you",
@@ -16185,7 +16796,8 @@
    "title": "Challengers",
    "titles": {
     "tr": "Rakipler",
-    "de": "Challengers – Rivalen"
+    "de": "Challengers – Rivalen",
+    "es": "Rivales"
    },
    "year": 2024,
    "genres": [
@@ -16236,7 +16848,9 @@
    "titles": {
     "tr": "Geride Kalanlar",
     "it": "The Holdovers - Lezioni di vita",
-    "pl": "Przesilenie zimowe"
+    "pl": "Przesilenie zimowe",
+    "es": "Los que se quedan",
+    "fr": "Winter Break"
    },
    "year": 2023,
    "genres": [
@@ -16293,7 +16907,10 @@
     "tr": "Çocuk ve Balıkçıl",
     "de": "Der Junge und der Reiher",
     "it": "Il ragazzo e l'airone",
-    "pl": "Chłopiec i czapla"
+    "pl": "Chłopiec i czapla",
+    "es": "El chico y la garza",
+    "pt": "O Rapaz e a Garça",
+    "fr": "Le Garçon et le Héron"
    },
    "year": 2023,
    "genres": [
@@ -16540,7 +17157,8 @@
    "titles": {
     "tr": "Ölmek İçin Zaman Yok",
     "de": "Keine Zeit zu sterben",
-    "pl": "Nie czas umierać"
+    "pl": "Nie czas umierać",
+    "es": "Sin tiempo para morir"
    },
    "year": 2021,
    "genres": [
@@ -16697,7 +17315,9 @@
     "tr": "Sessiz Bir Yer 2",
     "de": "A Quiet Place 2",
     "it": "A Quiet Place II",
-    "pl": "Ciche miejsce 2"
+    "pl": "Ciche miejsce 2",
+    "es": "Un lugar tranquilo 2",
+    "fr": "Sans un bruit 2"
    },
    "year": 2020,
    "genres": [
@@ -16754,7 +17374,10 @@
     "tr": "Şeytan",
     "de": "Der Exorzist",
     "it": "L'esorcista",
-    "pl": "Egzorcysta"
+    "pl": "Egzorcysta",
+    "es": "El exorcista",
+    "pt": "O Exorcista",
+    "fr": "L'Exorciste"
    },
    "year": 1973,
    "genres": [
@@ -16807,7 +17430,8 @@
    "titles": {
     "tr": "Cadılar Bayramı",
     "de": "Halloween – Die Nacht des Grauens",
-    "it": "Halloween - La notte delle streghe"
+    "it": "Halloween - La notte delle streghe",
+    "es": "La noche de Halloween"
    },
    "year": 1978,
    "genres": [
@@ -16861,7 +17485,11 @@
    "titles": {
     "tr": "Sapık",
     "it": "Psyco",
-    "pl": "Psychoza"
+    "pl": "Psychoza",
+    "es": "Psicosis",
+    "pt": "Psico",
+    "fr": "Psychose",
+    "ru": "Психо"
    },
    "year": 1960,
    "genres": [
@@ -16918,7 +17546,9 @@
    "titles": {
     "de": "Der weiße Hai",
     "it": "Lo squalo",
-    "pl": "Szczęki"
+    "pl": "Szczęki",
+    "es": "Tiburón",
+    "fr": "Les Dents de la mer"
    },
    "year": 1975,
    "genres": [
@@ -17032,7 +17662,10 @@
     "tr": "Şey",
     "de": "Das Ding aus einer anderen Welt",
     "it": "La cosa",
-    "pl": "Coś"
+    "pl": "Coś",
+    "es": "La cosa",
+    "pt": "Veio do Outro Mundo",
+    "ru": "Нечто"
    },
    "year": 1982,
    "genres": [
@@ -17202,7 +17835,9 @@
    "type": "film",
    "title": "The Ring",
    "titles": {
-    "tr": "Halka"
+    "tr": "Halka",
+    "pt": "The Ring - O Aviso",
+    "de": "Ring"
    },
    "year": 2002,
    "genres": [
@@ -17259,7 +17894,10 @@
    "titles": {
     "tr": "28 Gün Sonra",
     "it": "28 giorni dopo",
-    "pl": "28 dni później"
+    "pl": "28 dni później",
+    "es": "28 días después",
+    "pt": "28 Dias Depois",
+    "fr": "28 Jours plus tard"
    },
    "year": 2002,
    "genres": [
@@ -17473,7 +18111,8 @@
     "tr": "Biz",
     "de": "Wir",
     "it": "Noi",
-    "pl": "To my"
+    "pl": "To my",
+    "es": "Nosotros"
    },
    "year": 2019,
    "genres": [
@@ -17528,7 +18167,10 @@
    "title": "Fight Club",
    "titles": {
     "tr": "Dövüş Kulübü",
-    "pl": "Podziemny krąg"
+    "pl": "Podziemny krąg",
+    "es": "El club de la lucha",
+    "pt": "Clube de Combate",
+    "ru": "Бойцовский клуб"
    },
    "year": 1999,
    "genres": [
@@ -17580,7 +18222,9 @@
    "titles": {
     "tr": "12 Maymun",
     "it": "L'esercito delle 12 scimmie",
-    "pl": "12 małp"
+    "pl": "12 małp",
+    "es": "Doce monos",
+    "fr": "L'Armée des douze singes"
    },
    "year": 1995,
    "genres": [
@@ -17682,7 +18326,8 @@
    "title": "Minority Report",
    "titles": {
     "tr": "Azınlık Raporu",
-    "pl": "Raport mniejszości"
+    "pl": "Raport mniejszości",
+    "pt": "Relatório Minoritário"
    },
    "year": 2002,
    "genres": [
@@ -17736,7 +18381,11 @@
    "title": "The Butterfly Effect",
    "titles": {
     "tr": "Kelebek Etkisi",
-    "pl": "Efekt motyla"
+    "pl": "Efekt motyla",
+    "es": "El efecto mariposa",
+    "pt": "O Efeito Borboleta",
+    "fr": "L'Effet papillon",
+    "de": "Butterfly Effect"
    },
    "year": 2004,
    "genres": [
@@ -17786,7 +18435,8 @@
    "title": "Source Code",
    "titles": {
     "tr": "Yaşam Şifresi",
-    "pl": "Kod nieśmiertelności"
+    "pl": "Kod nieśmiertelności",
+    "es": "Código fuente"
    },
    "year": 2011,
    "genres": [
@@ -17948,7 +18598,9 @@
    "title": "Prisoners",
    "titles": {
     "tr": "Tutsak",
-    "pl": "Labirynt"
+    "pl": "Labirynt",
+    "es": "Prisioneros",
+    "ru": "Пленницы"
    },
    "year": 2013,
    "genres": [
@@ -18092,7 +18744,10 @@
     "Ryan Gosling",
     "Harrison Ford",
     "Ana de Armas"
-   ]
+   ],
+   "titles": {
+    "ru": "Бегущий по лезвию 2049"
+   }
   },
   {
    "id": "casablanca",
@@ -18142,7 +18797,10 @@
     "Humphrey Bogart",
     "Ingrid Bergman",
     "Paul Henreid"
-   ]
+   ],
+   "titles": {
+    "ru": "Касабланка"
+   }
   },
   {
    "id": "roman-holiday",
@@ -18152,7 +18810,10 @@
     "tr": "Roma Tatili",
     "de": "Ein Herz und eine Krone",
     "it": "Vacanze romane",
-    "pl": "Rzymskie wakacje"
+    "pl": "Rzymskie wakacje",
+    "es": "Vacaciones en Roma",
+    "pt": "Férias em Roma",
+    "fr": "Vacances romaines"
    },
    "year": 1953,
    "genres": [
@@ -18254,7 +18915,9 @@
     "Jennifer Grey"
    ],
    "titles": {
-    "it": "Dirty Dancing - Balli proibiti"
+    "it": "Dirty Dancing - Balli proibiti",
+    "tr": "Kirli Dans",
+    "pt": "Dirty Dancing - Ritmo Quente"
    }
   },
   {
@@ -18318,7 +18981,9 @@
     "tr": "Hayalet",
     "de": "Ghost – Nachricht von Sam",
     "it": "Ghost - Fantasma",
-    "pl": "Uwierz w ducha"
+    "pl": "Uwierz w ducha",
+    "es": "Ghost: Más allá del amor",
+    "pt": "Ghost - O Espírito do Amor"
    },
    "year": 1990,
    "genres": [
@@ -18376,7 +19041,8 @@
     "tr": "Sevginin Bağladıkları",
     "de": "Schlaflos in Seattle",
     "it": "Insonnia d'amore",
-    "pl": "Bezsenność w Seattle"
+    "pl": "Bezsenność w Seattle",
+    "es": "Algo para recordar"
    },
    "year": 1993,
    "genres": [
@@ -18433,7 +19099,10 @@
     "tr": "Senden Nefret Etmemin 10 Sebebi",
     "de": "10 Dinge, die ich an dir hasse",
     "it": "10 cose che odio di te",
-    "pl": "Zakochana złośnica"
+    "pl": "Zakochana złośnica",
+    "es": "10 razones para odiarte",
+    "pt": "10 Coisas que Odeio em Ti",
+    "fr": "10 Bonnes Raisons de te larguer"
    },
    "year": 1999,
    "genres": [
@@ -18491,7 +19160,9 @@
    "titles": {
     "tr": "Aşk Her Yerde",
     "it": "Love Actually - L'amore davvero",
-    "pl": "To właśnie miłość"
+    "pl": "To właśnie miłość",
+    "pt": "O Amor Acontece",
+    "de": "Tatsächlich… Liebe"
    },
    "year": 2003,
    "genres": [
@@ -18608,7 +19279,8 @@
     "tr": "Teklif",
     "de": "Selbst ist die Braut",
     "it": "Ricatto d'amore",
-    "pl": "Narzeczony mimo woli"
+    "pl": "Narzeczony mimo woli",
+    "es": "La proposición"
    },
    "year": 2009,
    "genres": [
@@ -18666,7 +19338,10 @@
     "tr": "Umut Işığım",
     "de": "Silver Linings",
     "it": "Il lato positivo",
-    "pl": "Poradnik pozytywnego myślenia"
+    "pl": "Poradnik pozytywnego myślenia",
+    "es": "El lado bueno de las cosas",
+    "pt": "Guia para um Final Feliz",
+    "fr": "Happiness Therapy"
    },
    "year": 2012,
    "genres": [
@@ -18723,7 +19398,10 @@
     "tr": "Senden Önce Ben",
     "de": "Ein ganzes halbes Jahr",
     "it": "Io prima di te",
-    "pl": "Zanim się pojawiłeś"
+    "pl": "Zanim się pojawiłeś",
+    "es": "Yo antes de ti",
+    "pt": "Viver Depois de Ti",
+    "fr": "Avant toi"
    },
    "year": 2016,
    "genres": [
@@ -18777,7 +19455,9 @@
    "title": "A Star Is Born",
    "titles": {
     "tr": "Bir Yıldız Doğuyor",
-    "pl": "Narodziny gwiazdy"
+    "pl": "Narodziny gwiazdy",
+    "es": "Ha nacido una estrella",
+    "pt": "Assim Nasce uma Estrela"
    },
    "year": 2018,
    "genres": [
@@ -18829,7 +19509,8 @@
    "titles": {
     "tr": "Önceki Bütün Aşklarıma",
     "it": "Tutti i ragazzi che ho amato",
-    "pl": "Do wszystkich chłopców, których kochałam"
+    "pl": "Do wszystkich chłopców, których kochałam",
+    "es": "A todos los chicos de los que me enamoré"
    },
    "year": 2018,
    "genres": [
@@ -18890,7 +19571,10 @@
     "tr": "Kefaret",
     "de": "Abbitte",
     "it": "Espiazione",
-    "pl": "Pokuta"
+    "pl": "Pokuta",
+    "es": "Expiación, más allá de la pasión",
+    "pt": "Expiação",
+    "fr": "Reviens-moi"
    },
    "year": 2007,
    "genres": [
@@ -18946,7 +19630,9 @@
    "titles": {
     "tr": "Gün Batmadan",
     "it": "Before Sunset - Prima del tramonto",
-    "pl": "Przed zachodem słońca"
+    "pl": "Przed zachodem słońca",
+    "es": "Antes del atardecer",
+    "pt": "Antes do Anoitecer"
    },
    "year": 2004,
    "genres": [
@@ -19001,7 +19687,10 @@
     "tr": "Akıl ve Tutku",
     "de": "Sinn und Sinnlichkeit",
     "it": "Ragione e sentimento",
-    "pl": "Rozważna i romantyczna"
+    "pl": "Rozważna i romantyczna",
+    "es": "Sentido y sensibilidad",
+    "pt": "Sensibilidade e Bom Senso",
+    "fr": "Raison et Sentiments"
    },
    "year": 1995,
    "genres": [
@@ -19055,7 +19744,12 @@
    "titles": {
     "tr": "Yıldız Savaşları",
     "de": "Star Wars: Episode IV – Eine neue Hoffnung",
-    "pl": "Gwiezdne wojny: Część IV – Nowa nadzieja"
+    "pl": "Gwiezdne wojny: Część IV – Nowa nadzieja",
+    "es": "La guerra de las galaxias",
+    "pt": "A Guerra das Estrelas",
+    "fr": "La Guerre des étoiles",
+    "ru": "Звёздные войны",
+    "it": "Guerre stellari"
    },
    "year": 1977,
    "genres": [
@@ -19110,7 +19804,11 @@
     "tr": "İmparatorun Saldırısı",
     "de": "Das Imperium schlägt zurück",
     "it": "L'Impero colpisce ancora",
-    "pl": "Gwiezdne wojny: Część V – Imperium kontratakuje"
+    "pl": "Gwiezdne wojny: Część V – Imperium kontratakuje",
+    "es": "El imperio contraataca",
+    "pt": "O Império Contra-Ataca",
+    "fr": "L'Empire contre-attaque",
+    "ru": "Звёздные войны: Империя наносит ответный удар"
    },
    "year": 1980,
    "genres": [
@@ -19166,7 +19864,11 @@
     "tr": "Indiana Jones ve Son Macera",
     "de": "Indiana Jones und der letzte Kreuzzug",
     "it": "Indiana Jones e l'ultima crociata",
-    "pl": "Indiana Jones i ostatnia krucjata"
+    "pl": "Indiana Jones i ostatnia krucjata",
+    "es": "Indiana Jones y la última cruzada",
+    "pt": "Indiana Jones e a Grande Cruzada",
+    "fr": "Indiana Jones et la Dernière Croisade",
+    "ru": "Индиана Джонс и последний крестовый поход"
    },
    "year": 1989,
    "genres": [
@@ -19219,7 +19921,11 @@
     "tr": "Terminatör 2: Mahşer Günü",
     "de": "Terminator 2 – Tag der Abrechnung",
     "it": "Terminator 2 - Il giorno del giudizio",
-    "pl": "Terminator 2: Dzień sądu"
+    "pl": "Terminator 2: Dzień sądu",
+    "es": "Terminator 2: El juicio final",
+    "pt": "Exterminador Implacável 2: O Dia do Julgamento",
+    "fr": "Terminator 2 : Le Jugement dernier",
+    "ru": "Терминатор 2: Судный день"
    },
    "year": 1991,
    "genres": [
@@ -19325,7 +20031,9 @@
     "tr": "Mumya",
     "de": "Die Mumie",
     "it": "La mummia",
-    "pl": "Mumia"
+    "pl": "Mumia",
+    "es": "La momia",
+    "pt": "A Múmia"
    },
    "year": 1999,
    "genres": [
@@ -19379,7 +20087,10 @@
    "titles": {
     "tr": "Geçmişi Olmayan Adam",
     "de": "Die Bourne Identität",
-    "pl": "Tożsamość Bourne'a"
+    "pl": "Tożsamość Bourne'a",
+    "es": "El caso Bourne",
+    "pt": "Identidade Desconhecida",
+    "fr": "La Mémoire dans la peau"
    },
    "year": 2002,
    "genres": [
@@ -19477,7 +20188,8 @@
    "type": "film",
    "title": "Iron Man",
    "titles": {
-    "tr": "Demir Adam"
+    "tr": "Demir Adam",
+    "pt": "Homem de Ferro"
    },
    "year": 2008,
    "genres": [
@@ -19581,7 +20293,11 @@
    "type": "film",
    "title": "The Avengers",
    "titles": {
-    "tr": "Yenilmezler"
+    "tr": "Yenilmezler",
+    "es": "Los Vengadores",
+    "pt": "Os Vingadores",
+    "fr": "Avengers",
+    "de": "Marvel's The Avengers"
    },
    "year": 2012,
    "genres": [
@@ -19636,7 +20352,10 @@
    "titles": {
     "tr": "Galaksinin Koruyucuları",
     "it": "Guardiani della Galassia",
-    "pl": "Strażnicy Galaktyki"
+    "pl": "Strażnicy Galaktyki",
+    "es": "Guardianes de la galaxia",
+    "pt": "Guardiões da Galáxia",
+    "fr": "Les Gardiens de la Galaxie"
    },
    "year": 2014,
    "genres": [
@@ -19749,7 +20468,9 @@
     "tr": "Hızlı ve Öfkeli 5: Rio Soygunu",
     "de": "Fast & Furious Five",
     "it": "Fast & Furious 5",
-    "pl": "Szybcy i wściekli 5"
+    "pl": "Szybcy i wściekli 5",
+    "pt": "Velocidade Furiosa 5",
+    "fr": "Fast and Furious 5"
    },
    "year": 2011,
    "genres": [
@@ -19803,7 +20524,8 @@
    "titles": {
     "tr": "Kingsman: Gizli Servis",
     "it": "Kingsman - Secret Service",
-    "pl": "Kingsman: Tajne służby"
+    "pl": "Kingsman: Tajne służby",
+    "es": "Kingsman: Servicio secreto"
    },
    "year": 2014,
    "genres": [
@@ -19911,7 +20633,9 @@
     "tr": "Açlık Oyunları",
     "de": "Die Tribute von Panem – The Hunger Games",
     "it": "Hunger Games",
-    "pl": "Igrzyska śmierci"
+    "pl": "Igrzyska śmierci",
+    "es": "Los juegos del hambre",
+    "pt": "Os Jogos da Fome"
    },
    "year": 2012,
    "genres": [
@@ -19967,7 +20691,11 @@
     "tr": "Yüzüklerin Efendisi: Kralın Dönüşü",
     "de": "Der Herr der Ringe: Die Rückkehr des Königs",
     "it": "Il Signore degli Anelli - Il ritorno del re",
-    "pl": "Władca Pierścieni: Powrót króla"
+    "pl": "Władca Pierścieni: Powrót króla",
+    "es": "El señor de los anillos: El retorno del rey",
+    "pt": "O Senhor dos Anéis: O Regresso do Rei",
+    "fr": "Le Seigneur des anneaux : Le Retour du roi",
+    "ru": "Властелин колец: Возвращение короля"
    },
    "year": 2003,
    "genres": [
@@ -20024,7 +20752,10 @@
     "tr": "Harry Potter ve Azkaban Tutsağı",
     "de": "Harry Potter und der Gefangene von Askaban",
     "it": "Harry Potter e il prigioniero di Azkaban",
-    "pl": "Harry Potter i więzień Azkabanu"
+    "pl": "Harry Potter i więzień Azkabanu",
+    "es": "Harry Potter y el prisionero de Azkaban",
+    "pt": "Harry Potter e o Prisioneiro de Azkaban",
+    "fr": "Harry Potter et le Prisonnier d'Azkaban"
    },
    "year": 2004,
    "genres": [
@@ -20084,7 +20815,9 @@
     "tr": "İnanılmaz Aile",
     "de": "Die Unglaublichen – The Incredibles",
     "it": "Gli Incredibili",
-    "pl": "Iniemamocni"
+    "pl": "Iniemamocni",
+    "es": "Los increíbles",
+    "fr": "Les Indestructibles"
    },
    "year": 2004,
    "genres": [
@@ -20140,7 +20873,9 @@
     "tr": "Asfaltın Kralları",
     "de": "Le Mans 66 – Gegen jede Chance",
     "it": "Le Mans '66 - La grande sfida",
-    "pl": "Le Mans '66"
+    "pl": "Le Mans '66",
+    "es": "Le Mans '66",
+    "fr": "Le Mans 66"
    },
    "year": 2019,
    "genres": [
@@ -20245,7 +20980,10 @@
     "tr": "Karlar Ülkesi",
     "de": "Die Eiskönigin – Völlig unverfroren",
     "it": "Frozen - Il regno di ghiaccio",
-    "pl": "Kraina lodu"
+    "pl": "Kraina lodu",
+    "es": "Frozen: El reino del hielo",
+    "pt": "Frozen - O Reino do Gelo",
+    "fr": "La Reine des neiges"
    },
    "year": 2013,
    "genres": [
@@ -20306,7 +21044,10 @@
    "titles": {
     "de": "Vaiana – Das Paradies hat einen Haken",
     "it": "Oceania",
-    "pl": "Vaiana: Skarb oceanu"
+    "pl": "Vaiana: Skarb oceanu",
+    "es": "Vaiana",
+    "pt": "Vaiana",
+    "fr": "Vaiana, la légende du bout du monde"
    },
    "year": 2016,
    "genres": [
@@ -20363,7 +21104,10 @@
     "tr": "Güzel ve Çirkin",
     "de": "Die Schöne und das Biest",
     "it": "La bella e la bestia",
-    "pl": "Piękna i Bestia"
+    "pl": "Piękna i Bestia",
+    "es": "La bella y la bestia",
+    "pt": "A Bela e o Monstro",
+    "fr": "La Belle et la Bête"
    },
    "year": 1991,
    "genres": [
@@ -20522,7 +21266,10 @@
     "tr": "Sevimli Canavarlar",
     "de": "Die Monster AG",
     "it": "Monsters & Co.",
-    "pl": "Potwory i spółka"
+    "pl": "Potwory i spółka",
+    "es": "Monstruos, S.A.",
+    "pt": "Monstros e Companhia",
+    "fr": "Monstres et Cie"
    },
    "year": 2001,
    "genres": [
@@ -20575,7 +21322,8 @@
    "title": "Toy Story 3",
    "titles": {
     "tr": "Oyuncak Hikayesi 3",
-    "it": "Toy Story 3 - La grande fuga"
+    "it": "Toy Story 3 - La grande fuga",
+    "ru": "История игрушек: Большой побег"
    },
    "year": 2010,
    "genres": [
@@ -20680,7 +21428,10 @@
     "tr": "Çılgın Hırsız",
     "de": "Ich – Einfach unverbesserlich",
     "it": "Cattivissimo me",
-    "pl": "Jak ukraść księżyc"
+    "pl": "Jak ukraść księżyc",
+    "es": "Gru, mi villano favorito",
+    "pt": "Gru - O Maldisposto",
+    "fr": "Moi, moche et méchant"
    },
    "year": 2010,
    "genres": [
@@ -20734,7 +21485,10 @@
     "tr": "Demir Dev",
     "de": "Der Gigant aus dem All",
     "it": "Il gigante di ferro",
-    "pl": "Stalowy gigant"
+    "pl": "Stalowy gigant",
+    "es": "El gigante de hierro",
+    "pt": "O Gigante de Ferro",
+    "fr": "Le Géant de fer"
    },
    "year": 1999,
    "genres": [
@@ -20832,7 +21586,10 @@
    ],
    "titles": {
     "it": "Mrs. Doubtfire - Mammo per sempre",
-    "pl": "Pani Doubtfire"
+    "pl": "Pani Doubtfire",
+    "es": "Señora Doubtfire, papá de por vida",
+    "pt": "Papá para Sempre",
+    "de": "Mrs. Doubtfire – Das stachelige Kindermädchen"
    }
   },
   {
@@ -20843,7 +21600,10 @@
     "tr": "Şeytan Marka Giyer",
     "de": "Der Teufel trägt Prada",
     "it": "Il diavolo veste Prada",
-    "pl": "Diabeł ubiera się u Prady"
+    "pl": "Diabeł ubiera się u Prady",
+    "es": "El diablo viste de Prada",
+    "pt": "O Diabo Veste Prada",
+    "fr": "Le Diable s'habille en Prada"
    },
    "year": 2006,
    "genres": [
@@ -20900,7 +21660,8 @@
     "tr": "Kusursuz Sarışın",
     "de": "Natürlich blond!",
     "it": "La rivincita delle bionde",
-    "pl": "Legalna blondynka"
+    "pl": "Legalna blondynka",
+    "es": "Una rubia muy legal"
    },
    "year": 2001,
    "genres": [
@@ -20956,7 +21717,9 @@
    "titles": {
     "tr": "Kötü Kızlar",
     "de": "Mean Girls – Girls unter sich",
-    "pl": "Wredne dziewczyny"
+    "pl": "Wredne dziewczyny",
+    "es": "Chicas malas",
+    "pt": "Giras e Terríveis"
    },
    "year": 2004,
    "genres": [
@@ -21058,7 +21821,9 @@
    "title": "The Breakfast Club",
    "titles": {
     "tr": "Kahvaltı Kulübü",
-    "pl": "Klub winowajców"
+    "pl": "Klub winowajców",
+    "es": "El club de los cinco",
+    "de": "The Breakfast Club – Der Frühstücksclub"
    },
    "year": 1985,
    "genres": [
@@ -21111,7 +21876,10 @@
    "titles": {
     "tr": "Yeni Hayat",
     "de": "Cast Away – Verschollen",
-    "pl": "Cast Away – Poza światem"
+    "pl": "Cast Away – Poza światem",
+    "es": "Náufrago",
+    "pt": "O Náufrago",
+    "fr": "Seul au monde"
    },
    "year": 2000,
    "genres": [
@@ -21164,7 +21932,10 @@
    "titles": {
     "tr": "Sıkıysa Yakala",
     "it": "Prova a prendermi",
-    "pl": "Złap mnie, jeśli potrafisz"
+    "pl": "Złap mnie, jeśli potrafisz",
+    "es": "Atrápame si puedes",
+    "pt": "Apanha-me Se Puderes",
+    "fr": "Arrête-moi si tu peux"
    },
    "year": 2002,
    "genres": [
@@ -21219,7 +21990,8 @@
    "title": "Rain Man",
    "titles": {
     "tr": "Yağmur Adam",
-    "it": "Rain Man - L'uomo della pioggia"
+    "it": "Rain Man - L'uomo della pioggia",
+    "pt": "Encontro de Irmãos"
    },
    "year": 1988,
    "genres": [
@@ -21268,7 +22040,10 @@
    "title": "The Help",
    "titles": {
     "tr": "Duyguların Rengi",
-    "pl": "Służące"
+    "pl": "Służące",
+    "es": "Criadas y señoras",
+    "pt": "As Serviçais",
+    "fr": "La Couleur des sentiments"
    },
    "year": 2011,
    "genres": [
@@ -21321,7 +22096,8 @@
    "title": "Green Book",
    "titles": {
     "tr": "Yeşil Rehber",
-    "de": "Green Book – Eine besondere Freundschaft"
+    "de": "Green Book – Eine besondere Freundschaft",
+    "ru": "Зелёная книга"
    },
    "year": 2018,
    "genres": [
@@ -21427,7 +22203,8 @@
    "titles": {
     "tr": "Büyük Balık",
     "it": "Big Fish - Le storie di una vita incredibile",
-    "pl": "Duża ryba"
+    "pl": "Duża ryba",
+    "pt": "O Grande Peixe"
    },
    "year": 2003,
    "genres": [
@@ -21483,7 +22260,9 @@
     "tr": "Terabithia Köprüsü",
     "de": "Die Brücke nach Terabithia",
     "it": "Il ponte di Terabithia",
-    "pl": "Most do Terabithii"
+    "pl": "Most do Terabithii",
+    "es": "Un puente hacia Terabithia",
+    "pt": "Ponte para Terabítia"
    },
    "year": 2007,
    "genres": [
@@ -21536,7 +22315,9 @@
    "title": "The Greatest Showman",
    "titles": {
     "tr": "Muhteşem Showman",
-    "pl": "Król rozrywki"
+    "pl": "Król rozrywki",
+    "es": "El gran showman",
+    "pt": "O Grande Showman"
    },
    "year": 2017,
    "genres": [
@@ -21640,7 +22421,10 @@
    "titles": {
     "tr": "Küçük Kadınlar",
     "it": "Piccole donne",
-    "pl": "Małe kobietki"
+    "pl": "Małe kobietki",
+    "es": "Mujercitas",
+    "pt": "Mulherzinhas",
+    "fr": "Les Filles du docteur March"
    },
    "year": 2019,
    "genres": [
@@ -21699,7 +22483,11 @@
     "tr": "Gizli Dosyalar",
     "de": "Akte X",
     "it": "X-Files",
-    "pl": "Z archiwum X"
+    "pl": "Z archiwum X",
+    "es": "Expediente X",
+    "pt": "Ficheiros Secretos",
+    "fr": "X-Files : Aux frontières du réel",
+    "ru": "Секретные материалы"
    },
    "year": 1993,
    "genres": [
@@ -21798,7 +22586,12 @@
    "cast": [
     "Kyle MacLachlan",
     "Sheryl Lee"
-   ]
+   ],
+   "titles": {
+    "ru": "Твин Пикс",
+    "it": "I segreti di Twin Peaks",
+    "pl": "Miasteczko Twin Peaks"
+   }
   },
   {
    "id": "fringe",
@@ -21806,7 +22599,8 @@
    "title": "Fringe",
    "titles": {
     "de": "Fringe – Grenzfälle des FBI",
-    "pl": "Fringe: Na granicy światów"
+    "pl": "Fringe: Na granicy światów",
+    "ru": "Грань"
    },
    "year": 2008,
    "genres": [
@@ -21906,7 +22700,11 @@
     "Evan Rachel Wood",
     "Jeffrey Wright",
     "Ed Harris"
-   ]
+   ],
+   "titles": {
+    "ru": "Мир Дикого Запада",
+    "it": "Westworld - Dove tutto è concesso"
+   }
   },
   {
    "id": "mr-robot",
@@ -21958,7 +22756,10 @@
     "Rami Malek",
     "Christian Slater",
     "Carly Chaikin"
-   ]
+   ],
+   "titles": {
+    "ru": "Мистер Робот"
+   }
   },
   {
    "id": "loki",
@@ -22009,7 +22810,10 @@
     "Tom Hiddleston",
     "Owen Wilson",
     "Sophia Di Martino"
-   ]
+   ],
+   "titles": {
+    "ru": "Локи"
+   }
   },
   {
    "id": "wandavision",
@@ -22220,7 +23024,8 @@
    ],
    "titles": {
     "it": "Il problema dei 3 corpi",
-    "pl": "Problem trzech ciał"
+    "pl": "Problem trzech ciał",
+    "es": "El problema de los 3 cuerpos"
    }
   },
   {
@@ -22430,7 +23235,10 @@
     "Eva Green",
     "Josh Hartnett",
     "Timothy Dalton"
-   ]
+   ],
+   "titles": {
+    "ru": "Страшные сказки"
+   }
   },
   {
    "id": "hannibal",
@@ -22482,7 +23290,10 @@
     "Hugh Dancy",
     "Mads Mikkelsen",
     "Laurence Fishburne"
-   ]
+   ],
+   "titles": {
+    "ru": "Ганнибал"
+   }
   },
   {
    "id": "the-terror",
@@ -22542,7 +23353,8 @@
    "title": "The Haunting of Bly Manor",
    "titles": {
     "de": "Spuk in Bly Manor",
-    "pl": "Nawiedzony dwór w Bly"
+    "pl": "Nawiedzony dwór w Bly",
+    "es": "La maldición de Bly Manor"
    },
    "year": 2020,
    "genres": [
@@ -22754,7 +23566,8 @@
     "Cho Yi-hyun"
    ],
    "titles": {
-    "pl": "Wszyscy jesteśmy martwi"
+    "pl": "Wszyscy jesteśmy martwi",
+    "es": "Estamos muertos"
    }
   },
   {
@@ -22858,7 +23671,10 @@
     "Richard Armitage",
     "James Callis",
     "Alejandra Reynoso"
-   ]
+   ],
+   "titles": {
+    "ru": "Кастлвания"
+   }
   },
   {
    "id": "pride-and-prejudice-1995",
@@ -22868,7 +23684,11 @@
     "tr": "Aşk ve Gurur",
     "de": "Stolz und Vorurteil",
     "it": "Orgoglio e pregiudizio",
-    "pl": "Duma i uprzedzenie"
+    "pl": "Duma i uprzedzenie",
+    "es": "Orgullo y prejuicio",
+    "pt": "Orgulho e Preconceito",
+    "fr": "Orgueil et Préjugés",
+    "ru": "Гордость и предубеждение"
    },
    "year": 1995,
    "genres": [
@@ -22972,7 +23792,10 @@
     "Richard Armitage"
    ],
    "titles": {
-    "pl": "Północ i Południe"
+    "pl": "Północ i Południe",
+    "es": "Norte y Sur",
+    "fr": "Nord et Sud",
+    "ru": "Север и Юг"
    }
   },
   {
@@ -23074,7 +23897,10 @@
     "Patrick Dempsey"
    ],
    "titles": {
-    "pl": "Chirurdzy"
+    "pl": "Chirurdzy",
+    "es": "Anatomía de Grey",
+    "pt": "Anatomia de Grey",
+    "de": "Grey's Anatomy – Die jungen Ärzte"
    }
   },
   {
@@ -23194,7 +24020,8 @@
    "titles": {
     "de": "Der Sommer, als ich schön wurde",
     "it": "L'estate nei tuoi occhi",
-    "pl": "Lato, kiedy stałam się piękna"
+    "pl": "Lato, kiedy stałam się piękna",
+    "es": "El verano en que me enamoré"
    },
    "year": 2022,
    "genres": [
@@ -23300,7 +24127,8 @@
     "Leo Woodall"
    ],
    "titles": {
-    "pl": "Jeden dzień"
+    "pl": "Jeden dzień",
+    "es": "Siempre el mismo día"
    }
   },
   {
@@ -23406,7 +24234,11 @@
    "cast": [
     "Song Joong-ki",
     "Song Hye-kyo"
-   ]
+   ],
+   "titles": {
+    "es": "Descendientes del sol",
+    "ru": "Потомки солнца"
+   }
   },
   {
    "id": "business-proposal",
@@ -23460,7 +24292,10 @@
    "cast": [
     "Ahn Hyo-seop",
     "Kim Se-jeong"
-   ]
+   ],
+   "titles": {
+    "es": "Propuesta laboral"
+   }
   },
   {
    "id": "queen-of-tears",
@@ -23517,7 +24352,8 @@
     "Kim Ji-won"
    ],
    "titles": {
-    "pl": "Królowa łez"
+    "pl": "Królowa łez",
+    "es": "Reina de lágrimas"
    }
   },
   {
@@ -23569,7 +24405,10 @@
     "Phoebe Waller-Bridge",
     "Sian Clifford",
     "Olivia Colman"
-   ]
+   ],
+   "titles": {
+    "ru": "Дрянь"
+   }
   },
   {
    "id": "band-of-brothers",
@@ -23578,7 +24417,12 @@
    "titles": {
     "de": "Band of Brothers – Wir waren wie Brüder",
     "it": "Band of Brothers - Fratelli al fronte",
-    "pl": "Kompania braci"
+    "pl": "Kompania braci",
+    "tr": "Kardeşler Takımı",
+    "es": "Hermanos de sangre",
+    "pt": "Irmãos de Armas",
+    "fr": "Frères d'armes",
+    "ru": "Братья по оружию"
    },
    "year": 2001,
    "genres": [
@@ -23679,7 +24523,8 @@
     "Emily Watson"
    ],
    "titles": {
-    "pl": "Czarnobyl"
+    "pl": "Czarnobyl",
+    "ru": "Чернобыль"
    }
   },
   {
@@ -23729,7 +24574,10 @@
     "Kyle Chandler",
     "Connie Britton",
     "Taylor Kitsch"
-   ]
+   ],
+   "titles": {
+    "ru": "Огни ночной пятницы"
+   }
   },
   {
    "id": "parenthood",
@@ -23786,7 +24634,8 @@
    "titles": {
     "de": "Call the Midwife – Ruf des Lebens",
     "it": "L'amore e la vita - Call the Midwife",
-    "pl": "Z pamiętnika położnej"
+    "pl": "Z pamiętnika położnej",
+    "es": "¡Llama a la comadrona!"
    },
    "year": 2012,
    "genres": [
@@ -24077,7 +24926,10 @@
    },
    "visual": true,
    "status": "ended",
-   "director": "Taichi Ishidate"
+   "director": "Taichi Ishidate",
+   "titles": {
+    "ru": "Вайолет Эвергарден"
+   }
   },
   {
    "id": "little-house-on-the-prairie",
@@ -24087,7 +24939,10 @@
     "tr": "Küçük Ev",
     "de": "Unsere kleine Farm",
     "it": "La casa nella prateria",
-    "pl": "Domek na prerii"
+    "pl": "Domek na prerii",
+    "es": "La casa de la pradera",
+    "pt": "Uma Casa na Pradaria",
+    "fr": "La Petite Maison dans la prairie"
    },
    "year": 1974,
    "genres": [
@@ -24194,7 +25049,11 @@
     "tr": "Sünger Bob Kare Pantolon",
     "de": "SpongeBob Schwammkopf",
     "it": "SpongeBob",
-    "pl": "SpongeBob Kanciastoporty"
+    "pl": "SpongeBob Kanciastoporty",
+    "es": "Bob Esponja",
+    "pt": "SpongeBob Calças Quadradas",
+    "fr": "Bob l'éponge",
+    "ru": "Губка Боб Квадратные Штаны"
    },
    "year": 1999,
    "genres": [
@@ -24248,7 +25107,11 @@
    "titles": {
     "de": "Phineas und Ferb",
     "it": "Phineas e Ferb",
-    "pl": "Fineasz i Ferb"
+    "pl": "Fineasz i Ferb",
+    "tr": "Phineas ve Ferb",
+    "es": "Phineas y Ferb",
+    "pt": "Phineas e Ferb",
+    "fr": "Phinéas et Ferb"
    },
    "year": 2007,
    "genres": [
@@ -24348,7 +25211,10 @@
    "title": "Adventure Time",
    "titles": {
     "de": "Adventure Time – Abenteuerzeit mit Finn & Jake",
-    "pl": "Pora na przygodę!"
+    "pl": "Pora na przygodę!",
+    "es": "Hora de aventuras",
+    "pt": "Hora de Aventuras",
+    "ru": "Время приключений"
    },
    "year": 2010,
    "genres": [
@@ -24404,7 +25270,10 @@
    "titles": {
     "de": "Die Legende von Korra",
     "it": "La leggenda di Korra",
-    "pl": "Legenda Korry"
+    "pl": "Legenda Korry",
+    "es": "La leyenda de Korra",
+    "fr": "La Légende de Korra",
+    "ru": "Легенда о Корре"
    },
    "year": 2012,
    "genres": [
@@ -24505,7 +25374,9 @@
     "James Arnold Taylor"
    ],
    "titles": {
-    "pl": "Gwiezdne wojny: Wojny klonów"
+    "pl": "Gwiezdne wojny: Wojny klonów",
+    "es": "Star Wars: La guerra de los clones",
+    "ru": "Звёздные войны: Войны клонов"
    }
   },
   {
@@ -24559,7 +25430,10 @@
     "Ben Schwartz"
    ],
    "titles": {
-    "pl": "Kacze opowieści"
+    "pl": "Kacze opowieści",
+    "es": "Patoaventuras",
+    "fr": "La Bande à Picsou",
+    "ru": "Утиные истории"
    }
   },
   {
@@ -24666,7 +25540,14 @@
     "Sarah-Nicole Robles",
     "Wendie Malick",
     "Alex Hirsch"
-   ]
+   ],
+   "titles": {
+    "es": "Casa Búho",
+    "fr": "Luz à Osville",
+    "ru": "Дом совы",
+    "de": "Das Eulenhaus",
+    "pl": "Sowi dom"
+   }
   },
   {
    "id": "the-dragon-prince",
@@ -24719,7 +25600,9 @@
     "Paula Burrows"
    ],
    "titles": {
-    "it": "Il principe dei draghi"
+    "it": "Il principe dei draghi",
+    "es": "El príncipe dragón",
+    "de": "Der Prinz der Drachen"
    }
   },
   {
@@ -24730,7 +25613,10 @@
     "tr": "Koyun Shaun",
     "de": "Shaun das Schaf",
     "it": "Shaun, vita da pecora",
-    "pl": "Baranek Shaun"
+    "pl": "Baranek Shaun",
+    "es": "La oveja Shaun",
+    "pt": "A Ovelha Choné",
+    "fr": "Shaun le mouton"
    },
    "year": 2007,
    "genres": [
@@ -24835,7 +25721,8 @@
    "titles": {
     "de": "Once Upon a Time – Es war einmal ...",
     "it": "C'era una volta",
-    "pl": "Dawno, dawno temu"
+    "pl": "Dawno, dawno temu",
+    "es": "Érase una vez"
    },
    "year": 2011,
    "genres": [
@@ -24948,7 +25835,11 @@
    "titles": {
     "de": "Die Sopranos",
     "it": "I Soprano",
-    "pl": "Rodzina Soprano"
+    "pl": "Rodzina Soprano",
+    "es": "Los Soprano",
+    "pt": "Os Sopranos",
+    "fr": "Les Soprano",
+    "ru": "Клан Сопрано"
    },
    "year": 1999,
    "genres": [
@@ -25047,7 +25938,8 @@
     "Sarah Snook"
    ],
    "titles": {
-    "pl": "Sukcesja"
+    "pl": "Sukcesja",
+    "ru": "Наследники"
    }
   },
   {
@@ -25104,7 +25996,10 @@
     "Emma D'Arcy"
    ],
    "titles": {
-    "pl": "Ród smoka"
+    "pl": "Ród smoka",
+    "es": "La casa del dragón",
+    "pt": "A Casa do Dragão",
+    "ru": "Дом Дракона"
    }
   },
   {
@@ -25114,7 +26009,8 @@
    "titles": {
     "de": "Der Herr der Ringe: Die Ringe der Macht",
     "it": "Il Signore degli Anelli - Gli Anelli del Potere",
-    "pl": "Władca Pierścieni: Pierścienie Władzy"
+    "pl": "Władca Pierścieni: Pierścienie Władzy",
+    "es": "El Señor de los Anillos: Los anillos de poder"
    },
    "year": 2022,
    "genres": [
@@ -25172,7 +26068,11 @@
    "titles": {
     "de": "Dr. House",
     "it": "Dr. House - Medical Division",
-    "pl": "Dr House"
+    "pl": "Dr House",
+    "tr": "Dr. House",
+    "pt": "Dr. House",
+    "fr": "Dr House",
+    "ru": "Доктор Хаус"
    },
    "year": 2004,
    "genres": [
@@ -25270,7 +26170,11 @@
     "Gabriel Macht",
     "Patrick J. Adams",
     "Meghan Markle"
-   ]
+   ],
+   "titles": {
+    "ru": "Форс-мажоры",
+    "pl": "W garniturach"
+   }
   },
   {
    "id": "prison-break",
@@ -25322,7 +26226,8 @@
     "Sarah Wayne Callies"
    ],
    "titles": {
-    "pl": "Skazany na śmierć"
+    "pl": "Skazany na śmierć",
+    "ru": "Побег"
    }
   },
   {
@@ -25374,7 +26279,10 @@
     "Jason Bateman",
     "Laura Linney",
     "Julia Garner"
-   ]
+   ],
+   "titles": {
+    "ru": "Озарк"
+   }
   },
   {
    "id": "the-big-bang-theory",
@@ -25474,7 +26382,10 @@
     "Joel McHale",
     "Gillian Jacobs",
     "Danny Pudi"
-   ]
+   ],
+   "titles": {
+    "ru": "Сообщество"
+   }
   },
   {
    "id": "frasier",
@@ -25523,7 +26434,10 @@
     "Kelsey Grammer",
     "David Hyde Pierce",
     "Jane Leeves"
-   ]
+   ],
+   "titles": {
+    "ru": "Фрейзер"
+   }
   },
   {
    "id": "the-simpsons",
@@ -25532,7 +26446,12 @@
    "titles": {
     "de": "Die Simpsons",
     "it": "I Simpson",
-    "pl": "Simpsonowie"
+    "pl": "Simpsonowie",
+    "tr": "Simpsonlar",
+    "es": "Los Simpson",
+    "pt": "Os Simpsons",
+    "fr": "Les Simpson",
+    "ru": "Симпсоны"
    },
    "year": 1989,
    "genres": [
@@ -25626,7 +26545,10 @@
     "Billy West",
     "Katey Sagal",
     "John DiMaggio"
-   ]
+   ],
+   "titles": {
+    "ru": "Футурама"
+   }
   },
   {
    "id": "the-white-lotus",
@@ -25783,7 +26705,10 @@
     "Hiroyuki Sanada",
     "Cosmo Jarvis",
     "Anna Sawai"
-   ]
+   ],
+   "titles": {
+    "ru": "Сёгун"
+   }
   },
   {
    "id": "the-night-agent",
@@ -25884,7 +26809,10 @@
     "Martin Compston",
     "Vicky McClure",
     "Adrian Dunbar"
-   ]
+   ],
+   "titles": {
+    "ru": "По долгу службы"
+   }
   },
   {
    "id": "dexter",
@@ -25934,7 +26862,10 @@
    "cast": [
     "Michael C. Hall",
     "Jennifer Carpenter"
-   ]
+   ],
+   "titles": {
+    "ru": "Декстер"
+   }
   },
   {
    "id": "columbo",
@@ -25984,7 +26915,8 @@
     "Peter Falk"
    ],
    "titles": {
-    "it": "Il tenente Colombo"
+    "it": "Il tenente Colombo",
+    "ru": "Коломбо"
    }
   },
   {
@@ -26036,7 +26968,10 @@
     "Hugh Fraser"
    ],
    "titles": {
-    "it": "Poirot"
+    "it": "Poirot",
+    "fr": "Hercule Poirot",
+    "ru": "Пуаро Агаты Кристи",
+    "pl": "Poirot"
    }
   },
   {
@@ -26098,7 +27033,8 @@
    "titles": {
     "de": "Scrubs – Die Anfänger",
     "it": "Scrubs - Medici ai primi ferri",
-    "pl": "Hoży doktorzy"
+    "pl": "Hoży doktorzy",
+    "ru": "Клиника"
    },
    "year": 2001,
    "genres": [
@@ -26254,7 +27190,9 @@
    ],
    "titles": {
     "it": "La fantastica signora Maisel",
-    "pl": "Wspaniała pani Maisel"
+    "pl": "Wspaniała pani Maisel",
+    "fr": "La Fabuleuse Mme Maisel",
+    "ru": "Удивительная миссис Мейзел"
    }
   },
   {
@@ -26358,7 +27296,8 @@
     "Alexander Ludwig"
    ],
    "titles": {
-    "pl": "Wikingowie"
+    "pl": "Wikingowie",
+    "ru": "Викинги"
    }
   },
   {
@@ -26404,7 +27343,10 @@
    },
    "visual": true,
    "status": "ongoing",
-   "director": "Sunghoo Park"
+   "director": "Sunghoo Park",
+   "titles": {
+    "ru": "Магическая битва"
+   }
   },
   {
    "id": "cowboy-bebop",
@@ -26451,7 +27393,10 @@
    "visual": true,
    "easy": true,
    "status": "ended",
-   "director": "Shinichirō Watanabe"
+   "director": "Shinichirō Watanabe",
+   "titles": {
+    "ru": "Ковбой Бибоп"
+   }
   },
   {
    "id": "neon-genesis-evangelion",
@@ -26496,7 +27441,10 @@
     "violence": 4
    },
    "status": "ended",
-   "director": "Hideaki Anno"
+   "director": "Hideaki Anno",
+   "titles": {
+    "ru": "Евангелион"
+   }
   },
   {
    "id": "steins-gate",
@@ -26542,7 +27490,10 @@
     "violence": 3
    },
    "status": "ended",
-   "director": "Hiroshi Hamasaki"
+   "director": "Hiroshi Hamasaki",
+   "titles": {
+    "ru": "Врата Штейна"
+   }
   },
   {
    "id": "invincible",
@@ -26593,7 +27544,10 @@
     "Steven Yeun",
     "Sandra Oh",
     "J. K. Simmons"
-   ]
+   ],
+   "titles": {
+    "ru": "Неуязвимый"
+   }
   },
   {
    "id": "sex-education",
@@ -26645,7 +27599,10 @@
     "Asa Butterfield",
     "Gillian Anderson",
     "Emma Mackey"
-   ]
+   ],
+   "titles": {
+    "ru": "Половое воспитание"
+   }
   },
   {
    "id": "cidade-de-deus",
@@ -26656,7 +27613,9 @@
     "en": "City of God",
     "de": "City of God",
     "it": "City of God",
-    "pl": "Miasto Boga"
+    "pl": "Miasto Boga",
+    "fr": "La Cité de Dieu",
+    "ru": "Город Бога"
    },
    "year": 2002,
    "genres": [
@@ -26710,7 +27669,8 @@
    "title": "Central do Brasil",
    "titles": {
     "en": "Central Station",
-    "pl": "Dworzec nadziei"
+    "pl": "Dworzec nadziei",
+    "de": "Central Station"
    },
    "year": 1998,
    "genres": [
@@ -26811,7 +27771,8 @@
    "title": "Tropa de Elite",
    "titles": {
     "en": "Elite Squad",
-    "it": "Tropa de Elite - Gli squadroni della morte"
+    "it": "Tropa de Elite - Gli squadroni della morte",
+    "fr": "Troupe d'élite"
    },
    "year": 2007,
    "genres": [
@@ -27026,7 +27987,8 @@
     "en": "And Your Mother Too",
     "de": "Y tu mamá también – Lust for Life",
     "it": "Y tu mamá también - Anche tua madre",
-    "pl": "I twoją mamę też"
+    "pl": "I twoją mamę też",
+    "fr": "Et... ta mère aussi !"
    },
    "year": 2001,
    "genres": [
@@ -27079,7 +28041,8 @@
    "title": "Amores perros",
    "titles": {
     "en": "Love's a Bitch",
-    "de": "Amores Perros – Von Liebe und Schmerz"
+    "de": "Amores Perros – Von Liebe und Schmerz",
+    "tr": "Aşk Köpektir"
    },
    "year": 2000,
    "genres": [
@@ -27171,7 +28134,10 @@
    "cast": [
     "Yalitza Aparicio",
     "Marina de Tavira"
-   ]
+   ],
+   "titles": {
+    "ru": "Рома"
+   }
   },
   {
    "id": "como-agua-para-chocolate",
@@ -27181,7 +28147,8 @@
     "en": "Like Water for Chocolate",
     "de": "Bittersüße Schokolade",
     "it": "Come l'acqua per il cioccolato",
-    "pl": "Przepiórki w płatkach róży"
+    "pl": "Przepiórki w płatkach róży",
+    "fr": "Les Épices de la passion"
    },
    "year": 1992,
    "genres": [
@@ -27390,7 +28357,10 @@
     "en": "The Secret in Their Eyes",
     "de": "In ihren Augen",
     "it": "Il segreto dei suoi occhi",
-    "pl": "Sekret jej oczu"
+    "pl": "Sekret jej oczu",
+    "tr": "Gözlerindeki Sır",
+    "fr": "Dans ses yeux",
+    "ru": "Тайна в его глазах"
    },
    "year": 2009,
    "genres": [
@@ -27446,7 +28416,9 @@
     "en": "Wild Tales",
     "de": "Wild Tales – Jeder dreht mal durch!",
     "it": "Storie pazzesche",
-    "pl": "Dzikie historie"
+    "pl": "Dzikie historie",
+    "tr": "Asabiyim Ben",
+    "fr": "Les Nouveaux Sauvages"
    },
    "year": 2014,
    "genres": [
@@ -27499,7 +28471,9 @@
    "titles": {
     "en": "Nine Queens",
     "it": "Nove regine",
-    "pl": "Dziewięć królowych"
+    "pl": "Dziewięć królowych",
+    "tr": "Dokuz Kraliçe",
+    "fr": "Les Neuf Reines"
    },
    "year": 2000,
    "genres": [
@@ -27599,7 +28573,8 @@
    "title": "El hijo de la novia",
    "titles": {
     "en": "Son of the Bride",
-    "it": "Il figlio della sposa"
+    "it": "Il figlio della sposa",
+    "fr": "Le Fils de la mariée"
    },
    "year": 2001,
    "genres": [
@@ -28230,7 +29205,8 @@
    "title": "The Substance",
    "titles": {
     "tr": "Cevher",
-    "pl": "Substancja"
+    "pl": "Substancja",
+    "es": "La sustancia"
    },
    "year": 2024,
    "genres": [
@@ -28758,7 +29734,9 @@
     "tr": "Görünmez Adam",
     "de": "Der Unsichtbare",
     "it": "L'uomo invisibile",
-    "pl": "Niewidzialny człowiek"
+    "pl": "Niewidzialny człowiek",
+    "es": "El hombre invisible",
+    "pt": "O Homem Invisível"
    },
    "year": 2020,
    "genres": [
@@ -28971,7 +29949,10 @@
     "tr": "Elm Sokağında Kabus",
     "de": "Nightmare – Mörderische Träume",
     "it": "Nightmare - Dal profondo della notte",
-    "pl": "Koszmar z ulicy Wiązów"
+    "pl": "Koszmar z ulicy Wiązów",
+    "es": "Pesadilla en Elm Street",
+    "pt": "Pesadelo em Elm Street",
+    "fr": "Les Griffes de la nuit"
    },
    "year": 1984,
    "genres": [
@@ -29027,7 +30008,9 @@
     "tr": "Rosemary'nin Bebeği",
     "de": "Rosemaries Baby",
     "it": "Rosemary's Baby - Nastro rosso a New York",
-    "pl": "Dziecko Rosemary"
+    "pl": "Dziecko Rosemary",
+    "es": "La semilla del diablo",
+    "pt": "A Semente do Diabo"
    },
    "year": 1968,
    "genres": [
@@ -29082,7 +30065,8 @@
    "titles": {
     "tr": "Cadı",
     "it": "The VVitch - Vuoi ascoltare una favola?",
-    "pl": "Czarownica: Bajka ludowa z Nowej Anglii"
+    "pl": "Czarownica: Bajka ludowa z Nowej Anglii",
+    "es": "La bruja"
    },
    "year": 2015,
    "genres": [
@@ -29305,7 +30289,8 @@
    "titles": {
     "tr": "Halka",
     "en": "Ring",
-    "de": "Ring"
+    "de": "Ring",
+    "fr": "Ring"
    },
    "year": 1998,
    "genres": [
@@ -29360,7 +30345,9 @@
    "titles": {
     "tr": "Sis",
     "de": "Der Nebel",
-    "pl": "Mgła"
+    "pl": "Mgła",
+    "es": "La niebla",
+    "pt": "Nevoeiro Misterioso"
    },
    "year": 2007,
    "genres": [
@@ -29464,7 +30451,8 @@
    ],
    "titles": {
     "it": "Quella casa nel bosco",
-    "pl": "Dom w głębi lasu"
+    "pl": "Dom w głębi lasu",
+    "es": "La cabaña en el bosque"
    }
   },
   {
@@ -29520,7 +30508,8 @@
    ],
    "titles": {
     "it": "L'alba dei morti dementi",
-    "pl": "Wysyp żywych trupów"
+    "pl": "Wysyp żywych trupów",
+    "es": "Zombies Party"
    }
   },
   {
@@ -29578,7 +30567,8 @@
     "Emma Stone"
    ],
    "titles": {
-    "it": "Benvenuti a Zombieland"
+    "it": "Benvenuti a Zombieland",
+    "es": "Bienvenidos a Zombieland"
    }
   },
   {
@@ -29640,7 +30630,10 @@
    "titles": {
     "tr": "Zavallılar",
     "it": "Povere creature!",
-    "pl": "Biedne istoty"
+    "pl": "Biedne istoty",
+    "es": "Pobres criaturas",
+    "pt": "Pobres Criaturas",
+    "fr": "Pauvres Créatures"
    },
    "year": 2023,
    "genres": [
@@ -29809,7 +30802,8 @@
     "en": "Anatomy of a Fall",
     "de": "Anatomie eines Falls",
     "it": "Anatomia di una caduta",
-    "pl": "Anatomia upadku"
+    "pl": "Anatomia upadku",
+    "es": "Anatomía de una caída"
    },
    "year": 2023,
    "genres": [
@@ -29915,7 +30909,9 @@
    "titles": {
     "tr": "Baba",
     "it": "The Father - Nulla è come sembra",
-    "pl": "Ojciec"
+    "pl": "Ojciec",
+    "es": "El padre",
+    "ru": "Отец"
    },
    "year": 2020,
    "genres": [
@@ -29968,7 +30964,8 @@
    "titles": {
     "tr": "Yok Oluş",
     "it": "Annientamento",
-    "pl": "Anihilacja"
+    "pl": "Anihilacja",
+    "es": "Aniquilación"
    },
    "year": 2018,
    "genres": [
@@ -30123,7 +31120,8 @@
    "type": "film",
    "title": "Mulholland Drive",
    "titles": {
-    "tr": "Mulholland Çıkmazı"
+    "tr": "Mulholland Çıkmazı",
+    "de": "Mulholland Drive – Straße der Finsternis"
    },
    "year": 2001,
    "genres": [
@@ -30176,7 +31174,8 @@
    "type": "film",
    "title": "Oldboy",
    "titles": {
-    "tr": "İhtiyar Delikanlı"
+    "tr": "İhtiyar Delikanlı",
+    "ru": "Олдбой"
    },
    "year": 2003,
    "genres": [
@@ -30271,7 +31270,8 @@
     "Jude Law"
    ],
    "titles": {
-    "it": "Gattaca - La porta dell'universo"
+    "it": "Gattaca - La porta dell'universo",
+    "pl": "Gattaca – szok przyszłości"
    }
   },
   {
@@ -30477,7 +31477,8 @@
    "type": "film",
    "title": "Searching",
    "titles": {
-    "tr": "Kayıp Aranıyor"
+    "tr": "Kayıp Aranıyor",
+    "fr": "Searching : Portée disparue"
    },
    "year": 2018,
    "genres": [
@@ -31008,7 +32009,9 @@
    "title": "Call Me by Your Name",
    "titles": {
     "tr": "Beni Adınla Çağır",
-    "pl": "Tamte dni, tamte noce"
+    "pl": "Tamte dni, tamte noce",
+    "pt": "Chama-me Pelo Teu Nome",
+    "it": "Chiamami col tuo nome"
    },
    "year": 2017,
    "genres": [
@@ -31067,7 +32070,10 @@
     "tr": "Suyun Sesi",
     "de": "Shape of Water – Das Flüstern des Wassers",
     "it": "La forma dell'acqua",
-    "pl": "Kształt wody"
+    "pl": "Kształt wody",
+    "es": "La forma del agua",
+    "pt": "A Forma da Água",
+    "fr": "La Forme de l'eau"
    },
    "year": 2017,
    "genres": [
@@ -31124,7 +32130,8 @@
     "tr": "Mesajınız Var",
     "de": "e-m@il für Dich",
     "it": "C'è post@ per te",
-    "pl": "Masz wiadomość"
+    "pl": "Masz wiadomość",
+    "es": "Tienes un e-mail"
    },
    "year": 1998,
    "genres": [
@@ -31181,7 +32188,9 @@
     "tr": "Dört Nikah Bir Cenaze",
     "de": "Vier Hochzeiten und ein Todesfall",
     "it": "Quattro matrimoni e un funerale",
-    "pl": "Cztery wesela i pogrzeb"
+    "pl": "Cztery wesela i pogrzeb",
+    "es": "Cuatro bodas y un funeral",
+    "pt": "Quatro Casamentos e um Funeral"
    },
    "year": 1994,
    "genres": [
@@ -31237,7 +32246,8 @@
     "tr": "Bridget Jones'un Günlüğü",
     "de": "Bridget Jones – Schokolade zum Frühstück",
     "it": "Il diario di Bridget Jones",
-    "pl": "Dziennik Bridget Jones"
+    "pl": "Dziennik Bridget Jones",
+    "es": "El diario de Bridget Jones"
    },
    "year": 2001,
    "genres": [
@@ -31297,7 +32307,8 @@
     "tr": "İlk 50 Öpücük",
     "de": "50 erste Dates",
     "it": "50 volte il primo bacio",
-    "pl": "50 pierwszych randek"
+    "pl": "50 pierwszych randek",
+    "es": "50 primeras citas"
    },
    "year": 2004,
    "genres": [
@@ -31517,7 +32528,8 @@
    ],
    "titles": {
     "it": "Tutto può cambiare",
-    "pl": "Zacznijmy od nowa"
+    "pl": "Zacznijmy od nowa",
+    "de": "Can a Song Save Your Life?"
    }
   },
   {
@@ -31686,7 +32698,8 @@
    "title": "The Whale",
    "titles": {
     "tr": "Balina",
-    "pl": "Wieloryb"
+    "pl": "Wieloryb",
+    "es": "La ballena"
    },
    "year": 2022,
    "genres": [
@@ -31742,7 +32755,10 @@
     "tr": "Otto Adında Bir Adam",
     "de": "Ein Mann namens Otto",
     "it": "Non così vicino",
-    "pl": "Mężczyzna imieniem Otto"
+    "pl": "Mężczyzna imieniem Otto",
+    "es": "El peor vecino del mundo",
+    "pt": "Um Homem Chamado Otto",
+    "fr": "Le Pire Voisin au monde"
    },
    "year": 2022,
    "genres": [
@@ -31895,7 +32911,10 @@
     "tr": "Çizgili Pijamalı Çocuk",
     "de": "Der Junge im gestreiften Pyjama",
     "it": "Il bambino con il pigiama a righe",
-    "pl": "Chłopiec w pasiastej piżamie"
+    "pl": "Chłopiec w pasiastej piżamie",
+    "es": "El niño con el pijama de rayas",
+    "pt": "O Rapaz do Pijama às Riscas",
+    "fr": "Le Garçon au pyjama rayé"
    },
    "year": 2008,
    "genres": [
@@ -31949,7 +32968,9 @@
    "title": "Les Misérables",
    "titles": {
     "tr": "Sefiller",
-    "pl": "Les Misérables: Nędznicy"
+    "pl": "Les Misérables: Nędznicy",
+    "es": "Los miserables",
+    "pt": "Os Miseráveis"
    },
    "year": 2012,
    "genres": [
@@ -32004,7 +33025,9 @@
    "title": "Room",
    "titles": {
     "de": "Raum",
-    "pl": "Pokój"
+    "pl": "Pokój",
+    "tr": "Gizli Dünya",
+    "es": "La habitación"
    },
    "year": 2015,
    "genres": [
@@ -32058,7 +33081,9 @@
     "tr": "Canavarın Çağrısı",
     "de": "Sieben Minuten nach Mitternacht",
     "it": "Sette minuti dopo la mezzanotte",
-    "pl": "Siedem minut po północy"
+    "pl": "Siedem minut po północy",
+    "pt": "Sete Minutos Depois da Meia-Noite",
+    "fr": "Quelques minutes après minuit"
    },
    "year": 2016,
    "genres": [
@@ -32116,7 +33141,11 @@
     "tr": "Piyanist",
     "de": "Der Pianist",
     "it": "Il pianista",
-    "pl": "Pianista"
+    "pl": "Pianista",
+    "es": "El pianista",
+    "pt": "O Pianista",
+    "fr": "Le Pianiste",
+    "ru": "Пианист"
    },
    "year": 2002,
    "genres": [
@@ -32222,7 +33251,8 @@
     "fr": "Vaiana 2",
     "de": "Vaiana 2",
     "it": "Oceania 2",
-    "pl": "Vaiana 2"
+    "pl": "Vaiana 2",
+    "es": "Vaiana 2"
    },
    "year": 2024,
    "genres": [
@@ -32486,7 +33516,8 @@
    "titles": {
     "de": "Die Fantastischen Vier: Erste Schritte",
     "it": "I Fantastici Quattro: Gli inizi",
-    "pl": "Fantastyczna czwórka: Pierwsze kroki"
+    "pl": "Fantastyczna czwórka: Pierwsze kroki",
+    "tr": "Fantastik Dörtlü: İlk Adımlar"
    },
    "year": 2025,
    "genres": [
@@ -33033,7 +34064,9 @@
    "title": "Killers of the Flower Moon",
    "titles": {
     "tr": "Çiçek Ayı Katilleri",
-    "pl": "Czas krwawego księżyca"
+    "pl": "Czas krwawego księżyca",
+    "es": "Los asesinos de la luna",
+    "pt": "Assassinos da Lua das Flores"
    },
    "year": 2023,
    "genres": [
@@ -33090,7 +34123,8 @@
     "tr": "Kötü Adamlar",
     "de": "Die Gangster-Gang",
     "it": "Troppo cattivi",
-    "pl": "Pan Wilk i spółka"
+    "pl": "Pan Wilk i spółka",
+    "es": "Los tipos malos"
    },
    "year": 2022,
    "genres": [
@@ -33295,7 +34329,10 @@
    ],
    "titles": {
     "it": "Gli spiriti dell'isola",
-    "pl": "Duchy Inisherin"
+    "pl": "Duchy Inisherin",
+    "tr": "Inisherin'in Ruhları",
+    "es": "Almas en pena de Inisherin",
+    "fr": "Les Banshees d'Inisherin"
    }
   },
   {
@@ -33513,7 +34550,8 @@
    ],
    "titles": {
     "it": "Shang-Chi e la leggenda dei Dieci Anelli",
-    "pl": "Shang-Chi i legenda dziesięciu pierścieni"
+    "pl": "Shang-Chi i legenda dziesięciu pierścieni",
+    "es": "Shang-Chi y la leyenda de los diez anillos"
    }
   },
   {
@@ -33523,7 +34561,8 @@
    "titles": {
     "tr": "Doktor Strange Çoklu Evren Çılgınlığında",
     "it": "Doctor Strange nel multiverso della follia",
-    "pl": "Doktor Strange w multiwersum obłędu"
+    "pl": "Doktor Strange w multiwersum obłędu",
+    "es": "Doctor Strange en el multiverso de la locura"
    },
    "year": 2022,
    "genres": [
@@ -33670,7 +34709,10 @@
     "Lin-Manuel Miranda",
     "Leslie Odom Jr.",
     "Phillipa Soo"
-   ]
+   ],
+   "titles": {
+    "ru": "Гамильтон"
+   }
   },
   {
    "id": "tick-tick-boom",
@@ -33829,7 +34871,8 @@
    "title": "The Fabelmans",
    "titles": {
     "de": "Die Fabelmans",
-    "pl": "Fabelmanowie"
+    "pl": "Fabelmanowie",
+    "es": "Los Fabelman"
    },
    "year": 2022,
    "genres": [
@@ -35070,7 +36113,9 @@
     "Nick Frost"
    ],
    "titles": {
-    "pl": "Hot Fuzz: Ostre psy"
+    "pl": "Hot Fuzz: Ostre psy",
+    "es": "Arma fatal",
+    "de": "Hot Fuzz – Zwei abgewichste Profis"
    }
   },
   {
@@ -35731,7 +36776,9 @@
    ],
    "titles": {
     "it": "Intervista col vampiro",
-    "pl": "Wywiad z wampirem"
+    "pl": "Wywiad z wampirem",
+    "es": "Entrevista con el vampiro",
+    "fr": "Entretien avec un vampire"
    }
   },
   {
@@ -35899,7 +36946,10 @@
    "cast": [
     "Iman Benson",
     "Igby Rigney"
-   ]
+   ],
+   "titles": {
+    "es": "El club de la medianoche"
+   }
   },
   {
    "id": "the-strain",
@@ -36316,7 +37366,8 @@
    ],
    "titles": {
     "it": "The Leftovers - Svaniti nel nulla",
-    "pl": "Pozostawieni"
+    "pl": "Pozostawieni",
+    "ru": "Оставленные"
    }
   },
   {
@@ -36526,7 +37577,10 @@
    "cast": [
     "Joel Edgerton",
     "Jennifer Connelly"
-   ]
+   ],
+   "titles": {
+    "es": "Materia oscura"
+   }
   },
   {
    "id": "monster-anime",
@@ -36572,7 +37626,10 @@
     "violence": 4
    },
    "status": "ended",
-   "director": "Masayuki Kojima"
+   "director": "Masayuki Kojima",
+   "titles": {
+    "ru": "Монстр"
+   }
   },
   {
    "id": "erased",
@@ -36581,7 +37638,9 @@
    "titles": {
     "en": "Erased",
     "tr": "Erased",
-    "de": "Erased"
+    "de": "Erased",
+    "fr": "Erased",
+    "ru": "Город, в котором меня нет"
    },
    "year": 2016,
    "genres": [
@@ -36632,7 +37691,9 @@
    "title": "Kaguya-sama wa Kokurasetai",
    "titles": {
     "en": "Kaguya-sama: Love Is War",
-    "tr": "Kaguya-sama: Love Is War"
+    "tr": "Kaguya-sama: Love Is War",
+    "fr": "Kaguya-sama: Love is War",
+    "ru": "Госпожа Кагуя: в любви как на войне"
    },
    "year": 2019,
    "genres": [
@@ -36821,7 +37882,10 @@
     "violence": 2
    },
    "status": "ended",
-   "director": "Yoshihide Ibata"
+   "director": "Yoshihide Ibata",
+   "titles": {
+    "ru": "Корзинка фруктов"
+   }
   },
   {
    "id": "my-love-from-the-star",
@@ -36983,7 +38047,8 @@
     "tr": "Kraliçe Charlotte: Bir Bridgerton Hikâyesi",
     "de": "Queen Charlotte: Eine Bridgerton-Geschichte",
     "it": "La regina Carlotta: Una storia di Bridgerton",
-    "pl": "Królowa Charlotte: Opowieść ze świata Bridgertonów"
+    "pl": "Królowa Charlotte: Opowieść ze świata Bridgertonów",
+    "es": "La reina Carlota: Una historia de Bridgerton"
    },
    "year": 2023,
    "genres": [
@@ -37242,7 +38307,10 @@
    "cast": [
     "IU",
     "Park Bo-gum"
-   ]
+   ],
+   "titles": {
+    "es": "Si la vida te da mandarinas"
+   }
   },
   {
    "id": "clannad-after-story",
@@ -37489,7 +38557,10 @@
     "Frances Conroy"
    ],
    "titles": {
-    "pl": "Sześć stóp pod ziemią"
+    "pl": "Sześć stóp pod ziemią",
+    "es": "A dos metros bajo tierra",
+    "ru": "Клиент всегда мёртв",
+    "de": "Six Feet Under – Gestorben wird immer"
    }
   },
   {
@@ -37542,7 +38613,9 @@
     "Asante Blackk"
    ],
    "titles": {
-    "pl": "Jak nas widzą"
+    "pl": "Jak nas widzą",
+    "fr": "Dans leur regard",
+    "ru": "Когда они нас увидят"
    }
   },
   {
@@ -37596,7 +38669,8 @@
     "Erin Doherty"
    ],
    "titles": {
-    "pl": "Dojrzewanie"
+    "pl": "Dojrzewanie",
+    "ru": "Переходный возраст"
    }
   },
   {
@@ -37702,7 +38776,9 @@
     "Will Arnett"
    ],
    "titles": {
-    "it": "Arrested Development - Ti presento i miei"
+    "it": "Arrested Development - Ti presento i miei",
+    "ru": "Замедленное развитие",
+    "pl": "Bogaci bankruci"
    }
   },
   {
@@ -37752,7 +38828,9 @@
     "Rob McElhenney"
    ],
    "titles": {
-    "it": "C'è sempre il sole a Philadelphia"
+    "it": "C'è sempre il sole a Philadelphia",
+    "ru": "В Филадельфии всегда солнечно",
+    "pl": "U nas w Filadelfii"
    }
   },
   {
@@ -37760,7 +38838,8 @@
    "type": "series",
    "title": "Veep",
    "titles": {
-    "de": "Veep – Die Vizepräsidentin"
+    "de": "Veep – Die Vizepräsidentin",
+    "ru": "Вице-президент"
    },
    "year": 2012,
    "genres": [
@@ -38064,7 +39143,10 @@
     "Bill Hader",
     "Stephen Root",
     "Henry Winkler"
-   ]
+   ],
+   "titles": {
+    "ru": "Барри"
+   }
   },
   {
    "id": "bojack-horseman",
@@ -38118,7 +39200,10 @@
     "Will Arnett",
     "Amy Sedaris",
     "Alison Brie"
-   ]
+   ],
+   "titles": {
+    "ru": "Конь БоДжек"
+   }
   },
   {
    "id": "rick-and-morty",
@@ -38168,7 +39253,10 @@
    "cast": [
     "Chris Parnell",
     "Spencer Grammer"
-   ]
+   ],
+   "titles": {
+    "ru": "Рик и Морти"
+   }
   },
   {
    "id": "kims-convenience",
@@ -38375,7 +39463,10 @@
     "Ralph Macchio",
     "William Zabka",
     "Xolo Maridueña"
-   ]
+   ],
+   "titles": {
+    "ru": "Кобра Кай"
+   }
   },
   {
    "id": "shadow-and-bone",
@@ -38433,7 +39524,8 @@
    ],
    "titles": {
     "it": "Tenebre e ossa",
-    "pl": "Cień i kość"
+    "pl": "Cień i kość",
+    "es": "Sombra y hueso"
    }
   },
   {
@@ -38491,7 +39583,9 @@
    ],
    "titles": {
     "it": "Queste oscure materie",
-    "pl": "Mroczne materie"
+    "pl": "Mroczne materie",
+    "es": "La materia oscura",
+    "fr": "À la croisée des mondes"
    }
   },
   {
@@ -38546,7 +39640,10 @@
     "Steven Strait",
     "Dominique Tipper",
     "Wes Chatham"
-   ]
+   ],
+   "titles": {
+    "ru": "Пространство"
+   }
   },
   {
    "id": "foundation",
@@ -38661,7 +39758,10 @@
     "Edward James Olmos",
     "Mary McDonnell",
     "Katee Sackhoff"
-   ]
+   ],
+   "titles": {
+    "ru": "Звёздный крейсер «Галактика»"
+   }
   },
   {
    "id": "star-trek-strange-new-worlds",
@@ -38765,7 +39865,10 @@
     "Charlie Cox",
     "Vincent D'Onofrio",
     "Deborah Ann Woll"
-   ]
+   ],
+   "titles": {
+    "ru": "Сорвиголова"
+   }
   },
   {
    "id": "the-penguin",
@@ -38817,7 +39920,9 @@
     "Cristin Milioti"
    ],
    "titles": {
-    "pl": "Pingwin"
+    "pl": "Pingwin",
+    "es": "El Pingüino",
+    "ru": "Пингвин"
    }
   },
   {
@@ -38872,7 +39977,10 @@
     "Maya Erskine",
     "Masi Oka",
     "George Takei"
-   ]
+   ],
+   "titles": {
+    "ru": "Голубоглазый самурай"
+   }
   },
   {
    "id": "one-piece-live-action",
@@ -38974,7 +40082,10 @@
    },
    "visual": true,
    "status": "ongoing",
-   "director": "Shūhei Yabuta"
+   "director": "Shūhei Yabuta",
+   "titles": {
+    "ru": "Сага о Винланде"
+   }
   },
   {
    "id": "mob-psycho-100",
@@ -39022,7 +40133,10 @@
    "visual": true,
    "easy": true,
    "status": "ended",
-   "director": "Yuzuru Tachikawa"
+   "director": "Yuzuru Tachikawa",
+   "titles": {
+    "ru": "Моб Психо 100"
+   }
   },
   {
    "id": "chainsaw-man",
@@ -39068,7 +40182,10 @@
    },
    "visual": true,
    "status": "ongoing",
-   "director": "Ryū Nakayama"
+   "director": "Ryū Nakayama",
+   "titles": {
+    "ru": "Человек-бензопила"
+   }
   },
   {
    "id": "solo-leveling",
@@ -39212,7 +40329,10 @@
     "violence": 4
    },
    "status": "ended",
-   "director": "Hiroshi Kōjina"
+   "director": "Hiroshi Kōjina",
+   "titles": {
+    "ru": "Охотник х Охотник"
+   }
   },
   {
    "id": "my-hero-academia",
@@ -39221,7 +40341,8 @@
    "titles": {
     "en": "My Hero Academia",
     "tr": "My Hero Academia",
-    "it": "My Hero Academia"
+    "it": "My Hero Academia",
+    "fr": "My Hero Academia"
    },
    "year": 2016,
    "genres": [
@@ -39318,7 +40439,9 @@
     "Wendell Pierce"
    ],
    "titles": {
-    "pl": "Prawo ulicy"
+    "pl": "Prawo ulicy",
+    "fr": "Sur écoute",
+    "ru": "Прослушка"
    }
   },
   {
@@ -39369,7 +40492,10 @@
     "Jon Hamm",
     "Elisabeth Moss",
     "January Jones"
-   ]
+   ],
+   "titles": {
+    "ru": "Безумцы"
+   }
   },
   {
    "id": "killing-eve",
@@ -39472,7 +40598,10 @@
    "cast": [
     "Idris Elba",
     "Ruth Wilson"
-   ]
+   ],
+   "titles": {
+    "ru": "Лютер"
+   }
   },
   {
    "id": "happy-valley",
@@ -39523,7 +40652,10 @@
    "cast": [
     "Sarah Lancashire",
     "James Norton"
-   ]
+   ],
+   "titles": {
+    "ru": "Счастливая долина"
+   }
   },
   {
    "id": "bodyguard-2018",
@@ -39678,7 +40810,10 @@
    "cast": [
     "Keri Russell",
     "Rufus Sewell"
-   ]
+   ],
+   "titles": {
+    "pl": "Dyplomatka"
+   }
   },
   {
    "id": "bad-sisters",
@@ -39781,7 +40916,10 @@
     "Song Hye-kyo",
     "Lee Do-hyun",
     "Lim Ji-yeon"
-   ]
+   ],
+   "titles": {
+    "es": "La gloria"
+   }
   },
   {
    "id": "moving-2023",
@@ -40002,7 +41140,11 @@
     "tr": "Noel Gecesi Kabusu",
     "ru": "Кошмар перед Рождеством",
     "it": "Nightmare Before Christmas",
-    "pl": "Miasteczko Halloween"
+    "pl": "Miasteczko Halloween",
+    "es": "Pesadilla antes de Navidad",
+    "pt": "O Estranho Mundo de Jack",
+    "fr": "L'Étrange Noël de monsieur Jack",
+    "de": "Nightmare Before Christmas"
    },
    "year": 1993,
    "genres": [
@@ -40064,7 +41206,10 @@
     "ru": "Труп невесты",
     "de": "Corpse Bride – Hochzeit mit einer Leiche",
     "it": "La sposa cadavere",
-    "pl": "Gnijąca panna młoda"
+    "pl": "Gnijąca panna młoda",
+    "es": "La novia cadáver",
+    "pt": "A Noiva Cadáver",
+    "fr": "Les Noces funèbres"
    },
    "year": 2005,
    "genres": [
@@ -40121,7 +41266,10 @@
    "title": "Hocus Pocus",
    "titles": {
     "de": "Hocus Pocus – Drei zauberhafte Hexen",
-    "pl": "Hokus Pokus"
+    "pl": "Hokus Pokus",
+    "tr": "Hokus Pokus",
+    "es": "El retorno de las brujas",
+    "pt": "Abracadabra"
    },
    "year": 1993,
    "genres": [
@@ -40181,7 +41329,8 @@
     "ru": "Семейка Аддамс",
     "de": "Die Addams Family",
     "it": "La famiglia Addams",
-    "pl": "Rodzina Addamsów"
+    "pl": "Rodzina Addamsów",
+    "es": "La familia Addams"
    },
    "year": 1991,
    "genres": [
@@ -40241,7 +41390,10 @@
     "ru": "Эдвард руки-ножницы",
     "de": "Edward mit den Scherenhänden",
     "it": "Edward mani di forbice",
-    "pl": "Edward Nożycoręki"
+    "pl": "Edward Nożycoręki",
+    "es": "Eduardo Manostijeras",
+    "pt": "Eduardo Mãos de Tesoura",
+    "fr": "Edward aux mains d'argent"
    },
    "year": 1990,
    "genres": [
@@ -40301,7 +41453,10 @@
     "ru": "Эта замечательная жизнь",
     "de": "Ist das Leben nicht schön?",
     "it": "La vita è meravigliosa",
-    "pl": "To wspaniałe życie"
+    "pl": "To wspaniałe życie",
+    "tr": "Şahane Hayat",
+    "es": "¡Qué bello es vivir!",
+    "pt": "Do Céu Caiu uma Estrela"
    },
    "year": 1946,
    "genres": [
@@ -40481,7 +41636,8 @@
     "ru": "Один дома 2: Затерянный в Нью-Йорке",
     "de": "Kevin – Allein in New York",
     "it": "Mamma, ho riperso l'aereo - Mi sono smarrito a New York",
-    "pl": "Kevin sam w Nowym Jorku"
+    "pl": "Kevin sam w Nowym Jorku",
+    "es": "Solo en casa 2: Perdido en Nueva York"
    },
    "year": 1992,
    "genres": [
@@ -40539,7 +41695,9 @@
     "ru": "Рождественская история Маппетов",
     "de": "Die Muppets Weihnachtsgeschichte",
     "it": "Festa in casa Muppet",
-    "pl": "Opowieść wigilijna Muppetów"
+    "pl": "Opowieść wigilijna Muppetów",
+    "es": "Los teleñecos en Cuento de Navidad",
+    "fr": "Noël chez les Muppets"
    },
    "year": 1992,
    "genres": [
@@ -40654,7 +41812,8 @@
    "titles": {
     "de": "Schöne Bescherung",
     "it": "Un Natale esplosivo",
-    "pl": "W krzywym zwierciadle: Witaj, Święty Mikołaju"
+    "pl": "W krzywym zwierciadle: Witaj, Święty Mikołaju",
+    "fr": "Le sapin a les boules"
    },
    "year": 1989,
    "genres": [
@@ -40763,7 +41922,8 @@
     "tr": "Otel Transilvanya",
     "ru": "Монстры на каникулах",
     "de": "Hotel Transsilvanien",
-    "pl": "Hotel Transylwania"
+    "pl": "Hotel Transylwania",
+    "es": "Hotel Transilvania"
    },
    "year": 2012,
    "genres": [
@@ -40993,7 +42153,8 @@
     "ru": "Чудо на 34-й улице",
     "de": "Das Wunder von Manhattan",
     "it": "Il miracolo della 34ª strada",
-    "pl": "Cud na 34. ulicy"
+    "pl": "Cud na 34. ulicy",
+    "es": "De ilusión también se vive"
    },
    "year": 1947,
    "genres": [
@@ -41108,7 +42269,8 @@
     "ru": "Дом у озера",
     "de": "Das Haus am See",
     "it": "La casa sul lago del tempo",
-    "pl": "Dom nad jeziorem"
+    "pl": "Dom nad jeziorem",
+    "es": "La casa del lago"
    },
    "year": 2006,
    "genres": [
@@ -41220,7 +42382,8 @@
    "titles": {
     "de": "Clueless – Was sonst!",
     "it": "Ragazze a Beverly Hills",
-    "pl": "Słodkie zmartwienia"
+    "pl": "Słodkie zmartwienia",
+    "es": "Fuera de onda"
    },
    "year": 1995,
    "genres": [
@@ -41337,7 +42500,8 @@
    "titles": {
     "de": "Verwünscht",
     "it": "Come d'incanto",
-    "pl": "Zaczarowana"
+    "pl": "Zaczarowana",
+    "tr": "Büyülü Prenses"
    },
    "year": 2007,
    "genres": [
@@ -41608,7 +42772,8 @@
     "Holly Hunter"
    ],
    "titles": {
-    "it": "The Big Sick - Il matrimonio si può evitare... l'amore no"
+    "it": "The Big Sick - Il matrimonio si può evitare... l'amore no",
+    "es": "La gran enfermedad del amor"
    }
   },
   {
@@ -41668,7 +42833,10 @@
     "ru": "Завтрак у Тиффани",
     "de": "Frühstück bei Tiffany",
     "it": "Colazione da Tiffany",
-    "pl": "Śniadanie u Tiffany'ego"
+    "pl": "Śniadanie u Tiffany'ego",
+    "es": "Desayuno con diamantes",
+    "pt": "Boneca de Luxo",
+    "fr": "Diamants sur canapé"
    },
    "year": 1961,
    "genres": [
@@ -41886,7 +43054,10 @@
     "ru": "Возвращение джедая",
     "de": "Star Wars: Episode VI – Die Rückkehr der Jedi-Ritter",
     "it": "Il ritorno dello Jedi",
-    "pl": "Gwiezdne wojny: Część VI – Powrót Jedi"
+    "pl": "Gwiezdne wojny: Część VI – Powrót Jedi",
+    "es": "El retorno del Jedi",
+    "pt": "O Regresso de Jedi",
+    "fr": "Le Retour du Jedi"
    },
    "year": 1983,
    "genres": [
@@ -41943,7 +43114,10 @@
     "ru": "Назад в будущее 2",
     "de": "Zurück in die Zukunft II",
     "it": "Ritorno al futuro - Parte II",
-    "pl": "Powrót do przyszłości II"
+    "pl": "Powrót do przyszłości II",
+    "es": "Regreso al futuro II",
+    "pt": "Regresso ao Futuro Parte II",
+    "fr": "Retour vers le futur 2"
    },
    "year": 1989,
    "genres": [
@@ -42049,7 +43223,8 @@
     "tr": "Görevimiz Tehlike: Hayalet Protokol",
     "ru": "Миссия невыполнима: Протокол Фантом",
     "de": "Mission: Impossible – Phantom Protokoll",
-    "it": "Mission: Impossible - Protocollo fantasma"
+    "it": "Mission: Impossible - Protocollo fantasma",
+    "es": "Misión Imposible: Protocolo fantasma"
    },
    "year": 2011,
    "genres": [
@@ -42156,7 +43331,10 @@
     "ru": "Беглец",
     "de": "Auf der Flucht",
     "it": "Il fuggitivo",
-    "pl": "Ścigany"
+    "pl": "Ścigany",
+    "es": "El fugitivo",
+    "pt": "O Fugitivo",
+    "fr": "Le Fugitif"
    },
    "year": 1993,
    "genres": [
@@ -42266,7 +43444,9 @@
     "ru": "Чужие",
     "de": "Aliens – Die Rückkehr",
     "it": "Aliens - Scontro finale",
-    "pl": "Obcy – decydujące starcie"
+    "pl": "Obcy – decydujące starcie",
+    "es": "Aliens: El regreso",
+    "fr": "Aliens, le retour"
    },
    "year": 1986,
    "genres": [
@@ -42324,7 +43504,10 @@
    "titles": {
     "tr": "Terminatör",
     "ru": "Терминатор",
-    "it": "Terminator"
+    "it": "Terminator",
+    "pt": "O Exterminador Implacável",
+    "fr": "Terminator",
+    "de": "Terminator"
    },
    "year": 1984,
    "genres": [
@@ -42379,7 +43562,10 @@
     "tr": "Kaptan Amerika: Kış Askeri",
     "ru": "Первый мститель: Другая война",
     "de": "The Return of the First Avenger",
-    "pl": "Kapitan Ameryka: Zimowy żołnierz"
+    "pl": "Kapitan Ameryka: Zimowy żołnierz",
+    "es": "Capitán América: El Soldado de Invierno",
+    "pt": "Capitão América: O Soldado do Inverno",
+    "fr": "Captain America : Le Soldat de l'hiver"
    },
    "year": 2014,
    "genres": [
@@ -42487,7 +43673,9 @@
    "titles": {
     "tr": "Yenilmezler: Sonsuzluk Savaşı",
     "ru": "Мстители: Война бесконечности",
-    "pl": "Avengers: Wojna bez granic"
+    "pl": "Avengers: Wojna bez granic",
+    "es": "Vengadores: Infinity War",
+    "pt": "Vingadores: Guerra do Infinito"
    },
    "year": 2018,
    "genres": [
@@ -42649,7 +43837,9 @@
     "tr": "Kara Şövalye Yükseliyor",
     "ru": "Тёмный рыцарь: Возрождение легенды",
     "it": "Il cavaliere oscuro - Il ritorno",
-    "pl": "Mroczny Rycerz powstaje"
+    "pl": "Mroczny Rycerz powstaje",
+    "es": "El caballero oscuro: La leyenda renace",
+    "pt": "O Cavaleiro das Trevas Renasce"
    },
    "year": 2012,
    "genres": [
@@ -42703,7 +43893,10 @@
     "ru": "Голодные игры: И вспыхнет пламя",
     "de": "Die Tribute von Panem – Catching Fire",
     "it": "Hunger Games: La ragazza di fuoco",
-    "pl": "Igrzyska śmierci: W pierścieniu ognia"
+    "pl": "Igrzyska śmierci: W pierścieniu ognia",
+    "es": "Los juegos del hambre: En llamas",
+    "pt": "The Hunger Games: Em Chamas",
+    "fr": "Hunger Games : L'Embrasement"
    },
    "year": 2013,
    "genres": [
@@ -42760,7 +43953,10 @@
     "ru": "Гарри Поттер и Тайная комната",
     "de": "Harry Potter und die Kammer des Schreckens",
     "it": "Harry Potter e la camera dei segreti",
-    "pl": "Harry Potter i Komnata Tajemnic"
+    "pl": "Harry Potter i Komnata Tajemnic",
+    "es": "Harry Potter y la cámara secreta",
+    "pt": "Harry Potter e a Câmara dos Segredos",
+    "fr": "Harry Potter et la Chambre des secrets"
    },
    "year": 2002,
    "genres": [
@@ -42819,7 +44015,10 @@
     "ru": "Гарри Поттер и Кубок огня",
     "de": "Harry Potter und der Feuerkelch",
     "it": "Harry Potter e il calice di fuoco",
-    "pl": "Harry Potter i Czara Ognia"
+    "pl": "Harry Potter i Czara Ognia",
+    "es": "Harry Potter y el cáliz de fuego",
+    "pt": "Harry Potter e o Cálice de Fogo",
+    "fr": "Harry Potter et la Coupe de feu"
    },
    "year": 2005,
    "genres": [
@@ -42876,7 +44075,10 @@
     "ru": "Хоббит: Нежданное путешествие",
     "de": "Der Hobbit: Eine unerwartete Reise",
     "it": "Lo Hobbit - Un viaggio inaspettato",
-    "pl": "Hobbit: Niezwykła podróż"
+    "pl": "Hobbit: Niezwykła podróż",
+    "es": "El hobbit: Un viaje inesperado",
+    "pt": "O Hobbit: Uma Viagem Inesperada",
+    "fr": "Le Hobbit : Un voyage inattendu"
    },
    "year": 2012,
    "genres": [
@@ -42932,7 +44134,10 @@
     "ru": "Пираты Карибского моря: Сундук мертвеца",
     "de": "Pirates of the Caribbean – Fluch der Karibik 2",
     "it": "Pirati dei Caraibi - La maledizione del forziere fantasma",
-    "pl": "Piraci z Karaibów: Skrzynia umarlaka"
+    "pl": "Piraci z Karaibów: Skrzynia umarlaka",
+    "es": "Piratas del Caribe: El cofre del hombre muerto",
+    "pt": "Piratas das Caraíbas: O Cofre do Homem Morto",
+    "fr": "Pirates des Caraïbes : Le Secret du coffre maudit"
    },
    "year": 2006,
    "genres": [
@@ -42985,7 +44190,8 @@
    "title": "Ready Player One",
    "titles": {
     "tr": "Başlat: Ready Player One",
-    "ru": "Первому игроку приготовиться"
+    "ru": "Первому игроку приготовиться",
+    "pt": "Ready Player One: Jogador 1"
    },
    "year": 2018,
    "genres": [
@@ -43100,7 +44306,9 @@
     "tr": "Ben Efsaneyim",
     "ru": "Я — легенда",
     "it": "Io sono leggenda",
-    "pl": "Jestem legendą"
+    "pl": "Jestem legendą",
+    "es": "Soy leyenda",
+    "pt": "Eu Sou a Lenda"
    },
    "year": 2007,
    "genres": [
@@ -43157,7 +44365,8 @@
    "titles": {
     "tr": "Siyah Giyen Adamlar",
     "ru": "Люди в чёрном",
-    "pl": "Faceci w czerni"
+    "pl": "Faceci w czerni",
+    "pt": "Homens de Negro"
    },
    "year": 1997,
    "genres": [
@@ -43213,7 +44422,10 @@
     "ru": "Восстание планеты обезьян",
     "de": "Planet der Affen: Prevolution",
     "it": "L'alba del pianeta delle scimmie",
-    "pl": "Geneza planety małp"
+    "pl": "Geneza planety małp",
+    "es": "El origen del planeta de los simios",
+    "pt": "Planeta dos Macacos: A Origem",
+    "fr": "La Planète des singes : Les Origines"
    },
    "year": 2011,
    "genres": [
@@ -43267,7 +44479,10 @@
     "tr": "Son Umut",
     "ru": "Дитя человеческое",
     "it": "I figli degli uomini",
-    "pl": "Dzieci człowieka"
+    "pl": "Dzieci człowieka",
+    "es": "Hijos de los hombres",
+    "pt": "Os Filhos do Homem",
+    "fr": "Les Fils de l'homme"
    },
    "year": 2006,
    "genres": [
@@ -43321,7 +44536,9 @@
    "type": "film",
    "title": "District 9",
    "titles": {
-    "ru": "Район № 9"
+    "ru": "Район № 9",
+    "tr": "Yasak Bölge 9",
+    "pl": "Dystrykt 9"
    },
    "year": 2009,
    "genres": [
@@ -43374,7 +44591,9 @@
     "ru": "Пятый элемент",
     "de": "Das fünfte Element",
     "it": "Il quinto elemento",
-    "pl": "Piąty element"
+    "pl": "Piąty element",
+    "es": "El quinto elemento",
+    "pt": "O Quinto Elemento"
    },
    "year": 1997,
    "genres": [
@@ -43476,7 +44695,9 @@
     "ru": "Небесный замок Лапута",
     "de": "Das Schloss im Himmel",
     "it": "Il castello nel cielo",
-    "pl": "Laputa: Podniebny zamek"
+    "pl": "Laputa: Podniebny zamek",
+    "es": "El castillo en el cielo",
+    "fr": "Le Château dans le ciel"
    },
    "year": 1986,
    "genres": [
@@ -43527,7 +44748,10 @@
     "ru": "Навсикая из Долины ветров",
     "de": "Nausicaä aus dem Tal der Winde",
     "it": "Nausicaä della Valle del vento",
-    "pl": "Nausicaä z Doliny Wiatru"
+    "pl": "Nausicaä z Doliny Wiatru",
+    "es": "Nausicaä del Valle del Viento",
+    "pt": "Nausicaä do Vale do Vento",
+    "fr": "Nausicaä de la vallée du vent"
    },
    "year": 1984,
    "genres": [
@@ -43579,7 +44803,9 @@
    "title": "Weathering with You",
    "titles": {
     "ru": "Дитя погоды",
-    "de": "Weathering with You – Das Mädchen, das die Sonne berührte"
+    "de": "Weathering with You – Das Mädchen, das die Sonne berührte",
+    "es": "El tiempo contigo",
+    "fr": "Les Enfants du temps"
    },
    "year": 2019,
    "genres": [
@@ -43630,7 +44856,10 @@
     "ru": "Шёпот сердца",
     "de": "Flüstern des Herzens",
     "it": "I sospiri del mio cuore",
-    "pl": "Szept serca"
+    "pl": "Szept serca",
+    "es": "Susurros del corazón",
+    "pt": "Sussurros do Coração",
+    "fr": "Si tu tends l'oreille"
    },
    "year": 1995,
    "genres": [
@@ -43683,7 +44912,9 @@
     "ru": "Девочка, покорившая время",
     "de": "Das Mädchen, das durch die Zeit sprang",
     "it": "La ragazza che saltava nel tempo",
-    "pl": "O dziewczynie skaczącej przez czas"
+    "pl": "O dziewczynie skaczącej przez czas",
+    "es": "La chica que saltaba a través del tiempo",
+    "fr": "La Traversée du temps"
    },
    "year": 2006,
    "genres": [
@@ -43735,7 +44966,10 @@
    "titles": {
     "ru": "Волчьи дети Амэ и Юки",
     "de": "Wolf Children – Ame & Yuki",
-    "it": "Wolf Children - Ame e Yuki i bambini lupo"
+    "it": "Wolf Children - Ame e Yuki i bambini lupo",
+    "es": "Los niños lobo",
+    "fr": "Les Enfants loups, Ame et Yuki",
+    "pl": "Wilcze dzieci"
    },
    "year": 2012,
    "genres": [
@@ -43835,7 +45069,9 @@
    "title": "Demon Slayer: Mugen Train",
    "titles": {
     "ru": "Клинок, рассекающий демонов: Бесконечный поезд",
-    "it": "Demon Slayer - Il treno Mugen"
+    "it": "Demon Slayer - Il treno Mugen",
+    "es": "Guardianes de la noche: Tren infinito",
+    "fr": "Demon Slayer : Le Train de l'infini"
    },
    "year": 2020,
    "genres": [
@@ -43883,7 +45119,9 @@
    "title": "I Want to Eat Your Pancreas",
    "titles": {
     "ru": "Я хочу съесть твою поджелудочную железу",
-    "it": "Voglio mangiare il tuo pancreas"
+    "it": "Voglio mangiare il tuo pancreas",
+    "es": "Quiero comerme tu páncreas",
+    "fr": "Je veux manger ton pancréas"
    },
    "year": 2018,
    "genres": [
@@ -43937,7 +45175,9 @@
     "ru": "Магазинные воришки",
     "de": "Shoplifters – Familienbande",
     "it": "Un affare di famiglia",
-    "pl": "Złodziejaszki"
+    "pl": "Złodziejaszki",
+    "es": "Un asunto de familia",
+    "fr": "Une affaire de famille"
    },
    "year": 2018,
    "genres": [
@@ -44046,7 +45286,9 @@
    "titles": {
     "ru": "Разборка в стиле кунг-фу",
     "it": "Kung Fusion",
-    "pl": "Kung Fu Szał"
+    "pl": "Kung Fu Szał",
+    "tr": "Kung Fu Sokağı",
+    "fr": "Crazy Kung Fu"
    },
    "year": 2004,
    "genres": [
@@ -44098,7 +45340,10 @@
    "title": "Memories of Murder",
    "titles": {
     "ru": "Воспоминания об убийстве",
-    "it": "Memorie di un assassino"
+    "it": "Memorie di un assassino",
+    "tr": "Cinayet Hatıraları",
+    "es": "Crónica de un asesino en serie",
+    "pl": "Zagadka zbrodni"
    },
    "year": 2003,
    "genres": [
@@ -44151,7 +45396,8 @@
    "titles": {
     "tr": "Kar Küreyici",
     "ru": "Сквозь снег",
-    "pl": "Snowpiercer: Arka przyszłości"
+    "pl": "Snowpiercer: Arka przyszłości",
+    "fr": "Snowpiercer, le Transperceneige"
    },
    "year": 2013,
    "genres": [
@@ -44373,7 +45619,8 @@
     "ru": "Платформа",
     "de": "Der Schacht",
     "it": "Il buco",
-    "pl": "Platforma"
+    "pl": "Platforma",
+    "fr": "La Plateforme"
    },
    "year": 2019,
    "genres": [
@@ -44426,7 +45673,8 @@
    "type": "film",
    "title": "Zodiac",
    "titles": {
-    "ru": "Зодиак"
+    "ru": "Зодиак",
+    "de": "Zodiac – Die Spur des Killers"
    },
    "year": 2007,
    "genres": [
@@ -44537,7 +45785,9 @@
     "ru": "Девушка с татуировкой дракона",
     "de": "Verblendung",
     "it": "Millennium - Uomini che odiano le donne",
-    "pl": "Dziewczyna z tatuażem"
+    "pl": "Dziewczyna z tatuażem",
+    "es": "Millennium: Los hombres que no amaban a las mujeres",
+    "fr": "Millénium : Les hommes qui n'aimaient pas les femmes"
    },
    "year": 2011,
    "genres": [
@@ -44707,7 +45957,9 @@
     "ru": "Головокружение",
     "de": "Vertigo – Aus dem Reich der Toten",
     "it": "La donna che visse due volte",
-    "pl": "Zawrót głowy"
+    "pl": "Zawrót głowy",
+    "pt": "A Mulher Que Viveu Duas Vezes",
+    "fr": "Sueurs froides"
    },
    "year": 1958,
    "genres": [
@@ -44762,7 +46014,11 @@
     "ru": "К северу через северо-запад",
     "de": "Der unsichtbare Dritte",
     "it": "Intrigo internazionale",
-    "pl": "Północ, północny zachód"
+    "pl": "Północ, północny zachód",
+    "tr": "Gizli Teşkilat",
+    "es": "Con la muerte en los talones",
+    "pt": "Intriga Internacional",
+    "fr": "La Mort aux trousses"
    },
    "year": 1959,
    "genres": [
@@ -44815,7 +46071,8 @@
    "titles": {
     "tr": "İçerideki Adam",
     "ru": "Не пойман — не вор",
-    "pl": "Plan doskonały"
+    "pl": "Plan doskonały",
+    "es": "Plan oculto"
    },
    "year": 2006,
    "genres": [
@@ -44973,7 +46230,9 @@
     "tr": "Korku Seansı 2",
     "ru": "Заклятие 2",
     "it": "The Conjuring - Il caso Enfield",
-    "pl": "Obecność 2"
+    "pl": "Obecność 2",
+    "es": "Expediente Warren: El caso Enfield",
+    "de": "Conjuring 2"
    },
    "year": 2016,
    "genres": [
@@ -45301,7 +46560,11 @@
    "title": "Superbad",
    "titles": {
     "ru": "SuperПерцы",
-    "it": "Suxbad - Tre menti sopra il pelo"
+    "it": "Suxbad - Tre menti sopra il pelo",
+    "es": "Supersalidos",
+    "pt": "Super Baldas",
+    "fr": "SuperGrave",
+    "pl": "Supersamiec"
    },
    "year": 2007,
    "genres": [
@@ -45356,7 +46619,8 @@
     "ru": "Девичник в Вегасе",
     "de": "Brautalarm",
     "it": "Le amiche della sposa",
-    "pl": "Druhny"
+    "pl": "Druhny",
+    "es": "La boda de mi mejor amiga"
    },
    "year": 2011,
    "genres": [
@@ -45461,7 +46725,8 @@
    "type": "film",
    "title": "21 Jump Street",
    "titles": {
-    "ru": "Мачо и ботан"
+    "ru": "Мачо и ботан",
+    "tr": "Anahtar Teslim Polis"
    },
    "year": 2012,
    "genres": [
@@ -45572,7 +46837,8 @@
     "ru": "Знакомство с родителями",
     "de": "Meine Braut, ihr Vater und ich",
     "it": "Ti presento i miei",
-    "pl": "Poznaj mojego tatę"
+    "pl": "Poznaj mojego tatę",
+    "es": "Los padres de ella"
    },
    "year": 2000,
    "genres": [
@@ -45628,7 +46894,8 @@
     "ru": "Стажёр",
     "de": "Man lernt nie aus",
     "it": "Lo stagista inaspettato",
-    "pl": "Praktykant"
+    "pl": "Praktykant",
+    "es": "El becario"
    },
    "year": 2015,
    "genres": [
@@ -45740,7 +47007,10 @@
     "ru": "Аэроплан!",
     "de": "Die unglaubliche Reise in einem verrückten Flugzeug",
     "it": "L'aereo più pazzo del mondo",
-    "pl": "Czy leci z nami pilot?"
+    "pl": "Czy leci z nami pilot?",
+    "es": "Aterriza como puedas",
+    "pt": "Aeroplano!",
+    "fr": "Y a-t-il un pilote dans l'avion ?"
    },
    "year": 1980,
    "genres": [
@@ -45850,7 +47120,9 @@
     "ru": "Пряности и страсти",
     "de": "Madame Mallory und der Duft von Curry",
     "it": "Amore, cucina e curry",
-    "pl": "Podróż na sto stóp"
+    "pl": "Podróż na sto stóp",
+    "es": "Un viaje de diez metros",
+    "fr": "Les Recettes du bonheur"
    },
    "year": 2014,
    "genres": [
@@ -45906,7 +47178,8 @@
    "title": "Pitch Perfect",
    "titles": {
     "tr": "Ritmini Bul",
-    "ru": "Идеальный голос"
+    "ru": "Идеальный голос",
+    "es": "Dando la nota"
    },
    "year": 2012,
    "genres": [
@@ -45959,7 +47232,10 @@
    "type": "film",
    "title": "Grease",
    "titles": {
-    "ru": "Бриолин"
+    "ru": "Бриолин",
+    "tr": "Briyantin",
+    "pt": "Grease - Brilhantina",
+    "it": "Grease - Brillantina"
    },
    "year": 1978,
    "genres": [
@@ -46015,7 +47291,10 @@
     "ru": "Поющие под дождём",
     "de": "Du sollst mein Glücksstern sein",
     "it": "Cantando sotto la pioggia",
-    "pl": "Deszczowa piosenka"
+    "pl": "Deszczowa piosenka",
+    "es": "Cantando bajo la lluvia",
+    "pt": "Serenata à Chuva",
+    "fr": "Chantons sous la pluie"
    },
    "year": 1952,
    "genres": [
@@ -46073,7 +47352,10 @@
     "ru": "Волшебник страны Оз",
     "de": "Der Zauberer von Oz",
     "it": "Il mago di Oz",
-    "pl": "Czarnoksiężnik z Krainy Oz"
+    "pl": "Czarnoksiężnik z Krainy Oz",
+    "es": "El mago de Oz",
+    "pt": "O Feiticeiro de Oz",
+    "fr": "Le Magicien d'Oz"
    },
    "year": 1939,
    "genres": [
@@ -46188,7 +47470,10 @@
     "ru": "Вспоминая Титанов",
     "de": "Gegen jede Regel",
     "it": "Il sapore della vittoria",
-    "pl": "Tytani"
+    "pl": "Tytani",
+    "es": "Titanes. Hicieron historia",
+    "pt": "Duelo de Titãs",
+    "fr": "Le Plus Beau des combats"
    },
    "year": 2000,
    "genres": [
@@ -46242,7 +47527,9 @@
     "tr": "Kazanma Sanatı",
     "ru": "Человек, который изменил всё",
     "de": "Moneyball – Die Kunst zu gewinnen",
-    "it": "L'arte di vincere"
+    "it": "L'arte di vincere",
+    "es": "Moneyball: Rompiendo las reglas",
+    "fr": "Le Stratège"
    },
    "year": 2011,
    "genres": [
@@ -46296,7 +47583,10 @@
     "ru": "Вселенная Стивена Хокинга",
     "de": "Die Entdeckung der Unendlichkeit",
     "it": "La teoria del tutto",
-    "pl": "Teoria wszystkiego"
+    "pl": "Teoria wszystkiego",
+    "es": "La teoría del todo",
+    "pt": "A Teoria de Tudo",
+    "fr": "Une merveilleuse histoire du temps"
    },
    "year": 2014,
    "genres": [
@@ -46350,7 +47640,11 @@
    "titles": {
     "ru": "Игра в имитацию",
     "de": "The Imitation Game – Ein streng geheimes Leben",
-    "pl": "Gra tajemnic"
+    "pl": "Gra tajemnic",
+    "tr": "Enigma",
+    "es": "Descifrando Enigma",
+    "pt": "O Jogo da Imitação",
+    "fr": "Imitation Game"
    },
    "year": 2014,
    "genres": [
@@ -46405,7 +47699,8 @@
     "ru": "Миллионер из трущоб",
     "de": "Slumdog Millionär",
     "it": "The Millionaire",
-    "pl": "Slumdog. Milioner z ulicy"
+    "pl": "Slumdog. Milioner z ulicy",
+    "pt": "Quem Quer Ser Bilionário?"
    },
    "year": 2008,
    "genres": [
@@ -46512,7 +47807,8 @@
    "titles": {
     "ru": "Эрин Брокович",
     "de": "Erin Brockovich – Eine wahre Geschichte",
-    "it": "Erin Brockovich - Forte come la verità"
+    "it": "Erin Brockovich - Forte come la verità",
+    "fr": "Erin Brockovich, seule contre tous"
    },
    "year": 2000,
    "genres": [
@@ -46565,7 +47861,8 @@
    "title": "Spotlight",
    "titles": {
     "ru": "В центре внимания",
-    "it": "Il caso Spotlight"
+    "it": "Il caso Spotlight",
+    "pt": "O Caso Spotlight"
    },
    "year": 2015,
    "genres": [
@@ -46617,7 +47914,9 @@
    "titles": {
     "ru": "Белый плен",
     "de": "Antarctica – Gefangen im Eis",
-    "it": "8 amici da salvare"
+    "it": "8 amici da salvare",
+    "es": "Bajo cero",
+    "fr": "Antartica, prisonniers du froid"
    },
    "year": 2006,
    "genres": [
@@ -46673,7 +47972,8 @@
     "tr": "Can Dostum",
     "ru": "Собачья жизнь",
     "it": "Qua la zampa!",
-    "pl": "Był sobie pies"
+    "pl": "Był sobie pies",
+    "de": "Bailey – Ein Freund fürs Leben"
    },
    "year": 2017,
    "genres": [
@@ -46732,7 +48032,10 @@
     "ru": "По соображениям совести",
     "de": "Hacksaw Ridge – Die Entscheidung",
     "it": "La battaglia di Hacksaw Ridge",
-    "pl": "Przełęcz ocalonych"
+    "pl": "Przełęcz ocalonych",
+    "es": "Hasta el último hombre",
+    "pt": "O Herói de Hacksaw Ridge",
+    "fr": "Tu ne tueras point"
    },
    "year": 2016,
    "genres": [
@@ -47005,7 +48308,9 @@
     "tr": "Özgürlük Yolu",
     "ru": "В диких условиях",
     "it": "Into the Wild - Nelle terre selvagge",
-    "pl": "Wszystko za życie"
+    "pl": "Wszystko za życie",
+    "es": "Hacia rutas salvajes",
+    "pt": "O Lado Selvagem"
    },
    "year": 2007,
    "genres": [
@@ -47063,7 +48368,8 @@
     "ru": "Выживший",
     "de": "The Revenant – Der Rückkehrer",
     "it": "Revenant - Redivivo",
-    "pl": "Zjawa"
+    "pl": "Zjawa",
+    "es": "El renacido"
    },
    "year": 2015,
    "genres": [
@@ -47179,7 +48485,8 @@
    "titles": {
     "tr": "Tatlı Hayat",
     "ru": "Сладкая жизнь",
-    "pl": "Słodkie życie"
+    "pl": "Słodkie życie",
+    "de": "Das süße Leben"
    },
    "year": 1960,
    "genres": [
@@ -47859,7 +49166,9 @@
    "titles": {
     "ru": "Подводная лодка",
     "it": "U-Boot 96",
-    "pl": "Okręt"
+    "pl": "Okręt",
+    "es": "El submarino",
+    "fr": "Le Bateau"
    },
    "year": 1981,
    "genres": [
@@ -48838,7 +50147,8 @@
     "pt": "That '70s Show",
     "fr": "That '70s Show",
     "ru": "Шоу 70-х",
-    "pl": "Różowe lata siedemdziesiąte"
+    "pl": "Różowe lata siedemdziesiąte",
+    "de": "Die wilden Siebziger"
    },
    "year": 1998,
    "genres": [
@@ -48891,7 +50201,8 @@
    "type": "series",
    "title": "The IT Crowd",
    "titles": {
-    "ru": "Компьютерщики"
+    "ru": "Компьютерщики",
+    "pl": "Technicy-magicy"
    },
    "year": 2006,
    "genres": [
@@ -48946,7 +50257,8 @@
     "es": "Hotel Fawlty",
     "pt": "Fawlty Towers",
     "fr": "L'Hôtel en folie",
-    "ru": "Отель «Фолти Тауэрс»"
+    "ru": "Отель «Фолти Тауэрс»",
+    "pl": "Hotel Zacisze"
    },
    "year": 1975,
    "genres": [
@@ -49153,7 +50465,9 @@
     "es": "Larry David",
     "pt": "Segura a Onda",
     "fr": "Larry et son nombril",
-    "ru": "Умерь свой энтузиазм"
+    "ru": "Умерь свой энтузиазм",
+    "de": "Lass es, Larry!",
+    "pl": "Pohamuj entuzjazm"
    },
    "year": 2000,
    "genres": [
@@ -49201,7 +50515,8 @@
    "type": "series",
    "title": "30 Rock",
    "titles": {
-    "ru": "Студия 30"
+    "ru": "Студия 30",
+    "pl": "Rockefeller Plaza 30"
    },
    "year": 2006,
    "genres": [
@@ -49307,7 +50622,8 @@
    "type": "series",
    "title": "Ugly Betty",
    "titles": {
-    "ru": "Дурнушка"
+    "ru": "Дурнушка",
+    "de": "Alles Betty!"
    },
    "year": 2006,
    "genres": [
@@ -49361,7 +50677,8 @@
    "type": "series",
    "title": "The Middle",
    "titles": {
-    "ru": "Бывает и хуже"
+    "ru": "Бывает и хуже",
+    "pl": "Jakoś to będzie"
    },
    "year": 2009,
    "genres": [
@@ -49478,7 +50795,8 @@
     "pt": "Disque Amiga para Matar",
     "fr": "Dead to Me",
     "ru": "Мёртв для меня",
-    "it": "Dead to Me - Amiche per la morte"
+    "it": "Dead to Me - Amiche per la morte",
+    "pl": "Już nie żyjesz"
    },
    "year": 2019,
    "genres": [
@@ -50237,7 +51555,8 @@
     "es": "El mentalista",
     "pt": "O Mentalista",
     "ru": "Менталист",
-    "pl": "Mentalista"
+    "pl": "Mentalista",
+    "fr": "Mentalist"
    },
    "year": 2008,
    "genres": [
@@ -50405,7 +51724,8 @@
     "pt": "Morte no Paraíso",
     "fr": "Meurtres au paradis",
     "ru": "Смерть в раю",
-    "it": "Delitti in paradiso"
+    "it": "Delitti in paradiso",
+    "pl": "Śmierć w raju"
    },
    "year": 2011,
    "genres": [
@@ -50746,7 +52066,8 @@
     "es": "Heridas abiertas",
     "pt": "Objetos Cortantes",
     "ru": "Острые предметы",
-    "pl": "Ostre przedmioty"
+    "pl": "Ostre przedmioty",
+    "fr": "Sur ma peau"
    },
    "year": 2018,
    "genres": [
@@ -51276,7 +52597,8 @@
    "titles": {
     "es": "Vigilados: Person of Interest",
     "pt": "Pessoa de Interesse",
-    "ru": "В поле зрения"
+    "ru": "В поле зрения",
+    "pl": "Impersonalni"
    },
    "year": 2011,
    "genres": [
@@ -51971,7 +53293,8 @@
     "es": "Más allá del jardín",
     "pt": "O Segredo Além do Jardim",
     "ru": "По ту сторону изгороди",
-    "it": "Over the Garden Wall - Avventura nella foresta dei misteri"
+    "it": "Over the Garden Wall - Avventura nella foresta dei misteri",
+    "pl": "Po drugiej stronie muru"
    },
    "year": 2014,
    "genres": [
@@ -52147,7 +53470,8 @@
     "fr": "She-Ra et les princesses au pouvoir",
     "ru": "Ши-Ра и непобедимые принцессы",
     "it": "She-Ra e le principesse guerriere",
-    "pl": "She-Ra i księżniczki mocy"
+    "pl": "She-Ra i księżniczki mocy",
+    "de": "She-Ra und die Rebellen-Prinzessinnen"
    },
    "year": 2018,
    "genres": [
@@ -53805,7 +55129,8 @@
     "es": "Planeta azul II",
     "pt": "Planeta Azul II",
     "ru": "Голубая планета 2",
-    "pl": "Błękitna planeta II"
+    "pl": "Błękitna planeta II",
+    "fr": "Planète bleue II"
    },
    "year": 2017,
    "genres": [
@@ -55090,7 +56415,8 @@
    "titles": {
     "en": "The Chaser",
     "de": "The Chaser",
-    "it": "The Chaser"
+    "it": "The Chaser",
+    "fr": "The Chaser"
    },
    "year": 2008,
    "genres": [
@@ -55141,7 +56467,8 @@
    "titles": {
     "en": "The Wailing",
     "de": "The Wailing – Die Besessenen",
-    "it": "The Wailing"
+    "it": "The Wailing",
+    "fr": "The Strangers"
    },
    "year": 2016,
    "genres": [
@@ -55247,7 +56574,8 @@
    "type": "film",
    "title": "Keulraesik",
    "titles": {
-    "en": "The Classic"
+    "en": "The Classic",
+    "fr": "The Classic"
    },
    "year": 2003,
    "genres": [
@@ -57429,7 +58757,8 @@
     "ru": "Карты, деньги, два ствола",
     "de": "Bube, Dame, König, grAS",
     "it": "Lock & Stock - Pazzi scatenati",
-    "pl": "Porachunki"
+    "pl": "Porachunki",
+    "tr": "Ateş ve Su"
    },
    "year": 1998,
    "genres": [
@@ -57599,7 +58928,8 @@
     "fr": "Les Huit Salopards",
     "ru": "Омерзительная восьмёрка",
     "de": "The Hateful 8",
-    "pl": "Nienawistna ósemka"
+    "pl": "Nienawistna ósemka",
+    "tr": "Nefret Sekizlisi"
    },
    "year": 2015,
    "genres": [
@@ -57656,7 +58986,8 @@
     "pt": "Onde os Fracos Não Têm Vez",
     "ru": "Старикам тут не место",
     "it": "Non è un paese per vecchi",
-    "pl": "To nie jest kraj dla starych ludzi"
+    "pl": "To nie jest kraj dla starych ludzi",
+    "fr": "No Country for Old Men : Non, ce pays n'est pas pour le vieil homme"
    },
    "year": 2007,
    "genres": [
@@ -57927,7 +59258,8 @@
     "es": "Diamantes en bruto",
     "pt": "Joias Brutas",
     "ru": "Неогранённые драгоценности",
-    "it": "Diamanti grezzi"
+    "it": "Diamanti grezzi",
+    "de": "Der schwarze Diamant"
    },
    "year": 2019,
    "genres": [
@@ -57979,7 +59311,8 @@
    "titles": {
     "es": "Dos tipos peligrosos",
     "pt": "Dois Caras Legais",
-    "pl": "Nice Guys. Równi goście"
+    "pl": "Nice Guys. Równi goście",
+    "tr": "İyi Adamlar"
    },
    "year": 2016,
    "genres": [
@@ -58090,7 +59423,8 @@
     "fr": "Frangins malgré eux",
     "ru": "Сводные братья",
     "it": "Fratellastri a 40 anni",
-    "pl": "Bracia przyrodni"
+    "pl": "Bracia przyrodni",
+    "de": "Stiefbrüder"
    },
    "year": 2008,
    "genres": [
@@ -58314,7 +59648,8 @@
     "ru": "Брюс Всемогущий",
     "de": "Bruce Allmächtig",
     "it": "Una settimana da Dio",
-    "pl": "Bruce Wszechmogący"
+    "pl": "Bruce Wszechmogący",
+    "tr": "Aman Tanrım"
    },
    "year": 2003,
    "genres": [
@@ -58370,7 +59705,8 @@
     "fr": "Le Temps d'un automne",
     "ru": "Спеши любить",
     "it": "I passi dell'amore",
-    "pl": "Szkoła uczuć"
+    "pl": "Szkoła uczuć",
+    "de": "Nur mit Dir – A Walk to Remember"
    },
    "year": 2002,
    "genres": [
@@ -59107,7 +60443,8 @@
     "fr": "Divergente",
     "ru": "Дивергент",
     "de": "Die Bestimmung – Divergent",
-    "pl": "Niezgodna"
+    "pl": "Niezgodna",
+    "tr": "Uyumsuz"
    },
    "year": 2014,
    "genres": [
@@ -59580,7 +60917,8 @@
    "title": "Apocalypse Now",
    "titles": {
     "es": "Apocalipsis ahora",
-    "ru": "Апокалипсис сегодня"
+    "ru": "Апокалипсис сегодня",
+    "pl": "Czas apokalipsy"
    },
    "year": 1979,
    "genres": [
@@ -60016,7 +61354,8 @@
     "ru": "Хорошо быть тихоней",
     "de": "Vielleicht lieber morgen",
     "it": "Noi siamo infinito",
-    "pl": "Charlie"
+    "pl": "Charlie",
+    "tr": "Saksı"
    },
    "year": 2012,
    "genres": [
@@ -60400,7 +61739,8 @@
    "type": "film",
    "title": "Top Gun",
    "titles": {
-    "ru": "Лучший стрелок"
+    "ru": "Лучший стрелок",
+    "de": "Top Gun – Sie fürchten weder Tod noch Teufel"
    },
    "year": 1986,
    "genres": [
@@ -60510,7 +61850,8 @@
     "ru": "Без лица",
     "de": "Im Körper des Feindes",
     "it": "Face/Off - Due facce di un assassino",
-    "pl": "Bez twarzy"
+    "pl": "Bez twarzy",
+    "tr": "Yüz Yüze"
    },
    "year": 1997,
    "genres": [
@@ -60843,7 +62184,8 @@
    "titles": {
     "ru": "Птичий короб",
     "de": "Bird Box – Schließe deine Augen",
-    "pl": "Nie otwieraj oczu"
+    "pl": "Nie otwieraj oczu",
+    "es": "A ciegas"
    },
    "year": 2018,
    "genres": [
@@ -62140,7 +63482,8 @@
     "fr": "Monstres Academy",
     "ru": "Университет монстров",
     "de": "Die Monster Uni",
-    "pl": "Uniwersytet Potworny"
+    "pl": "Uniwersytet Potworny",
+    "es": "Monstruos University"
    },
    "year": 2013,
    "genres": [
@@ -62199,7 +63542,8 @@
     "fr": "Le Livre de la jungle",
     "ru": "Книга джунглей",
     "it": "Il libro della giungla",
-    "pl": "Księga dżungli"
+    "pl": "Księga dżungli",
+    "es": "El libro de la selva"
    },
    "year": 2016,
    "genres": [
@@ -62778,7 +64122,10 @@
    "cast": [
     "Saif Ali Khan",
     "Nawazuddin Siddiqui"
-   ]
+   ],
+   "titles": {
+    "ru": "Сакральные игры"
+   }
   },
   {
    "id": "kr-weak-hero",
@@ -63518,7 +64865,8 @@
     "es": "Mentes criminales",
     "fr": "Esprits criminels",
     "ru": "Мыслить как преступник",
-    "pl": "Zabójcze umysły"
+    "pl": "Zabójcze umysły",
+    "pt": "Mentes Criminosas"
    },
    "year": 2005,
    "genres": [
@@ -63574,7 +64922,8 @@
     "es": "NCIS: Criminología naval",
     "fr": "NCIS : Enquêtes spéciales",
     "ru": "Морская полиция: Спецотдел",
-    "pl": "Agenci NCIS"
+    "pl": "Agenci NCIS",
+    "it": "NCIS - Unità anticrimine"
    },
    "year": 2003,
    "genres": [
@@ -63741,7 +65090,8 @@
    "type": "series",
    "title": "The Americans",
    "titles": {
-    "ru": "Американцы"
+    "ru": "Американцы",
+    "pl": "Zawód: Amerykanin"
    },
    "year": 2013,
    "genres": [
@@ -63848,7 +65198,8 @@
    "titles": {
     "es": "El abogado del Lincoln",
     "ru": "Линкольн для адвоката",
-    "pl": "Prawnik z Lincolna"
+    "pl": "Prawnik z Lincolna",
+    "fr": "La Défense Lincoln"
    },
    "year": 2022,
    "genres": [
@@ -64012,7 +65363,8 @@
     "es": "Esposas desesperadas",
     "ru": "Отчаянные домохозяйки",
     "it": "Desperate Housewives - I segreti di Wisteria Lane",
-    "pl": "Gotowe na wszystko"
+    "pl": "Gotowe na wszystko",
+    "pt": "Donas de Casa Desesperadas"
    },
    "year": 2004,
    "genres": [
@@ -64390,7 +65742,8 @@
    "type": "series",
    "title": "The Rookie",
    "titles": {
-    "ru": "Новичок"
+    "ru": "Новичок",
+    "fr": "The Rookie : Le Flic de Los Angeles"
    },
    "year": 2018,
    "genres": [
@@ -64706,7 +66059,10 @@
     "Andy Whitfield",
     "Liam McIntyre",
     "Manu Bennett"
-   ]
+   ],
+   "titles": {
+    "ru": "Спартак"
+   }
   },
   {
    "id": "good-omens",
@@ -64885,7 +66241,8 @@
    "title": "Love, Death & Robots",
    "titles": {
     "es": "Amor, muerte y robots",
-    "ru": "Любовь, смерть и роботы"
+    "ru": "Любовь, смерть и роботы",
+    "pl": "Miłość, śmierć i roboty"
    },
    "year": 2019,
    "genres": [
@@ -66171,7 +67528,8 @@
    "titles": {
     "es": "Agentes de S.H.I.E.L.D.",
     "ru": "Агенты «Щ.И.Т.»",
-    "pl": "Agenci T.A.R.C.Z.Y."
+    "pl": "Agenci T.A.R.C.Z.Y.",
+    "de": "Marvel's Agents of S.H.I.E.L.D."
    },
    "year": 2013,
    "genres": [
@@ -67332,7 +68690,8 @@
    "type": "series",
    "title": "Suburra: Blood on Rome",
    "titles": {
-    "ru": "Субура"
+    "ru": "Субура",
+    "it": "Suburra - La serie"
    },
    "year": 2017,
    "genres": [
@@ -67664,7 +69023,11 @@
    "titles": {
     "de": "Indiana Jones und der Tempel des Todes",
     "it": "Indiana Jones e il tempio maledetto",
-    "pl": "Indiana Jones i Świątynia Zagłady"
+    "pl": "Indiana Jones i Świątynia Zagłady",
+    "tr": "Indiana Jones ve Kader Tapınağı",
+    "es": "Indiana Jones y el templo maldito",
+    "pt": "Indiana Jones e o Templo Perdido",
+    "fr": "Indiana Jones et le Temple maudit"
    },
    "year": 1984,
    "genres": [
@@ -67774,7 +69137,8 @@
     "en": "The Lost World: Jurassic Park",
     "de": "Vergessene Welt: Jurassic Park",
     "it": "Il mondo perduto - Jurassic Park",
-    "pl": "Zaginiony świat: Jurassic Park"
+    "pl": "Zaginiony świat: Jurassic Park",
+    "es": "El mundo perdido: Jurassic Park"
    },
    "year": 1997,
    "genres": [
@@ -67884,7 +69248,8 @@
    "title": "Mission: Impossible – Rogue Nation",
    "titles": {
     "tr": "Görevimiz Tehlike: Haydut Millet",
-    "en": "Mission: Impossible – Rogue Nation"
+    "en": "Mission: Impossible – Rogue Nation",
+    "es": "Misión: Imposible - Nación secreta"
    },
    "year": 2015,
    "genres": [
@@ -67976,7 +69341,10 @@
     "Pierce Brosnan",
     "Sean Bean",
     "Izabella Scorupco"
-   ]
+   ],
+   "titles": {
+    "tr": "Altın Göz"
+   }
   },
   {
    "id": "kingsman-the-golden-circle",
@@ -67985,7 +69353,8 @@
    "titles": {
     "tr": "Kingsman: Altın Çember",
     "it": "Kingsman - Il cerchio d'oro",
-    "pl": "Kingsman: Złoty krąg"
+    "pl": "Kingsman: Złoty krąg",
+    "es": "Kingsman: El círculo de oro"
    },
    "year": 2017,
    "genres": [
@@ -68094,7 +69463,8 @@
     "en": "The Man from U.N.C.L.E.",
     "de": "Codename U.N.C.L.E.",
     "it": "Operazione U.N.C.L.E.",
-    "pl": "Kryptonim U.N.C.L.E."
+    "pl": "Kryptonim U.N.C.L.E.",
+    "es": "Operación U.N.C.L.E."
    },
    "year": 2015,
    "genres": [
@@ -68147,7 +69517,8 @@
    "title": "The World's End",
    "titles": {
     "en": "The World's End",
-    "it": "La fine del mondo"
+    "it": "La fine del mondo",
+    "pl": "To już jest koniec"
    },
    "year": 2013,
    "genres": [
@@ -68199,7 +69570,9 @@
    "title": "Scott Pilgrim vs. the World",
    "titles": {
     "de": "Scott Pilgrim gegen den Rest der Welt",
-    "pl": "Scott Pilgrim kontra świat"
+    "pl": "Scott Pilgrim kontra świat",
+    "tr": "Scott Pilgrim Dünyaya Karşı",
+    "pt": "Scott Pilgrim Contra o Mundo"
    },
    "year": 2010,
    "genres": [
@@ -68296,7 +69669,10 @@
     "Jonah Hill",
     "Channing Tatum",
     "Ice Cube"
-   ]
+   ],
+   "titles": {
+    "tr": "Anahtar Teslim Polis 2"
+   }
   },
   {
    "id": "we-re-the-millers",
@@ -68506,7 +69882,10 @@
     "Ewan McGregor",
     "Ewen Bremner",
     "Jonny Lee Miller"
-   ]
+   ],
+   "titles": {
+    "de": "Trainspotting – Neue Helden"
+   }
   },
   {
    "id": "sing-street",
@@ -68564,7 +69943,11 @@
    "titles": {
     "en": "The Zone of Interest",
     "it": "La zona d'interesse",
-    "pl": "Strefa interesów"
+    "pl": "Strefa interesów",
+    "tr": "İlgi Alanı",
+    "es": "La zona de interés",
+    "pt": "A Zona de Interesse",
+    "fr": "La Zone d'intérêt"
    },
    "year": 2023,
    "genres": [
@@ -68618,7 +70001,9 @@
     "ru": "Пираты Карибского моря: На краю света",
     "de": "Pirates of the Caribbean – Am Ende der Welt",
     "it": "Pirati dei Caraibi - Ai confini del mondo",
-    "pl": "Piraci z Karaibów: Na krańcu świata"
+    "pl": "Piraci z Karaibów: Na krańcu świata",
+    "es": "Piratas del Caribe: En el fin del mundo",
+    "pt": "Piratas das Caraíbas: Nos Confins do Mundo"
    },
    "year": 2007,
    "genres": [
@@ -68674,7 +70059,10 @@
     "ru": "Гарри Поттер и Орден Феникса",
     "de": "Harry Potter und der Orden des Phönix",
     "it": "Harry Potter e l'Ordine della Fenice",
-    "pl": "Harry Potter i Zakon Feniksa"
+    "pl": "Harry Potter i Zakon Feniksa",
+    "es": "Harry Potter y la Orden del Fénix",
+    "pt": "Harry Potter e a Ordem da Fénix",
+    "fr": "Harry Potter et l'Ordre du phénix"
    },
    "year": 2007,
    "genres": [
@@ -68731,7 +70119,10 @@
     "ru": "Гарри Поттер и Принц-полукровка",
     "de": "Harry Potter und der Halbblutprinz",
     "it": "Harry Potter e il Principe Mezzosangue",
-    "pl": "Harry Potter i Książę Półkrwi"
+    "pl": "Harry Potter i Książę Półkrwi",
+    "es": "Harry Potter y el misterio del príncipe",
+    "pt": "Harry Potter e o Príncipe Misterioso",
+    "fr": "Harry Potter et le Prince de sang-mêlé"
    },
    "year": 2009,
    "genres": [
@@ -68850,7 +70241,10 @@
     "ru": "Хоббит: Пустошь Смауга",
     "de": "Der Hobbit: Smaugs Einöde",
     "it": "Lo Hobbit - La desolazione di Smaug",
-    "pl": "Hobbit: Pustkowie Smauga"
+    "pl": "Hobbit: Pustkowie Smauga",
+    "es": "El hobbit: La desolación de Smaug",
+    "pt": "O Hobbit: A Desolação de Smaug",
+    "fr": "Le Hobbit : La Désolation de Smaug"
    },
    "year": 2013,
    "genres": [
@@ -68908,7 +70302,10 @@
     "ru": "Хоббит: Битва пяти воинств",
     "de": "Der Hobbit: Die Schlacht der fünf Heere",
     "it": "Lo Hobbit - La battaglia delle cinque armate",
-    "pl": "Hobbit: Bitwa Pięciu Armii"
+    "pl": "Hobbit: Bitwa Pięciu Armii",
+    "es": "El hobbit: La batalla de los cinco ejércitos",
+    "pt": "O Hobbit: A Batalha dos Cinco Exércitos",
+    "fr": "Le Hobbit : La Bataille des Cinq Armées"
    },
    "year": 2014,
    "genres": [
@@ -68965,7 +70362,10 @@
     "ru": "Звёздные войны: Пробуждение силы",
     "de": "Star Wars: Das Erwachen der Macht",
     "it": "Star Wars - Il risveglio della Forza",
-    "pl": "Gwiezdne wojny: Przebudzenie Mocy"
+    "pl": "Gwiezdne wojny: Przebudzenie Mocy",
+    "es": "Star Wars: El despertar de la Fuerza",
+    "pt": "Star Wars: O Despertar da Força",
+    "fr": "Star Wars : Le Réveil de la Force"
    },
    "year": 2015,
    "genres": [
@@ -69019,7 +70419,9 @@
    "titles": {
     "tr": "Rogue One: Bir Star Wars Hikayesi",
     "ru": "Изгой-один. Звёздные войны: Истории",
-    "pl": "Łotr 1. Gwiezdne wojny – historie"
+    "pl": "Łotr 1. Gwiezdne wojny – historie",
+    "es": "Rogue One: Una historia de Star Wars",
+    "pt": "Rogue One: Uma História de Star Wars"
    },
    "year": 2016,
    "genres": [
@@ -69078,7 +70480,9 @@
     "ru": "Звёздные войны: Эпизод III – Месть ситхов",
     "de": "Star Wars: Episode III – Die Rache der Sith",
     "it": "Star Wars - La vendetta dei Sith",
-    "pl": "Gwiezdne wojny: Część III – Zemsta Sithów"
+    "pl": "Gwiezdne wojny: Część III – Zemsta Sithów",
+    "es": "Star Wars: La venganza de los Sith",
+    "fr": "Star Wars, épisode III : La Revanche des Sith"
    },
    "year": 2005,
    "genres": [
@@ -69133,7 +70537,8 @@
     "ru": "Звёздные войны: Последние джедаи",
     "de": "Star Wars: Die letzten Jedi",
     "it": "Star Wars - Gli ultimi Jedi",
-    "pl": "Gwiezdne wojny: Ostatni Jedi"
+    "pl": "Gwiezdne wojny: Ostatni Jedi",
+    "es": "Star Wars: Los últimos Jedi"
    },
    "year": 2017,
    "genres": [
@@ -69186,7 +70591,9 @@
    "titles": {
     "tr": "Galaksinin Koruyucuları 2",
     "it": "Guardiani della Galassia Vol. 2",
-    "pl": "Strażnicy Galaktyki vol. 2"
+    "pl": "Strażnicy Galaktyki vol. 2",
+    "es": "Guardianes de la galaxia Vol. 2",
+    "pt": "Guardiões da Galáxia Vol. 2"
    },
    "year": 2017,
    "genres": [
@@ -69242,7 +70649,8 @@
     "tr": "Kaptan Amerika: İlk Yenilmez",
     "ru": "Первый мститель",
     "it": "Captain America - Il primo Vendicatore",
-    "pl": "Kapitan Ameryka: Pierwsze starcie"
+    "pl": "Kapitan Ameryka: Pierwsze starcie",
+    "es": "Capitán América: El primer vengador"
    },
    "year": 2011,
    "genres": [
@@ -69663,7 +71071,10 @@
     "Robert Downey Jr.",
     "Gwyneth Paltrow",
     "Guy Pearce"
-   ]
+   ],
+   "titles": {
+    "pt": "Homem de Ferro 3"
+   }
   },
   {
    "id": "avengers-age-of-ultron",
@@ -69838,7 +71249,8 @@
     "pt": "Lego Batman: O Filme",
     "ru": "Лего Фильм: Бэтмен",
     "it": "Lego Batman - Il film",
-    "pl": "LEGO Batman: Film"
+    "pl": "LEGO Batman: Film",
+    "fr": "Lego Batman, le film"
    },
    "year": 2017,
    "genres": [
@@ -70483,7 +71895,8 @@
    "title": "Blade Runner",
    "titles": {
     "tr": "Bıçak Sırtı",
-    "ru": "Бегущий по лезвию"
+    "ru": "Бегущий по лезвию",
+    "pl": "Łowca androidów"
    },
    "year": 1982,
    "genres": [
@@ -70685,7 +72098,10 @@
     "Tom Cruise",
     "Renée Zellweger",
     "Cuba Gooding Jr."
-   ]
+   ],
+   "titles": {
+    "de": "Jerry Maguire – Spiel des Lebens"
+   }
   },
   {
    "id": "talented-mr-ripley",
@@ -70793,7 +72209,8 @@
     "police"
    ],
    "titles": {
-    "pl": "Dzień próby"
+    "pl": "Dzień próby",
+    "pt": "Dia de Treino"
    }
   },
   {
@@ -70804,7 +72221,8 @@
     "tr": "Bir Konuşabilsek",
     "de": "Lost in Translation – Zwischen den Welten",
     "it": "Lost in Translation - L'amore tradotto",
-    "pl": "Między słowami"
+    "pl": "Między słowami",
+    "pt": "O Amor É um Lugar Estranho"
    },
    "year": 2003,
    "genres": [
@@ -70913,7 +72331,8 @@
     "es": "Río místico",
     "pt": "Sobre Meninos e Lobos",
     "fr": "Mystic River",
-    "ru": "Таинственная река"
+    "ru": "Таинственная река",
+    "pl": "Rzeka tajemnic"
    },
    "year": 2003,
    "genres": [
@@ -71028,7 +72447,8 @@
     "fr": "Hôtel Rwanda",
     "ru": "Отель «Руанда»",
     "de": "Hotel Ruanda",
-    "pl": "Hotel Ruanda"
+    "pl": "Hotel Ruanda",
+    "tr": "Otel Ruanda"
    },
    "year": 2004,
    "genres": [
@@ -71469,7 +72889,9 @@
    ],
    "titles": {
     "it": "Il Grinta",
-    "pl": "Prawdziwe męstwo"
+    "pl": "Prawdziwe męstwo",
+    "tr": "Cesaretin Bedeli",
+    "es": "Valor de ley"
    }
   },
   {
@@ -71628,7 +73050,9 @@
     "Ben Foster"
    ],
    "titles": {
-    "pl": "Aż do piekła"
+    "pl": "Aż do piekła",
+    "tr": "Ne Pahasına Olursa",
+    "es": "Comanchería"
    }
   },
   {
@@ -71812,7 +73236,8 @@
     "fr": "Promising Young Woman",
     "ru": "Девушка, подающая надежды",
     "it": "Una donna promettente",
-    "pl": "Obiecująca. Młoda. Kobieta."
+    "pl": "Obiecująca. Młoda. Kobieta.",
+    "tr": "Gelecek Vaat Eden Genç Kadın"
    },
    "year": 2020,
    "genres": [
@@ -72180,7 +73605,10 @@
     "Zac Efron",
     "Jeremy Allen White",
     "Harris Dickinson"
-   ]
+   ],
+   "titles": {
+    "es": "Garra de hierro"
+   }
   },
   {
    "id": "asteroid-city",
@@ -72239,7 +73667,8 @@
    "titles": {
     "en": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
     "it": "Tartarughe Ninja: Caos mutante",
-    "pl": "Wojownicze żółwie ninja: Zmutowany chaos"
+    "pl": "Wojownicze żółwie ninja: Zmutowany chaos",
+    "fr": "Ninja Turtles : Teenage Years"
    },
    "year": 2023,
    "genres": [
@@ -72399,7 +73828,8 @@
     "en": "The Naked Gun",
     "de": "Die nackte Kanone",
     "it": "Una pallottola spuntata",
-    "pl": "Naga broń"
+    "pl": "Naga broń",
+    "tr": "Çıplak Silah"
    },
    "year": 2025,
    "genres": [
@@ -72679,7 +74109,8 @@
     "fr": "Le Dernier Samouraï",
     "ru": "Последний самурай",
     "it": "L'ultimo samurai",
-    "pl": "Ostatni samuraj"
+    "pl": "Ostatni samuraj",
+    "de": "Last Samurai"
    },
    "year": 2003,
    "genres": [
@@ -72738,7 +74169,8 @@
     "ru": "Голодные игры: Баллада о змеях и певчих птицах",
     "de": "Die Tribute von Panem – The Ballad of Songbirds & Snakes",
     "it": "Hunger Games - La ballata dell'usignolo e del serpente",
-    "pl": "Igrzyska śmierci: Ballada ptaków i węży"
+    "pl": "Igrzyska śmierci: Ballada ptaków i węży",
+    "tr": "Açlık Oyunları: Şarkı Kuşları ve Yılanların Balladı"
    },
    "year": 2023,
    "genres": [
@@ -72920,7 +74352,8 @@
     "fr": "L'Accusé",
     "ru": "Невидимый гость",
     "it": "Contrattempo",
-    "pl": "Niewidzialny gość"
+    "pl": "Niewidzialny gość",
+    "de": "Der unsichtbare Gast"
    },
    "year": 2016,
    "genres": [
@@ -72977,7 +74410,8 @@
     "ru": "Вилли Вонка и шоколадная фабрика",
     "de": "Willy Wonka & die Schokoladenfabrik",
     "it": "Willy Wonka e la fabbrica di cioccolato",
-    "pl": "Willy Wonka i fabryka czekolady"
+    "pl": "Willy Wonka i fabryka czekolady",
+    "fr": "Charlie et la Chocolaterie"
    },
    "year": 1971,
    "genres": [
@@ -73843,7 +75277,8 @@
    "titles": {
     "en": "The Peanut Butter Falcon",
     "ru": "Арахисовый сокол",
-    "it": "In viaggio verso un sogno - The Peanut Butter Falcon"
+    "it": "In viaggio verso un sogno - The Peanut Butter Falcon",
+    "es": "La familia que tú eliges"
    },
    "year": 2019,
    "genres": [
@@ -74302,7 +75737,8 @@
     "pt": "Moonrise Kingdom",
     "fr": "Moonrise Kingdom",
     "ru": "Королевство полной луны",
-    "it": "Moonrise Kingdom - Una fuga d'amore"
+    "it": "Moonrise Kingdom - Una fuga d'amore",
+    "pl": "Kochankowie z Księżyca"
    },
    "year": 2012,
    "genres": [
@@ -75242,7 +76678,8 @@
     "ru": "Столетний старик, который вылез в окно и исчез",
     "de": "Der Hundertjährige, der aus dem Fenster stieg und verschwand",
     "it": "Il centenario che saltò dalla finestra e scomparve",
-    "pl": "Stulatek, który wyskoczył przez okno i zniknął"
+    "pl": "Stulatek, który wyskoczył przez okno i zniknął",
+    "fr": "Le Vieux qui ne voulait pas fêter son anniversaire"
    },
    "year": 2013,
    "genres": [
@@ -75295,7 +76732,9 @@
    "titles": {
     "de": "Die Jagd",
     "it": "Il sospetto",
-    "pl": "Polowanie"
+    "pl": "Polowanie",
+    "en": "The Hunt",
+    "fr": "La Chasse"
    },
    "year": 2012,
    "genres": [
@@ -75349,7 +76788,9 @@
     "ru": "Ещё по одной",
     "de": "Der Rausch",
     "it": "Un altro giro",
-    "pl": "Na rauszu"
+    "pl": "Na rauszu",
+    "tr": "Bir Tur Daha",
+    "fr": "Drunk"
    },
    "year": 2020,
    "genres": [
@@ -75400,7 +76841,8 @@
    "title": "Festen",
    "titles": {
     "de": "Das Fest",
-    "it": "Festen - Festa in famiglia"
+    "it": "Festen - Festa in famiglia",
+    "en": "The Celebration"
    },
    "year": 1998,
    "genres": [
@@ -75631,7 +77073,9 @@
    "titles": {
     "de": "Der Schuldige – The Guilty",
     "it": "Il colpevole - The Guilty",
-    "pl": "Winny"
+    "pl": "Winny",
+    "en": "The Guilty",
+    "fr": "The Guilty"
    },
    "year": 2018,
    "genres": [
@@ -75842,7 +77286,9 @@
    "titles": {
     "de": "Headhunters",
     "it": "Headhunters",
-    "pl": "Łowcy głów"
+    "pl": "Łowcy głów",
+    "en": "Headhunters",
+    "fr": "Headhunters"
    },
    "year": 2011,
    "genres": [
@@ -76529,7 +77975,8 @@
    "type": "series",
    "title": "Shameless",
    "titles": {
-    "ru": "Бесстыжие"
+    "ru": "Бесстыжие",
+    "pl": "Shameless – Niepokorni"
    },
    "year": 2011,
    "genres": [
@@ -76848,7 +78295,10 @@
     "Timothy Olyphant",
     "Ian McShane",
     "Molly Parker"
-   ]
+   ],
+   "titles": {
+    "ru": "Дедвуд"
+   }
   },
   {
    "id": "dahmer-monster-the-jeffrey-dahmer-story",
@@ -76915,7 +78365,8 @@
     "es": "Cómo defender a un asesino",
     "ru": "Как избежать наказания за убийство",
     "it": "Le regole del delitto perfetto",
-    "pl": "Sposób na morderstwo"
+    "pl": "Sposób na morderstwo",
+    "fr": "Murder"
    },
    "year": 2014,
    "genres": [
@@ -77164,7 +78615,10 @@
     "Amber Marshall",
     "Graham Wardle",
     "Shaun Johnston"
-   ]
+   ],
+   "titles": {
+    "de": "Heartland – Paradies für Pferde"
+   }
   },
   {
    "id": "star-trek-discovery",
@@ -77318,7 +78772,10 @@
     "violence": 2
    },
    "status": "ended",
-   "director": "Laura Ricciardi"
+   "director": "Laura Ricciardi",
+   "titles": {
+    "ru": "Создавая убийцу"
+   }
   },
   {
    "id": "wild-wild-country",
@@ -78556,7 +80013,10 @@
     "Kaley Cuoco",
     "Lake Bell",
     "Alan Tudyk"
-   ]
+   ],
+   "titles": {
+    "ru": "Харли Квинн"
+   }
   },
   {
    "id": "big-mouth",
@@ -79133,7 +80593,10 @@
    },
    "visual": true,
    "status": "ongoing",
-   "director": "Masayuki Kojima"
+   "director": "Masayuki Kojima",
+   "titles": {
+    "ru": "Созданный в Бездне"
+   }
   },
   {
    "id": "yakusoku-no-neverland",
@@ -79342,7 +80805,8 @@
     "ru": "Адский рай",
     "de": "Hell's Paradise",
     "it": "Hell's Paradise",
-    "pl": "Hell's Paradise"
+    "pl": "Hell's Paradise",
+    "fr": "Hell's Paradise"
    },
    "year": 2023,
    "genres": [
@@ -79443,7 +80907,8 @@
     "es": "Kaiju No. 8",
     "ru": "Кайдзю номер восемь",
     "it": "Kaiju No. 8",
-    "pl": "Kaiju No. 8"
+    "pl": "Kaiju No. 8",
+    "fr": "Kaiju No. 8"
    },
    "year": 2024,
    "genres": [
@@ -79628,7 +81093,10 @@
    },
    "visual": true,
    "status": "ongoing",
-   "director": "Hiroyuki Imaishi"
+   "director": "Hiroyuki Imaishi",
+   "titles": {
+    "ru": "Киберпанк: Бегущие по краю"
+   }
   },
   {
    "id": "mushoku-tensei",
@@ -79778,7 +81246,8 @@
     "es": "Fire Force",
     "ru": "Пламенная бригада пожарных",
     "de": "Fire Force",
-    "it": "Fire Force"
+    "it": "Fire Force",
+    "fr": "Fire Force"
    },
    "year": 2019,
    "genres": [
@@ -80779,7 +82248,9 @@
    "title": "Bron/Broen",
    "titles": {
     "de": "Die Brücke – Transit in den Tod",
-    "pl": "Most nad Sundem"
+    "pl": "Most nad Sundem",
+    "en": "The Bridge",
+    "ru": "Мост"
    },
    "year": 2011,
    "genres": [
@@ -80929,7 +82400,8 @@
     "Felix Sandman"
    ],
    "titles": {
-    "it": "Quicksand"
+    "it": "Quicksand",
+    "en": "Quicksand"
    }
   },
   {
@@ -80938,7 +82410,8 @@
    "title": "Borgen",
    "titles": {
     "de": "Borgen – Gefährliche Seilschaften",
-    "it": "Borgen - Il potere"
+    "it": "Borgen - Il potere",
+    "fr": "Borgen, une femme au pouvoir"
    },
    "year": 2010,
    "genres": [
@@ -80990,7 +82463,9 @@
    "type": "series",
    "title": "Forbrydelsen",
    "titles": {
-    "de": "Kommissarin Lund – Das Verbrechen"
+    "de": "Kommissarin Lund – Das Verbrechen",
+    "en": "The Killing",
+    "fr": "The Killing"
    },
    "year": 2007,
    "genres": [
@@ -81209,7 +82684,8 @@
    "titles": {
     "de": "Occupied – Die Besatzung",
     "it": "Occupied",
-    "pl": "Okupowani"
+    "pl": "Okupowani",
+    "en": "Occupied"
    },
    "year": 2015,
    "genres": [
@@ -82514,7 +83990,9 @@
    "titles": {
     "de": "Frankenstein Junior",
     "it": "Frankenstein Junior",
-    "pl": "Młody Frankenstein"
+    "pl": "Młody Frankenstein",
+    "es": "El jovencito Frankenstein",
+    "fr": "Frankenstein Junior"
    },
    "year": 1974,
    "genres": [
@@ -82615,7 +84093,8 @@
    ],
    "titles": {
     "it": "Ragazzi perduti",
-    "pl": "Straceni chłopcy"
+    "pl": "Straceni chłopcy",
+    "es": "Jóvenes ocultos"
    }
   },
   {
@@ -82667,7 +84146,8 @@
    ],
    "titles": {
     "it": "Ammazzavampiri",
-    "pl": "Postrach nocy"
+    "pl": "Postrach nocy",
+    "de": "Die rabenschwarze Nacht – Fright Night"
    }
   },
   {
@@ -82733,7 +84213,10 @@
    "titles": {
     "de": "Der Tod steht ihr gut",
     "it": "La morte ti fa bella",
-    "pl": "Śmierć jej do twarzy"
+    "pl": "Śmierć jej do twarzy",
+    "tr": "Ölüm Sana Yakışıyor",
+    "es": "La muerte os sienta tan bien",
+    "pt": "A Morte Fica-vos Tão Bem"
    },
    "year": 1992,
    "genres": [
@@ -83010,7 +84493,8 @@
    "titles": {
     "de": "Hexen hexen",
     "it": "Chi ha paura delle streghe?",
-    "pl": "Wiedźmy"
+    "pl": "Wiedźmy",
+    "es": "La maldición de las brujas"
    },
    "year": 1990,
    "genres": [
@@ -83289,7 +84773,8 @@
     "Tom Hiddleston"
    ],
    "titles": {
-    "pl": "Crimson Peak: Wzgórze krwi"
+    "pl": "Crimson Peak: Wzgórze krwi",
+    "tr": "Kızıl Tepe"
    }
   },
   {
@@ -83409,7 +84894,9 @@
    "titles": {
     "de": "Der dunkle Kristall",
     "it": "Dark Crystal",
-    "pl": "Ciemny kryształ"
+    "pl": "Ciemny kryształ",
+    "es": "Cristal oscuro",
+    "pt": "O Cristal Encantado"
    },
    "year": 1982,
    "genres": [
@@ -83458,7 +84945,10 @@
     "tr": "Bitmeyen Öykü",
     "de": "Die unendliche Geschichte",
     "it": "La storia infinita",
-    "pl": "Niekończąca się opowieść"
+    "pl": "Niekończąca się opowieść",
+    "es": "La historia interminable",
+    "pt": "A História Interminável",
+    "fr": "L'Histoire sans fin"
    },
    "year": 1984,
    "genres": [
@@ -83516,7 +85006,8 @@
     "tr": "Robinson Ailesi",
     "de": "Triff die Robinsons",
     "it": "I Robinson - Una famiglia spaziale",
-    "pl": "Rodzinka Robinsonów"
+    "pl": "Rodzinka Robinsonów",
+    "es": "Descubriendo a los Robinsons"
    },
    "year": 2007,
    "genres": [
@@ -83688,7 +85179,9 @@
     "tr": "Hazine Gezegeni",
     "de": "Der Schatzplanet",
     "it": "Il pianeta del tesoro",
-    "pl": "Planeta skarbów"
+    "pl": "Planeta skarbów",
+    "es": "El planeta del tesoro",
+    "pt": "O Planeta do Tesouro"
    },
    "year": 2002,
    "genres": [
@@ -83746,7 +85239,8 @@
     "tr": "Atlantis: Kayıp İmparatorluk",
     "de": "Atlantis – Das Geheimnis der verlorenen Stadt",
     "it": "Atlantis - L'impero perduto",
-    "pl": "Atlantyda: Zaginiony ląd"
+    "pl": "Atlantyda: Zaginiony ląd",
+    "es": "Atlantis: El imperio perdido"
    },
    "year": 2001,
    "genres": [
@@ -83970,7 +85464,9 @@
     "tr": "Denizin Şarkısı",
     "de": "Der Gesang des Meeres",
     "it": "La canzone del mare",
-    "pl": "Sekret morza"
+    "pl": "Sekret morza",
+    "es": "La canción del mar",
+    "fr": "Le Chant de la mer"
    },
    "year": 2014,
    "genres": [
@@ -84081,7 +85577,8 @@
    "titles": {
     "de": "Hugo Cabret",
     "it": "Hugo Cabret",
-    "pl": "Hugo i jego wynalazek"
+    "pl": "Hugo i jego wynalazek",
+    "es": "La invención de Hugo"
    },
    "year": 2011,
    "genres": [
@@ -84195,7 +85692,8 @@
     "tr": "Köfte Yağmuru",
     "de": "Wolkig mit Aussicht auf Fleischbällchen",
     "it": "Piovono polpette",
-    "pl": "Klopsiki i inne zjawiska pogodowe"
+    "pl": "Klopsiki i inne zjawiska pogodowe",
+    "es": "Lluvia de albóndigas"
    },
    "year": 2009,
    "genres": [
@@ -84307,7 +85805,9 @@
     "tr": "Küçük Prens",
     "de": "Der kleine Prinz",
     "it": "Il piccolo principe",
-    "pl": "Mały Książę"
+    "pl": "Mały Książę",
+    "es": "El principito",
+    "pt": "O Principezinho"
    },
    "year": 2015,
    "genres": [
@@ -84365,7 +85865,9 @@
     "tr": "Kubo ve Sihirli Telleri",
     "de": "Kubo – Der tapfere Samurai",
     "it": "Kubo e la spada magica",
-    "pl": "Kubo i dwie struny"
+    "pl": "Kubo i dwie struny",
+    "es": "Kubo y las dos cuerdas mágicas",
+    "fr": "Kubo et l'Armure magique"
    },
    "year": 2016,
    "genres": [
@@ -84420,7 +85922,9 @@
     "tr": "Tenten'in Maceraları",
     "de": "Die Abenteuer von Tim und Struppi – Das Geheimnis der Einhorn",
     "it": "Le avventure di Tintin - Il segreto dell'Unicorno",
-    "pl": "Przygody Tintina"
+    "pl": "Przygody Tintina",
+    "es": "Las aventuras de Tintín: El secreto del Unicornio",
+    "fr": "Les Aventures de Tintin : Le Secret de La Licorne"
    },
    "year": 2011,
    "genres": [
@@ -85636,7 +87140,8 @@
     "Stephen Macht"
    ],
    "titles": {
-    "it": "Scuola di mostri"
+    "it": "Scuola di mostri",
+    "de": "Monster Busters"
    }
   },
   {
@@ -85931,7 +87436,8 @@
    "status": "ended",
    "director": "D. J. MacHale",
    "titles": {
-    "it": "Hai paura del buio?"
+    "it": "Hai paura del buio?",
+    "de": "Grusel, Grauen, Gänsehaut"
    }
   },
   {
@@ -86345,7 +87851,10 @@
     "Tony Hale",
     "Kristen Schaal",
     "Mystic Inscho"
-   ]
+   ],
+   "titles": {
+    "es": "La misteriosa sociedad Benedict"
+   }
   },
   {
    "id": "a-series-of-unfortunate-events",
@@ -86355,7 +87864,9 @@
     "tr": "Talihsiz Serüvenler Dizisi",
     "de": "Eine Reihe betrüblicher Ereignisse",
     "it": "Una serie di sfortunati eventi",
-    "pl": "Seria niefortunnych zdarzeń"
+    "pl": "Seria niefortunnych zdarzeń",
+    "es": "Una serie de catastróficas desdichas",
+    "fr": "Les Désastreuses Aventures des orphelins Baudelaire"
    },
    "year": 2017,
    "genres": [
@@ -86514,7 +88025,8 @@
     "Maxwell Jenkins"
    ],
    "titles": {
-    "pl": "Zagubieni w kosmosie"
+    "pl": "Zagubieni w kosmosie",
+    "es": "Perdidos en el espacio"
    }
   },
   {
@@ -88642,7 +90154,8 @@
     "Hannah Herzsprung"
    ],
    "titles": {
-    "it": "Who Am I - Nessun sistema è sicuro"
+    "it": "Who Am I - Nessun sistema è sicuro",
+    "en": "Who Am I: No System Is Safe"
    }
   },
   {
@@ -88760,7 +90273,8 @@
    "titles": {
     "en": "Timecrimes",
     "de": "Timecrimes – Mord ist nur eine Frage der Zeit",
-    "it": "Timecrimes"
+    "it": "Timecrimes",
+    "fr": "Timecrimes"
    },
    "year": 2007,
    "genres": [
@@ -89085,7 +90599,8 @@
    "titles": {
     "fr": "Le Prisonnier",
     "de": "Nummer 6",
-    "it": "Il prigioniero"
+    "it": "Il prigioniero",
+    "es": "El prisionero"
    },
    "year": 1967,
    "genres": [
@@ -89570,7 +91085,8 @@
     "en": "Head-On",
     "es": "Contra la pared",
     "it": "La sposa turca",
-    "pl": "Głową w mur"
+    "pl": "Głową w mur",
+    "fr": "Head-On"
    },
    "year": 2004,
    "genres": [
@@ -90015,7 +91531,8 @@
    "titles": {
     "en": "Heartbreaker",
     "es": "Los seductores",
-    "it": "Il truffacuori"
+    "it": "Il truffacuori",
+    "de": "Der Auftragslover"
    },
    "year": 2010,
    "genres": [
@@ -90333,7 +91850,8 @@
     "es": "Pan y tulipanes",
     "ru": "Хлеб и тюльпаны",
     "de": "Brot und Tulpen",
-    "pl": "Chleb i tulipany"
+    "pl": "Chleb i tulipany",
+    "fr": "Pain, tulipes et comédie"
    },
    "year": 2000,
    "genres": [
@@ -90442,7 +91960,8 @@
     "pt": "Guerra Fria",
     "ru": "Холодная война",
     "de": "Cold War – Der Breitengrad der Liebe",
-    "it": "Cold War"
+    "it": "Cold War",
+    "fr": "Cold War"
    },
    "year": 2018,
    "genres": [
@@ -91656,7 +93175,8 @@
     "ru": "Красная черепаха",
     "de": "Die rote Schildkröte",
     "it": "La tartaruga rossa",
-    "pl": "Czerwony żółw"
+    "pl": "Czerwony żółw",
+    "tr": "Kırmızı Kaplumbağa"
    },
    "year": 2016,
    "genres": [
@@ -91709,7 +93229,8 @@
     "fr": "La Vie de Brian",
     "de": "Das Leben des Brian",
     "it": "Brian di Nazareth",
-    "pl": "Żywot Briana"
+    "pl": "Żywot Briana",
+    "tr": "Brian'ın Hayatı"
    },
    "year": 1979,
    "genres": [
@@ -91760,7 +93281,8 @@
     "ru": "Мужской стриптиз",
     "de": "Ganz oder gar nicht",
     "it": "Full Monty - Squattrinati organizzati",
-    "pl": "Goło i wesoło"
+    "pl": "Goło i wesoło",
+    "tr": "Ful Monti"
    },
    "year": 1997,
    "genres": [
@@ -91968,7 +93490,8 @@
    "titles": {
     "en": "They Call Me Jeeg",
     "es": "Le llamaban Jeeg Robot",
-    "pt": "Meu Nome É Jeeg Robot"
+    "pt": "Meu Nome É Jeeg Robot",
+    "fr": "On l'appelle Jeeg Robot"
    },
    "year": 2015,
    "genres": [
@@ -93040,7 +94563,8 @@
     "ru": "Крамер против Крамера",
     "de": "Kramer gegen Kramer",
     "it": "Kramer contro Kramer",
-    "pl": "Sprawa Kramerów"
+    "pl": "Sprawa Kramerów",
+    "pt": "Kramer contra Kramer"
    },
    "year": 1979,
    "genres": [
@@ -94660,7 +96184,8 @@
     "pt": "Matrix Reloaded",
     "fr": "Matrix Reloaded",
     "ru": "Матрица: Перезагрузка",
-    "pl": "Matrix Reaktywacja"
+    "pl": "Matrix Reaktywacja",
+    "de": "Matrix Reloaded"
    },
    "year": 2003,
    "genres": [
@@ -94716,7 +96241,8 @@
     "pt": "Matrix Revolutions",
     "fr": "Matrix Revolutions",
     "ru": "Матрица: Революция",
-    "pl": "Matrix Rewolucje"
+    "pl": "Matrix Rewolucje",
+    "de": "Matrix Revolutions"
    },
    "year": 2003,
    "genres": [
@@ -94772,7 +96298,8 @@
     "pt": "Matrix Resurrections",
     "fr": "Matrix Resurrections",
     "ru": "Матрица: Воскрешение",
-    "pl": "Matrix Zmartwychwstania"
+    "pl": "Matrix Zmartwychwstania",
+    "de": "Matrix Resurrections"
    },
    "year": 2021,
    "genres": [
@@ -97664,7 +99191,8 @@
     "pt": "Truque de Mestre: O 2º Ato",
     "fr": "Insaisissables 2",
     "ru": "Иллюзия обмана 2",
-    "pl": "Iluzja 2"
+    "pl": "Iluzja 2",
+    "de": "Die Unfassbaren 2 – Now You See Me"
    },
    "year": 2016,
    "genres": [
@@ -98182,7 +99710,8 @@
     "es": "Ciudadano Kane",
     "ru": "Гражданин Кейн",
     "it": "Quarto potere",
-    "pl": "Obywatel Kane"
+    "pl": "Obywatel Kane",
+    "pt": "O Mundo a Seus Pés"
    },
    "year": 1941,
    "genres": [
@@ -98413,7 +99942,8 @@
     "ru": "Выпускник",
     "de": "Die Reifeprüfung",
     "it": "Il laureato",
-    "pl": "Absolwent"
+    "pl": "Absolwent",
+    "pt": "A Primeira Noite"
    },
    "year": 1967,
    "genres": [
@@ -98521,7 +100051,8 @@
     "ru": "Афера",
     "de": "Der Clou",
     "it": "La stangata",
-    "pl": "Żądło"
+    "pl": "Żądło",
+    "pt": "A Golpada"
    },
    "year": 1973,
    "genres": [
@@ -98806,7 +100337,8 @@
     "ru": "Буч Кэссиди и Сандэнс Кид",
     "de": "Butch Cassidy und Sundance Kid",
     "it": "Butch Cassidy",
-    "pl": "Butch Cassidy i Sundance Kid"
+    "pl": "Butch Cassidy i Sundance Kid",
+    "pt": "Dois Homens e um Destino"
    },
    "year": 1969,
    "genres": [
@@ -98863,7 +100395,8 @@
     "ru": "Искатели",
     "de": "Der schwarze Falke",
     "it": "Sentieri selvaggi",
-    "pl": "Poszukiwacze"
+    "pl": "Poszukiwacze",
+    "pt": "A Desaparecida"
    },
    "year": 1956,
    "genres": [
@@ -98922,7 +100455,8 @@
     "ru": "Вся президентская рать",
     "de": "Die Unbestechlichen",
     "it": "Tutti gli uomini del presidente",
-    "pl": "Wszyscy ludzie prezydenta"
+    "pl": "Wszyscy ludzie prezydenta",
+    "tr": "Başkanın Bütün Adamları"
    },
    "year": 1976,
    "genres": [
@@ -99309,7 +100843,8 @@
     "ru": "Бешеные псы",
     "de": "Reservoir Dogs – Wilde Hunde",
     "it": "Le iene",
-    "pl": "Wściekłe psy"
+    "pl": "Wściekłe psy",
+    "pt": "Cães Danados"
    },
    "year": 1992,
    "genres": [
@@ -99736,7 +101271,8 @@
     "fr": "Dans la peau de John Malkovich",
     "ru": "Быть Джоном Малковичем",
     "it": "Essere John Malkovich",
-    "pl": "Być jak John Malkovich"
+    "pl": "Być jak John Malkovich",
+    "pt": "Queres Ser John Malkovich?"
    },
    "year": 1999,
    "genres": [
@@ -99791,7 +101327,9 @@
     "ru": "Тупой и ещё тупее",
     "de": "Dumm und Dümmer",
     "it": "Scemo & più scemo",
-    "pl": "Głupi i głupszy"
+    "pl": "Głupi i głupszy",
+    "tr": "Salak ile Avanak",
+    "pt": "Doidos à Solta"
    },
    "year": 1994,
    "genres": [
@@ -99900,7 +101438,10 @@
    "titles": {
     "ru": "Братья Блюз",
     "it": "The Blues Brothers - I fratelli Blues",
-    "pl": "Blues Brothers"
+    "pl": "Blues Brothers",
+    "es": "Granujas a todo ritmo",
+    "pt": "Os Irmãos Blues",
+    "de": "Blues Brothers"
    },
    "year": 1980,
    "genres": [
@@ -99957,7 +101498,10 @@
     "fr": "Le Flic de Beverly Hills",
     "ru": "Полицейский из Беверли-Хиллз",
     "it": "Beverly Hills Cop - Un piedipiatti a Beverly Hills",
-    "pl": "Gliniarz z Beverly Hills"
+    "pl": "Gliniarz z Beverly Hills",
+    "tr": "Beverly Hills Polisi",
+    "pt": "O Caça-Polícias",
+    "de": "Beverly Hills Cop – Ich lös’ den Fall auf jeden Fall"
    },
    "year": 1984,
    "genres": [
@@ -100135,7 +101679,8 @@
     "ru": "Кто подставил кролика Роджера",
     "de": "Falsches Spiel mit Roger Rabbit",
     "it": "Chi ha incastrato Roger Rabbit",
-    "pl": "Kto wrobił królika Rogera"
+    "pl": "Kto wrobił królika Rogera",
+    "tr": "Masum Sanık Roger Rabbit"
    },
    "year": 1988,
    "genres": [
@@ -100192,7 +101737,9 @@
     "fr": "Karaté Kid",
     "ru": "Парень-каратист",
     "it": "Karate Kid - Per vincere domani",
-    "pl": "Karate Kid"
+    "pl": "Karate Kid",
+    "pt": "Karaté Kid",
+    "de": "Karate Kid"
    },
    "year": 1984,
    "genres": [
@@ -100250,7 +101797,8 @@
     "ru": "Крутые виражи",
     "de": "Cool Runnings – Dabei sein ist alles",
     "it": "Cool Runnings - Quattro sotto zero",
-    "pl": "Reggae na lodzie"
+    "pl": "Reggae na lodzie",
+    "es": "Elegidos para el triunfo"
    },
    "year": 1993,
    "genres": [
@@ -100542,7 +102090,9 @@
     "fr": "Le Projet Blair Witch",
     "ru": "Ведьма из Блэр: Курсовая с того света",
     "it": "The Blair Witch Project - Il mistero della strega di Blair",
-    "pl": "Blair Witch Project"
+    "pl": "Blair Witch Project",
+    "tr": "Blair Cadısı",
+    "de": "Blair Witch Project"
    },
    "year": 1999,
    "genres": [
@@ -100717,7 +102267,8 @@
     "pt": "Troia",
     "fr": "Troie",
     "ru": "Троя",
-    "pl": "Troja"
+    "pl": "Troja",
+    "de": "Troja"
    },
    "year": 2004,
    "genres": [
@@ -100831,7 +102382,8 @@
    "titles": {
     "tr": "Çikolata",
     "ru": "Шоколад",
-    "pl": "Czekolada"
+    "pl": "Czekolada",
+    "de": "Chocolat – Ein kleiner Biss genügt"
    },
    "year": 2000,
    "genres": [
@@ -100887,7 +102439,8 @@
    "titles": {
     "ru": "Шарада",
     "it": "Sciarada",
-    "pl": "Szarada"
+    "pl": "Szarada",
+    "es": "Charada"
    },
    "year": 1963,
    "genres": [
@@ -101106,7 +102659,8 @@
    "title": "The Night Of",
    "titles": {
     "ru": "Однажды ночью",
-    "it": "The Night Of - Cos'è successo quella notte?"
+    "it": "The Night Of - Cos'è successo quella notte?",
+    "de": "The Night Of – Die Wahrheit einer Nacht"
    },
    "year": 2016,
    "genres": [
@@ -101160,7 +102714,8 @@
    "type": "series",
    "title": "Unbelievable",
    "titles": {
-    "ru": "Невероятное"
+    "ru": "Невероятное",
+    "es": "Creedme"
    },
    "year": 2019,
    "genres": [
@@ -101381,7 +102936,8 @@
    "title": "Lonesome Dove",
    "titles": {
     "ru": "Одинокий голубь",
-    "it": "Colomba solitaria"
+    "it": "Colomba solitaria",
+    "pl": "Na południe od Brazos"
    },
    "year": 1989,
    "genres": [
@@ -101709,7 +103265,8 @@
    "type": "series",
    "title": "Justified",
    "titles": {
-    "ru": "Правосудие"
+    "ru": "Правосудие",
+    "pl": "Justified: Bez przebaczenia"
    },
    "year": 2010,
    "genres": [
@@ -101880,7 +103437,8 @@
     "es": "Cheers",
     "fr": "Cheers",
     "ru": "Весёлая компания",
-    "pl": "Zdrowie pań"
+    "pl": "Zdrowie pań",
+    "it": "Cin cin"
    },
    "year": 1982,
    "genres": [
@@ -102331,7 +103889,8 @@
    "title": "The Fall",
    "titles": {
     "ru": "Крах",
-    "de": "The Fall – Tod in Belfast"
+    "de": "The Fall – Tod in Belfast",
+    "it": "The Fall - Caccia al serial killer"
    },
    "year": 2013,
    "genres": [
@@ -102387,7 +103946,9 @@
    "title": "Endeavour",
    "titles": {
     "ru": "Индевор",
-    "it": "Il giovane ispettore Morse"
+    "it": "Il giovane ispettore Morse",
+    "fr": "Les Enquêtes de Morse",
+    "pl": "Młody Morse"
    },
    "year": 2012,
    "genres": [
@@ -102659,7 +104220,9 @@
    "titles": {
     "es": "Life on Mars",
     "fr": "Life on Mars",
-    "ru": "Жизнь на Марсе"
+    "ru": "Жизнь на Марсе",
+    "de": "Life on Mars – Gefangen in den 70ern",
+    "pl": "Życie na Marsie"
    },
    "year": 2006,
    "genres": [
@@ -103503,7 +105066,8 @@
     "es": "Yu Yu Hakusho",
     "pt": "Yu Yu Hakusho",
     "fr": "Yu Yu Hakusho",
-    "ru": "Отчёт о буйстве духов"
+    "ru": "Отчёт о буйстве духов",
+    "it": "Yu degli spettri"
    },
    "year": 1992,
    "genres": [
@@ -103725,7 +105289,8 @@
     "ru": "Пророк",
     "de": "Ein Prophet",
     "it": "Il profeta",
-    "pl": "Prorok"
+    "pl": "Prorok",
+    "tr": "Bir Peygamber"
    },
    "year": 2009,
    "genres": [
@@ -103780,7 +105345,8 @@
     "ru": "Ржавчина и кость",
     "de": "Der Geschmack von Rost und Knochen",
     "it": "Un sapore di ruggine e ossa",
-    "pl": "Z krwi i kości"
+    "pl": "Z krwi i kości",
+    "tr": "Pas ve Kemik"
    },
    "year": 2012,
    "genres": [
@@ -103835,7 +105401,8 @@
     "ru": "Жизнь в розовом цвете",
     "de": "La Vie en Rose",
     "it": "La vie en rose",
-    "pl": "Niczego nie żałuję: Edith Piaf"
+    "pl": "Niczego nie żałuję: Edith Piaf",
+    "tr": "Kaldırım Serçesi"
    },
    "year": 2007,
    "genres": [
@@ -104499,7 +106066,8 @@
     "fr": "Le Fanfaron",
     "ru": "Обгон",
     "de": "Verliebt in scharfe Kurven",
-    "pl": "Fanfaron"
+    "pl": "Fanfaron",
+    "es": "La escapada"
    },
    "year": 1962,
    "genres": [
@@ -104555,7 +106123,8 @@
     "pt": "8½",
     "fr": "Huit et demi",
     "ru": "Восемь с половиной",
-    "pl": "Osiem i pół"
+    "pl": "Osiem i pół",
+    "de": "Achteinhalb"
    },
    "year": 1963,
    "genres": [
@@ -104823,7 +106392,8 @@
    "titles": {
     "en": "Suck Me Shakespeer",
     "ru": "Зачётный препод",
-    "it": "Fuck you, prof!"
+    "it": "Fuck you, prof!",
+    "fr": "Un prof pas comme les autres"
    },
    "year": 2013,
    "genres": [
@@ -106031,7 +107601,8 @@
     "fr": "Souvenirs de Marnie",
     "ru": "Воспоминания о Марни",
     "de": "Erinnerungen an Marnie",
-    "it": "Quando c'era Marnie"
+    "it": "Quando c'era Marnie",
+    "pl": "Marnie. Przyjaciółka ze snów"
    },
    "year": 2014,
    "genres": [
@@ -108581,7 +110152,8 @@
     "pt": "A mão de Deus",
     "fr": "La Main de Dieu",
     "ru": "Рука Бога",
-    "de": "Die Hand Gottes"
+    "de": "Die Hand Gottes",
+    "tr": "Tanrının Eli"
    },
    "year": 2021,
    "genres": [
@@ -113228,7 +114800,8 @@
     "es": "Cosmos. Una odisea en el espacio y tiempo",
     "fr": "Cosmos: Une odyssée à travers l'univers",
     "de": "Unser Kosmos: Die Reise geht weiter",
-    "it": "Cosmos - Odissea nello spazio"
+    "it": "Cosmos - Odissea nello spazio",
+    "ru": "Космос: Пространство и время"
    },
    "year": 2014,
    "genres": [
