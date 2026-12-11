@@ -1,70 +1,36 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-style="cinema" data-mode="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Moodcorn · Privacy Policy</title>
   <meta name="description" content="Moodcorn privacy policy: your name and lists stay on your phone.">
+  <link rel="icon" type="image/svg+xml" href="/logo.svg"><link rel="icon" type="image/png" href="/icon.png"><link rel="apple-touch-icon" href="/icon.png"><link rel="stylesheet" href="/assets/site.css"><script>(function(){var d=document.documentElement,s="cinema",m=null;try{s=localStorage.getItem("moodcorn-style")||"cinema";m=localStorage.getItem("moodcorn-mode")}catch(e){}if(["cinema","clean","sweet"].indexOf(s)<0)s="cinema";if(m!=="light"&&m!=="dark")m=s==="cinema"?"dark":(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");d.dataset.style=s;d.dataset.mode=m})()</script>
   <style>
-    :root {
-      --bg: #FFFCF7; --card: #FFFFFF; --butter: #FFF1BF; --blush: #FFE1E8;
-      --ink: #3B2F3A; --soft: #7D6B77; --line: #F1E2E7; --rose: #D9577A;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #1F1A20; --card: #2B2329; --butter: #4F4325; --blush: #5A3442;
-        --ink: #F8EEF1; --soft: #C9B6BF; --line: #473A43; --rose: #F7A8BC;
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0; padding: 24px 16px 48px; background: var(--bg); color: var(--ink);
-      font-family: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
-      line-height: 1.6;
-    }
-    main {
-      max-width: 720px; margin: 0 auto; background: var(--card);
-      border: 1px solid var(--line); border-radius: 24px; padding: 28px 22px;
-    }
-    header { text-align: center; margin-bottom: 8px; }
-    .corn {
-      width: 72px; height: 72px; margin: 0 auto 12px; border-radius: 50%;
-      background: var(--butter); display: grid; place-items: center; font-size: 36px;
-    }
-    h1 { margin: 0 0 4px; font-size: 1.7rem; }
-    h2 { font-size: 1.1rem; margin: 22px 0 6px; }
-    p, li { color: var(--ink); }
-    .date { color: var(--soft); margin: 0 0 16px; text-align: center; }
-    nav { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin: 16px 0 8px; }
-    nav a {
-      padding: 6px 14px; border-radius: 999px; text-decoration: none; color: var(--ink);
-      border: 1px solid var(--line); background: var(--bg); font-weight: 700;
-    }
-    nav a[aria-current="true"] { background: var(--blush); border-color: var(--rose); }
-    section { display: none; }
-    section.active { display: block; }
-    .no-js section { display: block; border-top: 1px solid var(--line); margin-top: 24px; }
-    .box { background: var(--butter); border-radius: 16px; padding: 12px 16px; margin: 12px 0; }
-    a { color: var(--rose); }
+    /* Site tasarım sistemi: renkler/yazı tipleri /assets/site.css'ten (tokens). Aşağıda yalnızca bu sayfaya özel kurallar. */
+    main.pv { max-width: 760px; margin: 0 auto; padding: 8px 16px 56px; }
+    .pv section { display: none; }
+    .pv section.active { display: block; }
+    .no-js .pv section { display: block; border-top: 1px solid var(--line); margin-top: 24px; }
+    .pv section > h2:first-child { font-size: clamp(1.7rem, 4.5vw, 2.4rem); margin: 28px 0 6px; }
+    .pv h2 { font-size: 1.2rem; margin: 30px 0 8px; }
+    .pv p, .pv li { color: var(--ink); }
+    .pv ul { padding-left: 1.2em; }
+    .pv li { margin: 4px 0; }
+    .pv .date { color: var(--soft); margin: 0 0 16px; font-size: .95rem; }
+    .pv .box { background: var(--tint); border: 1px solid var(--line); border-radius: var(--r); padding: 14px 18px; margin: 14px 0 20px; color: var(--ink); }
+    .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    html:not(.js) details.langs ul { position: static; box-shadow: none; }
   </style>
 </head>
 <body class="no-js">
-  <main>
-    <header>
-      <div class="corn" aria-hidden="true">🍿</div>
-      <h1>Moodcorn</h1>
-      <nav aria-label="Language">
-        <a href="#en" data-lang="en">English</a>
-        <a href="#de" data-lang="de">Deutsch</a>
-        <a href="#fr" data-lang="fr">Français</a>
-        <a href="#es" data-lang="es">Español</a>
-        <a href="#pt" data-lang="pt">Português</a>
-        <a href="#it" data-lang="it">Italiano</a>
-        <a href="#pl" data-lang="pl">Polski</a>
-        <a href="#tr" data-lang="tr">Türkçe</a>
-        <a href="#ru" data-lang="ru">Русский</a>
-      </nav>
-    </header>
+  <header class="top"><div class="wrap bar">
+    <a class="logo" href="/" aria-label="Moodcorn"><img src="/logo.svg" width="32" height="32" alt=""><span class="word">Mood<b>corn</b></span></a>
+    <a class="btn small" id="try" href="/app/" style="margin-left:auto">Try Moodcorn</a>
+    <details class="langs"><summary id="langBtn" aria-label="Language">EN</summary><ul><li><a href="#en" data-lang="en" hreflang="en" lang="en">English</a></li><li><a href="#de" data-lang="de" hreflang="de" lang="de">Deutsch</a></li><li><a href="#fr" data-lang="fr" hreflang="fr" lang="fr">Français</a></li><li><a href="#es" data-lang="es" hreflang="es" lang="es">Español</a></li><li><a href="#pt" data-lang="pt" hreflang="pt" lang="pt">Português</a></li><li><a href="#it" data-lang="it" hreflang="it" lang="it">Italiano</a></li><li><a href="#pl" data-lang="pl" hreflang="pl" lang="pl">Polski</a></li><li><a href="#tr" data-lang="tr" hreflang="tr" lang="tr">Türkçe</a></li><li><a href="#ru" data-lang="ru" hreflang="ru" lang="ru">Русский</a></li></ul></details>
+  </div></header>
+  <main class="pv">
+    <h1 class="vh">Moodcorn</h1>
 
     <section id="lang-tr" lang="tr">
       <h2>Gizlilik Politikası</h2>
@@ -447,7 +413,9 @@
   <script>
     (function () {
       var codes = ['en', 'de', 'fr', 'es', 'pt', 'it', 'pl', 'tr', 'ru'];
+      var labels = {"en": {"try": "Try Moodcorn", "lang": "Language"}, "de": {"try": "Moodcorn testen", "lang": "Sprache"}, "fr": {"try": "Essayer Moodcorn", "lang": "Langue"}, "es": {"try": "Probar Moodcorn", "lang": "Idioma"}, "pt": {"try": "Experimentar o Moodcorn", "lang": "Idioma"}, "it": {"try": "Prova Moodcorn", "lang": "Lingua"}, "pl": {"try": "Wypróbuj Moodcorn", "lang": "Język"}, "tr": {"try": "Moodcorn’u dene", "lang": "Dil"}, "ru": {"try": "Попробовать Moodcorn", "lang": "Язык"}};
       document.body.classList.remove('no-js');
+      document.documentElement.classList.add('js');
       function pick() {
         var hash = location.hash.replace('#', '');
         if (codes.indexOf(hash) >= 0) return hash;
@@ -463,18 +431,22 @@
       function show(code) {
         codes.forEach(function (c) {
           document.getElementById('lang-' + c).classList.toggle('active', c === code);
-          document.querySelector('nav a[data-lang="' + c + '"]')
+          document.querySelector('.langs a[data-lang="' + c + '"]')
             .setAttribute('aria-current', c === code ? 'true' : 'false');
         });
         document.documentElement.lang = code;
+        document.getElementById('langBtn').textContent = code.toUpperCase();
+        document.getElementById('langBtn').setAttribute('aria-label', labels[code].lang);
+        document.getElementById('try').textContent = labels[code].try;
       }
       show(pick());
-      document.querySelectorAll('nav a').forEach(function (link) {
+      document.querySelectorAll('.langs a').forEach(function (link) {
         link.addEventListener('click', function (event) {
           event.preventDefault();
           var code = link.getAttribute('data-lang');
           history.replaceState(null, '', '#' + code);
           show(code);
+          document.querySelector('details.langs').removeAttribute('open');
         });
       });
     })();
