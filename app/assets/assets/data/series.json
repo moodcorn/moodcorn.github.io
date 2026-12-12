@@ -1,7 +1,7 @@
 {
  "format": 1,
  "version": 1,
- "updated": "2026-11-30",
+ "updated": "2026-12-11",
  "items": [
   {
    "id": "harry-potter",
@@ -43,7 +43,8 @@
    "members": [
     "lotr-fellowship",
     "lotr-the-two-towers",
-    "lotr-return-of-the-king"
+    "lotr-return-of-the-king",
+    "the-lord-of-the-rings-the-war-of-the-rohirrim"
    ],
    "related": [
     "the-hobbit"
@@ -95,7 +96,8 @@
     "rogue-one-a-star-wars-story",
     "star-wars-the-last-jedi",
     "solo-a-star-wars-story",
-    "star-wars-the-rise-of-skywalker"
+    "star-wars-the-rise-of-skywalker",
+    "the-mandalorian-and-grogu"
    ]
   },
   {
@@ -340,9 +342,15 @@
     "pl": "X-Men (2011–2019)"
    },
    "members": [
+    "x-men-2000",
+    "x2",
+    "x-men-the-last-stand",
+    "x-men-origins-wolverine",
     "x-men-first-class",
+    "the-wolverine",
     "x-men-days",
     "x-men-apocalypse",
+    "logan",
     "x-men-dark-phoenix"
    ],
    "related": [
@@ -529,6 +537,7 @@
     "fast-and-furious-6",
     "furious-7",
     "the-fate-of-the-furious",
+    "hobbs-and-shaw",
     "f9",
     "fast-x"
    ]
@@ -598,7 +607,8 @@
     "the-hunger-games-catching-fire",
     "hunger-games-mockingjay-part-1",
     "hunger-games-mockingjay-part-2",
-    "hunger-games-the-ballad-of"
+    "hunger-games-the-ballad-of",
+    "the-hunger-games-sunrise-on-the-reaping"
    ]
   },
   {
@@ -640,7 +650,8 @@
     "minions",
     "despicable-me-3",
     "minions-the-rise-of-gru",
-    "despicable-me-4"
+    "despicable-me-4",
+    "minions-and-monsters"
    ]
   },
   {
@@ -678,8 +689,13 @@
    },
    "members": [
     "the-conjuring",
+    "annabelle",
     "the-conjuring-2",
+    "annabelle-creation",
+    "the-nun",
+    "annabelle-comes-home",
     "the-conjuring-the-devil-made-me-do-it",
+    "the-nun-ii",
     "the-conjuring-last-rites"
    ]
   },
@@ -779,7 +795,8 @@
     "john-wick",
     "john-wick-chapter-2",
     "john-wick-chapter-3",
-    "john-wick-chapter-4"
+    "john-wick-chapter-4",
+    "ballerina-2025"
    ]
   },
   {
@@ -864,6 +881,7 @@
    "members": [
     "ghostbusters",
     "ghostbusters-ii",
+    "ghostbusters-2016",
     "ghostbusters-afterlife",
     "ghostbusters-frozen-empire"
    ]
@@ -985,7 +1003,8 @@
     "ice-age-the-meltdown",
     "ice-age-dawn-of-the-dinosaurs",
     "ice-age-continental-drift",
-    "ice-age-collision-course"
+    "ice-age-collision-course",
+    "ice-age-the-adventures-of-buck-wild"
    ]
   },
   {
@@ -1041,7 +1060,10 @@
     "transformers-revenge-of-the-fallen",
     "transformers-dark-of-the-moon",
     "transformers-age-of-extinction",
-    "transformers-the-last-knight"
+    "transformers-the-last-knight",
+    "bumblebee",
+    "transformers-rise-of-the-beasts",
+    "transformers-one"
    ]
   },
   {
@@ -1352,7 +1374,8 @@
    "members": [
     "oceans-eleven",
     "ocean-s-twelve",
-    "ocean-s-thirteen"
+    "ocean-s-thirteen",
+    "oceans-8"
    ]
   },
   {
@@ -1444,7 +1467,10 @@
    },
    "members": [
     "home-alone",
-    "home-alone-2"
+    "home-alone-2",
+    "home-alone-3",
+    "home-alone-4",
+    "home-sweet-home-alone"
    ]
   },
   {
@@ -1568,6 +1594,270 @@
    "members": [
     "wallace-and-gromit-were-rabbit",
     "wallace-and-gromit-vengeance-most-fowl"
+   ]
+  },
+  {
+   "id": "men-in-black",
+   "names": {
+    "tr": "Siyah Giyen Adamlar",
+    "en": "Men in Black",
+    "es": "Hombres de negro",
+    "pt": "Homens de Negro",
+    "fr": "Men in Black",
+    "ru": "Люди в чёрном",
+    "de": "Men in Black",
+    "it": "Men in Black",
+    "pl": "Faceci w czerni"
+   },
+   "members": [
+    "men-in-black",
+    "men-in-black-ii",
+    "men-in-black-3"
+   ]
+  },
+  {
+   "id": "the-mummy",
+   "names": {
+    "tr": "Mumya",
+    "en": "The Mummy",
+    "es": "La momia",
+    "pt": "A Múmia",
+    "fr": "La Momie",
+    "ru": "Мумия",
+    "de": "Die Mumie",
+    "it": "La mummia",
+    "pl": "Mumia"
+   },
+   "members": [
+    "the-mummy-1999",
+    "the-mummy-returns",
+    "the-mummy-tomb-of-the-dragon-emperor"
+   ]
+  },
+  {
+   "id": "die-hard",
+   "names": {
+    "tr": "Zor Ölüm",
+    "en": "Die Hard",
+    "es": "La jungla de cristal",
+    "pt": "Die Hard",
+    "fr": "Die Hard",
+    "ru": "Крепкий орешек",
+    "de": "Stirb langsam",
+    "it": "Die Hard",
+    "pl": "Szklana pułapka"
+   },
+   "members": [
+    "die-hard",
+    "die-hard-2",
+    "die-hard-with-a-vengeance",
+    "live-free-or-die-hard"
+   ]
+  },
+  {
+   "id": "narnia",
+   "names": {
+    "tr": "Narnia Günlükleri",
+    "en": "The Chronicles of Narnia",
+    "es": "Las crónicas de Narnia",
+    "pt": "As Crónicas de Nárnia",
+    "fr": "Le Monde de Narnia",
+    "ru": "Хроники Нарнии",
+    "de": "Die Chroniken von Narnia",
+    "it": "Le cronache di Narnia",
+    "pl": "Opowieści z Narnii"
+   },
+   "members": [
+    "the-chronicles-of-narnia",
+    "the-chronicles-of-narnia-prince-caspian",
+    "the-chronicles-of-narnia-voyage-of-the-dawn-treader"
+   ]
+  },
+  {
+   "id": "madagascar",
+   "names": {
+    "tr": "Madagaskar",
+    "en": "Madagascar",
+    "es": "Madagascar",
+    "pt": "Madagáscar",
+    "fr": "Madagascar",
+    "ru": "Мадагаскар",
+    "de": "Madagascar",
+    "it": "Madagascar",
+    "pl": "Madagaskar"
+   },
+   "members": [
+    "madagascar",
+    "madagascar-escape-2-africa",
+    "madagascar-3"
+   ]
+  },
+  {
+   "id": "hotel-transylvania",
+   "names": {
+    "tr": "Otel Transilvanya",
+    "en": "Hotel Transylvania",
+    "es": "Hotel Transilvania",
+    "pt": "Hotel Transilvânia",
+    "fr": "Hôtel Transylvanie",
+    "ru": "Монстры на каникулах",
+    "de": "Hotel Transsilvanien",
+    "it": "Hotel Transylvania",
+    "pl": "Hotel Transylwania"
+   },
+   "members": [
+    "hotel-transylvania",
+    "hotel-transylvania-2",
+    "hotel-transylvania-3"
+   ]
+  },
+  {
+   "id": "the-hangover",
+   "names": {
+    "tr": "Felekten Bir Gece",
+    "en": "The Hangover",
+    "es": "Resacón en Las Vegas",
+    "pt": "A Ressaca",
+    "fr": "Very Bad Trip",
+    "ru": "Мальчишник в Вегасе",
+    "de": "Hangover",
+    "it": "Una notte da leoni",
+    "pl": "Kac Vegas"
+   },
+   "members": [
+    "the-hangover",
+    "the-hangover-part-ii",
+    "the-hangover-part-iii"
+   ]
+  },
+  {
+   "id": "cars",
+   "names": {
+    "tr": "Arabalar",
+    "en": "Cars",
+    "es": "Cars",
+    "pt": "Carros",
+    "fr": "Cars",
+    "ru": "Тачки",
+    "de": "Cars",
+    "it": "Cars",
+    "pl": "Auta"
+   },
+   "members": [
+    "cars",
+    "cars-2",
+    "cars-3"
+   ]
+  },
+  {
+   "id": "night-at-the-museum",
+   "names": {
+    "tr": "Müzede Bir Gece",
+    "en": "Night at the Museum",
+    "es": "Noche en el museo",
+    "pt": "À Noite no Museu",
+    "fr": "La Nuit au musée",
+    "ru": "Ночь в музее",
+    "de": "Nachts im Museum",
+    "it": "Una notte al museo",
+    "pl": "Noc w muzeum"
+   },
+   "members": [
+    "night-at-the-museum",
+    "night-at-the-museum-battle-of-the-smithsonian"
+   ]
+  },
+  {
+   "id": "venom",
+   "names": {
+    "tr": "Venom",
+    "en": "Venom",
+    "es": "Venom",
+    "pt": "Venom",
+    "fr": "Venom",
+    "ru": "Веном",
+    "de": "Venom",
+    "it": "Venom",
+    "pl": "Venom"
+   },
+   "members": [
+    "venom",
+    "venom-let-there-be-carnage",
+    "venom-the-last-dance"
+   ]
+  },
+  {
+   "id": "ant-man",
+   "names": {
+    "tr": "Ant-Man",
+    "en": "Ant-Man",
+    "es": "Ant-Man",
+    "pt": "Homem-Formiga",
+    "fr": "Ant-Man",
+    "ru": "Человек-муравей",
+    "de": "Ant-Man",
+    "it": "Ant-Man",
+    "pl": "Ant-Man"
+   },
+   "members": [
+    "ant-man",
+    "ant-man-and-the-wasp",
+    "ant-man-and-the-wasp-quantumania"
+   ]
+  },
+  {
+   "id": "fantastic-beasts",
+   "names": {
+    "tr": "Fantastik Canavarlar",
+    "en": "Fantastic Beasts",
+    "es": "Animales fantásticos",
+    "pt": "Monstros Fantásticos",
+    "fr": "Les Animaux fantastiques",
+    "ru": "Фантастические твари",
+    "de": "Phantastische Tierwesen",
+    "it": "Animali fantastici",
+    "pl": "Fantastyczne zwierzęta"
+   },
+   "members": [
+    "fantastic-beasts",
+    "fantastic-beasts-the-crimes-of-grindelwald",
+    "fantastic-beasts-the-secrets-of-dumbledore"
+   ]
+  },
+  {
+   "id": "amazing-spider-man",
+   "names": {
+    "tr": "İnanılmaz Örümcek-Adam",
+    "en": "The Amazing Spider-Man",
+    "es": "The Amazing Spider-Man",
+    "pt": "O Fantástico Homem-Aranha",
+    "fr": "The Amazing Spider-Man",
+    "ru": "Новый Человек-паук",
+    "de": "The Amazing Spider-Man",
+    "it": "The Amazing Spider-Man",
+    "pl": "Niesamowity Spider-Man"
+   },
+   "members": [
+    "amazing-spider-man",
+    "the-amazing-spider-man-2"
+   ]
+  },
+  {
+   "id": "puss-in-boots",
+   "names": {
+    "tr": "Çizmeli Kedi",
+    "en": "Puss in Boots",
+    "es": "El Gato con Botas",
+    "pt": "O Gato das Botas",
+    "fr": "Le Chat Potté",
+    "ru": "Кот в сапогах",
+    "de": "Der gestiefelte Kater",
+    "it": "Il gatto con gli stivali",
+    "pl": "Kot w butach"
+   },
+   "members": [
+    "puss-in-boots-2011",
+    "puss-in-boots-the-last-wish"
    ]
   }
  ]
