@@ -4,10 +4,9 @@
   "start_url": ".",
   "scope": ".",
   "display": "standalone",
-  "background_color": "#FFFCF7",
-  "theme_color": "#FFFCF7",
+  "background_color": "#16121A",
+  "theme_color": "#16121A",
   "description": "Tell Mısır how you feel and get the movie or series that fits.",
-  "orientation": "portrait-primary",
   "prefer_related_applications": false,
   "icons": [
     {

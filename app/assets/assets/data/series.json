@@ -1,7 +1,7 @@
 {
  "format": 1,
  "version": 1,
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "items": [
   {
    "id": "harry-potter",
@@ -253,7 +253,10 @@
     "es": "Spider-Verse",
     "pt": "Aranhaverso",
     "fr": "Spider-Verse",
-    "ru": "Через вселенные"
+    "ru": "Через вселенные",
+    "de": "Spider-Verse",
+    "it": "Spider-Verse",
+    "pl": "Spider-Verse"
    },
    "members": [
     "into-the-spider-verse",
@@ -387,7 +390,10 @@
     "es": "Trilogía de El caballero oscuro",
     "pt": "Trilogia O Cavaleiro das Trevas",
     "fr": "La trilogie The Dark Knight",
-    "ru": "Трилогия «Тёмный рыцарь»"
+    "ru": "Трилогия «Тёмный рыцарь»",
+    "de": "Die Dark-Knight-Trilogie",
+    "it": "Trilogia del Cavaliere Oscuro",
+    "pl": "Trylogia Mroczny Rycerz"
    },
    "members": [
     "batman-begins",
@@ -685,7 +691,8 @@
     "fr": "Conjuring",
     "ru": "Заклятие",
     "it": "The Conjuring",
-    "pl": "Obecność"
+    "pl": "Obecność",
+    "de": "Conjuring"
    },
    "members": [
     "the-conjuring",
@@ -1034,7 +1041,10 @@
     "es": "Trilogía Antes del amanecer",
     "pt": "Trilogia Antes do Amanhecer",
     "fr": "La trilogie Before",
-    "ru": "Трилогия «Перед рассветом»"
+    "ru": "Трилогия «Перед рассветом»",
+    "de": "Before-Trilogie",
+    "it": "Trilogia di Before Sunrise",
+    "pl": "Trylogia Przed wschodem słońca"
    },
    "members": [
     "before-sunrise",
@@ -1571,7 +1581,9 @@
     "es": "Los tipos malos",
     "pt": "Os Caras Malvados",
     "fr": "Les Bad Guys",
-    "ru": "Плохие парни"
+    "ru": "Плохие парни",
+    "de": "Die Bad Guys",
+    "it": "Bad Guys"
    },
    "members": [
     "the-bad-guys",
@@ -1858,6 +1870,115 @@
    "members": [
     "puss-in-boots-2011",
     "puss-in-boots-the-last-wish"
+   ]
+  },
+  {
+   "id": "gora",
+   "names": {
+    "tr": "G.O.R.A.",
+    "en": "G.O.R.A.",
+    "es": "G.O.R.A.",
+    "pt": "G.O.R.A.",
+    "fr": "G.O.R.A.",
+    "ru": "G.O.R.A.",
+    "de": "G.O.R.A.",
+    "it": "G.O.R.A.",
+    "pl": "G.O.R.A."
+   },
+   "members": [
+    "gora",
+    "a-r-o-g",
+    "arif-v-216"
+   ]
+  },
+  {
+   "id": "vizontele",
+   "names": {
+    "tr": "Vizontele",
+    "en": "Vizontele",
+    "es": "Vizontele",
+    "pt": "Vizontele",
+    "fr": "Vizontele",
+    "ru": "Визонтеле",
+    "de": "Vizontele",
+    "it": "Vizontele",
+    "pl": "Vizontele"
+   },
+   "members": [
+    "vizontele",
+    "vizontele-tuuba"
+   ]
+  },
+  {
+   "id": "benvenuti-al-sud",
+   "names": {
+    "tr": "Benvenuti al Sud",
+    "en": "Welcome to the South",
+    "es": "Bienvenidos al sur",
+    "pt": "Bem-Vindo ao Sul",
+    "fr": "Bienvenue dans le sud",
+    "ru": "Добро пожаловать на Юг",
+    "de": "Willkommen im Süden",
+    "it": "Benvenuti al Sud",
+    "pl": "Witaj na południu"
+   },
+   "members": [
+    "benvenuti-al-sud",
+    "benvenuti-al-nord"
+   ]
+  },
+  {
+   "id": "nobody",
+   "names": {
+    "tr": "Önemsiz Biri",
+    "en": "Nobody",
+    "es": "Nadie",
+    "pt": "Ninguém",
+    "fr": "Nobody",
+    "ru": "Никто",
+    "de": "Nobody",
+    "it": "Io sono nessuno",
+    "pl": "Nikt"
+   },
+   "members": [
+    "nobody-2021",
+    "nobody-2"
+   ]
+  },
+  {
+   "id": "smile",
+   "names": {
+    "tr": "Gülümse",
+    "en": "Smile",
+    "es": "Smile",
+    "pt": "Sorri",
+    "fr": "Smile",
+    "ru": "Улыбка",
+    "de": "Smile",
+    "it": "Smile",
+    "pl": "Uśmiechnij się"
+   },
+   "members": [
+    "smile",
+    "smile-2"
+   ]
+  },
+  {
+   "id": "m3gan",
+   "names": {
+    "tr": "M3GAN",
+    "en": "M3GAN",
+    "es": "M3GAN",
+    "pt": "M3GAN",
+    "fr": "M3GAN",
+    "ru": "M3GAN",
+    "de": "M3GAN",
+    "it": "M3GAN",
+    "pl": "M3GAN"
+   },
+   "members": [
+    "m3gan",
+    "m3gan-2-0"
    ]
   }
  ]

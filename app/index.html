@@ -7,9 +7,8 @@
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="description" content="Tell Mısır how you feel and get the movie or series that fits. Free, no account.">
-  <!-- Açılış rengiyle aynı: açık #FFFCF7, koyu #1F1A20 (aşağıdaki #splash). manifest.json da #FFFCF7. -->
-  <meta name="theme-color" content="#FFFCF7" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#1F1A20" media="(prefers-color-scheme: dark)">
+  <!-- Açılış rengi her zaman logonun gece rengi #16121A (aşağıdaki #splash; manifest.json da aynı). -->
+  <meta name="theme-color" content="#16121A">
   <link rel="canonical" href="https://moodcorn.app/app/">
   <!-- Paylaşım önizlemesi (WhatsApp, X, Facebook…). Görsel sitedeki simge: github_site/icon.png. -->
   <meta property="og:type" content="website">
@@ -28,31 +27,26 @@
   <link rel="manifest" href="manifest.json">
   <title>Moodcorn</title>
   <style>
-    html, body { margin: 0; height: 100%; background: #FFFCF7; }
+    html, body { margin: 0; height: 100%; background: #16121A; }
     #splash {
       position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center;
-      justify-content: center; gap: 14px; background: #FFFCF7; color: #3B2F3A;
+      justify-content: center; gap: 14px; background: #16121A; color: #F8EEF1;
       font: 800 22px/1.2 "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
       transition: opacity .3s;
     }
     #splash svg { animation: bob 1.6s ease-in-out infinite; }
-    #splash b { color: #E8A93A; }
+    #splash b { color: #FFD86B; }
     @keyframes bob { 0%, 100% { transform: translateY(0) rotate(-3deg); } 50% { transform: translateY(-10px) rotate(3deg); } }
-    @media (prefers-color-scheme: dark) {
-      html, body, #splash { background: #1F1A20; color: #F8EEF1; }
-      #splash b { color: #FFD86B; }
-    }
     @media (prefers-reduced-motion: reduce) { #splash svg { animation: none; } }
     /* Yükleme takılırsa Mısır'ın altında çıkan not (aşağıdaki betik doldurur). */
     #load-note { display: none; max-width: 320px; padding: 0 20px; text-align: center; font: 600 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
     #load-note.show { display: block; }
     #load-note h1 { margin: 6px 0 6px; font-size: 18px; font-weight: 800; }
     #load-note p { margin: 0 0 12px; opacity: .85; }
-    #load-note button { font: 800 16px system-ui, -apple-system, "Segoe UI", sans-serif; border: 0; border-radius: 999px; padding: 11px 26px; background: #3B2F3A; color: #FFFCF7; cursor: pointer; }
+    #load-note button { font: 800 16px system-ui, -apple-system, "Segoe UI", sans-serif; border: 0; border-radius: 999px; padding: 11px 26px; background: #FFD86B; color: #16121A; cursor: pointer; }
     #load-note small { display: block; margin-top: 14px; font-size: 13px; opacity: .75; }
     #load-note a { color: inherit; }
     #splash.stuck svg { animation: none; }
-    @media (prefers-color-scheme: dark) { #load-note button { background: #FFD86B; color: #1F1A20; } }
   </style>
 </head>
 <body>
@@ -69,6 +63,8 @@
         <p lang="fr">Moodcorn a besoin de JavaScript. Active-le puis recharge la page.</p>
         <p lang="ru">Для Moodcorn нужен JavaScript. Включи его и обнови страницу.</p>
         <p lang="de">Moodcorn braucht JavaScript. Bitte schalte es ein und lade die Seite neu.</p>
+        <p lang="it">Moodcorn ha bisogno di JavaScript. Attivalo e ricarica la pagina.</p>
+        <p lang="pl">Moodcorn wymaga JavaScriptu. Włącz go i odśwież stronę.</p>
       </div>
     </noscript>
     <div id="load-note" role="alert"></div>
@@ -89,7 +85,10 @@
         es: { slowT: 'Está tardando un poco más…', slowB: 'Si tu conexión es lenta, espera un poco más. Si no pasa nada, recarga la página.',
               failT: 'Moodcorn no pudo abrirse en este navegador', failB: 'Actualiza tu navegador (en iPhone y iPad, actualiza iOS) y vuelve a intentarlo. Si el Modo de aislamiento está activado, puedes desactivarlo para este sitio en Safari: menú aA → Configuración del sitio web.',
               btn: 'Recargar', mail: '¿Sigue sin funcionar? Escríbenos:' },
-        pt: { slowT: 'Está demorando um pouco mais…', slowB: 'Se a sua conexão estiver lenta, espere mais um pouco. Se nada acontecer, recarregue a página.',
+        pt: { slowT: 'Está a demorar um pouco mais…', slowB: 'Se a tua ligação estiver lenta, espera mais um pouco. Se nada acontecer, recarrega a página.',
+              failT: 'O Moodcorn não abriu neste navegador', failB: 'Atualiza o navegador (no iPhone e no iPad, atualiza o iOS) e tenta de novo. Se o Modo de Isolamento estiver ativado, podes desativá-lo para este site no Safari: menu aA → Definições do Site.',
+              btn: 'Recarregar', mail: 'Continua sem funcionar? Escreve-nos:' },
+        'pt-BR': { slowT: 'Está demorando um pouco mais…', slowB: 'Se a sua conexão estiver lenta, espere mais um pouco. Se nada acontecer, recarregue a página.',
               failT: 'O Moodcorn não abriu neste navegador', failB: 'Atualize o navegador (no iPhone e no iPad, atualize o iOS) e tente de novo. Se o Modo de Isolamento estiver ativado, você pode desativá-lo para este site no Safari: menu aA → Ajustes do Site.',
               btn: 'Recarregar', mail: 'Ainda não funcionou? Escreva para nós:' },
         fr: { slowT: 'Ça prend un peu plus de temps…', slowB: 'Si ta connexion est lente, attends encore un peu. Sinon, recharge la page.',
@@ -100,7 +99,13 @@
               btn: 'Обновить', mail: 'Всё ещё не работает? Напиши нам:' },
         de: { slowT: 'Dauert etwas länger…', slowB: 'Wenn deine Verbindung langsam ist, warte noch kurz. Passiert nichts, lade die Seite neu.',
               failT: 'Moodcorn konnte in diesem Browser nicht starten', failB: 'Aktualisiere deinen Browser (auf iPhone und iPad iOS) und versuch es nochmal. Ist der Blockierungsmodus an, kannst du ihn in Safari für diese Seite ausschalten: Menü aA → Websiteeinstellungen.',
-              btn: 'Neu laden', mail: 'Klappt es immer noch nicht? Schreib uns:' }
+              btn: 'Neu laden', mail: 'Klappt es immer noch nicht? Schreib uns:' },
+        it: { slowT: 'Ci vuole un po’ più del solito…', slowB: 'Se la connessione è lenta, aspetta ancora un po’. Se non succede nulla, ricarica la pagina.',
+              failT: 'Moodcorn non si è aperto in questo browser', failB: 'Aggiorna il browser (su iPhone e iPad, aggiorna iOS) e riprova. Se la Modalità di isolamento è attiva, puoi disattivarla per questo sito in Safari: menu aA → Impostazioni sito web.',
+              btn: 'Ricarica', mail: 'Ancora non funziona? Scrivici:' },
+        pl: { slowT: 'To trwa trochę dłużej…', slowB: 'Jeśli masz wolne połączenie, poczekaj jeszcze chwilę. Jeśli nic się nie dzieje, odśwież stronę.',
+              failT: 'Moodcorn nie otworzył się w tej przeglądarce', failB: 'Zaktualizuj przeglądarkę (na iPhonie i iPadzie zaktualizuj iOS) i spróbuj ponownie. Jeśli włączony jest tryb blokady, możesz wyłączyć go dla tej strony w Safari: menu aA → Ustawienia strony internetowej.',
+              btn: 'Odśwież', mail: 'Nadal nie działa? Napisz do nas:' }
       };
       function savedLang() {
         try {
@@ -116,7 +121,10 @@
         var c = [savedLang()], nl = navigator.languages || [navigator.language || ''];
         for (var i = 0; i < nl.length; i++) c.push(nl[i]);
         for (var j = 0; j < c.length; j++) {
-          var k = String(c[j] || '').slice(0, 2).toLowerCase();
+          var full = String(c[j] || '').replace('_', '-');
+          if (/^pt-br/i.test(full)) { document.documentElement.lang = 'pt-BR'; return T['pt-BR']; }
+          var k = full.slice(0, 2).toLowerCase();
+          if (k === 'pt' && /^pt-br/i.test(String(nl[0] || '').replace('_', '-'))) { document.documentElement.lang = 'pt-BR'; return T['pt-BR']; }
           if (T[k]) { document.documentElement.lang = k; return T[k]; }
         }
         return T.en;
