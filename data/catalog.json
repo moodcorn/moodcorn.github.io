@@ -1,5 +1,5 @@
 {
- "version": 22,
+ "version": 23,
  "updated": "2026-12-12",
  "items": [
   {
@@ -271,7 +271,8 @@
    "topics": [
     "friendship",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "illness"
    ],
    "levels": {
     "dark": 2,
@@ -383,7 +384,8 @@
     "time_travel",
     "happy_ending",
     "small_town",
-    "winter_snow"
+    "winter_snow",
+    "time_loop"
    ],
    "levels": {
     "dark": 2,
@@ -1304,7 +1306,8 @@
    "topics": [
     "time_travel",
     "happy_ending",
-    "wedding"
+    "wedding",
+    "time_loop"
    ],
    "levels": {
     "dark": 2,
@@ -1823,7 +1826,8 @@
     "animals",
     "happy_ending",
     "found_family",
-    "older_lead"
+    "older_lead",
+    "grief_loss"
    ],
    "levels": {
     "dark": 2,
@@ -1937,7 +1941,8 @@
     "family_ties",
     "art",
     "happy_ending",
-    "kid_lead"
+    "kid_lead",
+    "grief_loss"
    ],
    "levels": {
     "dark": 2,
@@ -3223,7 +3228,8 @@
    "topics": [
     "friendship",
     "happy_ending",
-    "friends_to_lovers"
+    "friends_to_lovers",
+    "enemies_to_lovers"
    ],
    "levels": {
     "dark": 1,
@@ -3758,7 +3764,8 @@
    "topics": [
     "family_ties",
     "happy_ending",
-    "based_on_book"
+    "based_on_book",
+    "underdog"
    ],
    "levels": {
     "dark": 3,
@@ -5056,7 +5063,8 @@
    "scale": "mid",
    "topics": [
     "revenge",
-    "mafia"
+    "mafia",
+    "martial_arts"
    ],
    "levels": {
     "dark": 4,
@@ -5453,7 +5461,8 @@
     "time_travel",
     "aliens",
     "based_on_book",
-    "military"
+    "military",
+    "time_loop"
    ],
    "levels": {
     "dark": 3,
@@ -5815,7 +5824,8 @@
     "twist_ending",
     "based_on_book",
     "disaster",
-    "loneliness"
+    "loneliness",
+    "desert_island"
    ],
    "levels": {
     "dark": 3,
@@ -6168,7 +6178,8 @@
    },
    "topics": [
     "twist_ending",
-    "based_on_book"
+    "based_on_book",
+    "female_lead"
    ],
    "levels": {
     "dark": 5,
@@ -7042,7 +7053,8 @@
    "topics": [
     "art",
     "twist_ending",
-    "based_on_book"
+    "based_on_book",
+    "magic"
    ],
    "levels": {
     "dark": 4,
@@ -7154,7 +7166,8 @@
    "scale": "indie",
    "topics": [
     "sports",
-    "underdog"
+    "underdog",
+    "boxing"
    ],
    "levels": {
     "dark": 2,
@@ -8611,7 +8624,8 @@
     "friendship",
     "happy_ending",
     "found_family",
-    "underdog"
+    "underdog",
+    "soccer"
    ],
    "levels": {
     "dark": 1,
@@ -10154,7 +10168,8 @@
     "based_on_book",
     "enemies_to_lovers",
     "fake_dating",
-    "friends_to_lovers"
+    "friends_to_lovers",
+    "royalty"
    ],
    "levels": {
     "dark": 1,
@@ -12145,7 +12160,8 @@
    "scale": "mid",
    "topics": [
     "survival",
-    "disaster"
+    "disaster",
+    "desert_island"
    ],
    "levels": {
     "dark": 3,
@@ -14213,7 +14229,8 @@
    "scale": "mid",
    "topics": [
     "time_travel",
-    "female_lead"
+    "female_lead",
+    "time_loop"
    ],
    "levels": {
     "dark": 3,
@@ -16171,7 +16188,8 @@
     "sea",
     "happy_ending",
     "summer",
-    "kid_lead"
+    "kid_lead",
+    "mermaids"
    ],
    "levels": {
     "dark": 1,
@@ -16236,7 +16254,8 @@
     "happy_ending",
     "based_on_book",
     "female_lead",
-    "found_family"
+    "found_family",
+    "desert_island"
    ],
    "levels": {
     "dark": 2,
@@ -17348,7 +17367,9 @@
     "school",
     "grief_loss",
     "winter_snow",
-    "found_family"
+    "found_family",
+    "loneliness",
+    "dark_academia"
    ],
    "levels": {
     "dark": 2,
@@ -18984,7 +19005,8 @@
    "topics": [
     "time_travel",
     "twist_ending",
-    "military"
+    "military",
+    "time_loop"
    ],
    "levels": {
     "dark": 2,
@@ -19095,7 +19117,9 @@
     "heist",
     "art",
     "happy_ending",
-    "twist_ending"
+    "twist_ending",
+    "magic",
+    "con_artists"
    ],
    "levels": {
     "dark": 1,
@@ -21352,7 +21376,8 @@
     "time_travel",
     "happy_ending",
     "based_on_book",
-    "kid_lead"
+    "kid_lead",
+    "dark_academia"
    ],
    "levels": {
     "dark": 3,
@@ -22267,7 +22292,8 @@
     "courtroom",
     "happy_ending",
     "based_on_book",
-    "female_lead"
+    "female_lead",
+    "breakup"
    ],
    "levels": {
     "dark": 1,
@@ -22428,7 +22454,8 @@
    "topics": [
     "school",
     "friendship",
-    "single_location"
+    "single_location",
+    "coming_of_age"
    ],
    "levels": {
     "dark": 2,
@@ -22485,7 +22512,8 @@
     "survival",
     "sea",
     "disaster",
-    "loneliness"
+    "loneliness",
+    "desert_island"
    ],
    "levels": {
     "dark": 3,
@@ -22986,7 +23014,8 @@
    "topics": [
     "sports",
     "based_on_book",
-    "underdog"
+    "underdog",
+    "boxing"
    ],
    "levels": {
     "dark": 5,
@@ -23837,7 +23866,8 @@
    "scale": "mid",
    "topics": [
     "magic",
-    "ghosts"
+    "ghosts",
+    "werewolves"
    ],
    "levels": {
     "dark": 5,
@@ -29785,7 +29815,8 @@
    "scale": "mid",
    "topics": [
     "sports",
-    "family_ties"
+    "family_ties",
+    "soccer"
    ],
    "levels": {
     "dark": 1,
@@ -33124,7 +33155,8 @@
     "happy_ending",
     "based_on_book",
     "workplace",
-    "female_lead"
+    "female_lead",
+    "breakup"
    ],
    "levels": {
     "dark": 1,
@@ -33249,7 +33281,8 @@
     "magic",
     "based_on_book",
     "vampires",
-    "female_lead"
+    "female_lead",
+    "werewolves"
    ],
    "levels": {
     "dark": 3,
@@ -34824,7 +34857,8 @@
     "friendship",
     "happy_ending",
     "small_town",
-    "kid_lead"
+    "kid_lead",
+    "mermaids"
    ],
    "levels": {
     "dark": 1,
@@ -46069,7 +46103,8 @@
     "coming_of_age",
     "animals",
     "grief_loss",
-    "female_lead"
+    "female_lead",
+    "werewolves"
    ],
    "levels": {
     "dark": 2,
@@ -47575,7 +47610,8 @@
     "time_travel",
     "school",
     "happy_ending",
-    "female_lead"
+    "female_lead",
+    "time_loop"
    ],
    "levels": {
     "dark": 2,
@@ -48372,7 +48408,8 @@
    "topics": [
     "school",
     "happy_ending",
-    "dance"
+    "dance",
+    "summer"
    ],
    "levels": {
     "dark": 1,
@@ -50300,7 +50337,8 @@
    ],
    "topics": [
     "time_travel",
-    "female_lead"
+    "female_lead",
+    "time_loop"
    ]
   },
   {
@@ -50469,7 +50507,8 @@
    "topics": [
     "school",
     "politics",
-    "dystopia"
+    "dystopia",
+    "disaster"
    ],
    "levels": {
     "dark": 4,
@@ -52306,7 +52345,8 @@
     "school",
     "magic",
     "based_on_book",
-    "vampires"
+    "vampires",
+    "werewolves"
    ],
    "levels": {
     "dark": 3,
@@ -54370,7 +54410,8 @@
    "topics": [
     "school",
     "friendship",
-    "monsters"
+    "monsters",
+    "werewolves"
    ],
    "levels": {
     "dark": 3,
@@ -54428,7 +54469,8 @@
     "magic",
     "detective",
     "monsters",
-    "police"
+    "police",
+    "werewolves"
    ],
    "levels": {
     "dark": 4,
@@ -57624,7 +57666,8 @@
     "heist",
     "twist_ending",
     "based_on_book",
-    "female_lead"
+    "female_lead",
+    "con_artists"
    ],
    "levels": {
     "dark": 4,
@@ -58354,7 +58397,8 @@
    "topics": [
     "sports",
     "family_ties",
-    "underdog"
+    "underdog",
+    "boxing"
    ],
    "levels": {
     "dark": 2,
@@ -58984,7 +59028,8 @@
     "sea",
     "happy_ending",
     "royalty",
-    "female_lead"
+    "female_lead",
+    "mermaids"
    ],
    "levels": {
     "dark": 1,
@@ -61533,7 +61578,8 @@
    "topics": [
     "aliens",
     "happy_ending",
-    "military"
+    "military",
+    "disaster"
    ],
    "levels": {
     "dark": 2,
@@ -68623,7 +68669,8 @@
    "topics": [
     "sports",
     "school",
-    "underdog"
+    "underdog",
+    "soccer"
    ],
    "levels": {
     "dark": 2,
@@ -73463,7 +73510,8 @@
     "sports",
     "family_ties",
     "based_on_book",
-    "black_and_white"
+    "black_and_white",
+    "boxing"
    ],
    "levels": {
     "dark": 4,
@@ -74820,7 +74868,8 @@
    "scale": "big",
    "topics": [
     "sea",
-    "magic"
+    "magic",
+    "mermaids"
    ],
    "levels": {
     "dark": 2,
@@ -75115,7 +75164,8 @@
    "scale": "mid",
    "topics": [
     "survival",
-    "sea"
+    "sea",
+    "desert_island"
    ],
    "levels": {
     "dark": 3,
@@ -76308,7 +76358,8 @@
    "topics": [
     "sports",
     "family_ties",
-    "underdog"
+    "underdog",
+    "boxing"
    ],
    "levels": {
     "dark": 3,
@@ -77312,7 +77363,8 @@
     "school",
     "sports",
     "happy_ending",
-    "female_lead"
+    "female_lead",
+    "soccer"
    ],
    "levels": {
     "dark": 1,
@@ -82314,7 +82366,8 @@
    "topics": [
     "magic",
     "time_travel",
-    "based_on_book"
+    "based_on_book",
+    "time_loop"
    ],
    "levels": {
     "dark": 5,
@@ -86721,7 +86774,8 @@
     "school",
     "friendship",
     "happy_ending",
-    "female_lead"
+    "female_lead",
+    "time_loop"
    ],
    "levels": {
     "dark": 2,
@@ -87369,7 +87423,8 @@
     "family_ties",
     "sea",
     "grief_loss",
-    "kid_lead"
+    "kid_lead",
+    "mermaids"
    ],
    "levels": {
     "dark": 2,
@@ -87422,7 +87477,8 @@
     "friendship",
     "animals",
     "female_lead",
-    "kid_lead"
+    "kid_lead",
+    "werewolves"
    ],
    "levels": {
     "dark": 2,
@@ -89019,7 +89075,8 @@
    "topics": [
     "friendship",
     "monsters",
-    "kid_lead"
+    "kid_lead",
+    "werewolves"
    ],
    "levels": {
     "dark": 2,
@@ -91000,7 +91057,8 @@
     "friendship",
     "monsters",
     "single_location",
-    "military"
+    "military",
+    "werewolves"
    ],
    "levels": {
     "dark": 4,
@@ -92261,7 +92319,8 @@
    "score": 7.1,
    "scale": "indie",
    "topics": [
-    "time_travel"
+    "time_travel",
+    "time_loop"
    ],
    "levels": {
     "dark": 3,
@@ -92650,7 +92709,8 @@
    "topics": [
     "sea",
     "twist_ending",
-    "female_lead"
+    "female_lead",
+    "time_loop"
    ],
    "levels": {
     "dark": 4,
@@ -95244,7 +95304,8 @@
    "topics": [
     "survival",
     "sea",
-    "loneliness"
+    "loneliness",
+    "desert_island"
    ],
    "levels": {
     "dark": 2,
@@ -101577,7 +101638,8 @@
    "topics": [
     "sports",
     "friendship",
-    "family_ties"
+    "family_ties",
+    "boxing"
    ],
    "levels": {
     "dark": 3,
@@ -104057,7 +104119,8 @@
     "female_lead",
     "family_ties",
     "coming_of_age",
-    "underdog"
+    "underdog",
+    "soccer"
    ],
    "levels": {
     "dark": 1,
@@ -107001,7 +107064,8 @@
     "sports",
     "martial_arts",
     "coming_of_age",
-    "underdog"
+    "underdog",
+    "boxing"
    ],
    "levels": {
     "dark": 2,
@@ -111738,7 +111802,8 @@
     "mafia",
     "politics",
     "based_on_book",
-    "sports"
+    "sports",
+    "boxing"
    ],
    "levels": {
     "dark": 5,
@@ -114552,7 +114617,8 @@
     "coming_of_age",
     "sports",
     "politics",
-    "kid_lead"
+    "kid_lead",
+    "soccer"
    ],
    "levels": {
     "dark": 2,
@@ -117107,7 +117173,8 @@
    "topics": [
     "sports",
     "small_town",
-    "underdog"
+    "underdog",
+    "soccer"
    ],
    "levels": {
     "dark": 1,
@@ -119647,7 +119714,8 @@
     "sports",
     "family_ties",
     "happy_ending",
-    "underdog"
+    "underdog",
+    "boxing"
    ],
    "levels": {
     "dark": 3,
@@ -120248,7 +120316,8 @@
     "robots_ai",
     "sports",
     "family_ties",
-    "underdog"
+    "underdog",
+    "boxing"
    ],
    "levels": {
     "dark": 2,
@@ -125500,7 +125569,8 @@
    "topics": [
     "survival",
     "workplace",
-    "female_lead"
+    "female_lead",
+    "desert_island"
    ],
    "levels": {
     "dark": 3,
@@ -128978,7 +129048,8 @@
    "topics": [
     "vampires",
     "small_town",
-    "based_on_book"
+    "based_on_book",
+    "werewolves"
    ],
    "levels": {
     "dark": 4,
@@ -138226,7 +138297,8 @@
    "topics": [
     "sports",
     "politics",
-    "family_ties"
+    "family_ties",
+    "soccer"
    ],
    "levels": {
     "dark": 2,
@@ -139144,7 +139216,8 @@
     "sports",
     "world_war",
     "survival",
-    "prison"
+    "prison",
+    "boxing"
    ],
    "levels": {
     "dark": 4,
@@ -142721,7 +142794,8 @@
    "topics": [
     "survival",
     "loneliness",
-    "happy_ending"
+    "happy_ending",
+    "desert_island"
    ],
    "levels": {
     "dark": 2,
@@ -143144,7 +143218,8 @@
    "topics": [
     "sports",
     "friendship",
-    "mafia"
+    "mafia",
+    "boxing"
    ],
    "levels": {
     "dark": 3,
@@ -144977,7 +145052,8 @@
    "score": 8.0,
    "scale": "mid",
    "topics": [
-    "sports"
+    "sports",
+    "soccer"
    ],
    "levels": {
     "dark": 3,
@@ -148079,7 +148155,8 @@
    "topics": [
     "monsters",
     "friendship",
-    "ghosts"
+    "ghosts",
+    "werewolves"
    ],
    "levels": {
     "dark": 4,
@@ -149879,7 +149956,8 @@
    "topics": [
     "sea",
     "magic",
-    "second_chance"
+    "second_chance",
+    "mermaids"
    ],
    "levels": {
     "dark": 1,
@@ -151000,7 +151078,8 @@
    "topics": [
     "sports",
     "underdog",
-    "coming_of_age"
+    "coming_of_age",
+    "soccer"
    ],
    "levels": {
     "dark": 2,
@@ -151054,7 +151133,8 @@
    "scale": "mid",
    "topics": [
     "sports",
-    "workplace"
+    "workplace",
+    "soccer"
    ],
    "levels": {
     "dark": 3,
@@ -151625,7 +151705,8 @@
    "topics": [
     "sports",
     "underdog",
-    "family_ties"
+    "family_ties",
+    "boxing"
    ],
    "levels": {
     "dark": 3,
@@ -152882,7 +152963,8 @@
     "underdog",
     "older_lead",
     "grief_loss",
-    "family_ties"
+    "family_ties",
+    "boxing"
    ],
    "levels": {
     "dark": 2,
@@ -153282,7 +153364,8 @@
     "video_games",
     "time_travel",
     "survival",
-    "female_lead"
+    "female_lead",
+    "time_loop"
    ],
    "levels": {
     "dark": 4,
@@ -154244,7 +154327,8 @@
     "monsters",
     "family_ties",
     "survival",
-    "single_location"
+    "single_location",
+    "werewolves"
    ],
    "levels": {
     "dark": 4,
@@ -154589,7 +154673,8 @@
    "topics": [
     "vampires",
     "friendship",
-    "single_location"
+    "single_location",
+    "werewolves"
    ],
    "levels": {
     "dark": 2,
@@ -156851,7 +156936,8 @@
    "topics": [
     "vampires",
     "magic",
-    "family_ties"
+    "family_ties",
+    "werewolves"
    ],
    "levels": {
     "dark": 4,
@@ -169430,7 +169516,8 @@
    "topics": [
     "sports",
     "martial_arts",
-    "underdog"
+    "underdog",
+    "soccer"
    ],
    "levels": {
     "dark": 1,
