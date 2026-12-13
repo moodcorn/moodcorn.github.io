@@ -167,8 +167,27 @@
         s.style.opacity = '0';
         setTimeout(function () { if (s.parentNode) s.parentNode.removeChild(s); }, 350);
       });
-      window.addEventListener('error', soonFail);
-      window.addEventListener('unhandledrejection', soonFail);
+      // Yalnızca kendi betiklerimizin hatası sayılır: tarayıcı eklentisi ya da
+      // başka sitenin betiği "açılamadı" ekranını tetiklemesin.
+      var ORIGIN = window.location.origin;
+      var HINT = /flutter|dart|wasm|canvaskit|skwasm|main\.dart/i;
+      function ours(file, text) {
+        file = String(file || '');
+        text = String(text || '');
+        if (file) return file.indexOf(ORIGIN + '/') === 0;
+        if (text.indexOf(ORIGIN + '/') !== -1) return true;
+        if (/(chrome|moz|safari|safari-web)-extension:\/\//i.test(text)) return false;
+        return HINT.test(text);
+      }
+      window.addEventListener('error', function (e) {
+        var err = e && e.error;
+        if (ours(e && e.filename, (e && e.message) + ' ' + (err && err.stack))) soonFail();
+      });
+      window.addEventListener('unhandledrejection', function (e) {
+        var r = e && e.reason;
+        var text = r && (r.stack || r.message) ? (r.message + ' ' + r.stack) : String(r);
+        if (ours('', text)) soonFail();
+      });
       if (typeof WebAssembly !== 'object') { fail(); return; }
       setTimeout(function () { if (!failed) show('slow'); }, 20000);
     })();
