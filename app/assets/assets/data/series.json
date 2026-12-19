@@ -1,7 +1,7 @@
 {
  "format": 1,
  "version": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-19",
  "items": [
   {
    "id": "harry-potter",
@@ -1720,7 +1720,8 @@
    "members": [
     "hotel-transylvania",
     "hotel-transylvania-2",
-    "hotel-transylvania-3"
+    "hotel-transylvania-3",
+    "hotel-transylvania-transformania"
    ]
   },
   {
@@ -1776,7 +1777,8 @@
    },
    "members": [
     "night-at-the-museum",
-    "night-at-the-museum-battle-of-the-smithsonian"
+    "night-at-the-museum-battle-of-the-smithsonian",
+    "night-at-the-museum-secret-of-the-tomb"
    ]
   },
   {
@@ -1979,6 +1981,886 @@
    "members": [
     "m3gan",
     "m3gan-2-0"
+   ]
+  },
+  {
+   "id": "alice-live-action",
+   "names": {
+    "tr": "Alis Harikalar Diyarında",
+    "en": "Alice in Wonderland",
+    "es": "Alicia en el País de las Maravillas",
+    "pt": "Alice no País das Maravilhas",
+    "fr": "Alice au Pays des Merveilles",
+    "ru": "Алиса в стране чудес",
+    "de": "Alice im Wunderland",
+    "it": "Alice in Wonderland",
+    "pl": "Alicja w Krainie Czarów"
+   },
+   "members": [
+    "alice-in-wonderland-2010",
+    "alice-through-the-looking-glass"
+   ]
+  },
+  {
+   "id": "american-pie",
+   "names": {
+    "tr": "Amerikan Pastası",
+    "en": "American Pie",
+    "es": "American Pie",
+    "pt": "American Pie",
+    "fr": "American Pie",
+    "ru": "Американский пирог",
+    "de": "American Pie",
+    "it": "American Pie",
+    "pl": "American Pie"
+   },
+   "members": [
+    "american-pie",
+    "american-pie-2",
+    "american-wedding",
+    "american-reunion"
+   ]
+  },
+  {
+   "id": "bad-boys",
+   "names": {
+    "tr": "Çılgın İkili",
+    "en": "Bad Boys",
+    "es": "Dos policías rebeldes",
+    "pt": "Os Bad Boys",
+    "fr": "Bad Boys",
+    "ru": "Плохие парни",
+    "de": "Bad Boys",
+    "it": "Bad Boys",
+    "pl": "Bad Boys"
+   },
+   "members": [
+    "bad-boys",
+    "bad-boys-ii",
+    "bad-boys-for-life",
+    "bad-boys-ride-or-die"
+   ]
+  },
+  {
+   "id": "cloudy-with-a-chance-of-meatballs",
+   "names": {
+    "tr": "Köfte Yağmuru",
+    "en": "Cloudy with a Chance of Meatballs",
+    "es": "Lluvia de albóndigas",
+    "pt": "Chovem Almôndegas",
+    "fr": "Tempête de boulettes géantes",
+    "ru": "Облачно, возможны осадки в виде фрикаделек",
+    "de": "Wolkig mit Aussicht auf Fleischbällchen",
+    "it": "Piovono polpette",
+    "pl": "Klopsiki i inne zjawiska pogodowe"
+   },
+   "members": [
+    "cloudy-with-a-chance-of-meatballs",
+    "cloudy-with-a-chance-of-meatballs-2"
+   ]
+  },
+  {
+   "id": "divergent",
+   "names": {
+    "tr": "Uyumsuz",
+    "en": "Divergent",
+    "es": "Divergente",
+    "pt": "Divergente",
+    "fr": "Divergente",
+    "ru": "Дивергент",
+    "de": "Die Bestimmung",
+    "it": "Divergent",
+    "pl": "Niezgodna"
+   },
+   "members": [
+    "divergent",
+    "insurgent",
+    "allegiant"
+   ]
+  },
+  {
+   "id": "tropa-de-elite",
+   "names": {
+    "tr": "Tropa de Elite",
+    "en": "Elite Squad",
+    "es": "Tropa de élite",
+    "pt": "Tropa de Elite",
+    "fr": "Troupe d'élite",
+    "ru": "Элитный отряд",
+    "de": "Tropa de Elite",
+    "it": "Tropa de Elite",
+    "pl": "Elitarni"
+   },
+   "members": [
+    "tropa-de-elite",
+    "tropa-de-elite-2"
+   ]
+  },
+  {
+   "id": "culpables",
+   "names": {
+    "tr": "Culpa Mía",
+    "en": "My Fault",
+    "es": "Culpa mía",
+    "pt": "Culpa Mia",
+    "fr": "À contre-sens",
+    "ru": "Моя вина",
+    "de": "Culpa Mia",
+    "it": "È colpa mia?",
+    "pl": "Moja wina"
+   },
+   "members": [
+    "culpa-mia",
+    "culpa-tuya",
+    "culpa-nuestra"
+   ]
+  },
+  {
+   "id": "five-nights-at-freddys",
+   "names": {
+    "tr": "Five Nights at Freddy's",
+    "en": "Five Nights at Freddy's",
+    "es": "Five Nights at Freddy's",
+    "pt": "Five Nights at Freddy's",
+    "fr": "Five Nights at Freddy's",
+    "ru": "Five Nights at Freddy's",
+    "de": "Five Nights at Freddy's",
+    "it": "Five Nights at Freddy's",
+    "pl": "Five Nights at Freddy's"
+   },
+   "members": [
+    "five-nights-at-freddys",
+    "five-nights-at-freddys-2"
+   ]
+  },
+  {
+   "id": "greenland",
+   "names": {
+    "tr": "Greenland",
+    "en": "Greenland",
+    "es": "Greenland",
+    "pt": "Greenland",
+    "fr": "Greenland",
+    "ru": "Гренландия",
+    "de": "Greenland",
+    "it": "Greenland",
+    "pl": "Greenland"
+   },
+   "members": [
+    "greenland-2020",
+    "greenland-2-migration"
+   ]
+  },
+  {
+   "id": "grown-ups",
+   "names": {
+    "tr": "Büyükler",
+    "en": "Grown Ups",
+    "es": "Niños grandes",
+    "pt": "Miúdos e Graúdos",
+    "fr": "Copains pour toujours",
+    "ru": "Одноклассники",
+    "de": "Kindsköpfe",
+    "it": "Un weekend da bamboccioni",
+    "pl": "Duże dzieci"
+   },
+   "members": [
+    "grown-ups",
+    "grown-ups-2"
+   ]
+  },
+  {
+   "id": "rubinrot",
+   "names": {
+    "tr": "Yakut Kırmızı",
+    "en": "Ruby Red",
+    "es": "Rubí",
+    "pt": "Rubinrot",
+    "fr": "Rouge rubis",
+    "ru": "Таймлесс",
+    "de": "Rubinrot",
+    "it": "Rubinrot",
+    "pl": "Czerwień rubinu"
+   },
+   "members": [
+    "rubinrot",
+    "saphirblau",
+    "smaragdgrun"
+   ]
+  },
+  {
+   "id": "hellboy",
+   "names": {
+    "tr": "Hellboy",
+    "en": "Hellboy",
+    "es": "Hellboy",
+    "pt": "Hellboy",
+    "fr": "Hellboy",
+    "ru": "Хеллбой",
+    "de": "Hellboy",
+    "it": "Hellboy",
+    "pl": "Hellboy"
+   },
+   "members": [
+    "hellboy",
+    "hellboy-ii-the-golden-army"
+   ]
+  },
+  {
+   "id": "horrible-bosses",
+   "names": {
+    "tr": "Patrondan Kurtulma Sanatı",
+    "en": "Horrible Bosses",
+    "es": "Cómo acabar con tu jefe",
+    "pt": "Chefes Intragáveis",
+    "fr": "Comment tuer son boss",
+    "ru": "Несносные боссы",
+    "de": "Kill the Boss",
+    "it": "Come ammazzare il capo",
+    "pl": "Szefowie wrogowie"
+   },
+   "members": [
+    "horrible-bosses",
+    "horrible-bosses-2"
+   ]
+  },
+  {
+   "id": "jack-reacher",
+   "names": {
+    "tr": "Jack Reacher",
+    "en": "Jack Reacher",
+    "es": "Jack Reacher",
+    "pt": "Jack Reacher",
+    "fr": "Jack Reacher",
+    "ru": "Джек Ричер",
+    "de": "Jack Reacher",
+    "it": "Jack Reacher",
+    "pl": "Jack Reacher"
+   },
+   "members": [
+    "jack-reacher",
+    "jack-reacher-never-go-back"
+   ]
+  },
+  {
+   "id": "kick-ass",
+   "names": {
+    "tr": "Göster Gününü",
+    "en": "Kick-Ass",
+    "es": "Kick-Ass",
+    "pt": "Kick-Ass",
+    "fr": "Kick-Ass",
+    "ru": "Пипец",
+    "de": "Kick-Ass",
+    "it": "Kick-Ass",
+    "pl": "Kick-Ass"
+   },
+   "members": [
+    "kick-ass",
+    "kick-ass-2"
+   ]
+  },
+  {
+   "id": "ask-taktikleri",
+   "names": {
+    "tr": "Aşk Taktikleri",
+    "en": "Love Tactics",
+    "es": "Tácticas en el amor",
+    "pt": "Táticas do Amor",
+    "fr": "Les Tactiques de l'amour",
+    "ru": "Тактика любви",
+    "de": "Taktiken der Liebe",
+    "it": "Tattiche d'amore",
+    "pl": "Miłosne taktyki"
+   },
+   "members": [
+    "ask-taktikleri",
+    "ask-taktikleri-2"
+   ]
+  },
+  {
+   "id": "maleficent",
+   "names": {
+    "tr": "Malefiz",
+    "en": "Maleficent",
+    "es": "Maléfica",
+    "pt": "Maléfica",
+    "fr": "Maléfique",
+    "ru": "Малефисента",
+    "de": "Maleficent",
+    "it": "Maleficent",
+    "pl": "Czarownica"
+   },
+   "members": [
+    "maleficent",
+    "maleficent-mistress-of-evil"
+   ]
+  },
+  {
+   "id": "mortal-kombat",
+   "names": {
+    "tr": "Mortal Kombat",
+    "en": "Mortal Kombat",
+    "es": "Mortal Kombat",
+    "pt": "Mortal Kombat",
+    "fr": "Mortal Kombat",
+    "ru": "Мортал Комбат",
+    "de": "Mortal Kombat",
+    "it": "Mortal Kombat",
+    "pl": "Mortal Kombat"
+   },
+   "members": [
+    "mortal-kombat",
+    "mortal-kombat-ii"
+   ]
+  },
+  {
+   "id": "national-treasure",
+   "names": {
+    "tr": "Büyük Hazine",
+    "en": "National Treasure",
+    "es": "La búsqueda",
+    "pt": "O Tesouro",
+    "fr": "Benjamin Gates",
+    "ru": "Сокровище нации",
+    "de": "Das Vermächtnis der Tempelritter",
+    "it": "Il mistero dei Templari",
+    "pl": "Skarb narodów"
+   },
+   "members": [
+    "national-treasure",
+    "national-treasure-book-of-secrets"
+   ]
+  },
+  {
+   "id": "pacific-rim",
+   "names": {
+    "tr": "Pasifik Savaşı",
+    "en": "Pacific Rim",
+    "es": "Pacific Rim",
+    "pt": "Batalha do Pacífico",
+    "fr": "Pacific Rim",
+    "ru": "Тихоокеанский рубеж",
+    "de": "Pacific Rim",
+    "it": "Pacific Rim",
+    "pl": "Pacific Rim"
+   },
+   "members": [
+    "pacific-rim",
+    "pacific-rim-uprising"
+   ]
+  },
+  {
+   "id": "percy-jackson",
+   "names": {
+    "tr": "Percy Jackson",
+    "en": "Percy Jackson",
+    "es": "Percy Jackson",
+    "pt": "Percy Jackson",
+    "fr": "Percy Jackson",
+    "ru": "Перси Джексон",
+    "de": "Percy Jackson",
+    "it": "Percy Jackson",
+    "pl": "Percy Jackson"
+   },
+   "members": [
+    "percy-jackson-lightning-thief",
+    "percy-jackson-sea-of-monsters"
+   ]
+  },
+  {
+   "id": "ready-or-not",
+   "names": {
+    "tr": "Ready or Not",
+    "en": "Ready or Not",
+    "es": "Noche de bodas",
+    "pt": "Ready or Not",
+    "fr": "Wedding Nightmare",
+    "ru": "Я иду искать",
+    "de": "Ready or Not",
+    "it": "Finché morte non ci separi",
+    "pl": "Zabawa w pochowanego"
+   },
+   "members": [
+    "ready-or-not",
+    "ready-or-not-here-i-come"
+   ]
+  },
+  {
+   "id": "rio",
+   "names": {
+    "tr": "Rio",
+    "en": "Rio",
+    "es": "Río",
+    "pt": "Rio",
+    "fr": "Rio",
+    "ru": "Рио",
+    "de": "Rio",
+    "it": "Rio",
+    "pl": "Rio"
+   },
+   "members": [
+    "rio",
+    "rio-2"
+   ]
+  },
+  {
+   "id": "robert-langdon",
+   "names": {
+    "tr": "Robert Langdon",
+    "en": "Robert Langdon",
+    "es": "Robert Langdon",
+    "pt": "Robert Langdon",
+    "fr": "Robert Langdon",
+    "ru": "Роберт Лэнгдон",
+    "de": "Robert Langdon",
+    "it": "Robert Langdon",
+    "pl": "Robert Langdon"
+   },
+   "members": [
+    "the-da-vinci-code",
+    "angels-and-demons",
+    "inferno"
+   ]
+  },
+  {
+   "id": "sing",
+   "names": {
+    "tr": "Şarkını Söyle",
+    "en": "Sing",
+    "es": "¡Canta!",
+    "pt": "Cantar!",
+    "fr": "Tous en scène",
+    "ru": "Зверопой",
+    "de": "Sing",
+    "it": "Sing",
+    "pl": "Sing"
+   },
+   "members": [
+    "sing-2016",
+    "sing-2"
+   ]
+  },
+  {
+   "id": "sonic",
+   "names": {
+    "tr": "Sonic",
+    "en": "Sonic",
+    "es": "Sonic",
+    "pt": "Sonic",
+    "fr": "Sonic",
+    "ru": "Соник",
+    "de": "Sonic",
+    "it": "Sonic",
+    "pl": "Sonic"
+   },
+   "members": [
+    "sonic-the-hedgehog",
+    "sonic-the-hedgehog-2",
+    "sonic-the-hedgehog-3"
+   ]
+  },
+  {
+   "id": "space-jam",
+   "names": {
+    "tr": "Space Jam",
+    "en": "Space Jam",
+    "es": "Space Jam",
+    "pt": "Space Jam",
+    "fr": "Space Jam",
+    "ru": "Космический джем",
+    "de": "Space Jam",
+    "it": "Space Jam",
+    "pl": "Kosmiczny mecz"
+   },
+   "members": [
+    "space-jam",
+    "space-jam-a-new-legacy"
+   ]
+  },
+  {
+   "id": "star-trek-kelvin",
+   "names": {
+    "tr": "Star Trek (2009-2016)",
+    "en": "Star Trek (2009-2016)",
+    "es": "Star Trek (2009-2016)",
+    "pt": "Star Trek (2009-2016)",
+    "fr": "Star Trek (2009-2016)",
+    "ru": "Звёздный путь (2009-2016)",
+    "de": "Star Trek (2009-2016)",
+    "it": "Star Trek (2009-2016)",
+    "pl": "Star Trek (2009-2016)"
+   },
+   "members": [
+    "star-trek",
+    "star-trek-into-darkness",
+    "star-trek-beyond"
+   ]
+  },
+  {
+   "id": "sala-samobojcow",
+   "names": {
+    "tr": "İntihar Odası",
+    "en": "Suicide Room",
+    "es": "Suicide Room",
+    "pt": "Suicide Room",
+    "fr": "Suicide Room",
+    "ru": "Зал самоубийц",
+    "de": "Suicide Room",
+    "it": "Suicide Room",
+    "pl": "Sala samobójców"
+   },
+   "members": [
+    "pl-sala-samobojcow",
+    "pl-sala-samobojcow-hejter"
+   ]
+  },
+  {
+   "id": "taken",
+   "names": {
+    "tr": "96 Saat",
+    "en": "Taken",
+    "es": "Venganza",
+    "pt": "Busca Implacável",
+    "fr": "Taken",
+    "ru": "Заложница",
+    "de": "96 Hours",
+    "it": "Taken",
+    "pl": "Uprowadzona"
+   },
+   "members": [
+    "taken",
+    "taken-2",
+    "taken-3"
+   ]
+  },
+  {
+   "id": "ted",
+   "names": {
+    "tr": "Ayı Teddy",
+    "en": "Ted",
+    "es": "Ted",
+    "pt": "Ted",
+    "fr": "Ted",
+    "ru": "Третий лишний",
+    "de": "Ted",
+    "it": "Ted",
+    "pl": "Ted"
+   },
+   "members": [
+    "ted",
+    "ted-2"
+   ]
+  },
+  {
+   "id": "the-accountant",
+   "names": {
+    "tr": "Hesaplaşma",
+    "en": "The Accountant",
+    "es": "El contable",
+    "pt": "The Accountant",
+    "fr": "Mr Wolff",
+    "ru": "Расплата",
+    "de": "The Accountant",
+    "it": "The Accountant",
+    "pl": "Księgowy"
+   },
+   "members": [
+    "the-accountant",
+    "the-accountant-2"
+   ]
+  },
+  {
+   "id": "angry-birds",
+   "names": {
+    "tr": "Angry Birds",
+    "en": "Angry Birds",
+    "es": "Angry Birds",
+    "pt": "Angry Birds",
+    "fr": "Angry Birds",
+    "ru": "Angry Birds",
+    "de": "Angry Birds",
+    "it": "Angry Birds",
+    "pl": "Angry Birds"
+   },
+   "members": [
+    "the-angry-birds-movie",
+    "the-angry-birds-movie-2"
+   ]
+  },
+  {
+   "id": "the-black-phone",
+   "names": {
+    "tr": "Siyah Telefon",
+    "en": "The Black Phone",
+    "es": "Black Phone",
+    "pt": "O Telefone Negro",
+    "fr": "Black Phone",
+    "ru": "Чёрный телефон",
+    "de": "The Black Phone",
+    "it": "Black Phone",
+    "pl": "Czarny telefon"
+   },
+   "members": [
+    "the-black-phone",
+    "black-phone-2"
+   ]
+  },
+  {
+   "id": "the-boss-baby",
+   "names": {
+    "tr": "Patron Bebek",
+    "en": "The Boss Baby",
+    "es": "El bebé jefazo",
+    "pt": "The Boss Baby",
+    "fr": "Baby Boss",
+    "ru": "Босс-молокосос",
+    "de": "The Boss Baby",
+    "it": "Baby Boss",
+    "pl": "Dzieciak rządzi"
+   },
+   "members": [
+    "the-boss-baby",
+    "the-boss-baby-family-business"
+   ]
+  },
+  {
+   "id": "riddick",
+   "names": {
+    "tr": "Riddick",
+    "en": "Riddick",
+    "es": "Riddick",
+    "pt": "Riddick",
+    "fr": "Riddick",
+    "ru": "Риддик",
+    "de": "Riddick",
+    "it": "Riddick",
+    "pl": "Riddick"
+   },
+   "members": [
+    "pitch-black",
+    "the-chronicles-of-riddick",
+    "riddick"
+   ]
+  },
+  {
+   "id": "the-croods",
+   "names": {
+    "tr": "Croodlar",
+    "en": "The Croods",
+    "es": "Los Croods",
+    "pt": "Os Croods",
+    "fr": "Les Croods",
+    "ru": "Семейка Крудс",
+    "de": "Die Croods",
+    "it": "I Croods",
+    "pl": "Krudowie"
+   },
+   "members": [
+    "croods",
+    "the-croods-a-new-age"
+   ]
+  },
+  {
+   "id": "snow-white-huntsman",
+   "names": {
+    "tr": "Pamuk Prenses ve Avcı",
+    "en": "Snow White and the Huntsman",
+    "es": "Blancanieves y la leyenda del cazador",
+    "pt": "A Branca de Neve e o Caçador",
+    "fr": "Blanche-Neige et le chasseur",
+    "ru": "Белоснежка и охотник",
+    "de": "Snow White and the Huntsman",
+    "it": "Biancaneve e il cacciatore",
+    "pl": "Królewna Śnieżka i Łowca"
+   },
+   "members": [
+    "snow-white-and-the-huntsman",
+    "the-huntsman-winters-war"
+   ]
+  },
+  {
+   "id": "the-lego-movie",
+   "names": {
+    "tr": "Lego Filmi",
+    "en": "The Lego Movie",
+    "es": "La LEGO película",
+    "pt": "O Filme Lego",
+    "fr": "La Grande Aventure Lego",
+    "ru": "Лего. Фильм",
+    "de": "The Lego Movie",
+    "it": "The Lego Movie",
+    "pl": "Lego Przygoda"
+   },
+   "members": [
+    "the-lego-movie",
+    "the-lego-movie-2-the-second-part"
+   ]
+  },
+  {
+   "id": "the-maze-runner",
+   "names": {
+    "tr": "Labirent",
+    "en": "The Maze Runner",
+    "es": "El corredor del laberinto",
+    "pt": "Maze Runner",
+    "fr": "Le Labyrinthe",
+    "ru": "Бегущий в лабиринте",
+    "de": "Maze Runner",
+    "it": "Maze Runner",
+    "pl": "Więzień labiryntu"
+   },
+   "members": [
+    "the-maze-runner",
+    "maze-runner-the-scorch-trials",
+    "maze-runner-the-death-cure"
+   ]
+  },
+  {
+   "id": "secret-life-of-pets",
+   "names": {
+    "tr": "Evcil Hayvanların Gizli Yaşamı",
+    "en": "The Secret Life of Pets",
+    "es": "Mascotas",
+    "pt": "A Vida Secreta dos Nossos Bichos",
+    "fr": "Comme des bêtes",
+    "ru": "Тайная жизнь домашних животных",
+    "de": "Pets",
+    "it": "Pets",
+    "pl": "Sekretne życie zwierzaków domowych"
+   },
+   "members": [
+    "secret-life-of-pets",
+    "the-secret-life-of-pets-2"
+   ]
+  },
+  {
+   "id": "tres-metros",
+   "names": {
+    "tr": "Aşkın Üç Metre Üstünde",
+    "en": "Three Steps Above Heaven",
+    "es": "Tres metros sobre el cielo",
+    "pt": "Três Metros Acima do Céu",
+    "fr": "Twilight Love",
+    "ru": "Три метра над уровнем неба",
+    "de": "Drei Meter über dem Himmel",
+    "it": "Tre metri sopra il cielo",
+    "pl": "Trzy metry nad niebem"
+   },
+   "members": [
+    "tres-metros-sobre-el-cielo",
+    "tengo-ganas-de-ti"
+   ]
+  },
+  {
+   "id": "train-to-busan",
+   "names": {
+    "tr": "Zombi Ekspresi",
+    "en": "Train to Busan",
+    "es": "Train to Busan",
+    "pt": "Train to Busan",
+    "fr": "Dernier train pour Busan",
+    "ru": "Поезд в Пусан",
+    "de": "Train to Busan",
+    "it": "Train to Busan",
+    "pl": "Pociąg do Busan"
+   },
+   "members": [
+    "train-to-busan",
+    "kr-peninsula"
+   ]
+  },
+  {
+   "id": "twilight",
+   "names": {
+    "tr": "Alacakaranlık",
+    "en": "Twilight",
+    "es": "Crepúsculo",
+    "pt": "Crepúsculo",
+    "fr": "Twilight",
+    "ru": "Сумерки",
+    "de": "Twilight",
+    "it": "Twilight",
+    "pl": "Zmierzch"
+   },
+   "members": [
+    "twilight-2008",
+    "the-twilight-saga-new-moon",
+    "the-twilight-saga-eclipse",
+    "the-twilight-saga-breaking-dawn-part-1",
+    "the-twilight-saga-breaking-dawn-part-2"
+   ]
+  },
+  {
+   "id": "wonder-woman",
+   "names": {
+    "tr": "Wonder Woman",
+    "en": "Wonder Woman",
+    "es": "Wonder Woman",
+    "pt": "Mulher-Maravilha",
+    "fr": "Wonder Woman",
+    "ru": "Чудо-женщина",
+    "de": "Wonder Woman",
+    "it": "Wonder Woman",
+    "pl": "Wonder Woman"
+   },
+   "members": [
+    "wonder-woman",
+    "wonder-woman-1984"
+   ]
+  },
+  {
+   "id": "wreck-it-ralph",
+   "names": {
+    "tr": "Oyunbozan Ralph",
+    "en": "Wreck-It Ralph",
+    "es": "¡Rompe Ralph!",
+    "pt": "Força Ralph",
+    "fr": "Les Mondes de Ralph",
+    "ru": "Ральф",
+    "de": "Ralph reicht's",
+    "it": "Ralph Spaccatutto",
+    "pl": "Ralph Demolka"
+   },
+   "members": [
+    "wreck-it-ralph",
+    "ralph-breaks-the-internet"
+   ]
+  },
+  {
+   "id": "zombieland",
+   "names": {
+    "tr": "Zombieland",
+    "en": "Zombieland",
+    "es": "Bienvenidos a Zombieland",
+    "pt": "Zombieland",
+    "fr": "Bienvenue à Zombieland",
+    "ru": "Добро пожаловать в Zомбилэнд",
+    "de": "Zombieland",
+    "it": "Benvenuti a Zombieland",
+    "pl": "Zombieland"
+   },
+   "members": [
+    "zombieland",
+    "zombieland-double-tap"
+   ]
+  },
+  {
+   "id": "no-manches-frida",
+   "names": {
+    "tr": "No Manches Frida",
+    "en": "No Manches Frida",
+    "es": "No Manches Frida",
+    "pt": "No Manches Frida",
+    "fr": "No Manches Frida",
+    "ru": "Не запятнай Фриду",
+    "de": "No Manches Frida",
+    "it": "No Manches Frida",
+    "pl": "No Manches Frida"
+   },
+   "members": [
+    "no-manches-frida",
+    "no-manches-frida-2-paraiso-destruido"
    ]
   }
  ]
