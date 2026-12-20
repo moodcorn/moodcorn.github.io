@@ -1,7 +1,7 @@
 {
  "format": 1,
  "version": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "items": [
   {
    "id": "harry-potter",
@@ -117,7 +117,8 @@
     "the-avengers",
     "avengers-age-of-ultron",
     "avengers-infinity-war",
-    "avengers-endgame"
+    "avengers-endgame",
+    "avengers-doomsday"
    ],
    "related": [
     "iron-man",
@@ -2861,6 +2862,171 @@
    "members": [
     "no-manches-frida",
     "no-manches-frida-2-paraiso-destruido"
+   ]
+  },
+  {
+   "id": "blade",
+   "names": {
+    "tr": "Blade",
+    "en": "Blade",
+    "es": "Blade",
+    "pt": "Blade",
+    "fr": "Blade",
+    "ru": "Блэйд",
+    "de": "Blade",
+    "it": "Blade",
+    "pl": "Blade"
+   },
+   "members": [
+    "blade",
+    "blade-ii",
+    "blade-trinity"
+   ]
+  },
+  {
+   "id": "baahubali",
+   "names": {
+    "tr": "Baahubali",
+    "en": "Baahubali",
+    "es": "Baahubali",
+    "pt": "Baahubali",
+    "fr": "La Légende de Baahubali",
+    "ru": "Baahubali",
+    "de": "Baahubali",
+    "it": "Baahubali",
+    "pl": "Baahubali"
+   },
+   "members": [
+    "in-baahubali",
+    "in-bahubali-2-the-conclusion"
+   ]
+  },
+  {
+   "id": "dod-sno",
+   "names": {
+    "tr": "Dead Snow",
+    "en": "Dead Snow",
+    "es": "Zombis nazis",
+    "pt": "Dead Snow",
+    "fr": "Dead Snow",
+    "ru": "Операция «Мёртвый снег»",
+    "de": "Dead Snow",
+    "it": "Dead Snow",
+    "pl": "Zombie SS"
+   },
+   "members": [
+    "dod-sno",
+    "d-d-sn-2"
+   ]
+  },
+  {
+   "id": "minha-mae-e-uma-peca",
+   "names": {
+    "tr": "My Mom Is a Character",
+    "en": "My Mom Is a Character",
+    "es": "My Mom Is a Character",
+    "pt": "Minha Mãe é uma Peça",
+    "fr": "My Mom Is a Character",
+    "ru": "Minha Mãe é uma Peça",
+    "de": "My Mom Is a Character",
+    "it": "My Mom Is a Character",
+    "pl": "My Mom Is a Character"
+   },
+   "members": [
+    "minha-mae-e-uma-peca",
+    "minha-mae-e-uma-peca-2-o-filme",
+    "minha-mae-e-uma-peca-3-o-filme"
+   ]
+  },
+  {
+   "id": "sicario",
+   "names": {
+    "tr": "Sicario",
+    "en": "Sicario",
+    "es": "Sicario",
+    "pt": "Sicario",
+    "fr": "Sicario",
+    "ru": "Сикарио",
+    "de": "Sicario",
+    "it": "Sicario",
+    "pl": "Sicario"
+   },
+   "members": [
+    "sicario",
+    "sicario-day-of-the-soldado"
+   ]
+  },
+  {
+   "id": "sin-city",
+   "names": {
+    "tr": "Günah Şehri",
+    "en": "Sin City",
+    "es": "Sin City",
+    "pt": "Sin City",
+    "fr": "Sin City",
+    "ru": "Город грехов",
+    "de": "Sin City",
+    "it": "Sin City",
+    "pl": "Sin City"
+   },
+   "members": [
+    "sin-city",
+    "sin-city-a-dame-to-kill-for"
+   ]
+  },
+  {
+   "id": "suicide-squad",
+   "names": {
+    "tr": "Suicide Squad",
+    "en": "Suicide Squad",
+    "es": "Escuadrón suicida",
+    "pt": "Esquadrão Suicida",
+    "fr": "Suicide Squad",
+    "ru": "Отряд самоубийц",
+    "de": "Suicide Squad",
+    "it": "Suicide Squad",
+    "pl": "Legion samobójców"
+   },
+   "members": [
+    "suicide-squad",
+    "the-suicide-squad"
+   ]
+  },
+  {
+   "id": "the-meg",
+   "names": {
+    "tr": "Meg",
+    "en": "The Meg",
+    "es": "Megalodón",
+    "pt": "Meg",
+    "fr": "En eaux troubles",
+    "ru": "Мег",
+    "de": "Meg",
+    "it": "The Meg",
+    "pl": "The Meg"
+   },
+   "members": [
+    "the-meg",
+    "meg-2-the-trench"
+   ]
+  },
+  {
+   "id": "millennium",
+   "names": {
+    "tr": "Millennium",
+    "en": "Millennium",
+    "es": "Millennium",
+    "pt": "Millennium",
+    "fr": "Millennium",
+    "ru": "Миллениум",
+    "de": "Millennium",
+    "it": "Millennium",
+    "pl": "Millennium"
+   },
+   "members": [
+    "se-man-som-hatar-kvinnor",
+    "flickan-som-lekte-med-elden",
+    "luftslottet-som-sprangdes"
    ]
   }
  ]
