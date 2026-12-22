@@ -79,34 +79,44 @@
     // Dil: önce uygulamada seçilen dil, yoksa tarayıcının dili.
     (function () {
       var T = {
-        tr: { slowT: 'Biraz uzun sürüyor…', slowB: 'Bağlantın yavaşsa biraz daha bekle. Olmazsa sayfayı yenile.',
+        tr: { loadT: 'Moodcorn açılamadı', loadB: 'Bağlantını kontrol edip sayfayı yenile.',
+              slowT: 'Biraz uzun sürüyor…', slowB: 'Bağlantın yavaşsa biraz daha bekle. Olmazsa sayfayı yenile.',
               failT: 'Moodcorn bu tarayıcıda açılamadı', failB: "Tarayıcını (iPhone ve iPad'de iOS'u) güncelleyip tekrar dene. Kilitlenme Modu açıksa Safari'de aA menüsü → Web Sitesi Ayarları'ndan bu site için kapatabilirsin.",
               btn: 'Yenile', mail: 'Yine olmadıysa bize yaz:' },
-        en: { slowT: 'Taking a little longer…', slowB: 'If your connection is slow, wait a bit more. If nothing happens, reload the page.',
+        en: { loadT: 'Moodcorn couldn\'t open', loadB: 'Check your connection and reload the page.',
+              slowT: 'Taking a little longer…', slowB: 'If your connection is slow, wait a bit more. If nothing happens, reload the page.',
               failT: "Moodcorn couldn't open in this browser", failB: 'Update your browser (on iPhone and iPad, update iOS) and try again. If Lockdown Mode is on, you can turn it off for this site in Safari: aA menu → Website Settings.',
               btn: 'Reload', mail: 'Still not working? Write to us:' },
-        es: { slowT: 'Está tardando un poco más…', slowB: 'Si tu conexión es lenta, espera un poco más. Si no pasa nada, recarga la página.',
+        es: { loadT: 'Moodcorn no pudo abrirse', loadB: 'Comprueba tu conexión y recarga la página.',
+              slowT: 'Está tardando un poco más…', slowB: 'Si tu conexión es lenta, espera un poco más. Si no pasa nada, recarga la página.',
               failT: 'Moodcorn no pudo abrirse en este navegador', failB: 'Actualiza tu navegador (en iPhone y iPad, actualiza iOS) y vuelve a intentarlo. Si el Modo de aislamiento está activado, puedes desactivarlo para este sitio en Safari: menú aA → Configuración del sitio web.',
               btn: 'Recargar', mail: '¿Sigue sin funcionar? Escríbenos:' },
-        pt: { slowT: 'Está a demorar um pouco mais…', slowB: 'Se a tua ligação estiver lenta, espera mais um pouco. Se nada acontecer, recarrega a página.',
+        pt: { loadT: 'O Moodcorn não abriu', loadB: 'Verifica a ligação e recarrega a página.',
+              slowT: 'Está a demorar um pouco mais…', slowB: 'Se a tua ligação estiver lenta, espera mais um pouco. Se nada acontecer, recarrega a página.',
               failT: 'O Moodcorn não abriu neste navegador', failB: 'Atualiza o navegador (no iPhone e no iPad, atualiza o iOS) e tenta de novo. Se o Modo de Isolamento estiver ativado, podes desativá-lo para este site no Safari: menu aA → Definições do Site.',
               btn: 'Recarregar', mail: 'Continua sem funcionar? Escreve-nos:' },
-        'pt-BR': { slowT: 'Está demorando um pouco mais…', slowB: 'Se a sua conexão estiver lenta, espere mais um pouco. Se nada acontecer, recarregue a página.',
+        'pt-BR': { loadT: 'O Moodcorn não abriu', loadB: 'Verifique sua conexão e recarregue a página.',
+              slowT: 'Está demorando um pouco mais…', slowB: 'Se a sua conexão estiver lenta, espere mais um pouco. Se nada acontecer, recarregue a página.',
               failT: 'O Moodcorn não abriu neste navegador', failB: 'Atualize o navegador (no iPhone e no iPad, atualize o iOS) e tente de novo. Se o Modo de Isolamento estiver ativado, você pode desativá-lo para este site no Safari: menu aA → Ajustes do Site.',
               btn: 'Recarregar', mail: 'Ainda não funcionou? Escreva para nós:' },
-        fr: { slowT: 'Ça prend un peu plus de temps…', slowB: 'Si ta connexion est lente, attends encore un peu. Sinon, recharge la page.',
+        fr: { loadT: 'Moodcorn n\'a pas pu s\'ouvrir', loadB: 'Vérifie ta connexion et recharge la page.',
+              slowT: 'Ça prend un peu plus de temps…', slowB: 'Si ta connexion est lente, attends encore un peu. Sinon, recharge la page.',
               failT: "Moodcorn n'a pas pu s'ouvrir dans ce navigateur", failB: 'Mets à jour ton navigateur (sur iPhone et iPad, mets à jour iOS) puis réessaie. Si le mode Isolement est activé, tu peux le désactiver pour ce site dans Safari : menu aA → Réglages du site web.',
               btn: 'Recharger', mail: 'Toujours rien ? Écris-nous :' },
-        ru: { slowT: 'Загрузка занимает чуть больше времени…', slowB: 'Если интернет медленный, подожди ещё немного. Если ничего не происходит, обнови страницу.',
+        ru: { loadT: 'Moodcorn не открылся', loadB: 'Проверь интернет и обнови страницу.',
+              slowT: 'Загрузка занимает чуть больше времени…', slowB: 'Если интернет медленный, подожди ещё немного. Если ничего не происходит, обнови страницу.',
               failT: 'Moodcorn не открылся в этом браузере', failB: 'Обнови браузер (на iPhone и iPad — iOS) и попробуй ещё раз. Если включён режим блокировки, его можно отключить для этого сайта в Safari: меню aA → Настройки веб-сайта.',
               btn: 'Обновить', mail: 'Всё ещё не работает? Напиши нам:' },
-        de: { slowT: 'Dauert etwas länger…', slowB: 'Wenn deine Verbindung langsam ist, warte noch kurz. Passiert nichts, lade die Seite neu.',
+        de: { loadT: 'Moodcorn konnte nicht starten', loadB: 'Prüfe deine Verbindung und lade die Seite neu.',
+              slowT: 'Dauert etwas länger…', slowB: 'Wenn deine Verbindung langsam ist, warte noch kurz. Passiert nichts, lade die Seite neu.',
               failT: 'Moodcorn konnte in diesem Browser nicht starten', failB: 'Aktualisiere deinen Browser (auf iPhone und iPad iOS) und versuch es nochmal. Ist der Blockierungsmodus an, kannst du ihn in Safari für diese Seite ausschalten: Menü aA → Websiteeinstellungen.',
               btn: 'Neu laden', mail: 'Klappt es immer noch nicht? Schreib uns:' },
-        it: { slowT: 'Ci vuole un po’ più del solito…', slowB: 'Se la connessione è lenta, aspetta ancora un po’. Se non succede nulla, ricarica la pagina.',
+        it: { loadT: 'Moodcorn non si è aperto', loadB: 'Controlla la connessione e ricarica la pagina.',
+              slowT: 'Ci vuole un po’ più del solito…', slowB: 'Se la connessione è lenta, aspetta ancora un po’. Se non succede nulla, ricarica la pagina.',
               failT: 'Moodcorn non si è aperto in questo browser', failB: 'Aggiorna il browser (su iPhone e iPad, aggiorna iOS) e riprova. Se la Modalità di isolamento è attiva, puoi disattivarla per questo sito in Safari: menu aA → Impostazioni sito web.',
               btn: 'Ricarica', mail: 'Ancora non funziona? Scrivici:' },
-        pl: { slowT: 'To trwa trochę dłużej…', slowB: 'Jeśli masz wolne połączenie, poczekaj jeszcze chwilę. Jeśli nic się nie dzieje, odśwież stronę.',
+        pl: { loadT: 'Moodcorn się nie otworzył', loadB: 'Sprawdź połączenie i odśwież stronę.',
+              slowT: 'To trwa trochę dłużej…', slowB: 'Jeśli masz wolne połączenie, poczekaj jeszcze chwilę. Jeśli nic się nie dzieje, odśwież stronę.',
               failT: 'Moodcorn nie otworzył się w tej przeglądarce', failB: 'Zaktualizuj przeglądarkę (na iPhonie i iPadzie zaktualizuj iOS) i spróbuj ponownie. Jeśli włączony jest tryb blokady, możesz wyłączyć go dla tej strony w Safari: menu aA → Ustawienia strony internetowej.',
               btn: 'Odśwież', mail: 'Nadal nie działa? Napisz do nas:' }
       };
@@ -142,13 +152,13 @@
         if (!s || !n) return;
         var t = pickLang();
         n.innerHTML = '';
-        n.appendChild(el('h1', kind === 'fail' ? t.failT : t.slowT));
-        n.appendChild(el('p', kind === 'fail' ? t.failB : t.slowB));
+        n.appendChild(el('h1', kind === 'load' ? t.loadT : kind === 'fail' ? t.failT : t.slowT));
+        n.appendChild(el('p', kind === 'load' ? t.loadB : kind === 'fail' ? t.failB : t.slowB));
         var b = el('button', t.btn);
         b.type = 'button';
         b.onclick = function () { window.location.reload(); };
         n.appendChild(b);
-        if (kind === 'fail') {
+        if (kind !== 'slow') {
           var sm = el('small', t.mail + ' '), a = el('a', 'moodcorn.app@gmail.com');
           a.href = 'mailto:moodcorn.app@gmail.com';
           sm.appendChild(a);
@@ -158,6 +168,8 @@
         n.className = 'show';
       }
       function fail() { if (failed || started) return; failed = true; show('fail'); }
+      // Başlangıç betiği hiç inmezse (aşağıdaki onerror) beklemeden not çıkar.
+      window.moodcornLoadFail = function () { if (failed || started) return; failed = true; show('load'); };
       // Hata çıkınca 4 saniye daha beklenir; uygulama yine de açılırsa not hiç görünmez.
       function soonFail() { if (!errTimer && !started) errTimer = setTimeout(fail, 4000); }
       window.addEventListener('flutter-first-frame', function () {
@@ -192,7 +204,7 @@
       setTimeout(function () { if (!failed) show('slow'); }, 20000);
     })();
   </script>
-  <script src="flutter_bootstrap.js" async></script>
+  <script src="flutter_bootstrap.js" async onerror="window.moodcornLoadFail && window.moodcornLoadFail()"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b40b697d6cf1476b8112e23d9787aaa1"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

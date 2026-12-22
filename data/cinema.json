@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "version": 6,
-  "updated": "2026-12-20",
+  "version": 7,
+  "updated": "2026-12-22",
   "items": [
     {
       "id": "the-cat-in-the-hat-2026",
@@ -688,7 +688,7 @@
       "poster": "/2EqHHvFwcJLG1cxJTTLwefO3dfT.jpg"
     },
     {
-      "id": "dune-part-three",
+      "id": "dune-part-three-2026",
       "title": "Dune: Part Three",
       "titles": {
         "fr": "Dune : Troisième partie",

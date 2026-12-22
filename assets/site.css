@@ -189,3 +189,16 @@ footer { margin-top: 64px; padding: 32px 0 48px; border-top: 1px solid var(--lin
 .fnav a, .flangs a { color: var(--soft); }
 .flangs { list-style: none; padding: 0; margin: 0 0 12px; display: flex; flex-wrap: wrap; gap: 6px 14px; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* Hareket: sayfalar arası yumuşak geçiş; listede kapak kutuları ekrana girerken kart gibi döner. Yazı hiçbir zaman saydam başlamaz. */
+@view-transition { navigation: auto; }
+header.top { view-transition-name: top; }
+@media (prefers-reduced-motion: no-preference) {
+  .mcard, ul.chips a, a.tag { transition: transform .18s, border-color .18s, background-color .18s; }
+  .mcard:hover { transform: translateY(-3px); }
+  @supports (animation-timeline: view()) {
+    .item .tile { animation: turn linear both; animation-timeline: view(); animation-range: entry 0% entry 90%; }
+    @keyframes turn { from { transform: perspective(500px) rotateY(-78deg) scale(.9); } to { transform: none; } }
+  }
+}
+@media (prefers-reduced-motion: reduce) { ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; } }

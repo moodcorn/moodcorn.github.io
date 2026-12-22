@@ -1,7 +1,7 @@
 {
  "format": 1,
  "version": 1,
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "items": [
   {
    "id": "harry-potter",
@@ -1129,7 +1129,8 @@
    },
    "members": [
     "dune",
-    "dune-part-two"
+    "dune-part-two",
+    "dune-part-three"
    ]
   },
   {
@@ -3027,6 +3028,1348 @@
     "se-man-som-hatar-kvinnor",
     "flickan-som-lekte-med-elden",
     "luftslottet-som-sprangdes"
+   ]
+  },
+  {
+   "id": "a-dogs-purpose",
+   "names": {
+    "tr": "Can Dostum",
+    "en": "A Dog's Purpose",
+    "es": "A Dog's Purpose",
+    "pt": "A Dog's Purpose",
+    "fr": "A Dog's Purpose",
+    "ru": "Собачья жизнь",
+    "de": "Bailey",
+    "it": "Qua la zampa!",
+    "pl": "Był sobie pies"
+   },
+   "members": [
+    "a-dogs-purpose",
+    "a-dogs-journey"
+   ]
+  },
+  {
+   "id": "addams-family",
+   "names": {
+    "tr": "Addams Ailesi",
+    "en": "The Addams Family",
+    "es": "La familia Addams",
+    "pt": "The Addams Family",
+    "fr": "The Addams Family",
+    "ru": "Семейка Аддамс",
+    "de": "Die Addams Family",
+    "it": "La famiglia Addams",
+    "pl": "Rodzina Addamsów"
+   },
+   "members": [
+    "the-addams-family",
+    "addams-family-values"
+   ]
+  },
+  {
+   "id": "alvin-and-the-chipmunks",
+   "names": {
+    "tr": "Alvin ve Sincaplar",
+    "en": "Alvin and the Chipmunks",
+    "es": "Alvin y las ardillas",
+    "pt": "Alvin e os Esquilos",
+    "fr": "Alvin et les Chipmunks",
+    "ru": "Элвин и бурундуки",
+    "de": "Alvin und die Chipmunks",
+    "it": "Alvin Superstar",
+    "pl": "Alvin i wiewiórki"
+   },
+   "members": [
+    "alvin-and-the-chipmunks",
+    "alvin-and-the-chipmunks-the-squeakquel",
+    "alvin-and-the-chipmunks-chipwrecked",
+    "alvin-and-the-chipmunks-the-road-chip"
+   ]
+  },
+  {
+   "id": "anchorman",
+   "names": {
+    "tr": "Anchorman",
+    "en": "Anchorman",
+    "es": "El reportero",
+    "pt": "O Âncora",
+    "fr": "Présentateur vedette",
+    "ru": "Телеведущий",
+    "de": "Anchorman",
+    "it": "Anchorman",
+    "pl": "Legenda telewizji"
+   },
+   "members": [
+    "anchorman",
+    "anchorman-2-the-legend-continues"
+   ]
+  },
+  {
+   "id": "aquaman",
+   "names": {
+    "tr": "Aquaman",
+    "en": "Aquaman",
+    "es": "Aquaman",
+    "pt": "Aquaman",
+    "fr": "Aquaman",
+    "ru": "Аквамен",
+    "de": "Aquaman",
+    "it": "Aquaman",
+    "pl": "Aquaman"
+   },
+   "members": [
+    "aquaman",
+    "aquaman-and-the-lost-kingdom"
+   ]
+  },
+  {
+   "id": "bad-moms",
+   "names": {
+    "tr": "Eyvah Annem Dağıttı!",
+    "en": "Bad Moms",
+    "es": "Malas madres",
+    "pt": "Mães à Solta",
+    "fr": "Bad Moms",
+    "ru": "Очень плохие мамочки",
+    "de": "Bad Moms",
+    "it": "Bad Moms",
+    "pl": "Złe mamuśki"
+   },
+   "members": [
+    "bad-moms",
+    "a-bad-moms-christmas"
+   ]
+  },
+  {
+   "id": "beverly-hills-cop",
+   "names": {
+    "tr": "Beverly Hills Polisi",
+    "en": "Beverly Hills Cop",
+    "es": "Superdetective en Hollywood",
+    "pt": "O Caça-Polícias",
+    "fr": "Le Flic de Beverly Hills",
+    "ru": "Полицейский из Беверли-Хиллз",
+    "de": "Beverly Hills Cop",
+    "it": "Beverly Hills Cop",
+    "pl": "Gliniarz z Beverly Hills"
+   },
+   "members": [
+    "beverly-hills-cop",
+    "beverly-hills-cop-ii",
+    "beverly-hills-cop-iii",
+    "beverly-hills-cop-axel-f"
+   ]
+  },
+  {
+   "id": "borat",
+   "names": {
+    "tr": "Borat",
+    "en": "Borat",
+    "es": "Borat",
+    "pt": "Borat",
+    "fr": "Borat",
+    "ru": "Борат",
+    "de": "Borat",
+    "it": "Borat",
+    "pl": "Borat"
+   },
+   "members": [
+    "borat",
+    "borat-subsequent-moviefilm-delivery-of-prodigious-bribe-to-a"
+   ]
+  },
+  {
+   "id": "bridget-jones",
+   "names": {
+    "tr": "Bridget Jones",
+    "en": "Bridget Jones",
+    "es": "Bridget Jones",
+    "pt": "Bridget Jones",
+    "fr": "Bridget Jones",
+    "ru": "Бриджит Джонс",
+    "de": "Bridget Jones",
+    "it": "Bridget Jones",
+    "pl": "Bridget Jones"
+   },
+   "members": [
+    "bridget-joness-diary",
+    "bridget-jones-the-edge-of-reason",
+    "bridget-joness-baby",
+    "bridget-jones-mad-about-the-boy"
+   ]
+  },
+  {
+   "id": "brother-bear",
+   "names": {
+    "tr": "Ayı Kardeş",
+    "en": "Brother Bear",
+    "es": "Hermano oso",
+    "pt": "Kenai e Koda",
+    "fr": "Frère des ours",
+    "ru": "Братец медвежонок",
+    "de": "Bärenbrüder",
+    "it": "Koda, fratello orso",
+    "pl": "Mój brat niedźwiedź"
+   },
+   "members": [
+    "brother-bear",
+    "brother-bear-2"
+   ]
+  },
+  {
+   "id": "cinderella",
+   "names": {
+    "tr": "Sindirella",
+    "en": "Cinderella",
+    "es": "La Cenicienta",
+    "pt": "Cinderela",
+    "fr": "Cendrillon",
+    "ru": "Золушка",
+    "de": "Cinderella",
+    "it": "Cenerentola",
+    "pl": "Kopciuszek"
+   },
+   "members": [
+    "cinderella-1950",
+    "cinderella-ii-dreams-come-true",
+    "cinderella-iii-a-twist-in-time"
+   ]
+  },
+  {
+   "id": "clash-of-the-titans",
+   "names": {
+    "tr": "Titanların Savaşı",
+    "en": "Clash of the Titans",
+    "es": "Furia de titanes",
+    "pt": "Confronto de Titãs",
+    "fr": "Le Choc des Titans",
+    "ru": "Битва титанов",
+    "de": "Kampf der Titanen",
+    "it": "Scontro tra titani",
+    "pl": "Starcie tytanów"
+   },
+   "members": [
+    "clash-of-the-titans",
+    "wrath-of-the-titans"
+   ]
+  },
+  {
+   "id": "kolory-zla",
+   "names": {
+    "tr": "Kötülüğün Rengi",
+    "en": "Colors of Evil",
+    "es": "Los colores del mal",
+    "pt": "Colors of Evil",
+    "fr": "Les Couleurs du mal",
+    "ru": "Цвет зла",
+    "de": "Farben des Bösen",
+    "it": "I colori del male",
+    "pl": "Colors of Evil"
+   },
+   "members": [
+    "pl-kolory-zla-czerwien",
+    "pl-kolory-zla-czern"
+   ]
+  },
+  {
+   "id": "coming-to-america",
+   "names": {
+    "tr": "Amerika Rüyası",
+    "en": "Coming to America",
+    "es": "El príncipe de Zamunda",
+    "pt": "Um Príncipe em Nova Iorque",
+    "fr": "Un prince à New York",
+    "ru": "Поездка в Америку",
+    "de": "Der Prinz aus Zamunda",
+    "it": "Il principe cerca moglie",
+    "pl": "Książę w Nowym Jorku"
+   },
+   "members": [
+    "coming-to-america",
+    "coming-2-america"
+   ]
+  },
+  {
+   "id": "bataille-de-gaulle",
+   "names": {
+    "tr": "De Gaulle",
+    "en": "De Gaulle",
+    "es": "De Gaulle",
+    "pt": "De Gaulle",
+    "fr": "De Gaulle",
+    "ru": "Де Голль",
+    "de": "De Gaulle",
+    "it": "De Gaulle",
+    "pl": "De Gaulle"
+   },
+   "members": [
+    "la-bataille-de-gaulle-lage-de-fer",
+    "la-bataille-de-gaulle-jecris-ton-nom"
+   ]
+  },
+  {
+   "id": "dont-breathe",
+   "names": {
+    "tr": "Nefesini Tut",
+    "en": "Don't Breathe",
+    "es": "No respires",
+    "pt": "Nem Respires",
+    "fr": "Don't Breathe",
+    "ru": "Не дыши",
+    "de": "Don't Breathe",
+    "it": "Man in the Dark",
+    "pl": "Nie oddychaj"
+   },
+   "members": [
+    "dont-breathe",
+    "dont-breathe-2"
+   ]
+  },
+  {
+   "id": "drunken-master",
+   "names": {
+    "tr": "Altın Yumruk",
+    "en": "Drunken Master",
+    "es": "Drunken Master",
+    "pt": "Drunken Master",
+    "fr": "Drunken Master",
+    "ru": "Пьяный мастер",
+    "de": "Drunken Master",
+    "it": "Drunken Master",
+    "pl": "Pijany mistrz"
+   },
+   "members": [
+    "hk-drunken-master",
+    "hk-the-legend-of-drunken-master"
+   ]
+  },
+  {
+   "id": "enola-holmes",
+   "names": {
+    "tr": "Enola Holmes",
+    "en": "Enola Holmes",
+    "es": "Enola Holmes",
+    "pt": "Enola Holmes",
+    "fr": "Enola Holmes",
+    "ru": "Энола Холмс",
+    "de": "Enola Holmes",
+    "it": "Enola Holmes",
+    "pl": "Enola Holmes"
+   },
+   "members": [
+    "enola-holmes",
+    "enola-holmes-2",
+    "enola-holmes-3"
+   ]
+  },
+  {
+   "id": "fantastic-four-2005",
+   "names": {
+    "tr": "Fantastik Dörtlü",
+    "en": "Fantastic Four",
+    "es": "Los 4 fantásticos",
+    "pt": "Quarteto Fantástico",
+    "fr": "Les 4 Fantastiques",
+    "ru": "Фантастическая четвёрка",
+    "de": "Fantastic Four",
+    "it": "I Fantastici 4",
+    "pl": "Fantastyczna Czwórka"
+   },
+   "members": [
+    "fantastic-four",
+    "fantastic-four-rise-of-the-silver-surfer"
+   ]
+  },
+  {
+   "id": "godzilla-minus",
+   "names": {
+    "tr": "Godzilla Minus",
+    "en": "Godzilla Minus",
+    "es": "Godzilla Minus",
+    "pt": "Godzilla Minus",
+    "fr": "Godzilla Minus",
+    "ru": "Годзилла: Минус",
+    "de": "Godzilla Minus",
+    "it": "Godzilla Minus",
+    "pl": "Godzilla Minus"
+   },
+   "members": [
+    "godzilla-minus-one",
+    "godzilla-minus-zero"
+   ]
+  },
+  {
+   "id": "goosebumps",
+   "names": {
+    "tr": "Goosebumps",
+    "en": "Goosebumps",
+    "es": "Goosebumps",
+    "pt": "Goosebumps",
+    "fr": "Goosebumps",
+    "ru": "Goosebumps",
+    "de": "Gänsehaut",
+    "it": "Piccoli brividi",
+    "pl": "Gęsia skórka"
+   },
+   "members": [
+    "goosebumps-2015",
+    "goosebumps-2-haunted-halloween"
+   ]
+  },
+  {
+   "id": "happy-feet",
+   "names": {
+    "tr": "Neşeli Ayaklar",
+    "en": "Happy Feet",
+    "es": "Happy Feet",
+    "pt": "Happy Feet",
+    "fr": "Happy Feet",
+    "ru": "Делай ноги",
+    "de": "Happy Feet",
+    "it": "Happy Feet",
+    "pl": "Happy Feet"
+   },
+   "members": [
+    "happy-feet",
+    "happy-feet-two"
+   ]
+  },
+  {
+   "id": "has-fallen",
+   "names": {
+    "tr": "Kod Adı",
+    "en": "Has Fallen",
+    "es": "Objetivo",
+    "pt": "Has Fallen",
+    "fr": "Has Fallen",
+    "ru": "Падение",
+    "de": "Has Fallen",
+    "it": "Attacco al potere",
+    "pl": "Has Fallen"
+   },
+   "members": [
+    "olympus-has-fallen",
+    "london-has-fallen",
+    "angel-has-fallen"
+   ]
+  },
+  {
+   "id": "poirot-branagh",
+   "names": {
+    "tr": "Hercule Poirot",
+    "en": "Hercule Poirot",
+    "es": "Hercule Poirot",
+    "pt": "Hercule Poirot",
+    "fr": "Hercule Poirot",
+    "ru": "Эркюль Пуаро",
+    "de": "Hercule Poirot",
+    "it": "Hercule Poirot",
+    "pl": "Herkules Poirot"
+   },
+   "members": [
+    "murder-on-the-orient-express-2017",
+    "death-on-the-nile",
+    "a-haunting-in-venice"
+   ]
+  },
+  {
+   "id": "high-school-musical",
+   "names": {
+    "tr": "High School Musical",
+    "en": "High School Musical",
+    "es": "High School Musical",
+    "pt": "High School Musical",
+    "fr": "High School Musical",
+    "ru": "Классный мюзикл",
+    "de": "High School Musical",
+    "it": "High School Musical",
+    "pl": "High School Musical"
+   },
+   "members": [
+    "high-school-musical",
+    "high-school-musical-2",
+    "high-school-musical-3-senior-year"
+   ]
+  },
+  {
+   "id": "smetto-quando-voglio",
+   "names": {
+    "tr": "Smetto quando voglio",
+    "en": "Smetto quando voglio",
+    "es": "Lo dejo cuando quiera",
+    "pt": "Smetto quando voglio",
+    "fr": "Smetto quando voglio",
+    "ru": "Захочу и соскочу",
+    "de": "Smetto quando voglio",
+    "it": "Smetto quando voglio",
+    "pl": "Mogę przestać, kiedy chcę"
+   },
+   "members": [
+    "smetto-quando-voglio",
+    "smetto-quando-voglio-masterclass",
+    "smetto-quando-voglio-ad-honorem"
+   ]
+  },
+  {
+   "id": "insidious",
+   "names": {
+    "tr": "Ruhlar Bölgesi",
+    "en": "Insidious",
+    "es": "Insidious",
+    "pt": "Insidious",
+    "fr": "Insidious",
+    "ru": "Астрал",
+    "de": "Insidious",
+    "it": "Insidious",
+    "pl": "Naznaczony"
+   },
+   "members": [
+    "insidious",
+    "insidious-chapter-2",
+    "insidious-chapter-3",
+    "insidious-the-last-key",
+    "insidious-the-red-door",
+    "insidious-out-of-the-further"
+   ]
+  },
+  {
+   "id": "ip-man",
+   "names": {
+    "tr": "Ip Man",
+    "en": "Ip Man",
+    "es": "Ip Man",
+    "pt": "Ip Man",
+    "fr": "Ip Man",
+    "ru": "Ип Ман",
+    "de": "Ip Man",
+    "it": "Ip Man",
+    "pl": "Ip Man"
+   },
+   "members": [
+    "ip-man",
+    "ip-man-2",
+    "ip-man-3",
+    "ip-man-4-the-finale"
+   ]
+  },
+  {
+   "id": "lady-and-the-tramp",
+   "names": {
+    "tr": "Leydi ile Sokak Köpeği",
+    "en": "Lady and the Tramp",
+    "es": "La dama y el vagabundo",
+    "pt": "A Dama e o Vagabundo",
+    "fr": "La Belle et le Clochard",
+    "ru": "Леди и Бродяга",
+    "de": "Susi und Strolch",
+    "it": "Lilli e il vagabondo",
+    "pl": "Zakochany kundel"
+   },
+   "members": [
+    "lady-and-the-tramp",
+    "lady-and-the-tramp-ii-scamps-adventure"
+   ]
+  },
+  {
+   "id": "lethal-weapon",
+   "names": {
+    "tr": "Cehennem Silahı",
+    "en": "Lethal Weapon",
+    "es": "Arma letal",
+    "pt": "Arma Mortífera",
+    "fr": "L'Arme fatale",
+    "ru": "Смертельное оружие",
+    "de": "Lethal Weapon",
+    "it": "Arma letale",
+    "pl": "Zabójcza broń"
+   },
+   "members": [
+    "lethal-weapon",
+    "lethal-weapon-2",
+    "lethal-weapon-3",
+    "lethal-weapon-4"
+   ]
+  },
+  {
+   "id": "mary-poppins",
+   "names": {
+    "tr": "Mary Poppins",
+    "en": "Mary Poppins",
+    "es": "Mary Poppins",
+    "pt": "Mary Poppins",
+    "fr": "Mary Poppins",
+    "ru": "Мэри Поппинс",
+    "de": "Mary Poppins",
+    "it": "Mary Poppins",
+    "pl": "Mary Poppins"
+   },
+   "members": [
+    "mary-poppins",
+    "mary-poppins-returns"
+   ]
+  },
+  {
+   "id": "miss-congeniality",
+   "names": {
+    "tr": "Güzel Dedektif",
+    "en": "Miss Congeniality",
+    "es": "Miss Agente Especial",
+    "pt": "Miss Detective",
+    "fr": "Miss Détective",
+    "ru": "Мисс Конгениальность",
+    "de": "Miss Undercover",
+    "it": "Miss Detective",
+    "pl": "Miss Agent"
+   },
+   "members": [
+    "miss-congeniality",
+    "miss-congeniality-2-armed-and-fabulous"
+   ]
+  },
+  {
+   "id": "murder-mystery",
+   "names": {
+    "tr": "Murder Mystery",
+    "en": "Murder Mystery",
+    "es": "Criminales en el mar",
+    "pt": "Mistério a Bordo",
+    "fr": "Murder Mystery",
+    "ru": "Убийство на яхте",
+    "de": "Murder Mystery",
+    "it": "Murder Mystery",
+    "pl": "Zabójczy rejs"
+   },
+   "members": [
+    "murder-mystery",
+    "murder-mystery-2"
+   ]
+  },
+  {
+   "id": "ne-zha",
+   "names": {
+    "tr": "Ne Zha",
+    "en": "Ne Zha",
+    "es": "Ne Zha",
+    "pt": "Ne Zha",
+    "fr": "Ne Zha",
+    "ru": "Нэчжа",
+    "de": "Ne Zha",
+    "it": "Ne Zha",
+    "pl": "Ne Zha"
+   },
+   "members": [
+    "ne-zha",
+    "ne-zha-2"
+   ]
+  },
+  {
+   "id": "pitch-perfect",
+   "names": {
+    "tr": "Ritmini Bul",
+    "en": "Pitch Perfect",
+    "es": "Dando la nota",
+    "pt": "Pitch Perfect",
+    "fr": "Pitch Perfect",
+    "ru": "Идеальный голос",
+    "de": "Pitch Perfect",
+    "it": "Pitch Perfect",
+    "pl": "Pitch Perfect"
+   },
+   "members": [
+    "pitch-perfect",
+    "pitch-perfect-2",
+    "pitch-perfect-3"
+   ]
+  },
+  {
+   "id": "pocahontas",
+   "names": {
+    "tr": "Pocahontas",
+    "en": "Pocahontas",
+    "es": "Pocahontas",
+    "pt": "Pocahontas",
+    "fr": "Pocahontas",
+    "ru": "Покахонтас",
+    "de": "Pocahontas",
+    "it": "Pocahontas",
+    "pl": "Pocahontas"
+   },
+   "members": [
+    "pocahontas",
+    "pocahontas-ii-journey-to-a-new-world"
+   ]
+  },
+  {
+   "id": "practical-magic",
+   "names": {
+    "tr": "Practical Magic",
+    "en": "Practical Magic",
+    "es": "Practical Magic",
+    "pt": "Da Magia à Sedução",
+    "fr": "Les Ensorceleuses",
+    "ru": "Практическая магия",
+    "de": "Zauberhafte Schwestern",
+    "it": "Amori & incantesimi",
+    "pl": "Praktyczna magia"
+   },
+   "members": [
+    "practical-magic",
+    "practical-magic-2"
+   ]
+  },
+  {
+   "id": "predator",
+   "names": {
+    "tr": "Predator",
+    "en": "Predator",
+    "es": "Depredador",
+    "pt": "Predador",
+    "fr": "Predator",
+    "ru": "Хищник",
+    "de": "Predator",
+    "it": "Predator",
+    "pl": "Predator"
+   },
+   "members": [
+    "predator",
+    "predator-2",
+    "predators",
+    "the-predator",
+    "prey-2022",
+    "predator-badlands"
+   ]
+  },
+  {
+   "id": "rambo",
+   "names": {
+    "tr": "Rambo",
+    "en": "Rambo",
+    "es": "Rambo",
+    "pt": "Rambo",
+    "fr": "Rambo",
+    "ru": "Рэмбо",
+    "de": "Rambo",
+    "it": "Rambo",
+    "pl": "Rambo"
+   },
+   "members": [
+    "first-blood",
+    "rambo-first-blood-part-ii",
+    "rambo-iii",
+    "rambo-2008",
+    "rambo-last-blood"
+   ]
+  },
+  {
+   "id": "resident-evil",
+   "names": {
+    "tr": "Ölümcül Deney",
+    "en": "Resident Evil",
+    "es": "Resident Evil",
+    "pt": "Resident Evil",
+    "fr": "Resident Evil",
+    "ru": "Обитель зла",
+    "de": "Resident Evil",
+    "it": "Resident Evil",
+    "pl": "Resident Evil"
+   },
+   "members": [
+    "resident-evil-2002",
+    "resident-evil-apocalypse",
+    "resident-evil-extinction",
+    "resident-evil-afterlife",
+    "resident-evil-retribution",
+    "resident-evil-the-final-chapter"
+   ]
+  },
+  {
+   "id": "rocky",
+   "names": {
+    "tr": "Rocky",
+    "en": "Rocky",
+    "es": "Rocky",
+    "pt": "Rocky",
+    "fr": "Rocky",
+    "ru": "Рокки",
+    "de": "Rocky",
+    "it": "Rocky",
+    "pl": "Rocky"
+   },
+   "members": [
+    "rocky",
+    "rocky-ii",
+    "rocky-iii",
+    "rocky-iv",
+    "rocky-v",
+    "rocky-balboa"
+   ]
+  },
+  {
+   "id": "rush-hour",
+   "names": {
+    "tr": "Bitirim İkili",
+    "en": "Rush Hour",
+    "es": "Hora punta",
+    "pt": "Hora de Ponta",
+    "fr": "Rush Hour",
+    "ru": "Час пик",
+    "de": "Rush Hour",
+    "it": "Rush Hour",
+    "pl": "Godziny szczytu"
+   },
+   "members": [
+    "rush-hour",
+    "rush-hour-2",
+    "rush-hour-3"
+   ]
+  },
+  {
+   "id": "scooby-doo",
+   "names": {
+    "tr": "Scooby-Doo",
+    "en": "Scooby-Doo",
+    "es": "Scooby-Doo",
+    "pt": "Scooby-Doo",
+    "fr": "Scooby-Doo",
+    "ru": "Скуби-Ду",
+    "de": "Scooby-Doo",
+    "it": "Scooby-Doo",
+    "pl": "Scooby-Doo"
+   },
+   "members": [
+    "scooby-doo",
+    "scooby-doo-2-monsters-unleashed"
+   ]
+  },
+  {
+   "id": "scream",
+   "names": {
+    "tr": "Çığlık",
+    "en": "Scream",
+    "es": "Scream",
+    "pt": "Scream",
+    "fr": "Scream",
+    "ru": "Крик",
+    "de": "Scream",
+    "it": "Scream",
+    "pl": "Krzyk"
+   },
+   "members": [
+    "scream",
+    "scream-2",
+    "scream-3",
+    "scream-4",
+    "scream-2022",
+    "scream-vi",
+    "scream-7"
+   ]
+  },
+  {
+   "id": "shazam",
+   "names": {
+    "tr": "Shazam!",
+    "en": "Shazam!",
+    "es": "¡Shazam!",
+    "pt": "Shazam!",
+    "fr": "Shazam!",
+    "ru": "Шазам!",
+    "de": "Shazam!",
+    "it": "Shazam!",
+    "pl": "Shazam!"
+   },
+   "members": [
+    "shazam",
+    "shazam-fury-of-the-gods"
+   ]
+  },
+  {
+   "id": "sister-act",
+   "names": {
+    "tr": "Yırtık Rahibe",
+    "en": "Sister Act",
+    "es": "Sister Act",
+    "pt": "Do Cabaré para o Convento",
+    "fr": "Sister Act",
+    "ru": "Сестричка, действуй",
+    "de": "Sister Act",
+    "it": "Sister Act",
+    "pl": "Zakonnica w przebraniu"
+   },
+   "members": [
+    "sister-act",
+    "sister-act-2-back-in-the-habit"
+   ]
+  },
+  {
+   "id": "spongebob",
+   "names": {
+    "tr": "SüngerBob",
+    "en": "SpongeBob",
+    "es": "Bob Esponja",
+    "pt": "SpongeBob",
+    "fr": "Bob l’éponge",
+    "ru": "Губка Боб",
+    "de": "SpongeBob",
+    "it": "SpongeBob",
+    "pl": "SpongeBob"
+   },
+   "members": [
+    "the-spongebob-squarepants-movie",
+    "the-spongebob-movie-sponge-out-of-water",
+    "the-spongebob-movie-sponge-on-the-run",
+    "the-spongebob-movie-search-for-squarepants"
+   ]
+  },
+  {
+   "id": "step-up",
+   "names": {
+    "tr": "Benimle Dans Et",
+    "en": "Step Up",
+    "es": "Step Up",
+    "pt": "Step Up",
+    "fr": "Sexy Dance",
+    "ru": "Шаг вперёд",
+    "de": "Step Up",
+    "it": "Step Up",
+    "pl": "Step Up"
+   },
+   "members": [
+    "step-up",
+    "step-up-2-the-streets",
+    "step-up-3d",
+    "step-up-revolution",
+    "step-up-all-in"
+   ]
+  },
+  {
+   "id": "tron",
+   "names": {
+    "tr": "Tron",
+    "en": "Tron",
+    "es": "Tron",
+    "pt": "Tron",
+    "fr": "Tron",
+    "ru": "Трон",
+    "de": "Tron",
+    "it": "Tron",
+    "pl": "Tron"
+   },
+   "members": [
+    "tron",
+    "tron-legacy",
+    "tron-ares"
+   ]
+  },
+  {
+   "id": "ninja-turtles-2014",
+   "names": {
+    "tr": "Ninja Kaplumbağalar",
+    "en": "Teenage Mutant Ninja Turtles",
+    "es": "Ninja Turtles",
+    "pt": "Tartarugas Ninja",
+    "fr": "Ninja Turtles",
+    "ru": "Черепашки-ниндзя",
+    "de": "Teenage Mutant Ninja Turtles",
+    "it": "Tartarughe Ninja",
+    "pl": "Wojownicze Żółwie Ninja"
+   },
+   "members": [
+    "teenage-mutant-ninja-turtles-2014",
+    "teenage-mutant-ninja-turtles-out-of-the-shadows"
+   ]
+  },
+  {
+   "id": "the-descent",
+   "names": {
+    "tr": "The Descent",
+    "en": "The Descent",
+    "es": "The Descent",
+    "pt": "The Descent",
+    "fr": "The Descent",
+    "ru": "Спуск",
+    "de": "The Descent",
+    "it": "The Descent",
+    "pl": "Zejście"
+   },
+   "members": [
+    "the-descent",
+    "the-descent-part-2"
+   ]
+  },
+  {
+   "id": "emperors-new-groove",
+   "names": {
+    "tr": "Kralın Yeni Çılgınlığı",
+    "en": "The Emperor's New Groove",
+    "es": "Las locuras del emperador",
+    "pt": "A Nova Onda do Imperador",
+    "fr": "Kuzco, l'empereur mégalo",
+    "ru": "Похождения императора",
+    "de": "Ein Königreich für ein Lama",
+    "it": "Le follie dell'imperatore",
+    "pl": "Nowe szaty króla"
+   },
+   "members": [
+    "the-emperors-new-groove",
+    "kronks-new-groove"
+   ]
+  },
+  {
+   "id": "the-equalizer",
+   "names": {
+    "tr": "The Equalizer",
+    "en": "The Equalizer",
+    "es": "El justiciero",
+    "pt": "O Protetor",
+    "fr": "Equalizer",
+    "ru": "Великий уравнитель",
+    "de": "The Equalizer",
+    "it": "The Equalizer",
+    "pl": "The Equalizer"
+   },
+   "members": [
+    "the-equalizer",
+    "the-equalizer-2",
+    "the-equalizer-3"
+   ]
+  },
+  {
+   "id": "the-expendables",
+   "names": {
+    "tr": "Cehennem Melekleri",
+    "en": "The Expendables",
+    "es": "Los mercenarios",
+    "pt": "Os Mercenários",
+    "fr": "Expendables",
+    "ru": "Неудержимые",
+    "de": "The Expendables",
+    "it": "I mercenari",
+    "pl": "Niezniszczalni"
+   },
+   "members": [
+    "the-expendables",
+    "the-expendables-2",
+    "the-expendables-3",
+    "expend4bles"
+   ]
+  },
+  {
+   "id": "gremlins",
+   "names": {
+    "tr": "Gremlins",
+    "en": "Gremlins",
+    "es": "Gremlins",
+    "pt": "Gremlins",
+    "fr": "Gremlins",
+    "ru": "Гремлины",
+    "de": "Gremlins",
+    "it": "Gremlins",
+    "pl": "Gremliny"
+   },
+   "members": [
+    "gremlins",
+    "gremlins-2-the-new-batch"
+   ]
+  },
+  {
+   "id": "hitmans-bodyguard",
+   "names": {
+    "tr": "Belalı Tanık",
+    "en": "The Hitman's Bodyguard",
+    "es": "El otro guardaespaldas",
+    "pt": "O Guarda-Costas e o Assassino",
+    "fr": "Hitman & Bodyguard",
+    "ru": "Телохранитель киллера",
+    "de": "Killer's Bodyguard",
+    "it": "Come ti ammazzo il bodyguard",
+    "pl": "Bodyguard Zawodowiec"
+   },
+   "members": [
+    "the-hitmans-bodyguard",
+    "hitmans-wifes-bodyguard"
+   ]
+  },
+  {
+   "id": "the-kissing-booth",
+   "names": {
+    "tr": "Delidolu",
+    "en": "The Kissing Booth",
+    "es": "Mi primer beso",
+    "pt": "A Banca dos Beijos",
+    "fr": "The Kissing Booth",
+    "ru": "Калейдоскоп поцелуев",
+    "de": "The Kissing Booth",
+    "it": "The Kissing Booth",
+    "pl": "The Kissing Booth"
+   },
+   "members": [
+    "the-kissing-booth",
+    "the-kissing-booth-2",
+    "the-kissing-booth-3"
+   ]
+  },
+  {
+   "id": "the-naked-gun",
+   "names": {
+    "tr": "Çıplak Silah",
+    "en": "The Naked Gun",
+    "es": "Agárralo como puedas",
+    "pt": "Aonde É que Pára a Polícia?",
+    "fr": "Y a-t-il un flic…",
+    "ru": "Голый пистолет",
+    "de": "Die nackte Kanone",
+    "it": "Una pallottola spuntata",
+    "pl": "Naga broń"
+   },
+   "members": [
+    "the-naked-gun-1988",
+    "the-naked-gun-2-the-smell-of-fear",
+    "naked-gun-331-3-the-final-insult",
+    "naked-gun"
+   ]
+  },
+  {
+   "id": "el-hoyo",
+   "names": {
+    "tr": "Platform",
+    "en": "The Platform",
+    "es": "The Platform",
+    "pt": "The Platform",
+    "fr": "La Plateforme",
+    "ru": "Платформа",
+    "de": "Der Schacht",
+    "it": "Il buco",
+    "pl": "Platforma"
+   },
+   "members": [
+    "el-hoyo",
+    "el-hoyo-2"
+   ]
+  },
+  {
+   "id": "the-princess-diaries",
+   "names": {
+    "tr": "Prenses Günlükleri",
+    "en": "The Princess Diaries",
+    "es": "Princesa por sorpresa",
+    "pt": "The Princess Diaries",
+    "fr": "The Princess Diaries",
+    "ru": "Дневники принцессы",
+    "de": "Plötzlich Prinzessin",
+    "it": "Pretty Princess",
+    "pl": "Pamiętnik księżniczki"
+   },
+   "members": [
+    "the-princess-diaries",
+    "the-princess-diaries-2-royal-engagement"
+   ]
+  },
+  {
+   "id": "the-purge",
+   "names": {
+    "tr": "Arınma Gecesi",
+    "en": "The Purge",
+    "es": "La purga",
+    "pt": "A Purga",
+    "fr": "American Nightmare",
+    "ru": "Судная ночь",
+    "de": "The Purge",
+    "it": "La notte del giudizio",
+    "pl": "Noc Oczyszczenia"
+   },
+   "members": [
+    "the-purge-2013",
+    "the-purge-anarchy",
+    "the-purge-election-year",
+    "the-first-purge",
+    "the-forever-purge"
+   ]
+  },
+  {
+   "id": "the-smurfs",
+   "names": {
+    "tr": "Şirinler",
+    "en": "The Smurfs",
+    "es": "Los pitufos",
+    "pt": "Os Smurfs",
+    "fr": "Les Schtroumpfs",
+    "ru": "Смурфики",
+    "de": "Die Schlümpfe",
+    "it": "I Puffi",
+    "pl": "Smerfy"
+   },
+   "members": [
+    "the-smurfs",
+    "the-smurfs-2"
+   ]
+  },
+  {
+   "id": "the-transporter",
+   "names": {
+    "tr": "Taşıyıcı",
+    "en": "The Transporter",
+    "es": "Transporter",
+    "pt": "Correio de Risco",
+    "fr": "Le Transporteur",
+    "ru": "Перевозчик",
+    "de": "The Transporter",
+    "it": "The Transporter",
+    "pl": "Transporter"
+   },
+   "members": [
+    "the-transporter",
+    "transporter-2",
+    "transporter-3"
+   ]
+  },
+  {
+   "id": "trois-couleurs",
+   "names": {
+    "tr": "Üç Renk",
+    "en": "Three Colours",
+    "es": "Tres colores",
+    "pt": "Três Cores",
+    "fr": "Trois couleurs",
+    "ru": "Три цвета",
+    "de": "Drei Farben",
+    "it": "Tre colori",
+    "pl": "Trzy kolory"
+   },
+   "members": [
+    "trois-couleurs-bleu",
+    "trois-couleurs-blanc",
+    "trois-couleurs-rouge"
+   ]
+  },
+  {
+   "id": "a-traves-de-mi-ventana",
+   "names": {
+    "tr": "Penceremden",
+    "en": "Through My Window",
+    "es": "Through My Window",
+    "pt": "Da Minha Janela",
+    "fr": "À travers ma fenêtre",
+    "ru": "Из моего окна",
+    "de": "Through my Window",
+    "it": "Dalla mia finestra",
+    "pl": "Przez moje okno"
+   },
+   "members": [
+    "a-traves-de-mi-ventana",
+    "a-traves-del-mar",
+    "a-traves-de-mi-ventana-3-a-traves-de-tu-mirada"
+   ]
+  },
+  {
+   "id": "to-all-the-boys",
+   "names": {
+    "tr": "Önceki Bütün Aşklarıma",
+    "en": "To All the Boys",
+    "es": "A todos los chicos",
+    "pt": "To All the Boys",
+    "fr": "To All the Boys",
+    "ru": "Всем парням",
+    "de": "To All the Boys",
+    "it": "Tutti i ragazzi che ho amato",
+    "pl": "Do wszystkich chłopców"
+   },
+   "members": [
+    "to-all-the-boys-ive-loved-before",
+    "to-all-the-boys-p-s-i-still-love-you",
+    "to-all-the-boys-always-and-forever"
+   ]
+  },
+  {
+   "id": "tomb-raider-jolie",
+   "names": {
+    "tr": "Lara Croft",
+    "en": "Lara Croft",
+    "es": "Lara Croft",
+    "pt": "Lara Croft",
+    "fr": "Lara Croft",
+    "ru": "Лара Крофт",
+    "de": "Lara Croft",
+    "it": "Lara Croft",
+    "pl": "Lara Croft"
+   },
+   "members": [
+    "lara-croft-tomb-raider",
+    "lara-croft-tomb-raider-the-cradle-of-life"
+   ]
+  },
+  {
+   "id": "trainspotting",
+   "names": {
+    "tr": "Trainspotting",
+    "en": "Trainspotting",
+    "es": "Trainspotting",
+    "pt": "Trainspotting",
+    "fr": "Trainspotting",
+    "ru": "На игле",
+    "de": "Trainspotting",
+    "it": "Trainspotting",
+    "pl": "Trainspotting"
+   },
+   "members": [
+    "trainspotting",
+    "t2-trainspotting"
+   ]
+  },
+  {
+   "id": "trinity",
+   "names": {
+    "tr": "Trinity",
+    "en": "Trinity",
+    "es": "Trinidad",
+    "pt": "Trinitá",
+    "fr": "Trinita",
+    "ru": "Троица",
+    "de": "Trinity",
+    "it": "Trinità",
+    "pl": "Trinity"
+   },
+   "members": [
+    "lo-chiamavano-trinita",
+    "continuavano-a-chiamarlo-trinita"
+   ]
+  },
+  {
+   "id": "underworld",
+   "names": {
+    "tr": "Karanlıklar Ülkesi",
+    "en": "Underworld",
+    "es": "Underworld",
+    "pt": "Underworld",
+    "fr": "Underworld",
+    "ru": "Другой мир",
+    "de": "Underworld",
+    "it": "Underworld",
+    "pl": "Underworld"
+   },
+   "members": [
+    "underworld",
+    "underworld-evolution",
+    "underworld-rise-of-the-lycans",
+    "underworld-awakening",
+    "underworld-blood-wars"
+   ]
+  },
+  {
+   "id": "zorro",
+   "names": {
+    "tr": "Zorro",
+    "en": "Zorro",
+    "es": "Zorro",
+    "pt": "Zorro",
+    "fr": "Zorro",
+    "ru": "Зорро",
+    "de": "Zorro",
+    "it": "Zorro",
+    "pl": "Zorro"
+   },
+   "members": [
+    "the-mask-of-zorro",
+    "the-legend-of-zorro"
    ]
   }
  ]
