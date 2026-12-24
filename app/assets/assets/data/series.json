@@ -1665,7 +1665,8 @@
     "die-hard",
     "die-hard-2",
     "die-hard-with-a-vengeance",
-    "live-free-or-die-hard"
+    "live-free-or-die-hard",
+    "a-good-day-to-die-hard"
    ]
   },
   {
@@ -4370,6 +4371,839 @@
    "members": [
     "the-mask-of-zorro",
     "the-legend-of-zorro"
+   ]
+  },
+  {
+   "id": "along-with-the-gods",
+   "names": {
+    "tr": "Along with the Gods",
+    "en": "Along with the Gods",
+    "es": "Along with the Gods",
+    "pt": "Entre Os Deuses",
+    "fr": "Along with the Gods",
+    "ru": "С Богами",
+    "de": "Along with the Gods",
+    "it": "Insieme agli Dei",
+    "pl": "Razem z bogami"
+   },
+   "members": [
+    "kr-along-with-the-gods-1",
+    "kr-along-with-the-gods-the-last-49-days"
+   ]
+  },
+  {
+   "id": "batman-burton",
+   "names": {
+    "tr": "Batman (1989-1997)",
+    "en": "Batman (1989-1997)",
+    "es": "Batman (1989-1997)",
+    "pt": "Batman (1989-1997)",
+    "fr": "Batman (1989-1997)",
+    "ru": "Бэтмен (1989-1997)",
+    "de": "Batman (1989-1997)",
+    "it": "Batman (1989-1997)",
+    "pl": "Batman (1989-1997)"
+   },
+   "members": [
+    "batman",
+    "batman-returns",
+    "batman-forever",
+    "batman-and-robin"
+   ]
+  },
+  {
+   "id": "daddys-home",
+   "names": {
+    "tr": "Babalar Savaşıyor",
+    "en": "Daddy's Home",
+    "es": "Padres por desigual",
+    "pt": "Pai Há Só Um!",
+    "fr": "Very Bad Dads",
+    "ru": "Здравствуй, папа, Новый год!",
+    "de": "Daddy's Home",
+    "it": "Daddy's Home",
+    "pl": "Tata kontra tata"
+   },
+   "members": [
+    "daddys-home",
+    "daddys-home-2"
+   ]
+  },
+  {
+   "id": "den-of-thieves",
+   "names": {
+    "tr": "Suç Takımı",
+    "en": "Den of Thieves",
+    "es": "Juego de ladrones",
+    "pt": "Covil de Ladrões",
+    "fr": "Criminal Squad",
+    "ru": "Охота на воров",
+    "de": "Criminal Squad",
+    "it": "Nella tana dei lupi",
+    "pl": "Skok stulecia"
+   },
+   "members": [
+    "den-of-thieves",
+    "den-of-thieves-2-pantera"
+   ]
+  },
+  {
+   "id": "g-i-joe",
+   "names": {
+    "tr": "G.I. Joe",
+    "en": "G.I. Joe",
+    "es": "G.I. Joe",
+    "pt": "G.I. Joe",
+    "fr": "G.I. Joe",
+    "ru": "G.I. Joe",
+    "de": "G.I. Joe",
+    "it": "G.I. Joe",
+    "pl": "G.I. Joe"
+   },
+   "members": [
+    "g-i-joe-the-rise-of-cobra",
+    "g-i-joe-retaliation"
+   ]
+  },
+  {
+   "id": "ghost-rider",
+   "names": {
+    "tr": "Hayalet Sürücü",
+    "en": "Ghost Rider",
+    "es": "Ghost Rider",
+    "pt": "Ghost Rider",
+    "fr": "Ghost Rider",
+    "ru": "Призрачный гонщик",
+    "de": "Ghost Rider",
+    "it": "Ghost Rider",
+    "pl": "Ghost Rider"
+   },
+   "members": [
+    "ghost-rider",
+    "ghost-rider-spirit-of-vengeance"
+   ]
+  },
+  {
+   "id": "happy-gilmore",
+   "names": {
+    "tr": "Mutlu Gilmore",
+    "en": "Happy Gilmore",
+    "es": "Terminagolf",
+    "pt": "O Maluco do Golfe",
+    "fr": "Terminagolf",
+    "ru": "Счастливчик Гилмор",
+    "de": "Happy Gilmore",
+    "it": "Un tipo imprevedibile",
+    "pl": "Farciarz Gilmore"
+   },
+   "members": [
+    "happy-gilmore",
+    "happy-gilmore-2"
+   ]
+  },
+  {
+   "id": "independence-day",
+   "names": {
+    "tr": "Kurtuluş Günü",
+    "en": "Independence Day",
+    "es": "Día de la Independencia",
+    "pt": "Independence Day",
+    "fr": "Independence Day",
+    "ru": "День независимости",
+    "de": "Independence Day",
+    "it": "Independence Day",
+    "pl": "Dzień niepodległości"
+   },
+   "members": [
+    "independence-day",
+    "independence-day-resurgence"
+   ]
+  },
+  {
+   "id": "johnny-english",
+   "names": {
+    "tr": "Johnny English",
+    "en": "Johnny English",
+    "es": "Johnny English",
+    "pt": "Johnny English",
+    "fr": "Johnny English",
+    "ru": "Агент Джонни Инглиш",
+    "de": "Johnny English",
+    "it": "Johnny English",
+    "pl": "Johnny English"
+   },
+   "members": [
+    "johnny-english",
+    "johnny-english-reborn",
+    "johnny-english-strikes-again"
+   ]
+  },
+  {
+   "id": "kiler",
+   "names": {
+    "tr": "Kiler",
+    "en": "Kiler",
+    "es": "Kiler",
+    "pt": "Kiler",
+    "fr": "Kiler",
+    "ru": "Киллер",
+    "de": "Kiler",
+    "it": "Kiler",
+    "pl": "Kiler"
+   },
+   "members": [
+    "pl-kiler",
+    "pl-kiler-ow-2-och"
+   ]
+  },
+  {
+   "id": "salak-milyoner",
+   "names": {
+    "tr": "Salak Milyoner",
+    "en": "Salak Milyoner",
+    "es": "Salak Milyoner",
+    "pt": "Salak Milyoner",
+    "fr": "Salak Milyoner",
+    "ru": "Salak Milyoner",
+    "de": "Salak Milyoner",
+    "it": "Salak Milyoner",
+    "pl": "Salak Milyoner"
+   },
+   "members": [
+    "salak-milyoner",
+    "koyden-indim-sehire"
+   ]
+  },
+  {
+   "id": "sissi",
+   "names": {
+    "tr": "Sissi",
+    "en": "Sissi",
+    "es": "Sissi",
+    "pt": "Sissi",
+    "fr": "Sissi",
+    "ru": "Сисси",
+    "de": "Sissi",
+    "it": "Sissi",
+    "pl": "Sissi"
+   },
+   "members": [
+    "sissi",
+    "sissi-die-junge-kaiserin",
+    "sissi-schicksalsjahre-einer-kaiserin"
+   ]
+  },
+  {
+   "id": "fack-ju-gohte",
+   "names": {
+    "tr": "Fack ju Göhte",
+    "en": "Fack ju Göhte",
+    "es": "Fack ju Göhte",
+    "pt": "Fack ju Göhte",
+    "fr": "Un prof pas comme les autres",
+    "ru": "Зачётный препод",
+    "de": "Fack ju Göhte",
+    "it": "Fuck you, prof!",
+    "pl": "Fack ju Göhte"
+   },
+   "members": [
+    "fack-ju-gohte",
+    "fack-ju-gohte-2",
+    "fack-ju-gohte-3"
+   ]
+  },
+  {
+   "id": "mesrine",
+   "names": {
+    "tr": "Mesrine",
+    "en": "Mesrine",
+    "es": "Mesrine",
+    "pt": "Mesrine",
+    "fr": "Mesrine",
+    "ru": "Месрин",
+    "de": "Mesrine",
+    "it": "Mesrine",
+    "pl": "Mesrine"
+   },
+   "members": [
+    "linstinct-de-mort",
+    "lennemi-public-n-1"
+   ]
+  },
+  {
+   "id": "analyze-this",
+   "names": {
+    "tr": "Anlat Bakalım",
+    "en": "Analyze This",
+    "es": "Una terapia peligrosa",
+    "pt": "Uma Questão de Nervos",
+    "fr": "Mafia Blues",
+    "ru": "Анализируй это",
+    "de": "Reine Nervensache",
+    "it": "Terapia e pallottole",
+    "pl": "Depresja gangstera"
+   },
+   "members": [
+    "analyze-this",
+    "analyze-that"
+   ]
+  },
+  {
+   "id": "mexico-trilogy",
+   "names": {
+    "tr": "El Mariachi üçlemesi",
+    "en": "The Mexico trilogy",
+    "es": "Trilogía del Mariachi",
+    "pt": "Trilogia do Mariachi",
+    "fr": "La trilogie El Mariachi",
+    "ru": "Трилогия «Музыкант»",
+    "de": "El-Mariachi-Trilogie",
+    "it": "Trilogia del Mariachi",
+    "pl": "Trylogia El Mariachi"
+   },
+   "members": [
+    "el-mariachi",
+    "desperado",
+    "once-upon-a-time-in-mexico"
+   ]
+  },
+  {
+   "id": "pink-panther-martin",
+   "names": {
+    "tr": "Pembe Panter (Steve Martin)",
+    "en": "The Pink Panther (Steve Martin)",
+    "es": "La pantera rosa (Steve Martin)",
+    "pt": "A Pantera Cor-de-Rosa (Steve Martin)",
+    "fr": "La Panthère rose (Steve Martin)",
+    "ru": "Розовая пантера (Стив Мартин)",
+    "de": "Der rosarote Panther (Steve Martin)",
+    "it": "La pantera rosa (Steve Martin)",
+    "pl": "Różowa Pantera (Steve Martin)"
+   },
+   "members": [
+    "the-pink-panther",
+    "the-pink-panther-2"
+   ]
+  },
+  {
+   "id": "shanghai-noon",
+   "names": {
+    "tr": "Şangaylı Kovboy",
+    "en": "Shanghai Noon",
+    "es": "Shanghai Kid",
+    "pt": "Shanghai Noon",
+    "fr": "Shanghaï kid",
+    "ru": "Шанхайский полдень",
+    "de": "Shang-High Noon",
+    "it": "Pallottole cinesi",
+    "pl": "Kowboj z Szanghaju"
+   },
+   "members": [
+    "shanghai-noon",
+    "shanghai-knights"
+   ]
+  },
+  {
+   "id": "under-siege",
+   "names": {
+    "tr": "Kuşatma Altında",
+    "en": "Under Siege",
+    "es": "Alerta máxima",
+    "pt": "A Força em Alerta",
+    "fr": "Piège en haute mer",
+    "ru": "В осаде",
+    "de": "Alarmstufe",
+    "it": "Trappola in alto mare",
+    "pl": "Liberator"
+   },
+   "members": [
+    "under-siege",
+    "under-siege-2-dark-territory"
+   ]
+  },
+  {
+   "id": "taxi",
+   "names": {
+    "tr": "Taxi (Luc Besson)",
+    "en": "Taxi (Luc Besson)",
+    "es": "Taxi (Luc Besson)",
+    "pt": "Táxi (Luc Besson)",
+    "fr": "Taxi (Luc Besson)",
+    "ru": "Такси (Люк Бессон)",
+    "de": "Taxi (Luc Besson)",
+    "it": "Taxxi (Luc Besson)",
+    "pl": "Taxi (Luc Besson)"
+   },
+   "members": [
+    "taxi-1998",
+    "taxi-2",
+    "taxi-3",
+    "taxi-4",
+    "taxi-5"
+   ]
+  },
+  {
+   "id": "bon-dieu",
+   "names": {
+    "tr": "Qu'est-ce qu'on a fait au Bon Dieu ?",
+    "en": "Serial (Bad) Weddings",
+    "es": "Dios mío, ¿pero qué te hemos hecho?",
+    "pt": "Que Mal Eu Fiz a Deus?",
+    "fr": "Qu'est-ce qu'on a fait au Bon Dieu ?",
+    "ru": "Безумная свадьба",
+    "de": "Monsieur Claude",
+    "it": "Non sposate le mie figlie!",
+    "pl": "Za jakie grzechy, dobry Boże?"
+   },
+   "members": [
+    "quest-ce-quon-a-fait-au-bon-dieu",
+    "quest-ce-quon-a-encore-fait-au-bon-dieu",
+    "quest-ce-quon-a-tous-fait-au-bon-dieu"
+   ]
+  },
+  {
+   "id": "the-roundup",
+   "names": {
+    "tr": "The Roundup",
+    "en": "The Roundup",
+    "es": "The Roundup",
+    "pt": "The Roundup",
+    "fr": "The Roundup",
+    "ru": "Криминальный город",
+    "de": "The Roundup",
+    "it": "The Roundup",
+    "pl": "The Roundup"
+   },
+   "members": [
+    "kr-the-outlaws",
+    "kr-the-roundup",
+    "kr-the-roundup-no-way-out",
+    "kr-the-roundup-punishment"
+   ]
+  },
+  {
+   "id": "jack-ryan",
+   "names": {
+    "tr": "Jack Ryan",
+    "en": "Jack Ryan",
+    "es": "Jack Ryan",
+    "pt": "Jack Ryan",
+    "fr": "Jack Ryan",
+    "ru": "Джек Райан",
+    "de": "Jack Ryan",
+    "it": "Jack Ryan",
+    "pl": "Jack Ryan"
+   },
+   "members": [
+    "the-hunt-for-red-october",
+    "patriot-games",
+    "clear-and-present-danger"
+   ]
+  },
+  {
+   "id": "don",
+   "names": {
+    "tr": "Don (Shah Rukh Khan)",
+    "en": "Don (Shah Rukh Khan)",
+    "es": "Don (Shah Rukh Khan)",
+    "pt": "Don (Shah Rukh Khan)",
+    "fr": "Don (Shah Rukh Khan)",
+    "ru": "Дон (Шах Рукх Кхан)",
+    "de": "Don (Shah Rukh Khan)",
+    "it": "Don (Shah Rukh Khan)",
+    "pl": "Don (Shah Rukh Khan)"
+   },
+   "members": [
+    "in-don",
+    "in-don-2"
+   ]
+  },
+  {
+   "id": "sienkiewicz",
+   "names": {
+    "tr": "Sienkiewicz üçlemesi",
+    "en": "The Sienkiewicz trilogy",
+    "es": "Trilogía de Sienkiewicz",
+    "pt": "Trilogia de Sienkiewicz",
+    "fr": "La trilogie de Sienkiewicz",
+    "ru": "Трилогия Сенкевича",
+    "de": "Sienkiewicz-Trilogie",
+    "it": "La trilogia di Sienkiewicz",
+    "pl": "Trylogia Sienkiewicza"
+   },
+   "members": [
+    "pl-pan-wolodyjowski",
+    "pl-potop",
+    "pl-ogniem-i-mieczem"
+   ]
+  },
+  {
+   "id": "project-a",
+   "names": {
+    "tr": "A Projesi",
+    "en": "Project A",
+    "es": "Los piratas del mar de China",
+    "pt": "Os Piratas dos Mares da China",
+    "fr": "Le Marin des mers de Chine",
+    "ru": "Проект А",
+    "de": "Der Superfighter",
+    "it": "Project A",
+    "pl": "Projekt A"
+   },
+   "members": [
+    "hk-project-a",
+    "hk-project-a-part-ii"
+   ]
+  },
+  {
+   "id": "gatto-in-tangenziale",
+   "names": {
+    "tr": "Come un gatto in tangenziale",
+    "en": "Come un gatto in tangenziale",
+    "es": "Como pez fuera del agua",
+    "pt": "Come un gatto in tangenziale",
+    "fr": "Come un gatto in tangenziale",
+    "ru": "Добро пожаловать в Рим",
+    "de": "Come un gatto in tangenziale",
+    "it": "Come un gatto in tangenziale",
+    "pl": "Come un gatto in tangenziale"
+   },
+   "members": [
+    "come-un-gatto-in-tangenziale",
+    "come-un-gatto-in-tangenziale-ritorno-a-coccia-di-morto"
+   ]
+  },
+  {
+   "id": "meu-passado-me-condena",
+   "names": {
+    "tr": "Meu Passado Me Condena",
+    "en": "Meu Passado Me Condena",
+    "es": "Meu Passado Me Condena",
+    "pt": "Meu Passado me Condena",
+    "fr": "Meu Passado Me Condena",
+    "ru": "Meu Passado Me Condena",
+    "de": "Meu Passado Me Condena",
+    "it": "Meu Passado Me Condena",
+    "pl": "Meu Passado Me Condena"
+   },
+   "members": [
+    "meu-passado-me-condena-o-filme",
+    "meu-passado-me-condena-2-o-filme"
+   ]
+  },
+  {
+   "id": "turma-da-monica",
+   "names": {
+    "tr": "Turma da Mônica",
+    "en": "Turma da Mônica",
+    "es": "Turma da Mônica",
+    "pt": "Turma da Mônica",
+    "fr": "Turma da Mônica",
+    "ru": "Turma da Mônica",
+    "de": "Turma da Mônica",
+    "it": "Turma da Mônica",
+    "pl": "Turma da Mônica"
+   },
+   "members": [
+    "turma-da-monica-lacos",
+    "turma-da-monica-licoes"
+   ]
+  },
+  {
+   "id": "homens-de-marte",
+   "names": {
+    "tr": "Os Homens São de Marte",
+    "en": "Os Homens São de Marte",
+    "es": "Os Homens São de Marte",
+    "pt": "Os Homens São de Marte",
+    "fr": "Os Homens São de Marte",
+    "ru": "Os Homens São de Marte",
+    "de": "Os Homens São de Marte",
+    "it": "Os Homens São de Marte",
+    "pl": "Os Homens São de Marte"
+   },
+   "members": [
+    "os-homens-sao-de-marte-e-e-pra-la-que-eu-vou",
+    "minha-vida-em-marte"
+   ]
+  },
+  {
+   "id": "os-normais",
+   "names": {
+    "tr": "Os Normais",
+    "en": "Os Normais",
+    "es": "Os Normais",
+    "pt": "Os Normais",
+    "fr": "Os Normais",
+    "ru": "Os Normais",
+    "de": "Os Normais",
+    "it": "Os Normais",
+    "pl": "Os Normais"
+   },
+   "members": [
+    "os-normais-o-filme",
+    "os-normais-2-a-noite-mais-maluca-de-todas"
+   ]
+  },
+  {
+   "id": "der-medicus",
+   "names": {
+    "tr": "İbni Sina",
+    "en": "The Physician",
+    "es": "El médico",
+    "pt": "O Físico",
+    "fr": "L'Oracle",
+    "ru": "Лекарь",
+    "de": "Der Medicus",
+    "it": "Medicus",
+    "pl": "Medicus"
+   },
+   "members": [
+    "the-physician",
+    "der-medicus-ii"
+   ]
+  },
+  {
+   "id": "padre-no-hay",
+   "names": {
+    "tr": "Sadece Bir Baba Var",
+    "en": "Padre no hay más que uno",
+    "es": "Padre no hay más que uno",
+    "pt": "Padre no hay más que uno",
+    "fr": "Padre no hay más que uno",
+    "ru": "Папа бывает только один",
+    "de": "Padre no hay más que uno",
+    "it": "Padre no hay más que uno",
+    "pl": "Padre no hay más que uno"
+   },
+   "members": [
+    "padre-no-hay-mas-que-uno",
+    "padre-no-hay-mas-que-uno-2-la-llegada-de-la-suegra",
+    "padre-no-hay-mas-que-uno-3",
+    "padre-no-hay-mas-que-uno-4-campanas-de-boda",
+    "padre-no-hay-mas-que-uno-5-nido-repleto"
+   ]
+  },
+  {
+   "id": "holop",
+   "names": {
+    "tr": "Kholop",
+    "en": "Son of a Rich",
+    "es": "Atrapado en el pasado",
+    "pt": "Kholop",
+    "fr": "Kholop",
+    "ru": "Холоп",
+    "de": "Der Knecht",
+    "it": "Kholop",
+    "pl": "Bogaty synalek"
+   },
+   "members": [
+    "ru-son-of-a-rich",
+    "ru-son-of-a-rich-2",
+    "ru-son-of-a-rich-3"
+   ]
+  },
+  {
+   "id": "lyod",
+   "names": {
+    "tr": "Buz üçlemesi",
+    "en": "The Ice trilogy",
+    "es": "Trilogía Ice",
+    "pt": "Trilogia Ice",
+    "fr": "La trilogie Ice",
+    "ru": "Трилогия «Лёд»",
+    "de": "Ice-Trilogie",
+    "it": "Trilogia Ice",
+    "pl": "Trylogia Ice"
+   },
+   "members": [
+    "ru-ice",
+    "ru-ice-2",
+    "ru-ice-3"
+   ]
+  },
+  {
+   "id": "ate-que-a-sorte",
+   "names": {
+    "tr": "Até que a Sorte nos Separe",
+    "en": "Até que a Sorte nos Separe",
+    "es": "Hasta que la suerte nos separe",
+    "pt": "Até que a Sorte nos Separe",
+    "fr": "Até que a Sorte nos Separe",
+    "ru": "Пока удача не разлучит нас",
+    "de": "Até que a Sorte nos Separe",
+    "it": "Até que a Sorte nos Separe",
+    "pl": "Até que a Sorte nos Separe"
+   },
+   "members": [
+    "ate-que-a-sorte-nos-separe",
+    "ate-que-a-sorte-nos-separe-2",
+    "ate-que-a-sorte-nos-separe-3-a-falencia-final"
+   ]
+  },
+  {
+   "id": "de-pernas-pro-ar",
+   "names": {
+    "tr": "De Pernas pro Ar",
+    "en": "De Pernas pro Ar",
+    "es": "De Pernas pro Ar",
+    "pt": "De Pernas pro Ar",
+    "fr": "De Pernas pro Ar",
+    "ru": "Вверх тормашками",
+    "de": "De Pernas pro Ar",
+    "it": "De Pernas pro Ar",
+    "pl": "De Pernas pro Ar"
+   },
+   "members": [
+    "de-pernas-pro-ar",
+    "de-pernas-pro-ar-2",
+    "de-pernas-pro-ar-3"
+   ]
+  },
+  {
+   "id": "auberge-espagnole",
+   "names": {
+    "tr": "İspanyol Pansiyonu",
+    "en": "The Spanish Apartment",
+    "es": "Una casa de locos",
+    "pt": "A Residência Espanhola",
+    "fr": "L'Auberge espagnole",
+    "ru": "Испанка",
+    "de": "L'Auberge Espagnole",
+    "it": "L'appartamento spagnolo",
+    "pl": "Smak życia"
+   },
+   "members": [
+    "lauberge-espagnole",
+    "les-poupees-russes",
+    "casse-tete-chinois"
+   ]
+  },
+  {
+   "id": "machete",
+   "names": {
+    "tr": "Ustura",
+    "en": "Machete",
+    "es": "Machete",
+    "pt": "Machete",
+    "fr": "Machete",
+    "ru": "Мачете",
+    "de": "Machete",
+    "it": "Machete",
+    "pl": "Maczeta"
+   },
+   "members": [
+    "machete",
+    "machete-kills"
+   ]
+  },
+  {
+   "id": "garfield-2004",
+   "names": {
+    "tr": "Garfield",
+    "en": "Garfield",
+    "es": "Garfield",
+    "pt": "Garfield",
+    "fr": "Garfield",
+    "ru": "Гарфилд",
+    "de": "Garfield",
+    "it": "Garfield",
+    "pl": "Garfield"
+   },
+   "members": [
+    "garfield",
+    "garfield-a-tail-of-two-kitties"
+   ]
+  },
+  {
+   "id": "whole-nine-yards",
+   "names": {
+    "tr": "Komşum Bir Katil",
+    "en": "The Whole Nine Yards",
+    "es": "Falsas apariencias",
+    "pt": "Falsas Aparências",
+    "fr": "Mon voisin le tueur",
+    "ru": "Девять ярдов",
+    "de": "Keine halben Sachen",
+    "it": "FBI: Protezione testimoni",
+    "pl": "Jak ugryźć 10 milionów"
+   },
+   "members": [
+    "the-whole-nine-yards",
+    "the-whole-ten-yards"
+   ]
+  },
+  {
+   "id": "red-cliff",
+   "names": {
+    "tr": "Kızıl Uçurum",
+    "en": "Red Cliff",
+    "es": "Acantilado rojo",
+    "pt": "A Batalha de Red Cliff",
+    "fr": "Les 3 Royaumes",
+    "ru": "Битва у Красной скалы",
+    "de": "Red Cliff",
+    "it": "La battaglia dei tre regni",
+    "pl": "Trzy Królestwa"
+   },
+   "members": [
+    "red-cliff",
+    "red-cliff-ii"
+   ]
+  },
+  {
+   "id": "vinci",
+   "names": {
+    "tr": "Vinci",
+    "en": "Vinci",
+    "es": "Vinci",
+    "pt": "Vinci",
+    "fr": "Vinci",
+    "ru": "Винчи",
+    "de": "Vinci",
+    "it": "Vinci",
+    "pl": "Vinci"
+   },
+   "members": [
+    "pl-vinci",
+    "pl-vinci-2"
+   ]
+  },
+  {
+   "id": "brancaleone",
+   "names": {
+    "tr": "Brancaleone",
+    "en": "Brancaleone",
+    "es": "Brancaleone",
+    "pt": "Brancaleone",
+    "fr": "Brancaleone",
+    "ru": "Бранкалеоне",
+    "de": "Brancaleone",
+    "it": "Brancaleone",
+    "pl": "Brancaleone"
+   },
+   "members": [
+    "larmata-brancaleone",
+    "brancaleone-alle-crociate"
+   ]
+  },
+  {
+   "id": "in-the-mood-for-love",
+   "names": {
+    "tr": "Aşk Zamanı üçlemesi",
+    "en": "In the Mood for Love trilogy",
+    "es": "Trilogía de Deseando amar",
+    "pt": "Trilogia Amor à Flor da Pele",
+    "fr": "Trilogie In the Mood for Love",
+    "ru": "Трилогия «Любовное настроение»",
+    "de": "In-the-Mood-for-Love-Trilogie",
+    "it": "Trilogia di In the Mood for Love",
+    "pl": "Trylogia Spragnieni miłości"
+   },
+   "members": [
+    "hk-days-of-being-wild",
+    "in-the-mood-for-love",
+    "hk-2046"
    ]
   }
  ]
