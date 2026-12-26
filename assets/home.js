@@ -240,3 +240,15 @@ setLook(root.dataset.style, root.dataset.mode, null);
 
 /* ---------- kapanıştaki Mısır kalabalığı: üzerinden geçilen zıplar ---------- */
 document.querySelectorAll('.crowd span').forEach((m) => m.addEventListener('pointerenter', () => hop(m)));
+
+/* ---------- mağaza düğmeleri: iPhone'da App Store, Android'de Google Play, bilgisayarda ikisi ---------- */
+(function () {
+  const ua = navigator.userAgent;
+  const android = /Android/.test(ua);
+  const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  let zone = '';
+  try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (err) { zone = ''; }
+  const closed = (document.querySelector('script[data-no-apple]').dataset.noApple || '').split(',');
+  const show = { apple: !android && !closed.includes(zone), google: !ios };
+  document.querySelectorAll('[data-store]').forEach((b) => { b.hidden = !show[b.dataset.store]; });
+})();

@@ -1,7 +1,7 @@
 {
  "format": 1,
  "version": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-25",
  "items": [
   {
    "id": "harry-potter",
@@ -228,13 +228,14 @@
    "names": {
     "tr": "Örümcek Adam (Tobey Maguire)",
     "en": "Spider-Man (Tobey Maguire)",
-    "es": "El Hombre Araña (Tobey Maguire)",
+    "es": "Spider-Man (Tobey Maguire)",
     "pt": "Homem-Aranha (Tobey Maguire)",
     "fr": "Spider-Man (Tobey Maguire)",
     "ru": "Человек-паук (Тоби Магуайр)",
     "de": "Spider-Man (Tobey Maguire)",
     "it": "Spider-Man (Tobey Maguire)",
-    "pl": "Spider-Man (Tobey Maguire)"
+    "pl": "Spider-Man (Tobey Maguire)",
+    "es_419": "El Hombre Araña (Tobey Maguire)"
    },
    "members": [
     "spider-man-2002",
@@ -296,12 +297,13 @@
     "tr": "Black Panther",
     "en": "Black Panther",
     "es": "Black Panther",
-    "pt": "Pantera Negra",
+    "pt": "Black Panther",
     "fr": "Black Panther",
     "ru": "Чёрная пантера",
     "de": "Black Panther",
     "it": "Black Panther",
-    "pl": "Black Panther"
+    "pl": "Black Panther",
+    "pt_BR": "Pantera Negra"
    },
    "members": [
     "black-panther",
@@ -408,12 +410,13 @@
     "tr": "Joker",
     "en": "Joker",
     "es": "Joker",
-    "pt": "Coringa",
+    "pt": "Joker",
     "fr": "Joker",
     "ru": "Джокер",
     "de": "Joker",
     "it": "Joker",
-    "pl": "Joker"
+    "pl": "Joker",
+    "pt_BR": "Coringa"
    },
    "members": [
     "joker",
@@ -467,12 +470,13 @@
     "tr": "Baba",
     "en": "The Godfather",
     "es": "El padrino",
-    "pt": "O Poderoso Chefão",
+    "pt": "O Padrinho",
     "fr": "Le Parrain",
     "ru": "Крёстный отец",
     "de": "Der Pate",
     "it": "Il padrino",
-    "pl": "Ojciec chrzestny"
+    "pl": "Ojciec chrzestny",
+    "pt_BR": "O Poderoso Chefão"
    },
    "members": [
     "the-godfather",
@@ -507,12 +511,13 @@
     "tr": "Karayip Korsanları",
     "en": "Pirates of the Caribbean",
     "es": "Piratas del Caribe",
-    "pt": "Piratas do Caribe",
+    "pt": "Piratas das Caraíbas",
     "fr": "Pirates des Caraïbes",
     "ru": "Пираты Карибского моря",
     "de": "Fluch der Karibik",
     "it": "Pirati dei Caraibi",
-    "pl": "Piraci z Karaibów"
+    "pl": "Piraci z Karaibów",
+    "pt_BR": "Piratas do Caribe"
    },
    "members": [
     "pirates-black-pearl",
@@ -527,13 +532,15 @@
    "names": {
     "tr": "Hızlı ve Öfkeli",
     "en": "Fast & Furious",
-    "es": "Rápidos y furiosos",
-    "pt": "Velozes e Furiosos",
+    "es": "A todo gas",
+    "pt": "Velocidade Furiosa",
     "fr": "Fast and Furious",
     "ru": "Форсаж",
     "de": "Fast & Furious",
     "it": "Fast & Furious",
-    "pl": "Szybcy i wściekli"
+    "pl": "Szybcy i wściekli",
+    "es_419": "Rápidos y furiosos",
+    "pt_BR": "Velozes e Furiosos"
    },
    "members": [
     "the-fast-and-the-furious",
@@ -602,12 +609,13 @@
     "tr": "Açlık Oyunları",
     "en": "The Hunger Games",
     "es": "Los juegos del hambre",
-    "pt": "Jogos Vorazes",
+    "pt": "Os Jogos da Fome",
     "fr": "Hunger Games",
     "ru": "Голодные игры",
     "de": "Die Tribute von Panem",
     "it": "Hunger Games",
-    "pl": "Igrzyska śmierci"
+    "pl": "Igrzyska śmierci",
+    "pt_BR": "Jogos Vorazes"
    },
    "members": [
     "the-hunger-games",
@@ -643,13 +651,15 @@
    "names": {
     "tr": "Çılgın Hırsız ve Minyonlar",
     "en": "Despicable Me & Minions",
-    "es": "Mi villano favorito y los Minions",
-    "pt": "Meu Malvado Favorito e Minions",
+    "es": "Gru, mi villano favorito y los Minions",
+    "pt": "Gru - O Maldisposto e Mínimos",
     "fr": "Moi, moche et méchant et les Minions",
     "ru": "Гадкий я и Миньоны",
     "de": "Ich – Einfach unverbesserlich",
     "it": "Cattivissimo me",
-    "pl": "Jak ukraść księżyc"
+    "pl": "Jak ukraść księżyc",
+    "pt_BR": "Meu Malvado Favorito e Minions",
+    "es_419": "Mi villano favorito y los Minions"
    },
    "members": [
     "despicable-me",
@@ -687,13 +697,15 @@
    "names": {
     "tr": "Korku Seansı",
     "en": "The Conjuring",
-    "es": "El conjuro",
-    "pt": "Invocação do Mal",
+    "es": "Expediente Warren",
+    "pt": "The Conjuring",
     "fr": "Conjuring",
     "ru": "Заклятие",
     "it": "The Conjuring",
     "pl": "Obecność",
-    "de": "Conjuring"
+    "de": "Conjuring",
+    "pt_BR": "Invocação do Mal",
+    "es_419": "El conjuro"
    },
    "members": [
     "the-conjuring",
@@ -754,12 +766,13 @@
     "tr": "Ejderhanı Nasıl Eğitirsin",
     "en": "How to Train Your Dragon",
     "es": "Cómo entrenar a tu dragón",
-    "pt": "Como Treinar o Seu Dragão",
+    "pt": "Como Treinares o Teu Dragão",
     "fr": "Dragons",
     "ru": "Как приручить дракона",
     "de": "Drachenzähmen leicht gemacht",
     "it": "Dragon Trainer",
-    "pl": "Jak wytresować smoka"
+    "pl": "Jak wytresować smoka",
+    "pt_BR": "Como Treinar o Seu Dragão"
    },
    "members": [
     "how-to-train-your-dragon",
@@ -773,12 +786,13 @@
     "tr": "Geleceğe Dönüş",
     "en": "Back to the Future",
     "es": "Regreso al futuro",
-    "pt": "De Volta para o Futuro",
+    "pt": "Regresso ao Futuro",
     "fr": "Retour vers le futur",
     "ru": "Назад в будущее",
     "de": "Zurück in die Zukunft",
     "it": "Ritorno al futuro",
-    "pl": "Powrót do przyszłości"
+    "pl": "Powrót do przyszłości",
+    "pt_BR": "De Volta para o Futuro"
    },
    "members": [
     "back-to-the-future",
@@ -836,12 +850,13 @@
     "tr": "Terminatör",
     "en": "The Terminator",
     "es": "Terminator",
-    "pt": "O Exterminador do Futuro",
+    "pt": "Exterminador Implacável",
     "fr": "Terminator",
     "ru": "Терминатор",
     "de": "Terminator",
     "it": "Terminator",
-    "pl": "Terminator"
+    "pl": "Terminator",
+    "pt_BR": "O Exterminador do Futuro"
    },
    "members": [
     "the-terminator",
@@ -919,12 +934,13 @@
     "tr": "28 Gün Sonra",
     "en": "28 Days Later",
     "es": "28 días después",
-    "pt": "Extermínio",
+    "pt": "28 Dias Depois",
     "fr": "28 jours plus tard",
     "ru": "28 дней спустя",
     "de": "28 Days Later",
     "it": "28 giorni dopo",
-    "pl": "28 dni później"
+    "pl": "28 dni później",
+    "pt_BR": "Extermínio"
    },
    "members": [
     "28-days-later",
@@ -938,13 +954,14 @@
    "names": {
     "tr": "Sessiz Bir Yer",
     "en": "A Quiet Place",
-    "es": "Un lugar en silencio",
+    "es": "Un lugar tranquilo",
     "pt": "Um Lugar Silencioso",
     "fr": "Sans un bruit",
     "ru": "Тихое место",
     "de": "A Quiet Place",
     "it": "A Quiet Place",
-    "pl": "Ciche miejsce"
+    "pl": "Ciche miejsce",
+    "es_419": "Un lugar en silencio"
    },
    "members": [
     "a-quiet-place",
@@ -958,12 +975,13 @@
     "tr": "Son Durak",
     "en": "Final Destination",
     "es": "Destino final",
-    "pt": "Premonição",
+    "pt": "O Último Destino",
     "fr": "Destination finale",
     "ru": "Пункт назначения",
     "de": "Final Destination",
     "it": "Final Destination",
-    "pl": "Oszukać przeznaczenie"
+    "pl": "Oszukać przeznaczenie",
+    "pt_BR": "Premonição"
    },
    "members": [
     "final-destination",
@@ -980,12 +998,13 @@
     "tr": "Sihirbazlar Çetesi",
     "en": "Now You See Me",
     "es": "Ahora me ves",
-    "pt": "Truque de Mestre",
+    "pt": "Mestres da Ilusão",
     "fr": "Insaisissables",
     "ru": "Иллюзия обмана",
     "de": "Die Unfassbaren",
     "it": "Now You See Me",
-    "pl": "Iluzja"
+    "pl": "Iluzja",
+    "pt_BR": "Truque de Mestre"
    },
    "members": [
     "now-you-see-me",
@@ -998,13 +1017,15 @@
    "names": {
     "tr": "Buz Devri",
     "en": "Ice Age",
-    "es": "La era de hielo",
-    "pt": "A Era do Gelo",
+    "es": "Ice Age",
+    "pt": "A Idade do Gelo",
     "fr": "L'Âge de glace",
     "ru": "Ледниковый период",
     "de": "Ice Age",
     "it": "L'era glaciale",
-    "pl": "Epoka lodowcowa"
+    "pl": "Epoka lodowcowa",
+    "pt_BR": "A Era do Gelo",
+    "es_419": "La era de hielo"
    },
    "members": [
     "ice-age",
@@ -1196,12 +1217,13 @@
     "tr": "İnanılmaz Aile",
     "en": "The Incredibles",
     "es": "Los Increíbles",
-    "pt": "Os Incríveis",
+    "pt": "The Incredibles",
     "fr": "Les Indestructibles",
     "ru": "Суперсемейка",
     "de": "Die Unglaublichen",
     "it": "Gli Incredibili",
-    "pl": "Iniemamocni"
+    "pl": "Iniemamocni",
+    "pt_BR": "Os Incríveis"
    },
    "members": [
     "the-incredibles",
@@ -1232,12 +1254,13 @@
     "tr": "Sevimli Canavarlar",
     "en": "Monsters, Inc.",
     "es": "Monstruos, S.A.",
-    "pt": "Monstros S.A.",
+    "pt": "Monstros e Companhia",
     "fr": "Monstres et Cie",
     "ru": "Корпорация монстров",
     "de": "Die Monster AG",
     "it": "Monsters & Co.",
-    "pl": "Potwory i spółka"
+    "pl": "Potwory i spółka",
+    "pt_BR": "Monstros S.A."
    },
    "members": [
     "monsters-inc",
@@ -1250,12 +1273,13 @@
     "tr": "Kayıp Balık Nemo",
     "en": "Finding Nemo",
     "es": "Buscando a Nemo",
-    "pt": "Procurando Nemo",
+    "pt": "À Procura de Nemo",
     "fr": "Le Monde de Nemo",
     "ru": "В поисках Немо",
     "de": "Findet Nemo",
     "it": "Alla ricerca di Nemo",
-    "pl": "Gdzie jest Nemo"
+    "pl": "Gdzie jest Nemo",
+    "pt_BR": "Procurando Nemo"
    },
    "members": [
     "finding-nemo",
@@ -1267,13 +1291,15 @@
    "names": {
     "tr": "Zootropolis",
     "en": "Zootopia",
-    "es": "Zootopia",
-    "pt": "Zootopia",
+    "es": "Zootrópolis",
+    "pt": "Zootrópolis",
     "fr": "Zootopie",
     "ru": "Зверополис",
     "de": "Zoomania",
     "it": "Zootropolis",
-    "pl": "Zwierzogród"
+    "pl": "Zwierzogród",
+    "pt_BR": "Zootopia",
+    "es_419": "Zootopia"
    },
    "members": [
     "zootopia",
@@ -1286,12 +1312,13 @@
     "tr": "Moana",
     "en": "Moana",
     "es": "Vaiana",
-    "pt": "Moana",
+    "pt": "Vaiana",
     "fr": "Vaiana",
     "ru": "Моана",
     "de": "Vaiana",
     "it": "Oceania",
-    "pl": "Vaiana"
+    "pl": "Vaiana",
+    "pt_BR": "Moana"
    },
    "members": [
     "moana",
@@ -1376,12 +1403,13 @@
     "tr": "Ocean's",
     "en": "Ocean's",
     "es": "Ocean's",
-    "pt": "Onze Homens e um Segredo",
+    "pt": "Ocean's Eleven",
     "fr": "Ocean's",
     "ru": "Друзья Оушена",
     "de": "Ocean's",
     "it": "Ocean's",
-    "pl": "Ocean's"
+    "pl": "Ocean's",
+    "pt_BR": "Onze Homens e um Segredo"
    },
    "members": [
     "oceans-eleven",
@@ -1396,12 +1424,13 @@
     "tr": "Bıçaklar Çekildi",
     "en": "Knives Out",
     "es": "Puñales por la espalda",
-    "pt": "Entre Facas e Segredos",
+    "pt": "Knives Out",
     "fr": "À couteaux tirés",
     "ru": "Достать ножи",
     "de": "Knives Out",
     "it": "Knives Out",
-    "pl": "Na noże"
+    "pl": "Na noże",
+    "pt_BR": "Entre Facas e Segredos"
    },
    "members": [
     "knives-out",
@@ -1434,12 +1463,13 @@
     "tr": "Jump Street",
     "en": "Jump Street",
     "es": "Infiltrados",
-    "pt": "Anjos da Lei",
+    "pt": "Agentes Secundários",
     "fr": "21 Jump Street",
     "ru": "Мачо и ботан",
     "de": "Jump Street",
     "it": "Jump Street",
-    "pl": "Jump Street"
+    "pl": "Jump Street",
+    "pt_BR": "Anjos da Lei"
    },
    "members": [
     "21-jump-street",
@@ -1470,12 +1500,13 @@
     "tr": "Evde Tek Başına",
     "en": "Home Alone",
     "es": "Solo en casa",
-    "pt": "Esqueceram de Mim",
+    "pt": "Sozinho em Casa",
     "fr": "Maman, j'ai raté l'avion",
     "ru": "Один дома",
     "de": "Kevin allein zu Haus",
     "it": "Mamma, ho perso l'aereo",
-    "pl": "Kevin sam w domu"
+    "pl": "Kevin sam w domu",
+    "pt_BR": "Esqueceram de Mim"
    },
    "members": [
     "home-alone",
@@ -1545,12 +1576,13 @@
     "tr": "Ölüm Günün Kutlu Olsun",
     "en": "Happy Death Day",
     "es": "Feliz día de tu muerte",
-    "pt": "A Morte Te Dá Parabéns",
+    "pt": "Feliz Dia Para Morrer",
     "fr": "Happy Birthdead",
     "ru": "Счастливого дня смерти",
     "de": "Happy Deathday",
     "it": "Happy Death Day",
-    "pl": "Happy Death Day"
+    "pl": "Happy Death Day",
+    "pt_BR": "A Morte Te Dá Parabéns"
    },
    "members": [
     "happy-death-day",
@@ -1581,11 +1613,12 @@
     "tr": "Kötü Çocuklar",
     "en": "The Bad Guys",
     "es": "Los tipos malos",
-    "pt": "Os Caras Malvados",
+    "pt": "Os Mauzões",
     "fr": "Les Bad Guys",
     "ru": "Плохие парни",
     "de": "Die Bad Guys",
-    "it": "Bad Guys"
+    "it": "Bad Guys",
+    "pt_BR": "Os Caras Malvados"
    },
    "members": [
     "the-bad-guys",
@@ -3093,12 +3126,13 @@
     "tr": "Anchorman",
     "en": "Anchorman",
     "es": "El reportero",
-    "pt": "O Âncora",
+    "pt": "O Repórter",
     "fr": "Présentateur vedette",
     "ru": "Телеведущий",
     "de": "Anchorman",
     "it": "Anchorman",
-    "pl": "Legenda telewizji"
+    "pl": "Legenda telewizji",
+    "pt_BR": "O Âncora"
    },
    "members": [
     "anchorman",
@@ -3706,12 +3740,13 @@
     "tr": "Practical Magic",
     "en": "Practical Magic",
     "es": "Practical Magic",
-    "pt": "Da Magia à Sedução",
+    "pt": "Magia e Sedução",
     "fr": "Les Ensorceleuses",
     "ru": "Практическая магия",
     "de": "Zauberhafte Schwestern",
     "it": "Amori & incantesimi",
-    "pl": "Praktyczna magia"
+    "pl": "Praktyczna magia",
+    "pt_BR": "Da Magia à Sedução"
    },
    "members": [
     "practical-magic",
@@ -4002,13 +4037,15 @@
    "names": {
     "tr": "Kralın Yeni Çılgınlığı",
     "en": "The Emperor's New Groove",
-    "es": "Las locuras del emperador",
-    "pt": "A Nova Onda do Imperador",
+    "es": "El emperador y sus locuras",
+    "pt": "Pacha e o Imperador",
     "fr": "Kuzco, l'empereur mégalo",
     "ru": "Похождения императора",
     "de": "Ein Königreich für ein Lama",
     "it": "Le follie dell'imperatore",
-    "pl": "Nowe szaty króla"
+    "pl": "Nowe szaty króla",
+    "pt_BR": "A Nova Onda do Imperador",
+    "es_419": "Las locuras del emperador"
    },
    "members": [
     "the-emperors-new-groove",
@@ -4020,13 +4057,15 @@
    "names": {
     "tr": "The Equalizer",
     "en": "The Equalizer",
-    "es": "El justiciero",
-    "pt": "O Protetor",
+    "es": "The Equalizer",
+    "pt": "The Equalizer",
     "fr": "Equalizer",
     "ru": "Великий уравнитель",
     "de": "The Equalizer",
     "it": "The Equalizer",
-    "pl": "The Equalizer"
+    "pl": "The Equalizer",
+    "pt_BR": "O Protetor",
+    "es_419": "El justiciero"
    },
    "members": [
     "the-equalizer",
@@ -4507,12 +4546,13 @@
     "tr": "Kurtuluş Günü",
     "en": "Independence Day",
     "es": "Día de la Independencia",
-    "pt": "Independence Day",
+    "pt": "O Dia da Independência",
     "fr": "Independence Day",
     "ru": "День независимости",
     "de": "Independence Day",
     "it": "Independence Day",
-    "pl": "Dzień niepodległości"
+    "pl": "Dzień niepodległości",
+    "pt_BR": "Independence Day"
    },
    "members": [
     "independence-day",
@@ -4748,12 +4788,13 @@
     "tr": "Qu'est-ce qu'on a fait au Bon Dieu ?",
     "en": "Serial (Bad) Weddings",
     "es": "Dios mío, ¿pero qué te hemos hecho?",
-    "pt": "Que Mal Eu Fiz a Deus?",
+    "pt": "Que Mal Fiz Eu a Deus?",
     "fr": "Qu'est-ce qu'on a fait au Bon Dieu ?",
     "ru": "Безумная свадьба",
     "de": "Monsieur Claude",
     "it": "Non sposate le mie figlie!",
-    "pl": "Za jakie grzechy, dobry Boże?"
+    "pl": "Za jakie grzechy, dobry Boże?",
+    "pt_BR": "Que Mal Eu Fiz a Deus?"
    },
    "members": [
     "quest-ce-quon-a-fait-au-bon-dieu",
