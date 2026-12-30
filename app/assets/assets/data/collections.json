@@ -1,7 +1,7 @@
 {
  "format": 1,
- "version": 1,
- "updated": "2026-11-30",
+ "version": 2,
+ "updated": "2026-12-30",
  "items": [
   {
    "id": "box-office",
@@ -237,6 +237,7 @@
     "adolescence",
     "chernobyl",
     "queens-gambit",
+    "band-of-brothers",
     "baby-reindeer",
     "normal-people",
     "mare-of-easttown",
@@ -252,7 +253,6 @@
     "the-undoing",
     "sharp-objects",
     "ripley",
-    "bir-baskadir",
     "se-storst-av-allt",
     "death-by-lightning",
     "behind-her-eyes",

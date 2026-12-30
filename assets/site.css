@@ -70,7 +70,7 @@ h2 { font-size: clamp(1.35rem, 3vw, 1.8rem); margin: 48px 0 16px; }
 
 /* Üst çubuk */
 header.top { position: sticky; top: 0; z-index: 10; background: var(--bg); border-bottom: 1px solid var(--line); }
-@supports (backdrop-filter: blur(1px)) { header.top { background: color-mix(in srgb, var(--bg) 85%, transparent); backdrop-filter: blur(12px); } }
+@supports (backdrop-filter: blur(1px)) { @media (pointer: fine) { header.top { background: color-mix(in srgb, var(--bg) 85%, transparent); backdrop-filter: blur(12px); } } }
 .bar { display: flex; align-items: center; gap: 12px; min-height: 60px; max-width: 1120px; }
 .logo { display: flex; flex: none; white-space: nowrap; align-items: center; gap: 8px; text-decoration: none; color: var(--ink); font-weight: 700; font-size: 1.1rem; letter-spacing: -.02em; }
 .logo img { width: 30px; height: 30px; border-radius: 8px; }

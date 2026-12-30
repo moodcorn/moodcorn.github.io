@@ -1,8 +1,8 @@
 // Sahne: Mısır + film kartlarından girdap. Her şeyin yeri sayfadaki HTML kutularından okunur
 // (.spot = Mısır'ın yeri, .slot = seçilen kartın yeri), böylece metin ve sahne her ekranda birbirine uyar.
 import * as T from '../vendor/three.module.min.js';
-import { ATLAS, drawAtlas, drawPick } from './posters.js';
-import { BOX, buildMisir, kernelGeometry, mix, rimLight, ss } from './misir3d.js';
+import { ATLAS, drawPick } from './posters.js';
+import { BOX, buildMisir, kernelGeometry, mix, rimLight, ss, rest } from './misir3d.js';
 
 const DIST = 12, FOV = 32, CW = .62, CH = .93, BG = '#0F0F13', TAU = Math.PI * 2;
 const rng = (a) => () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
@@ -20,7 +20,7 @@ function cardUv(g) {
   return g;
 }
 
-export async function createScene({ canvas, cards, small }) {
+export async function createScene({ canvas, cards, small, atlas }) {
   const renderer = new T.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' });
   renderer.toneMapping = T.NeutralToneMapping; renderer.toneMappingExposure = 1.02;
   renderer.setClearColor(BG);
@@ -57,7 +57,8 @@ export async function createScene({ canvas, cards, small }) {
   back.frustumCulled = false; back.renderOrder = -10; scene.add(back);
 
   /* ---------- Mısır ---------- */
-  const misir = buildMisir({ detail: small ? 38 : 56 }); scene.add(misir.root);
+  await rest();
+  const misir = await buildMisir({ detail: small ? 38 : 56 }); scene.add(misir.root);
   const pool = new T.Mesh(new T.PlaneGeometry(1, 1), new T.ShaderMaterial({
     transparent: true, depthWrite: false, toneMapped: false, uniforms: { uA: { value: 1 }, uS: { value: 1 } },
     vertexShader: 'varying vec2 v; void main(){ v = uv * 2. - 1.; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
@@ -70,12 +71,13 @@ export async function createScene({ canvas, cards, small }) {
 
   /* ---------- kalabalık ---------- */
   const N = small ? 190 : 430;
-  const tex = new T.CanvasTexture(drawAtlas(small ? 160 : 256)); tex.colorSpace = T.SRGBColorSpace; tex.anisotropy = 4;
+  await rest();
+  const tex = new T.Texture(atlas); tex.colorSpace = T.SRGBColorSpace; tex.anisotropy = small ? 2 : 4; tex.needsUpdate = true;
   const cardGeo = cardUv(new T.ShapeGeometry(roundedRect(CW, CH, .045), 4));
   const cell = new Float32Array(N * 2), fade = new Float32Array(N);
   const card = [];
   for (let i = 0; i < N; i++) {
-    const m = Math.floor(rnd() * 16); cell[i * 2] = m % ATLAS.cols; cell[i * 2 + 1] = ATLAS.rows - 1 - Math.floor(m / ATLAS.cols);
+    const m = Math.floor(rnd() * ATLAS * ATLAS); cell[i * 2] = m % ATLAS; cell[i * 2 + 1] = ATLAS - 1 - Math.floor(m / ATLAS);
     card.push(seed(i / N));
   }
   function seed(order) {
@@ -86,18 +88,22 @@ export async function createScene({ canvas, cards, small }) {
   const order = card.map((_, i) => i); for (let i = N - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
   cardGeo.setAttribute('aCell', new T.InstancedBufferAttribute(cell, 2));
   const fadeAttr = new T.InstancedBufferAttribute(fade, 1); fadeAttr.setUsage(T.DynamicDrawUsage); cardGeo.setAttribute('aFade', fadeAttr);
-  const crowdMat = new T.MeshLambertMaterial({ map: tex, side: T.DoubleSide, emissive: '#fff', emissiveMap: tex, emissiveIntensity: .2 });
+  const crowdMat = new T.MeshLambertMaterial({ map: tex, side: T.DoubleSide, emissive: '#fff', emissiveMap: tex, emissiveIntensity: small ? .85 : .6 });
   crowdMat.onBeforeCompile = (s) => {
-    s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec2 aCell; attribute float aFade; varying float vFade;')
-      .replace('#include <uv_vertex>', `#include <uv_vertex>\nvMapUv = (uv * .992 + .004 + aCell) / ${ATLAS.cols.toFixed(1)}; vEmissiveMapUv = vMapUv; vFade = aFade;`);
-    s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying float vFade;')
-      .replace('#include <map_fragment>', '#include <map_fragment>\nif (!gl_FrontFacing) diffuseColor.rgb *= .42;')
-      .replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\nif (!gl_FrontFacing) totalEmissiveRadiance *= .42;')
+    s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nattribute vec2 aCell; attribute float aFade; varying float vFade; varying vec2 vCard;')
+      .replace('#include <uv_vertex>', `#include <uv_vertex>\nvMapUv = (uv * .985 + .0075 + aCell) / ${ATLAS.toFixed(1)}; vEmissiveMapUv = vMapUv; vFade = aFade; vCard = uv;`);
+    s.fragmentShader = s.fragmentShader.replace('#include <common>', `#include <common>
+varying float vFade; varying vec2 vCard;
+// Kenarda ince ışık çizgisi; arkası dönük kart daha koyu.
+float edgeOf(float a, float b) { vec2 e = min(vCard, 1. - vCard) * vec2(1., 1.5); return 1. - smoothstep(a, b, min(e.x, e.y)); }`)
+      .replace('#include <map_fragment>', '#include <map_fragment>\nif (!gl_FrontFacing) diffuseColor.rgb *= .6;')
+      .replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\nif (!gl_FrontFacing) totalEmissiveRadiance *= .55;\ntotalEmissiveRadiance += vec3(1., .9, .7) * edgeOf(.0, .022) * .2;')
       .replace('#include <fog_fragment>', '#include <fog_fragment>\ngl_FragColor.rgb = mix(gl_FragColor.rgb, fogColor, vFade);');
   };
   const crowd = new T.InstancedMesh(cardGeo, crowdMat, N); crowd.frustumCulled = false; crowd.instanceMatrix.setUsage(T.DynamicDrawUsage); scene.add(crowd);
 
   /* ---------- üç seçim ---------- */
+  await rest();
   const slab = cardUv(new T.ExtrudeGeometry(roundedRect(CW, CH, .045), { depth: .022, bevelEnabled: false, curveSegments: 6 })); slab.translate(0, 0, -.011);
   const edge = new T.MeshStandardMaterial({ color: '#E9D9B0', roughness: .7 });
   const picks = cards.map(({ img, title }, i) => {
@@ -109,10 +115,31 @@ export async function createScene({ canvas, cards, small }) {
   });
 
   /* ---------- patlamış mısır taneleri ---------- */
+  await rest();
   const KN = small ? 12 : 24;
-  const pop = new T.InstancedMesh(kernelGeometry(rnd, small ? 9 : 12), rimLight(new T.MeshStandardMaterial({ vertexColors: true, roughness: .8 }), '#FFC24A', [-.7, .6, .1], 2.2, .9), KN);
+  const pop = new T.InstancedMesh(await kernelGeometry(rnd, small ? 9 : 12), rimLight(new T.MeshStandardMaterial({ vertexColors: true, roughness: .8 }), '#FFC24A', [-.7, .6, .1], 2.2, .9), KN);
   pop.frustumCulled = false; pop.instanceMatrix.setUsage(T.DynamicDrawUsage); scene.add(pop);
   const kern = Array.from({ length: KN }, (_, i) => ({ ...seed(i / KN), s: mix(.42, .95, rnd()), vx: (rnd() * 2 - 1), vy: mix(.75, 1.25, rnd()), vz: rnd() * 1.4 - .3 }));
+
+  await rest();
+
+  /* ---------- projektör ışığında uçuşan tozlar ---------- */
+  const DN = small ? 26 : 60, dust = new Float32Array(DN * 3), dseed = new Float32Array(DN);
+  for (let i = 0; i < DN; i++) { dust.set([rnd() * 2 - 1, rnd() * 2 - 1, mix(-3, 3.5, rnd())], i * 3); dseed[i] = rnd(); }
+  const dustGeo = new T.BufferGeometry(); dustGeo.setAttribute('position', new T.BufferAttribute(dust, 3)); dustGeo.setAttribute('aSeed', new T.BufferAttribute(dseed, 1));
+  const motes = new T.Points(dustGeo, new T.ShaderMaterial({
+    transparent: true, depthWrite: false, toneMapped: false, blending: T.AdditiveBlending,
+    uniforms: { uT: { value: 0 }, uBox: { value: new T.Vector2(1, 1) }, uPx: { value: 1 }, uA: { value: 1 } },
+    vertexShader: `attribute float aSeed; uniform float uT, uPx; uniform vec2 uBox; varying float vA;
+      void main(){
+        vec3 p = position; float t = uT * (.02 + aSeed * .035);
+        p.x = (fract(p.x * .5 + .5 + t * .6 + sin(uT * .23 + aSeed * 40.) * .02) * 2. - 1.) * uBox.x; p.y = (fract(p.y * .5 + .5 + t) * 2. - 1.) * uBox.y;
+        vA = (.35 + .65 * pow(.5 + .5 * sin(uT * (.5 + aSeed) + aSeed * 60.), 2.)) * (.4 + .6 * aSeed);
+        vec4 m = modelViewMatrix * vec4(p, 1.); gl_Position = projectionMatrix * m; gl_PointSize = uPx * (1.6 + aSeed * 5.) * 9. / -m.z;
+      }`,
+    fragmentShader: 'varying float vA; uniform float uA; void main(){ float r = length(gl_PointCoord - .5) * 2.; gl_FragColor = vec4(vec3(1., .80, .45) * pow(max(0., 1. - r), 2.) * vA * uA * .75, 1.); }',
+  }));
+  motes.frustumCulled = false; motes.renderOrder = 5; scene.add(motes);
 
   /* ---------- yerleşim ---------- */
   let narrow = 1, W = 1, H = 1, VW = 1, VH = 1, spots = [], slots = [], wall = { cols: 1, rows: 1, held: [0, 1, 2] };
@@ -129,11 +156,12 @@ export async function createScene({ canvas, cards, small }) {
     // Üç seçim duvarda da gerçek birer gözde durur; öne gelince yerleri boş kalır.
     wall.held = [[.16, -.9], [.28, .2], [.36, -1.9]].map(([fx, y]) => clamp(Math.round(y / 1.1 + (wall.rows - 1) / 2), 0, wall.rows - 1) * wall.cols + clamp(Math.round(fx * ww / .8 + (wall.cols - 1) / 2), 0, wall.cols - 1));
     back.material.uniforms.uAsp.value = w / h;
+    motes.material.uniforms.uBox.value.set(VW * .62, VH * .62); motes.material.uniforms.uPx.value = dpr * clamp(h / 800, .8, 1.3);
   }
 
   /* ---------- kare ---------- */
   const M = new T.Matrix4(), P = new T.Vector3(), Q = new T.Quaternion(), Q2 = new T.Quaternion(), S = new T.Vector3(), E = new T.Euler(), tilt = new T.Quaternion(), C = new T.Vector3();
-  const st = { mx: 0, my: 0, t: 0, phase: 0, lastP: 0, yaw: 0, pitch: 0, gx: 0, gy: 0, hop: 99, hops: 0, burst: 99, armed: true, idleHop: 0, joy: 0, camX: 0, camY: 0, limit: 1 };
+  const st = { sway: 0, swayV: 0, hopV: 0, lastLift: 0, mx: 0, my: 0, t: 0, phase: 0, lastP: 0, yaw: 0, pitch: 0, gx: 0, gy: 0, hop: 99, hops: 0, burst: 99, armed: true, idleHop: 0, joy: 0, camX: 0, camY: 0, limit: 1 };
   const STOPS = [[.115, .25], [.41, .50], [.625, .70], [.855, .925]];
   function hop(n = 1) { if (st.hop < st.hops * .5) return; st.hop = 0; st.hops = n; }
 
@@ -197,8 +225,11 @@ export async function createScene({ canvas, cards, small }) {
     st.yaw += (lx * .46 - st.yaw) * ease; st.pitch += (-ly * .26 - st.pitch) * ease; st.gx += (lx - st.gx) * fast; st.gy += (ly - st.gy) * fast;
     const bt = (t + 1.1) % 3.4, b2 = t % 13.6 < 3.4 ? ss(.28, .34, bt) * (1 - ss(.36, .44, bt)) : 0, blink = Math.max(ss(0, .06, bt) * (1 - ss(.08, .17, bt)), b2);
     misir.root.position.set(s.x, s.y + Math.sin(t * .9) * .035 * energy, 0); misir.root.scale.setScalar(s.m);
-    misir.pose({ yaw: st.yaw + Math.sin(st.phase * .9) * .12 * energy, pitch: st.pitch, roll: Math.sin(t * 1.9) * .075 * energy + Math.sin(t * .6) * .012, gx: st.gx, gy: st.gy, blink, joy: st.joy,
-      worry: energy, smile: mix(1, -.25, energy), open: st.joy * (1 - energy), wob: energy * .9, lift, stretch, breath: Math.sin(t * 2.1) });
+    // Tepesindeki kabarıklar geriden gelir: baş dönünce ve zıplayınca yay gibi sallanır.
+    const pull = clamp((lx * .46 - st.yaw) * 1.1, -.5, .5), rise = clamp((lift - st.lastLift) / Math.max(dt, .004) * -.045, -.16, .16); st.lastLift = lift;
+    st.swayV += ((-pull * .55 - st.sway) * 130 - st.swayV * 9) * dt; st.sway += st.swayV * dt; st.hopV += (rise - st.hopV) * (1 - Math.exp(-dt * 18));
+    misir.pose({ sway: st.sway, fluff: st.hopV, yaw: st.yaw + Math.sin(st.phase * .9) * .12 * energy, pitch: st.pitch, roll: Math.sin(t * 1.9) * .075 * energy + Math.sin(t * .6) * .012, gx: st.gx, gy: st.gy, blink, joy: st.joy,
+      worry: energy, smile: mix(1, -.25, energy), open: Math.max(st.joy, .52 * (1 - ss(.02, .10, p)), .6 * g[3]) * (1 - energy), wob: energy * .9, lift, stretch, breath: Math.sin(t * 2.1) });
     pool.position.set(s.x, s.y + misir.footY * s.m + .02, -.3); pool.scale.set(s.m * 2.5, s.m * .62, 1);
     pool.material.uniforms.uA.value = 1 - energy; pool.material.uniforms.uS.value = 1 - clamp(lift * 1.3, 0, .75);
 
@@ -215,7 +246,7 @@ export async function createScene({ canvas, cards, small }) {
         const col = o % wall.cols, row = Math.floor(o / wall.cols), on = row < wall.rows ? 1 : 0;
         shelf(col, row, t); c.pos.lerp(P, w); c.pos.y += Math.sin(Math.PI * w) * .8 * (c.y > 0 ? 1 : -1);
         c.q.slerp(Q2.setFromEuler(E), w);
-        k = mix(k, wall.held.includes(o) ? 0 : on, w); f = w * mix(.5, .8, quiet);
+        k = mix(k, wall.held.includes(o) ? 0 : on, w); f = w * mix(.44, .74, quiet);
       }
       fade[i] = f; S.setScalar(k); M.compose(c.pos, c.q, S); crowd.setMatrixAt(i, M);
     }
@@ -257,6 +288,7 @@ export async function createScene({ canvas, cards, small }) {
     st.camX += (ptr.tx * .38 - st.camX) * ease; st.camY += (ptr.ty * -.22 - st.camY) * ease;
     camera.position.set(st.camX, st.camY, DIST); camera.lookAt(0, 0, 0);
     const u = back.material.uniforms; u.uC.value.set(s.x / VW + .5, s.y / VH + .5); u.uR.value = mix(.52, .62, energy) * clamp(s.m / 1.4, .7, 1.1); u.uA.value = mix(1, .62, energy); u.uBeam.value = 1 - energy * .85; u.uT.value = t % 60;
+    motes.material.uniforms.uT.value = t; motes.material.uniforms.uA.value = mix(1, .35, energy);
     renderer.render(scene, camera);
   }
   const st_limit = (i) => i < N * st.limit ? 1 : 0;
@@ -265,6 +297,7 @@ export async function createScene({ canvas, cards, small }) {
     layout, frame, hop,
     misirAt: () => ({ x: (misir.root.position.x / VW + .5) * W, y: (.5 - misir.root.position.y / VH) * H, r: misir.root.scale.x * BOX / 2 / VH * H }),
     setLimit(v) { st.limit = v; },
+    resize(w, h, dpr) { renderer.setPixelRatio(dpr); renderer.setSize(w, h, false); },
     ready: () => renderer.compileAsync(scene, camera),
     info: () => ({ calls: renderer.info.render.calls, triangles: renderer.info.render.triangles, programs: renderer.info.programs.length, cards: Math.round(N * st.limit), dpr: renderer.getPixelRatio(), gpu: gpuName(renderer.getContext()) }),
     dispose() { renderer.dispose(); renderer.forceContextLoss(); },

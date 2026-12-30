@@ -81,7 +81,12 @@ function draw(el, blink) { el.innerHTML = misirSvg(el.dataset.misir, blink); }
 function drawAll() { allMisir().forEach((el) => draw(el, false)); }
 drawAll();
 if (!REDUCED) setInterval(() => {
-  const els = [...allMisir()].filter((el) => BLINKS.includes(el.dataset.misir));
+  if (document.hidden) return;
+  // Yalnız ekrandakiler: hepsini birden yeniden çizmek kaydırmayı takıyordu.
+  const els = [...allMisir()].filter((el) => {
+    if (!BLINKS.includes(el.dataset.misir)) return false;
+    const r = el.getBoundingClientRect(); return r.bottom > 0 && r.top < innerHeight && r.width > 0;
+  });
   els.forEach((el) => draw(el, true));
   setTimeout(() => els.forEach((el) => draw(el, false)), 140);
 }, 3200);
@@ -147,6 +152,7 @@ setLook(root.dataset.style, root.dataset.mode, null);
     if (REDUCED || !panel.animate) return;
     const h = host.getBoundingClientRect();
     panel.querySelectorAll('.cover').forEach((c, k) => {
+      if (!c.offsetParent) return;                 // telefonda yelpazenin bir kısmı gizli
       const r = c.offsetParent.getBoundingClientRect(), to = getComputedStyle(c).transform;
       const dx = h.left + h.width / 2 - r.left - c.offsetLeft - c.offsetWidth / 2, dy = h.top + h.height * .35 - r.top - c.offsetTop - c.offsetHeight / 2;
       c.animate([{ transform: `translate(${dx}px,${dy}px) rotate(${(k - 2) * 40}deg) scale(.12)`, opacity: 0 }, { opacity: 1, offset: .25 }, { transform: to, opacity: 1 }],

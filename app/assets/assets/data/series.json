@@ -1,7 +1,7 @@
 {
  "format": 1,
  "version": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-29",
  "items": [
   {
    "id": "harry-potter",
@@ -1454,7 +1454,8 @@
    "members": [
     "jumanji",
     "jumanji-welcome-to-the-jungle",
-    "jumanji-the-next-level"
+    "jumanji-the-next-level",
+    "jumanji-open-world"
    ]
   },
   {
@@ -1962,7 +1963,8 @@
    },
    "members": [
     "benvenuti-al-sud",
-    "benvenuti-al-nord"
+    "benvenuti-al-nord",
+    "bentornati-al-sud"
    ]
   },
   {
@@ -2621,7 +2623,8 @@
    },
    "members": [
     "the-angry-birds-movie",
-    "the-angry-birds-movie-2"
+    "the-angry-birds-movie-2",
+    "the-angry-birds-movie-3"
    ]
   },
   {
@@ -5245,6 +5248,153 @@
     "hk-days-of-being-wild",
     "in-the-mood-for-love",
     "hk-2046"
+   ]
+  },
+  {
+   "id": "aile-arasinda",
+   "names": {
+    "tr": "Aile Arasında",
+    "en": "In the Family",
+    "es": "Aile Arasında",
+    "pt": "Aile Arasında",
+    "fr": "Aile Arasında",
+    "ru": "В кругу семьи",
+    "de": "Aile Arasında",
+    "it": "Aile Arasında",
+    "pl": "W rodzinie"
+   },
+   "members": [
+    "aile-arasinda",
+    "2-aile-arasinda"
+   ]
+  },
+  {
+   "id": "manitu",
+   "names": {
+    "tr": "Ulu Manitu",
+    "en": "Manitou's Shoe",
+    "es": "El tesoro de Manitu",
+    "pt": "Der Schuh des Manitu",
+    "fr": "Qui peut sauver le Far West ?",
+    "ru": "Мокасины Маниту",
+    "de": "Der Schuh des Manitu",
+    "it": "Der Schuh des Manitu",
+    "pl": "But Manitou"
+   },
+   "members": [
+    "der-schuh-des-manitu",
+    "das-kanu-des-manitu"
+   ]
+  },
+  {
+   "id": "meet-the-parents",
+   "names": {
+    "tr": "Zor Baba",
+    "en": "Meet the Parents",
+    "es": "Los padres de ella",
+    "pt": "Um Sogro do Pior",
+    "fr": "Mon beau-père et moi",
+    "ru": "Знакомство с родителями",
+    "de": "Meine Braut, ihr Vater und ich",
+    "it": "Ti presento i miei",
+    "pl": "Poznaj mojego tatę"
+   },
+   "members": [
+    "meet-the-parents",
+    "meet-the-fockers",
+    "little-fockers",
+    "focker-in-law"
+   ]
+  },
+  {
+   "id": "o-auto-da-compadecida",
+   "names": {
+    "tr": "O Auto da Compadecida",
+    "en": "A Dog's Will",
+    "es": "O Auto da Compadecida",
+    "pt": "O Auto da Compadecida",
+    "fr": "O Auto da Compadecida",
+    "ru": "O Auto da Compadecida",
+    "de": "O Auto da Compadecida",
+    "it": "O Auto da Compadecida",
+    "pl": "Testament psa"
+   },
+   "members": [
+    "o-auto-da-compadecida",
+    "o-auto-da-compadecida-2"
+   ]
+  },
+  {
+   "id": "silent-hill",
+   "names": {
+    "tr": "Sessiz Tepe",
+    "en": "Silent Hill",
+    "es": "Silent Hill",
+    "pt": "A Maldição do Vale",
+    "fr": "Silent Hill",
+    "ru": "Сайлент Хилл",
+    "de": "Silent Hill",
+    "it": "Silent Hill",
+    "pl": "Silent Hill"
+   },
+   "members": [
+    "silent-hill",
+    "silent-hill-revelation-3d",
+    "return-to-silent-hill"
+   ]
+  },
+  {
+   "id": "violent-night",
+   "names": {
+    "tr": "Vahşi Gece",
+    "en": "Violent Night",
+    "es": "Noche de paz",
+    "pt": "Noite Violenta",
+    "fr": "Violent Night",
+    "ru": "Жестокая ночь",
+    "de": "Violent Night",
+    "it": "Una notte violenta e silenziosa",
+    "pl": "Dzika noc"
+   },
+   "members": [
+    "violent-night",
+    "violent-night-2"
+   ]
+  },
+  {
+   "id": "das-perfekte-geheimnis",
+   "names": {
+    "tr": "Das perfekte Geheimnis",
+    "en": "The Perfect Secret",
+    "es": "Das perfekte Geheimnis",
+    "pt": "Das perfekte Geheimnis",
+    "fr": "Das perfekte Geheimnis",
+    "ru": "Идеальный секрет",
+    "de": "Das perfekte Geheimnis",
+    "it": "The Perfect Secret",
+    "pl": "Das perfekte Geheimnis"
+   },
+   "members": [
+    "das-perfekte-geheimnis",
+    "der-perfekte-urlaub"
+   ]
+  },
+  {
+   "id": "cheburashka",
+   "names": {
+    "tr": "Çeburaşka",
+    "en": "Chebi",
+    "es": "Cheburashka",
+    "pt": "Cheburashka",
+    "fr": "Cheburashka",
+    "ru": "Чебурашка",
+    "de": "Tscheburaschka",
+    "it": "Chebi",
+    "pl": "Chebi"
+   },
+   "members": [
+    "ru-chebi-my-fluffy-friend",
+    "ru-chebi-my-fluffy-friend-2"
    ]
   }
  ]

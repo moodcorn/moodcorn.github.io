@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "version": 7,
-  "updated": "2026-12-22",
+  "version": 8,
+  "updated": "2026-12-30",
   "items": [
     {
       "id": "the-cat-in-the-hat-2026",
@@ -309,66 +309,12 @@
         "JP": "2026-12-04",
         "KR": "2026-11-25",
         "MX": "2026-11-26",
+        "PL": "2026-11-25",
         "PT": "2026-11-26",
         "TR": "2026-11-27",
         "US": "2026-11-25"
       },
       "poster": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg"
-    },
-    {
-      "id": "focker-in-law",
-      "title": "Focker In-Law",
-      "release": "2026-11-25",
-      "genres": [
-        "comedy"
-      ],
-      "moods": {
-        "happy": 3.5,
-        "laugh": 5,
-        "heartwarming": 2.5,
-        "cry": 0.5,
-        "romantic": 1.5,
-        "nostalgia": 3,
-        "adrenaline": 0.5,
-        "adventure": 0.5,
-        "suspense": 0.5,
-        "horror": 0,
-        "mind_bending": 0,
-        "inspiring": 0.5,
-        "unwind": 4
-      },
-      "director": "John Hamburg",
-      "cast": [
-        "Robert De Niro",
-        "Ben Stiller",
-        "Ariana Grande"
-      ],
-      "summary": {
-        "tr": "Greg Focker bu kez kayınpeder koltuğunda: oğlu Henry, ailenin hiç beklemediği güçlü karakterli bir kızla evlenmeye karar verince kaos başlar.",
-        "en": "This time Greg Focker is the father-in-law: when his son Henry decides to marry a strong-willed woman nobody saw coming, chaos follows.",
-        "es": "Ahora Greg Focker es el suegro: cuando su hijo Henry decide casarse con una mujer de carácter que nadie esperaba, empieza el caos.",
-        "pt": "Agora Greg Focker é o sogro: quando o filho Henry decide se casar com uma mulher de personalidade forte que ninguém esperava, o caos começa.",
-        "fr": "Cette fois, c'est Greg Focker le beau-père : quand son fils Henry décide d'épouser une femme au caractère bien trempé que personne n'attendait, c'est le chaos.",
-        "ru": "Теперь тесть — Грег Факер: когда его сын Генри решает жениться на девушке с сильным характером, которую никто не ждал, начинается хаос.",
-        "de": "Diesmal ist Greg Focker der Schwiegervater: Als sein Sohn Henry eine willensstarke Frau heiraten will, mit der niemand gerechnet hat, bricht das Chaos aus.",
-        "it": "Stavolta Greg Focker è il suocero: quando il figlio Henry decide di sposare una donna dal carattere forte che nessuno si aspettava, scoppia il caos.",
-        "pl": "Tym razem Greg Focker jest teściem: gdy jego syn Henry postanawia ożenić się z kobietą o silnym charakterze, której nikt się nie spodziewał, zaczyna się chaos."
-      },
-      "releases": {
-        "BR": "2026-11-26",
-        "DE": "2026-11-26",
-        "ES": "2026-11-27",
-        "FR": "2026-11-26",
-        "GB": "2026-11-25",
-        "IT": "2026-11-26",
-        "JP": "2027-01-08",
-        "KR": "2026-11-25",
-        "MX": "2026-11-26",
-        "PL": "2026-11-27",
-        "TR": "2026-11-27",
-        "US": "2026-11-25"
-      },
-      "poster": "/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg"
     },
     {
       "id": "asterix-royaume-de-nubie",
@@ -421,65 +367,6 @@
         "pl": "Gdy eliksir młodości przez pomyłkę trafia do magicznego wywaru, cała wioska zamienia się w dzieci, a Asteriks i Obeliks ruszają do Królestwa Nubii po antidotum."
       },
       "poster": "/mxDsm7jKW1G7LNTtvp1C0ID9gN5.jpg"
-    },
-    {
-      "id": "violent-night-2",
-      "title": "Violent Night 2",
-      "titles": {
-        "es": "Noche de paz 2"
-      },
-      "release": "2026-12-02",
-      "releases": {
-        "BR": "2026-12-03",
-        "DE": "2026-12-03",
-        "ES": "2026-12-04",
-        "FR": "2026-12-02",
-        "GB": "2026-12-04",
-        "IT": "2026-12-03",
-        "JP": "2026-12-11",
-        "MX": "2026-12-03",
-        "PL": "2026-12-04",
-        "PT": "2026-12-03",
-        "TR": "2026-12-04",
-        "US": "2026-12-04"
-      },
-      "genres": [
-        "action",
-        "comedy"
-      ],
-      "moods": {
-        "happy": 2,
-        "laugh": 3.5,
-        "heartwarming": 1.5,
-        "cry": 0,
-        "romantic": 0,
-        "nostalgia": 1,
-        "adrenaline": 4.5,
-        "adventure": 2,
-        "suspense": 2.5,
-        "horror": 1,
-        "mind_bending": 0,
-        "inspiring": 0.5,
-        "unwind": 1.5
-      },
-      "director": "Tommy Wirkola",
-      "cast": [
-        "David Harbour",
-        "Kristen Bell",
-        "Jared Harris"
-      ],
-      "summary": {
-        "tr": "Noel Baba yine bayram gecesini bozmak isteyen suçlularla karşı karşıya; sert ama esprili aksiyon devam ediyor.",
-        "en": "Santa Claus once again takes on criminals out to ruin the holidays in this rough-and-tumble, tongue-in-cheek action sequel.",
-        "es": "Papá Noel vuelve a enfrentarse a criminales dispuestos a arruinar las fiestas en esta secuela de acción contundente y con humor.",
-        "pt": "O Papai Noel volta a enfrentar criminosos dispostos a estragar as festas nesta sequência de ação pesada e bem-humorada.",
-        "fr": "Le père Noël affronte de nouveau des criminels bien décidés à gâcher les fêtes, dans une suite d'action musclée et pleine d'humour.",
-        "ru": "Санта-Клаус снова сталкивается с преступниками, которые хотят испортить праздник, — жёсткий и ироничный боевик-сиквел.",
-        "de": "Der Weihnachtsmann legt sich erneut mit Verbrechern an, die das Fest ruinieren wollen – eine raue, augenzwinkernde Action-Fortsetzung.",
-        "it": "Babbo Natale se la vede ancora una volta con criminali decisi a rovinare le feste, in un sequel d'azione rude e ironico.",
-        "pl": "Święty Mikołaj ponownie staje twarzą w twarz z przestępcami, którzy chcą zepsuć święta, w ostrym i przewrotnym sequelu akcji."
-      },
-      "poster": "/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg"
     },
     {
       "id": "iki-aile-arasinda",
@@ -567,7 +454,7 @@
         "it": "Berta, incinta, non è sicura che il compagno Manel la ami davvero, e il trucco del «siero della verità» di un'amica complica ancora di più le cose. Tratto dalla commedia teatrale di successo.",
         "pl": "Ciężarna Berta nie jest pewna, czy jej partner Manel naprawdę ją kocha, a sztuczka przyjaciółki z „serum prawdy” jeszcze bardziej wszystko plącze. Na podstawie głośnej komedii teatralnej."
       },
-      "poster": "/j8Be1DqznNK9mVIYjDyU3qFJSCP.jpg"
+      "poster": "/ssQKS6Q6Lx0ZWtj59QyClU8cazR.jpg"
     },
     {
       "id": "violette-2026",
@@ -616,7 +503,7 @@
         "pl": "Violette, dozorczyni cmentarza w burgundzkim miasteczku, słucha historii wszystkich, aż zjawia się szef policji z nietypową prośbą."
       },
       "releases": {
-        "DE": "2027-05-06",
+        "DE": "2027-04-29",
         "ES": "2027-01-15",
         "FR": "2026-12-09",
         "IT": "2027-01-05",
@@ -681,6 +568,7 @@
         "GB": "2027-03-26",
         "IT": "2027-03-25",
         "JP": "2026-12-11",
+        "KR": "2027-01-20",
         "MX": "2027-03-25",
         "PL": "2027-03-26",
         "US": "2027-03-26"
@@ -705,7 +593,7 @@
         "JP": "2026-12-18",
         "KR": "2026-12-16",
         "MX": "2026-12-17",
-        "PL": "2026-12-18",
+        "PL": "2026-12-16",
         "PT": "2026-12-17",
         "TR": "2026-12-18",
         "US": "2026-12-18"
@@ -747,7 +635,7 @@
         "it": "Tratto dal Messia di Dune di Frank Herbert: anni dopo la sua ascesa, Paul Atreides scopre che il prezzo della vittoria diventa sempre più pesante.",
         "pl": "Na podstawie „Mesjasza Diuny” Franka Herberta: po latach od swojego wyniesienia Paul Atryda przekonuje się, że cena zwycięstwa staje się coraz cięższa."
       },
-      "poster": "/glt0v4I89rMWstDNCaFXc5SNyO1.jpg"
+      "poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg"
     },
     {
       "id": "avengers-doomsday-2026",
@@ -804,7 +692,7 @@
         "it": "I Vendicatori e altri eroi Marvel si riuniscono per affrontare un'enorme minaccia guidata da Doctor Doom.",
         "pl": "Avengersi i inni bohaterowie Marvela łączą siły, by stawić czoła ogromnemu zagrożeniu, na którego czele stoi Doktor Doom."
       },
-      "poster": "/jzPwsojjFStf5lR5Nm07w2hH56G.jpg"
+      "poster": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg"
     },
     {
       "id": "angry-birds-3",
@@ -866,124 +754,6 @@
         "pl": "Red, Chuck, Bomb i cała gromadka wzbijają się w powietrze w nowej przygodzie, w kolorowej i hałaśliwej komedii familijnej."
       },
       "poster": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg"
-    },
-    {
-      "id": "jumanji-open-world",
-      "title": "Jumanji: Open World",
-      "titles": {
-        "es": "Jumanji: Mundo abierto"
-      },
-      "release": "2026-12-23",
-      "releases": {
-        "BR": "2027-01-07",
-        "DE": "2026-12-23",
-        "ES": "2026-12-25",
-        "FR": "2026-12-23",
-        "GB": "2026-12-23",
-        "IT": "2026-12-25",
-        "JP": "2026-12-25",
-        "KR": "2027-01-13",
-        "MX": "2026-12-25",
-        "PL": "2026-12-25",
-        "TR": "2027-01-22",
-        "US": "2026-12-25"
-      },
-      "genres": [
-        "adventure",
-        "comedy",
-        "action"
-      ],
-      "moods": {
-        "happy": 4,
-        "laugh": 4.5,
-        "heartwarming": 2.5,
-        "cry": 0.5,
-        "romantic": 1,
-        "nostalgia": 2.5,
-        "adrenaline": 4,
-        "adventure": 5,
-        "suspense": 2.5,
-        "horror": 0.5,
-        "mind_bending": 1,
-        "inspiring": 1.5,
-        "unwind": 2.5
-      },
-      "director": "Jake Kasdan",
-      "cast": [
-        "Dwayne Johnson",
-        "Jack Black",
-        "Kevin Hart"
-      ],
-      "summary": {
-        "tr": "Jumanji oyununun dünyası hiç olmadığı kadar büyüyor; tanıdık ekip yeni ve tehlikeli bir maceraya çekiliyor.",
-        "en": "The world of the Jumanji game grows bigger than ever as the familiar team is pulled into a new, dangerous adventure.",
-        "es": "El mundo del juego Jumanji crece más que nunca y el equipo de siempre se ve arrastrado a una nueva y peligrosa aventura.",
-        "pt": "O mundo do jogo Jumanji fica maior do que nunca, e a equipe de sempre é puxada para uma nova e perigosa aventura.",
-        "fr": "Le monde du jeu Jumanji s'agrandit plus que jamais et l'équipe habituelle est entraînée dans une nouvelle aventure périlleuse.",
-        "ru": "Мир игры «Джуманджи» становится больше, чем когда-либо, и знакомая команда снова попадает в опасное приключение.",
-        "de": "Die Welt des Jumanji-Spiels wird größer denn je, und das bekannte Team wird in ein neues, gefährliches Abenteuer gezogen.",
-        "it": "Il mondo del gioco di Jumanji diventa più grande che mai, mentre la squadra di sempre viene trascinata in una nuova, pericolosa avventura.",
-        "pl": "Świat gry Jumanji staje się większy niż kiedykolwiek, a znana drużyna zostaje wciągnięta w nową, niebezpieczną przygodę."
-      },
-      "poster": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg"
-    },
-    {
-      "id": "werwulf",
-      "title": "Werwulf",
-      "titles": {
-        "fr": "Werwulf : La Bête maudite"
-      },
-      "release": "2026-12-25",
-      "releases": {
-        "BR": "2027-01-21",
-        "DE": "2027-01-07",
-        "ES": "2027-01-08",
-        "FR": "2027-01-06",
-        "GB": "2027-01-01",
-        "IT": "2027-01-01",
-        "KR": "2027-01-13",
-        "MX": "2026-12-31",
-        "PL": "2027-01-08",
-        "TR": "2027-01-01",
-        "US": "2026-12-25"
-      },
-      "genres": [
-        "horror",
-        "fantasy"
-      ],
-      "moods": {
-        "happy": 0,
-        "laugh": 0,
-        "heartwarming": 0,
-        "cry": 1.5,
-        "romantic": 0.5,
-        "nostalgia": 0.5,
-        "adrenaline": 2.5,
-        "adventure": 1.5,
-        "suspense": 4.5,
-        "horror": 5,
-        "mind_bending": 2.5,
-        "inspiring": 0.5,
-        "unwind": 0
-      },
-      "director": "Robert Eggers",
-      "cast": [
-        "Aaron Taylor-Johnson",
-        "Willem Dafoe",
-        "Lily-Rose Depp"
-      ],
-      "summary": {
-        "tr": "Robert Eggers'tan, Orta Çağ İngiltere'sinde geçen karanlık bir kurt adam masalı.",
-        "en": "Robert Eggers' dark werewolf tale set in medieval England.",
-        "es": "Un oscuro cuento de hombres lobo ambientado en la Inglaterra medieval, firmado por Robert Eggers.",
-        "pt": "Um sombrio conto de lobisomem ambientado na Inglaterra medieval, assinado por Robert Eggers.",
-        "fr": "Un sombre conte de loup-garou dans l'Angleterre médiévale, signé Robert Eggers.",
-        "ru": "Мрачная история об оборотне в средневековой Англии от Роберта Эггерса.",
-        "de": "Robert Eggers' düstere Werwolf-Geschichte im mittelalterlichen England.",
-        "it": "Il cupo racconto di licantropi di Robert Eggers ambientato nell'Inghilterra medievale.",
-        "pl": "Mroczna opowieść Roberta Eggersa o wilkołakach, osadzona w średniowiecznej Anglii."
-      },
-      "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg"
     },
     {
       "id": "rafadan-tayfa-gordion",
@@ -1180,6 +950,350 @@
       "poster": "/ysqRP2qoTQ7LPnvXicdNqK9zP56.jpg"
     },
     {
+      "id": "pendulum-2027",
+      "title": "Pendulum",
+      "titles": {
+        "tr": "Sarkaç",
+        "ru": "Маятник"
+      },
+      "release": "2027-01-01",
+      "genres": [
+        "mystery",
+        "horror",
+        "thriller"
+      ],
+      "moods": {
+        "happy": 0,
+        "laugh": 0,
+        "heartwarming": 0.5,
+        "cry": 2,
+        "romantic": 1.5,
+        "nostalgia": 0,
+        "adrenaline": 0.5,
+        "adventure": 0.5,
+        "suspense": 4.5,
+        "horror": 3.5,
+        "mind_bending": 3.5,
+        "inspiring": 0,
+        "unwind": 0
+      },
+      "director": "Mark Heyman",
+      "cast": [
+        "Joseph Gordon-Levitt",
+        "Phoebe Dynevor",
+        "Jena Malone"
+      ],
+      "summary": {
+        "tr": "Ortak bir acının ardından Patrick ve Abigail, iyileşmek için ıssız bir ruhsal arınma merkezine gider; Patrick burada bir tarikatla mı karşı karşıya olduklarını sorgular.",
+        "en": "After a shared tragedy, a married couple seek healing at a remote New Mexico retreat, where the husband begins to suspect a cult, or his own unravelling mind.",
+        "es": "Tras una tragedia, una pareja busca sanar en un retiro aislado de Nuevo México, donde él empieza a sospechar de una secta o de su propia cordura.",
+        "pt": "Depois de uma tragédia, um casal procura recuperar num retiro isolado no Novo México, onde o marido começa a suspeitar de uma seita ou da própria sanidade.",
+        "fr": "Après un drame, un couple cherche à guérir dans une retraite isolée du Nouveau-Mexique, où le mari soupçonne une secte, ou sa propre raison.",
+        "ru": "После общей трагедии супруги приезжают в уединённый центр в Нью-Мексико, и муж начинает гадать: это секта или он сам теряет связь с реальностью.",
+        "de": "Nach einem Schicksalsschlag sucht ein Ehepaar Heilung in einem abgelegenen Retreat in New Mexico, wo der Mann eine Sekte vermutet, oder seinen eigenen Verstand anzweifelt.",
+        "it": "Dopo una tragedia una coppia cerca di guarire in un ritiro isolato del Nuovo Messico, dove lui inizia a sospettare di una setta, o della propria lucidità.",
+        "pl": "Po wspólnej tragedii małżeństwo szuka ukojenia w odludnym ośrodku w Nowym Meksyku, gdzie mąż zaczyna podejrzewać sektę albo własne szaleństwo."
+      },
+      "releases": {
+        "BR": "2027-02-11",
+        "GB": "2027-01-01",
+        "PL": "2027-01-01",
+        "TR": "2027-03-05",
+        "US": "2027-01-01"
+      },
+      "poster": "/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg"
+    },
+    {
+      "id": "kazim-yarim-kalan",
+      "title": "Kazım: Yarım Kalan",
+      "release": "2027-01-01",
+      "genres": [
+        "drama"
+      ],
+      "moods": {
+        "happy": 1,
+        "laugh": 0,
+        "heartwarming": 2.5,
+        "cry": 4,
+        "romantic": 2,
+        "nostalgia": 3.5,
+        "adrenaline": 0.5,
+        "adventure": 0.5,
+        "suspense": 1,
+        "horror": 0,
+        "mind_bending": 0,
+        "inspiring": 3.5,
+        "unwind": 0.5
+      },
+      "director": "Özcan Alper",
+      "cast": [
+        "Cem Yiğit Üzümoğlu",
+        "Şifanur Gül",
+        "Serra Arıtürk"
+      ],
+      "summary": {
+        "tr": "Müzisyen Kazım Koyuncu'nun hikâyesi: Karadeniz'den İstanbul'a gelen genç, ana dili Lazcayı rock müziğiyle buluşturur.",
+        "en": "The story of musician Kazım Koyuncu, who leaves the Black Sea coast for Istanbul and brings his mother tongue, Laz, together with rock music.",
+        "es": "La historia del músico Kazım Koyuncu, que deja la costa del mar Negro por Estambul y une su lengua materna, el laz, con el rock.",
+        "pt": "A história do músico Kazım Koyuncu, que troca a costa do mar Negro por Istambul e junta a sua língua materna, o laz, ao rock.",
+        "fr": "L'histoire du musicien Kazım Koyuncu, qui quitte la côte de la mer Noire pour Istanbul et marie sa langue maternelle, le laze, au rock.",
+        "ru": "История музыканта Казыма Коюнджу, который приезжает с черноморского побережья в Стамбул и соединяет родной лазский язык с роком.",
+        "de": "Die Geschichte des Musikers Kazım Koyuncu, der von der Schwarzmeerküste nach Istanbul zieht und seine Muttersprache Lasisch mit Rockmusik verbindet.",
+        "it": "La storia del musicista Kazım Koyuncu, che lascia la costa del Mar Nero per Istanbul e unisce la sua lingua madre, il laz, al rock.",
+        "pl": "Historia muzyka Kazıma Koyuncu, który z wybrzeża Morza Czarnego trafia do Stambułu i łączy swój ojczysty język lazyjski z rockiem."
+      },
+      "releases": {
+        "DE": "2027-01-01",
+        "FR": "2027-01-01",
+        "TR": "2027-01-01"
+      },
+      "poster": "/sFBSDqozjMNP81MByJKpZIPql3Q.jpg"
+    },
+    {
+      "id": "vaya-tropa",
+      "title": "Vaya tropa",
+      "release": "2027-01-01",
+      "genres": [
+        "comedy",
+        "family"
+      ],
+      "moods": {
+        "happy": 4,
+        "laugh": 4.5,
+        "heartwarming": 3,
+        "cry": 0,
+        "romantic": 0,
+        "nostalgia": 0.5,
+        "adrenaline": 0.5,
+        "adventure": 1,
+        "suspense": 0,
+        "horror": 0,
+        "mind_bending": 0,
+        "inspiring": 1.5,
+        "unwind": 4
+      },
+      "director": "Curro Velázquez",
+      "cast": [
+        "Leo Harlem",
+        "Alexandra Jiménez",
+        "Carlos Santos"
+      ],
+      "summary": {
+        "tr": "Dört yaramaz çocuğuyla baş edemeyen Montse ve Berto, yöntemleri hayli sıra dışı Teğmen Martínez'i tutar.",
+        "en": "Desperate with their four spoiled children, Montse and Berto hire the formidable Lieutenant Martínez, whose methods are anything but usual.",
+        "es": "Desesperados con sus cuatro hijos malcriados, Montse y Berto contratan a la temible teniente Martínez, de métodos muy peculiares.",
+        "pt": "Desesperados com os quatro filhos mimados, Montse e Berto contratam a temível tenente Martínez, de métodos muito peculiares.",
+        "fr": "Dépassés par leurs quatre enfants mal élevés, Montse et Berto engagent la redoutable lieutenante Martínez, aux méthodes très particulières.",
+        "ru": "Отчаявшись справиться с четырьмя избалованными детьми, Монсе и Берто нанимают грозного лейтенанта Мартинес, у которой весьма необычные методы.",
+        "de": "Am Ende mit ihren vier verzogenen Kindern engagieren Montse und Berto die gefürchtete Leutnantin Martínez mit sehr eigenen Methoden.",
+        "it": "Disperati per i quattro figli viziati, Montse e Berto assumono la temibile tenente Martínez, dai metodi molto particolari.",
+        "pl": "Zrozpaczeni czwórką rozpuszczonych dzieci Montse i Berto zatrudniają groźną porucznik Martínez o bardzo nietypowych metodach."
+      },
+      "releases": {
+        "ES": "2027-01-01"
+      },
+      "poster": "/8BY3QKeM9sgx7CzHosDQSw6164v.jpg"
+    },
+    {
+      "id": "volshebnik-izumrudnogo-goroda-2",
+      "title": "Волшебник Изумрудного города. Великий и ужасный",
+      "release": "2027-01-01",
+      "genres": [
+        "fantasy",
+        "family",
+        "adventure"
+      ],
+      "moods": {
+        "happy": 3,
+        "laugh": 1.5,
+        "heartwarming": 3.5,
+        "cry": 1,
+        "romantic": 0,
+        "nostalgia": 3,
+        "adrenaline": 2.5,
+        "adventure": 4.5,
+        "suspense": 2,
+        "horror": 1,
+        "mind_bending": 1,
+        "inspiring": 2,
+        "unwind": 3
+      },
+      "director": "Igor Voloshin",
+      "cast": [
+        "Ekaterina Chervova",
+        "Yuri Kolokolnikov",
+        "Evgeny Mironov"
+      ],
+      "summary": {
+        "tr": "Ellie ve arkadaşları dileklerinin gerçekleşmesi için Mor Ülke'ye gidip cadı Bastinda ile yüzleşmek zorundadır.",
+        "en": "To have their wishes granted, Ellie and her friends must travel to the Purple Country and face the witch Bastinda.",
+        "es": "Para que se cumplan sus deseos, Ellie y sus amigos deben viajar al País Violeta y enfrentarse a la bruja Bastinda.",
+        "pt": "Para verem os desejos realizados, Ellie e os amigos têm de ir ao País Violeta e enfrentar a bruxa Bastinda.",
+        "fr": "Pour voir leurs vœux exaucés, Ellie et ses amis doivent gagner le Pays violet et affronter la sorcière Bastinde.",
+        "ru": "Чтобы их желания исполнились, Элли и её друзьям предстоит отправиться в Фиолетовую страну и встретиться с ведьмой Бастиндой.",
+        "de": "Damit ihre Wünsche in Erfüllung gehen, müssen Ellie und ihre Freunde ins Violette Land reisen und sich der Hexe Bastinda stellen.",
+        "it": "Perché i loro desideri si avverino, Ellie e i suoi amici devono andare nel Paese Viola e affrontare la strega Bastinda.",
+        "pl": "By spełniły się ich życzenia, Ellie i jej przyjaciele muszą udać się do Fioletowej Krainy i zmierzyć z czarownicą Bastindą."
+      },
+      "releases": {
+        "RU": "2027-01-01"
+      },
+      "poster": "/ilCFiXsB8H9OZIrd7sTg1jQgDVY.jpg"
+    },
+    {
+      "id": "pervaneler",
+      "title": "Pervaneler",
+      "release": "2027-01-07",
+      "genres": [
+        "comedy",
+        "drama"
+      ],
+      "moods": {
+        "happy": 3.5,
+        "laugh": 3.5,
+        "heartwarming": 4,
+        "cry": 2,
+        "romantic": 2.5,
+        "nostalgia": 3.5,
+        "adrenaline": 0.5,
+        "adventure": 1,
+        "suspense": 0.5,
+        "horror": 0,
+        "mind_bending": 0,
+        "inspiring": 2,
+        "unwind": 4
+      },
+      "director": "Hakan Algül",
+      "cast": [
+        "Ata Demirer",
+        "Furkan Andıç",
+        "Algı Eke"
+      ],
+      "summary": {
+        "tr": "Kızıyla Ayvalık'ta yaşayan balıkçı Nejat'ın hayatı, genç bir oyuncu ve senarist olan Ali ile tanışınca değişir.",
+        "en": "Nejat, a fisherman living in Ayvalık with his daughter, finds his life changing when he meets Ali, a young actor and screenwriter.",
+        "es": "La vida de Nejat, un pescador que vive en Ayvalık con su hija, cambia al conocer a Ali, un joven actor y guionista.",
+        "pt": "A vida de Nejat, um pescador que vive em Ayvalık com a filha, muda quando conhece Ali, um jovem ator e argumentista.",
+        "fr": "La vie de Nejat, pêcheur installé à Ayvalık avec sa fille, bascule lorsqu'il rencontre Ali, un jeune acteur et scénariste.",
+        "ru": "Жизнь рыбака Неджата, живущего в Айвалыке с дочерью, меняется после знакомства с молодым актёром и сценаристом Али.",
+        "de": "Das Leben des Fischers Nejat, der mit seiner Tochter in Ayvalık wohnt, ändert sich, als er den jungen Schauspieler und Drehbuchautor Ali kennenlernt.",
+        "it": "La vita di Nejat, pescatore che vive ad Ayvalık con la figlia, cambia quando conosce Ali, un giovane attore e sceneggiatore.",
+        "pl": "Życie rybaka Nejata, mieszkającego z córką w Ayvalıku, zmienia się, gdy poznaje Alego, młodego aktora i scenarzystę."
+      },
+      "releases": {
+        "DE": "2027-01-07",
+        "FR": "2027-01-08",
+        "TR": "2027-01-08"
+      },
+      "poster": "/rZLP3ZMj1DI6l3kAX5AIagV35SG.jpg"
+    },
+    {
+      "id": "artificial-2027",
+      "title": "Artificial",
+      "titles": {
+        "tr": "Yapay",
+        "ru": "Искусственный интеллект",
+        "pl": "Algorytm władzy"
+      },
+      "release": "2027-01-08",
+      "genres": [
+        "drama",
+        "comedy"
+      ],
+      "moods": {
+        "happy": 1,
+        "laugh": 2,
+        "heartwarming": 0.5,
+        "cry": 0.5,
+        "romantic": 0.5,
+        "nostalgia": 0.5,
+        "adrenaline": 1,
+        "adventure": 0,
+        "suspense": 2.5,
+        "horror": 0,
+        "mind_bending": 3.5,
+        "inspiring": 1.5,
+        "unwind": 1
+      },
+      "director": "Luca Guadagnino",
+      "cast": [
+        "Andrew Garfield",
+        "Yura Borisov",
+        "Jason Schwartzman"
+      ],
+      "summary": {
+        "tr": "Yapay zekâ patlamasının ortasında, bir şirketin yönetim kurulu CEO'su Sam Altman'ı görevden alır ve beş gün süren bir kriz başlar.",
+        "en": "At the height of the AI boom, a company board fires its chief executive Sam Altman, setting off five days of turmoil.",
+        "es": "En pleno auge de la inteligencia artificial, el consejo de una empresa despide a su director, Sam Altman, y estallan cinco días de caos.",
+        "pt": "Em pleno auge da inteligência artificial, o conselho de uma empresa despede o seu diretor, Sam Altman, e começam cinco dias de turbulência.",
+        "fr": "En plein essor de l'intelligence artificielle, le conseil d'une entreprise renvoie son patron, Sam Altman, et cinq jours de crise commencent.",
+        "ru": "В разгар бума искусственного интеллекта совет директоров увольняет главу компании Сэма Альтмана, и начинаются пять дней потрясений.",
+        "de": "Mitten im KI-Boom entlässt der Verwaltungsrat eines Unternehmens seinen Chef Sam Altman, und fünf turbulente Tage beginnen.",
+        "it": "Nel pieno del boom dell'intelligenza artificiale il consiglio di un'azienda licenzia il suo capo, Sam Altman, e iniziano cinque giorni di caos.",
+        "pl": "W szczycie boomu na sztuczną inteligencję zarząd firmy zwalnia jej szefa, Sama Altmana, i zaczyna się pięć dni zamieszania."
+      },
+      "releases": {
+        "BR": "2027-01-21",
+        "DE": "2027-03-18",
+        "ES": "2027-02-12",
+        "FR": "2027-01-27",
+        "GB": "2027-01-22",
+        "IT": "2027-02-03",
+        "MX": "2027-02-04",
+        "PL": "2027-02-05",
+        "RU": "2027-01-21",
+        "TR": "2027-01-29",
+        "US": "2027-01-08"
+      },
+      "poster": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg"
+    },
+    {
+      "id": "dziki-dziki-wschod",
+      "title": "Dziki, dziki wschód",
+      "release": "2027-01-08",
+      "genres": [
+        "thriller",
+        "crime",
+        "drama"
+      ],
+      "moods": {
+        "happy": 0,
+        "laugh": 0,
+        "heartwarming": 0.5,
+        "cry": 3,
+        "romantic": 0,
+        "nostalgia": 1,
+        "adrenaline": 2,
+        "adventure": 1,
+        "suspense": 4.5,
+        "horror": 0.5,
+        "mind_bending": 2,
+        "inspiring": 0.5,
+        "unwind": 0
+      },
+      "director": "Jan Holoubek",
+      "cast": [
+        "Itay Tiran",
+        "Robert Więckiewicz",
+        "Joanna Kulig"
+      ],
+      "summary": {
+        "tr": "1943'te işgal altındaki Polonya'da bir Alman görevli, kaybolan Yahudi bir avukatı araştırmak için ücra bir köye gönderilir ve ihanetlerle dolu bir ağı ortaya çıkarır.",
+        "en": "In occupied Poland in 1943, a German official sent to a remote village to look into a Jewish lawyer's disappearance uncovers a web of betrayal and greed.",
+        "es": "En la Polonia ocupada de 1943, un funcionario alemán enviado a un pueblo remoto para investigar la desaparición de un abogado judío destapa una red de traiciones y codicia.",
+        "pt": "Na Polónia ocupada de 1943, um funcionário alemão enviado a uma aldeia remota para investigar o desaparecimento de um advogado judeu descobre uma teia de traições e ganância.",
+        "fr": "Dans la Pologne occupée de 1943, un fonctionnaire allemand envoyé dans un village reculé enquêter sur la disparition d'un avocat juif découvre un réseau de trahisons et de cupidité.",
+        "ru": "В оккупированной Польше 1943 года немецкий чиновник, присланный в глухую деревню разобраться с исчезновением адвоката-еврея, раскрывает клубок предательства и алчности.",
+        "de": "Im besetzten Polen 1943 soll ein deutscher Beamter in einem abgelegenen Dorf das Verschwinden eines jüdischen Anwalts aufklären und stößt auf ein Netz aus Verrat und Gier.",
+        "it": "Nella Polonia occupata del 1943, un funzionario tedesco inviato in un villaggio remoto a indagare sulla scomparsa di un avvocato ebreo scopre una rete di tradimenti e avidità.",
+        "pl": "W okupowanej Polsce 1943 roku niemiecki urzędnik wysłany do odległej wsi, by zbadać zniknięcie żydowskiego adwokata, odkrywa sieć zdrad i chciwości."
+      },
+      "releases": {
+        "PL": "2027-01-08"
+      },
+      "poster": "/8LJURnWaksJGIwJtYDoxU57hMQS.jpg"
+    },
+    {
       "id": "children-of-blood-and-bone",
       "title": "Children of Blood and Bone",
       "titles": {
@@ -1193,6 +1307,7 @@
         "FR": "2027-01-27",
         "GB": "2027-01-22",
         "IT": "2027-01-14",
+        "KR": "2027-01-20",
         "MX": "2027-01-14",
         "TR": "2027-01-29",
         "US": "2027-01-15"
@@ -1288,6 +1403,7 @@
         "DE": "2027-01-14",
         "ES": "2027-01-15",
         "GB": "2027-01-15",
+        "IT": "2027-01-14",
         "JP": "2027-01-15",
         "MX": "2027-01-14",
         "PL": "2027-01-15",
@@ -1296,6 +1412,119 @@
         "US": "2027-01-15"
       },
       "poster": "/xlutnD8qZkrZmaDVyzIRCJlrUPp.jpg"
+    },
+    {
+      "id": "river-2027",
+      "title": "River",
+      "titles": {
+        "ru": "Река",
+        "de": "River – Kein Entkommen"
+      },
+      "release": "2027-01-14",
+      "genres": [
+        "horror",
+        "thriller"
+      ],
+      "moods": {
+        "happy": 0,
+        "laugh": 0,
+        "heartwarming": 0.5,
+        "cry": 1,
+        "romantic": 0,
+        "nostalgia": 0,
+        "adrenaline": 4,
+        "adventure": 2.5,
+        "suspense": 4.5,
+        "horror": 4.5,
+        "mind_bending": 1,
+        "inspiring": 0,
+        "unwind": 0
+      },
+      "director": "Joshua Giuliano",
+      "cast": [
+        "Jane Levy",
+        "Jessica Rothe",
+        "Max Mattern"
+      ],
+      "summary": {
+        "tr": "Babalarının küllerini savurmak için tekne gezisine çıkan üç kardeş, maskeli iki katilin av sahasına girdiklerini fark eder.",
+        "en": "Three siblings take a boat trip to scatter their father's ashes and find they have strayed into the hunting ground of two masked killers.",
+        "es": "Tres hermanos salen en barca para esparcir las cenizas de su padre y descubren que han entrado en el coto de caza de dos asesinos enmascarados.",
+        "pt": "Três irmãos fazem um passeio de barco para espalhar as cinzas do pai e percebem que entraram no território de caça de dois assassinos mascarados.",
+        "fr": "Trois frères et sœurs partent en bateau disperser les cendres de leur père et se retrouvent sur le terrain de chasse de deux tueurs masqués.",
+        "ru": "Трое детей одного отца отправляются на лодке, чтобы развеять его прах, и оказываются в охотничьих угодьях двух убийц в масках.",
+        "de": "Drei Geschwister wollen bei einer Bootstour die Asche ihres Vaters verstreuen und geraten ins Jagdrevier zweier maskierter Mörder.",
+        "it": "Tre fratelli partono in barca per spargere le ceneri del padre e finiscono nel territorio di caccia di due assassini mascherati.",
+        "pl": "Troje rodzeństwa płynie łodzią, by rozsypać prochy ojca, i trafia na teren łowiecki dwóch zamaskowanych morderców."
+      },
+      "releases": {
+        "BR": "2027-01-14",
+        "DE": "2027-01-28",
+        "FR": "2027-01-20",
+        "GB": "2027-01-22",
+        "IT": "2027-01-15",
+        "MX": "2027-01-21",
+        "RU": "2027-02-25",
+        "US": "2027-01-15"
+      },
+      "poster": "/xe9V5utoUjyb92g5eBWbro1MSKd.jpg"
+    },
+    {
+      "id": "bunker-2027",
+      "title": "Bunker",
+      "titles": {
+        "es": "Búnker",
+        "ru": "Бункер",
+        "pl": "Bunkier"
+      },
+      "release": "2027-01-14",
+      "genres": [
+        "drama",
+        "thriller"
+      ],
+      "moods": {
+        "happy": 0.5,
+        "laugh": 0,
+        "heartwarming": 0.5,
+        "cry": 2,
+        "romantic": 1.5,
+        "nostalgia": 0.5,
+        "adrenaline": 0.5,
+        "adventure": 0,
+        "suspense": 4,
+        "horror": 0.5,
+        "mind_bending": 2.5,
+        "inspiring": 0.5,
+        "unwind": 0.5
+      },
+      "director": "Florian Zeller",
+      "cast": [
+        "Javier Bardem",
+        "Penélope Cruz",
+        "Paul Dano"
+      ],
+      "summary": {
+        "tr": "Bir mimar, teknoloji milyarderi için sığınak yapmak gibi tartışmalı bir işi kabul edince 17 yıllık eşi ilişkilerini sorgulamaya başlar.",
+        "en": "When an architect agrees to build a survival bunker for a tech billionaire, his wife of 17 years starts to question their marriage.",
+        "es": "Cuando un arquitecto acepta construir un búnker para un multimillonario tecnológico, su mujer desde hace 17 años empieza a cuestionar su relación.",
+        "pt": "Quando um arquiteto aceita construir um bunker para um bilionário da tecnologia, a mulher com quem está há 17 anos começa a questionar a relação.",
+        "fr": "Quand un architecte accepte de construire un bunker de survie pour un milliardaire de la tech, sa femme depuis 17 ans commence à douter de leur couple.",
+        "ru": "Архитектор берётся строить бункер для технологического миллиардера, и его жена, с которой они вместе 17 лет, начинает сомневаться в их отношениях.",
+        "de": "Als ein Architekt für einen Tech-Milliardär einen Schutzbunker bauen soll, beginnt seine Frau nach 17 Jahren, die Ehe infrage zu stellen.",
+        "it": "Quando un architetto accetta di costruire un bunker per un miliardario della tecnologia, la moglie, con lui da 17 anni, inizia a dubitare del loro rapporto.",
+        "pl": "Gdy architekt przyjmuje zlecenie na schron dla technologicznego miliardera, jego żona po 17 latach zaczyna wątpić w ich związek."
+      },
+      "releases": {
+        "BR": "2027-02-25",
+        "ES": "2027-02-12",
+        "FR": "2027-02-17",
+        "GB": "2027-02-19",
+        "IT": "2027-01-21",
+        "RU": "2027-01-14",
+        "TR": "2027-02-26",
+        "US": "2027-01-15"
+      },
+      "poster": "/gPo96q7vKzoCiZlLH4T78FYStk0.jpg"
     },
     {
       "id": "narzeczony-na-niby-2",
@@ -1389,6 +1618,140 @@
       "poster": "/b3jkbA0cmpMQxxNh5bKrKNpq8Y8.jpg"
     },
     {
+      "id": "kral-sakir-1001-gece",
+      "title": "Kral Şakir: 1001 Gece",
+      "release": "2027-01-15",
+      "genres": [
+        "animation",
+        "family",
+        "adventure"
+      ],
+      "moods": {
+        "happy": 4,
+        "laugh": 3.5,
+        "heartwarming": 3,
+        "cry": 0.5,
+        "romantic": 0,
+        "nostalgia": 1,
+        "adrenaline": 1.5,
+        "adventure": 4,
+        "suspense": 1,
+        "horror": 0,
+        "mind_bending": 0.5,
+        "inspiring": 2.5,
+        "unwind": 4
+      },
+      "director": "Berk Tokay, Haluk Can Dizdaroğlu",
+      "cast": [
+        "Mustafa Oral",
+        "Atilla Şendil",
+        "Didem Atlıhan"
+      ],
+      "summary": {
+        "tr": "Akran zorbalığı gören yalnız bir çocuk, sihirli bir kitapla Binbir Gece Masalları'na girer; Kral Şakir ve dostları bozulan masalların dengesini kurtarmaya çalışır.",
+        "en": "A lonely, bullied boy enters the world of the Thousand and One Nights through a magic book, and King Shakir and his friends set out to restore the tales' balance.",
+        "es": "Un niño solitario que sufre acoso entra en Las mil y una noches gracias a un libro mágico, y King Shakir y sus amigos intentan salvar el equilibrio de los cuentos.",
+        "pt": "Um menino solitário e vítima de bullying entra nas Mil e Uma Noites através de um livro mágico, e o Rei Şakir e os amigos tentam repor o equilíbrio dos contos.",
+        "fr": "Un garçon solitaire et harcelé entre dans les Mille et Une Nuits grâce à un livre magique, et le roi Şakir et ses amis tentent de rétablir l'équilibre des contes.",
+        "ru": "Одинокий мальчик, которого травят в школе, попадает через волшебную книгу в мир «Тысячи и одной ночи», а король Шакир с друзьями спасают равновесие сказок.",
+        "de": "Ein einsamer, gemobbter Junge gelangt durch ein Zauberbuch in die Welt von Tausendundeiner Nacht, und König Şakir und seine Freunde retten das Gleichgewicht der Märchen.",
+        "it": "Un bambino solo e vittima di bullismo entra nelle Mille e una notte grazie a un libro magico, e re Şakir e i suoi amici provano a riportare equilibrio nelle favole.",
+        "pl": "Samotny, prześladowany chłopiec dzięki magicznej księdze trafia do świata Baśni z tysiąca i jednej nocy, a król Şakir z przyjaciółmi ratuje równowagę opowieści."
+      },
+      "releases": {
+        "TR": "2027-01-15"
+      },
+      "poster": "/pxd9OLqZytcghnUu8X0Z58V9Wtq.jpg"
+    },
+    {
+      "id": "i-soliti-idioti-involuzione",
+      "title": "I soliti idioti - L'involuzione della specie",
+      "release": "2027-01-21",
+      "genres": [
+        "comedy"
+      ],
+      "moods": {
+        "happy": 2.5,
+        "laugh": 4.5,
+        "heartwarming": 0.5,
+        "cry": 0,
+        "romantic": 0,
+        "nostalgia": 2,
+        "adrenaline": 1,
+        "adventure": 2,
+        "suspense": 0.5,
+        "horror": 0,
+        "mind_bending": 1.5,
+        "inspiring": 0,
+        "unwind": 3.5
+      },
+      "director": "Enrico Lando",
+      "cast": [
+        "Fabrizio Biggio",
+        "Francesco Mandelli",
+        "Nicola Nocella"
+      ],
+      "summary": {
+        "tr": "Bir baba ve oğul yüzyıllar boyunca zaman yolculuğuna çıkar; dekor hep değişir ama insanın aptallığı değişmez.",
+        "en": "A father and son journey through the centuries, where the scenery keeps changing but human idiocy stays much the same.",
+        "es": "Un padre y un hijo viajan a través de los siglos, donde cambia el decorado pero la estupidez humana sigue igual.",
+        "pt": "Um pai e um filho viajam pelos séculos, onde o cenário muda, mas a idiotice humana continua na mesma.",
+        "fr": "Un père et son fils voyagent à travers les siècles, où le décor change sans cesse mais pas la bêtise humaine.",
+        "ru": "Отец и сын путешествуют сквозь века, где декорации меняются, а человеческая глупость остаётся прежней.",
+        "de": "Vater und Sohn reisen durch die Jahrhunderte, in denen sich die Kulisse ständig ändert, die menschliche Dummheit aber nicht.",
+        "it": "Padre e figlio viaggiano attraverso i secoli, dove lo scenario cambia di continuo ma l'idiozia umana resta la stessa.",
+        "pl": "Ojciec i syn podróżują przez stulecia, w których zmienia się sceneria, ale ludzka głupota pozostaje ta sama."
+      },
+      "releases": {
+        "IT": "2027-01-21"
+      },
+      "poster": "/aOEQGpKbpSBz5cx6dHK7pfdR4t4.jpg"
+    },
+    {
+      "id": "nosso-lar-3",
+      "title": "Nosso Lar 3: Vida Eterna",
+      "release": "2027-01-21",
+      "genres": [
+        "drama"
+      ],
+      "moods": {
+        "happy": 1,
+        "laugh": 0,
+        "heartwarming": 3,
+        "cry": 3.5,
+        "romantic": 3,
+        "nostalgia": 1.5,
+        "adrenaline": 1,
+        "adventure": 2,
+        "suspense": 1.5,
+        "horror": 0.5,
+        "mind_bending": 2,
+        "inspiring": 3.5,
+        "unwind": 1
+      },
+      "director": "Wagner de Assis",
+      "cast": [
+        "Carol Castro",
+        "Fábio Assunção",
+        "Othon Bastos"
+      ],
+      "summary": {
+        "tr": "Ruhlar âleminde bir sığınağı yöneten Zenóbia, pişman ruhları kurtarmak ve karanlıkta yitirdiği ruh eşine ulaşmak için en derin uçurumlara iner.",
+        "en": "Zenóbia, who leads a spiritual house in the shadow realms, braves the darkest depths to rescue repentant souls and save her lost soulmate.",
+        "es": "Zenóbia, que dirige una casa espiritual en las zonas de sombra, se adentra en los abismos más oscuros para rescatar almas arrepentidas y salvar a su alma gemela.",
+        "pt": "Zenóbia, que dirige uma casa espiritual nas zonas de sombra, enfrenta os abismos mais escuros para resgatar espíritos arrependidos e salvar a sua alma gémea.",
+        "fr": "Zénobia, à la tête d'une maison spirituelle dans les zones d'ombre, affronte les abîmes les plus noirs pour sauver des âmes repenties et son âme sœur.",
+        "ru": "Зенобия, возглавляющая духовную обитель в мире теней, спускается в самые тёмные бездны, чтобы спасти раскаявшиеся души и свою родственную душу.",
+        "de": "Zenóbia, die ein geistiges Haus in den Schattenzonen leitet, wagt sich in die finstersten Abgründe, um reuige Seelen und ihren Seelengefährten zu retten.",
+        "it": "Zenóbia, a capo di una casa spirituale nelle zone d'ombra, affronta gli abissi più oscuri per salvare anime pentite e la sua anima gemella.",
+        "pl": "Zenóbia, która prowadzi duchowy dom w krainie cieni, schodzi w najmroczniejsze otchłanie, by ocalić skruszone dusze i swoją bratnią duszę."
+      },
+      "releases": {
+        "BR": "2027-01-21"
+      },
+      "poster": "/hTFSwqzsLRM0NQemJKShVZX6oFU.jpg"
+    },
+    {
       "id": "ice-age-boiling-point",
       "title": "Ice Age: Boiling Point",
       "titles": {
@@ -1446,6 +1809,156 @@
       "poster": "/h90ZGL00jrbCIwRoQJ86xN8Wdov.jpg"
     },
     {
+      "id": "jackpot-2027",
+      "title": "Jackpot – Bei Geld hört die Familie auf",
+      "release": "2027-01-28",
+      "genres": [
+        "comedy"
+      ],
+      "moods": {
+        "happy": 3,
+        "laugh": 4.5,
+        "heartwarming": 2,
+        "cry": 0.5,
+        "romantic": 0.5,
+        "nostalgia": 1,
+        "adrenaline": 0.5,
+        "adventure": 0.5,
+        "suspense": 1,
+        "horror": 0,
+        "mind_bending": 0,
+        "inspiring": 1,
+        "unwind": 4
+      },
+      "director": "Sönke Wortmann",
+      "cast": [
+        "Anke Engelke",
+        "Peter Kurth",
+        "Merlin Sandmeyer"
+      ],
+      "summary": {
+        "tr": "Monika ve Alfred üç çocuğunu acil aile toplantısına çağırır: Piyango onlara vurmuştur, ama tek kuruşunu bile paylaşmaya niyetleri yoktur.",
+        "en": "Monika and Alfred call their three children to an urgent family meeting: they have won the lottery and have no intention of sharing a single cent.",
+        "es": "Monika y Alfred convocan a sus tres hijos a una reunión urgente: les ha tocado la lotería y no piensan compartir ni un céntimo.",
+        "pt": "Monika e Alfred chamam os três filhos para uma reunião urgente: ganharam a lotaria e não pensam partilhar um único cêntimo.",
+        "fr": "Monika et Alfred convoquent leurs trois enfants à une réunion urgente : ils ont gagné au loto et n'ont aucune intention de partager le moindre centime.",
+        "ru": "Моника и Альфред срочно созывают троих детей: они выиграли в лотерею и не собираются делиться ни центом.",
+        "de": "Monika und Alfred rufen ihre drei Kinder dringend zusammen: Sie haben im Lotto gewonnen und wollen keinen Cent davon abgeben.",
+        "it": "Monika e Alfred convocano i tre figli per una riunione urgente: hanno vinto alla lotteria e non intendono dividere nemmeno un centesimo.",
+        "pl": "Monika i Alfred pilnie zwołują trójkę dzieci: wygrali na loterii i nie zamierzają podzielić się ani centem."
+      },
+      "releases": {
+        "DE": "2027-01-28"
+      },
+      "poster": "/sZKkaMFJmg4v5EQSgiQ4MG6mcHH.jpg"
+    },
+    {
+      "id": "slayground-2027",
+      "title": "Slayground",
+      "titles": {
+        "ru": "Слэйграунд"
+      },
+      "release": "2027-01-29",
+      "genres": [
+        "action",
+        "crime",
+        "thriller"
+      ],
+      "moods": {
+        "happy": 0,
+        "laugh": 0.5,
+        "heartwarming": 0,
+        "cry": 0.5,
+        "romantic": 0,
+        "nostalgia": 0.5,
+        "adrenaline": 4,
+        "adventure": 1.5,
+        "suspense": 4.5,
+        "horror": 3,
+        "mind_bending": 2.5,
+        "inspiring": 0,
+        "unwind": 0
+      },
+      "director": "Jeremy Saulnier",
+      "cast": [
+        "Cory Michael Smith",
+        "Chase Sui Wonders",
+        "Sophie Wilde"
+      ],
+      "summary": {
+        "tr": "Korku evinde korkutucu olarak çalışan Mike, etrafında iş arkadaşlarının cesetleriyle uyanır ve hiçbir şey hatırlamaz. Peşinde polis varken gerçeği aramaya başlar.",
+        "en": "A scare actor wakes up in a haunted attraction surrounded by his dead co-workers with no memory, and races to find the truth as police close in.",
+        "es": "Un actor de casa del terror despierta rodeado de sus compañeros muertos sin recordar nada y busca la verdad mientras la policía lo acorrala.",
+        "pt": "Um ator de casa assombrada acorda rodeado de colegas mortos, sem se lembrar de nada, e procura a verdade enquanto a polícia aperta o cerco.",
+        "fr": "Un acteur de maison hantée se réveille entouré de ses collègues morts, sans aucun souvenir, et cherche la vérité tandis que la police se rapproche.",
+        "ru": "Аниматор из дома ужасов приходит в себя среди тел коллег, ничего не помня, и пытается узнать правду, пока полиция идёт по следу.",
+        "de": "Ein Erschrecker aus einer Geisterbahn erwacht zwischen den Leichen seiner Kollegen, ohne Erinnerung, und sucht die Wahrheit, während die Polizei näherrückt.",
+        "it": "Un attore di un parco horror si risveglia tra i cadaveri dei colleghi senza ricordare nulla e cerca la verità mentre la polizia lo bracca.",
+        "pl": "Aktor z domu strachów budzi się wśród martwych kolegów, niczego nie pamięta i szuka prawdy, gdy policja depcze mu po piętach."
+      },
+      "releases": {
+        "DE": "2027-02-25",
+        "FR": "2027-02-10",
+        "GB": "2027-01-29",
+        "RU": "2027-02-04",
+        "TR": "2027-01-29",
+        "US": "2027-01-29"
+      },
+      "poster": "/tddu1x7RGU4GVWCsnGIeo7UHYL.jpg"
+    },
+    {
+      "id": "the-rescue-2027",
+      "title": "The Rescue",
+      "titles": {
+        "es": "El rescate",
+        "pl": "Ocalenie"
+      },
+      "release": "2027-01-29",
+      "genres": [
+        "thriller",
+        "action"
+      ],
+      "moods": {
+        "happy": 1,
+        "laugh": 0,
+        "heartwarming": 2,
+        "cry": 1.5,
+        "romantic": 0.5,
+        "nostalgia": 1,
+        "adrenaline": 4,
+        "adventure": 3,
+        "suspense": 4,
+        "horror": 0.5,
+        "mind_bending": 0.5,
+        "inspiring": 2,
+        "unwind": 1
+      },
+      "director": "Potsy Ponciroli",
+      "cast": [
+        "Brandon Sklenar",
+        "Hassie Harrison",
+        "Josh Lucas"
+      ],
+      "summary": {
+        "tr": "Kızı fidye için kaçırılan eski bir rodeo kovboyu, sadık köpeğiyle onu eve getirmek için yola düşer.",
+        "en": "A former rodeo cowboy takes matters into his own hands when his daughter is kidnapped for ransom, with her loyal dog at his side.",
+        "es": "Un antiguo vaquero de rodeo se toma la justicia por su mano cuando secuestran a su hija para pedir rescate, acompañado del fiel perro de ella.",
+        "pt": "Um antigo cowboy de rodeio decide agir por conta própria quando a filha é raptada por resgate, com o fiel cão dela ao seu lado.",
+        "fr": "Un ancien cow-boy de rodéo prend les choses en main quand sa fille est enlevée contre rançon, avec le fidèle chien de celle-ci à ses côtés.",
+        "ru": "Бывший ковбой родео берёт дело в свои руки, когда его дочь похищают ради выкупа, и отправляется за ней вместе с её верным псом.",
+        "de": "Als seine Tochter für ein Lösegeld entführt wird, nimmt ein ehemaliger Rodeo-Cowboy die Sache selbst in die Hand, begleitet von ihrem treuen Hund.",
+        "it": "Un ex cowboy da rodeo si fa giustizia da sé quando la figlia viene rapita per un riscatto, con il fedele cane di lei al suo fianco.",
+        "pl": "Były kowboj z rodeo bierze sprawy w swoje ręce, gdy jego córka zostaje porwana dla okupu, a towarzyszy mu jej wierny pies."
+      },
+      "releases": {
+        "BR": "2027-02-18",
+        "DE": "2027-02-18",
+        "PL": "2027-01-29",
+        "US": "2027-01-29"
+      },
+      "poster": "/nb7NUk2fOqeA8FLlRqG2LqKezPW.jpg"
+    },
+    {
       "id": "remain-2027",
       "title": "Remain",
       "titles": {
@@ -1501,6 +2014,7 @@
         "FR": "2027-02-03",
         "GB": "2027-02-05",
         "IT": "2027-02-04",
+        "JP": "2027-02-11",
         "MX": "2027-02-04",
         "TR": "2027-02-05",
         "US": "2027-02-05"
@@ -1557,6 +2071,105 @@
         "RU": "2027-02-04"
       },
       "poster": "/dem9I0UuF8nFTS7OawQGCkcirZ6.jpg"
+    },
+    {
+      "id": "the-comeback-king-2027",
+      "title": "The Comeback King",
+      "titles": {
+        "es": "El regreso de King",
+        "it": "Ricomincio da King"
+      },
+      "release": "2027-02-04",
+      "genres": [
+        "comedy",
+        "romance"
+      ],
+      "moods": {
+        "happy": 4,
+        "laugh": 4,
+        "heartwarming": 2,
+        "cry": 0.5,
+        "romantic": 3,
+        "nostalgia": 1,
+        "adrenaline": 1,
+        "adventure": 1,
+        "suspense": 0.5,
+        "horror": 0,
+        "mind_bending": 0,
+        "inspiring": 1.5,
+        "unwind": 4
+      },
+      "director": "Judd Apatow",
+      "cast": [
+        "Glen Powell",
+        "Cristin Milioti",
+        "Madelyn Cline"
+      ],
+      "summary": {
+        "tr": "Hakkında çıkan asılsız bir aldatma söylentisi kariyerini sarsan country yıldızı Aubrey, yarım bıraktığı diplomasını almak için okula döner.",
+        "en": "After a false cheating rumour sends his career into free fall, country star Aubrey has to go back to college to finish his degree.",
+        "es": "Un falso rumor de infidelidad hunde la carrera de la estrella country Aubrey, que tiene que volver a la universidad para terminar su carrera.",
+        "pt": "Um falso boato de traição arrasa a carreira da estrela country Aubrey, que tem de voltar à universidade para acabar o curso.",
+        "fr": "Une fausse rumeur d'infidélité fait chuter la carrière de la star de country Aubrey, qui doit retourner à la fac finir son diplôme.",
+        "ru": "Из-за ложного слуха об измене карьера кантри-звезды Обри летит под откос, и ему приходится вернуться в колледж за дипломом.",
+        "de": "Ein falsches Fremdgeh-Gerücht lässt die Karriere des Countrystars Aubrey abstürzen, und er muss zurück aufs College, um seinen Abschluss zu machen.",
+        "it": "Una falsa voce di tradimento fa crollare la carriera della star del country Aubrey, che deve tornare al college per finire la laurea.",
+        "pl": "Fałszywa plotka o zdradzie rujnuje karierę gwiazdy country Aubreya, który musi wrócić na studia i skończyć dyplom."
+      },
+      "releases": {
+        "BR": "2027-02-18",
+        "DE": "2027-02-04",
+        "ES": "2027-03-26",
+        "FR": "2027-03-17",
+        "GB": "2027-02-05",
+        "TR": "2027-02-12",
+        "US": "2027-02-05"
+      },
+      "poster": "/dHMQSBUsIh3epsx9MbFzG6RfsGK.jpg"
+    },
+    {
+      "id": "bekle-bizi-bruksel",
+      "title": "Bekle Bizi Brüksel",
+      "release": "2027-02-05",
+      "genres": [
+        "comedy"
+      ],
+      "moods": {
+        "happy": 2.5,
+        "laugh": 4,
+        "heartwarming": 1,
+        "cry": 0,
+        "romantic": 0.5,
+        "nostalgia": 0.5,
+        "adrenaline": 1.5,
+        "adventure": 1.5,
+        "suspense": 1.5,
+        "horror": 0,
+        "mind_bending": 1,
+        "inspiring": 0.5,
+        "unwind": 3
+      },
+      "director": "Necmi Sancak",
+      "cast": [
+        "Caner Cindoruk",
+        "Hande Doğandemir",
+        "Deniz Işın"
+      ],
+      "summary": {
+        "tr": "Seçim günü akıl hastanesinden kaçan iki arkadaş, belgesel çektiklerini sanarak bir uçak kaçırır ve ülkeyi karmaşaya sürükler.",
+        "en": "On election day, two friends who have escaped a psychiatric hospital hijack a plane, believing they are making a documentary, and plunge the country into chaos.",
+        "es": "El día de las elecciones, dos amigos fugados de un psiquiátrico secuestran un avión creyendo que ruedan un documental y sumen al país en el caos.",
+        "pt": "No dia das eleições, dois amigos que fugiram de um hospital psiquiátrico desviam um avião, julgando estar a filmar um documentário, e lançam o país no caos.",
+        "fr": "Le jour des élections, deux amis échappés d'un hôpital psychiatrique détournent un avion en croyant tourner un documentaire et plongent le pays dans le chaos.",
+        "ru": "В день выборов двое друзей, сбежавших из психиатрической больницы, угоняют самолёт, думая, что снимают документальный фильм, и повергают страну в хаос.",
+        "de": "Am Wahltag entführen zwei aus der Psychiatrie ausgebrochene Freunde ein Flugzeug, weil sie glauben, eine Doku zu drehen, und stürzen das Land ins Chaos.",
+        "it": "Il giorno delle elezioni due amici fuggiti da un ospedale psichiatrico dirottano un aereo convinti di girare un documentario e gettano il paese nel caos.",
+        "pl": "W dniu wyborów dwaj przyjaciele zbiegli ze szpitala psychiatrycznego porywają samolot, myśląc, że kręcą dokument, i pogrążają kraj w chaosie."
+      },
+      "releases": {
+        "TR": "2027-02-05"
+      },
+      "poster": "/eV5AULiwAPeRZNYfP9mkfDifS1w.jpg"
     },
     {
       "id": "narnia-the-magicians-nephew",
@@ -1624,6 +2237,109 @@
       "poster": "/DuNa7LRXtUKaokpMUYTQX77lE7.jpg"
     },
     {
+      "id": "cocomelon-the-movie",
+      "title": "CoComelon: The Movie",
+      "titles": {
+        "es": "Cocomelon: La película",
+        "fr": "CoComelon : Le Film",
+        "ru": "CoComelon в кино",
+        "it": "CoComelon: Il film",
+        "pl": "CoComelon: Film"
+      },
+      "release": "2027-02-10",
+      "genres": [
+        "animation",
+        "family",
+        "adventure"
+      ],
+      "moods": {
+        "happy": 4.5,
+        "laugh": 2.5,
+        "heartwarming": 4,
+        "cry": 0.5,
+        "romantic": 0,
+        "nostalgia": 0.5,
+        "adrenaline": 1,
+        "adventure": 3,
+        "suspense": 0.5,
+        "horror": 0,
+        "mind_bending": 0,
+        "inspiring": 2,
+        "unwind": 4.5
+      },
+      "director": "Kathleen Good",
+      "cast": [
+        "Connor Esterson",
+        "Camden Brooks",
+        "Aerina DeBoer"
+      ],
+      "summary": {
+        "tr": "Anaokuluna başladığı gün peluş ayısı Boba'yı kaybeden JJ, arkadaşlarıyla şarkı söylemenin yasak olduğu büyülü bir ülkede onu aramaya çıkar.",
+        "en": "On his first day of kindergarten JJ loses his beloved bear Boba, and he and his friends follow it into a magical land where singing is forbidden.",
+        "es": "En su primer día de guardería, JJ pierde a su osito Boba y, con sus amigos, lo busca en un país mágico donde está prohibido cantar.",
+        "pt": "No primeiro dia no infantário, JJ perde o seu ursinho Boba e, com os amigos, vai procurá-lo a uma terra mágica onde é proibido cantar.",
+        "fr": "Le jour de sa rentrée à la maternelle, JJ perd son ourson Boba et part le chercher avec ses amis dans un pays magique où il est interdit de chanter.",
+        "ru": "В первый день в детском саду Джей-Джей теряет любимого мишку Бобу и вместе с друзьями отправляется искать его в волшебную страну, где запрещено петь.",
+        "de": "An seinem ersten Tag im Kindergarten verliert JJ seinen Teddy Boba und sucht ihn mit seinen Freunden in einem Zauberland, in dem Singen verboten ist.",
+        "it": "Il primo giorno di asilo JJ perde il suo orsetto Boba e, con gli amici, va a cercarlo in una terra magica dove è vietato cantare.",
+        "pl": "Pierwszego dnia w przedszkolu JJ gubi ukochanego misia Bobę i z przyjaciółmi szuka go w magicznej krainie, gdzie nie wolno śpiewać."
+      },
+      "releases": {
+        "BR": "2027-02-25",
+        "DE": "2027-03-18",
+        "FR": "2027-02-10",
+        "GB": "2027-02-12",
+        "IT": "2027-02-18",
+        "MX": "2027-02-25",
+        "US": "2027-02-19"
+      },
+      "poster": "/hLkIFdfDq0LuHDfRUzSU2DRiPW4.jpg"
+    },
+    {
+      "id": "les-profs-3",
+      "title": "Les Profs 3",
+      "release": "2027-02-10",
+      "genres": [
+        "comedy"
+      ],
+      "moods": {
+        "happy": 3.5,
+        "laugh": 4.5,
+        "heartwarming": 1,
+        "cry": 0,
+        "romantic": 0.5,
+        "nostalgia": 2,
+        "adrenaline": 1.5,
+        "adventure": 2.5,
+        "suspense": 0.5,
+        "horror": 0,
+        "mind_bending": 1.5,
+        "inspiring": 0.5,
+        "unwind": 4
+      },
+      "director": "Pierre-François Martin-Laval",
+      "cast": [
+        "Isabelle Nanty",
+        "Christian Clavier",
+        "Pierre-François Martin-Laval"
+      ],
+      "summary": {
+        "tr": "Okul gezisinde öğretmenler ve Boulard geçmişe, Napolyon savaşlarının ortasına düşer ve farkında olmadan tarihin akışını karıştırır.",
+        "en": "On a school trip, the teachers and Boulard are thrown back into the middle of a Napoleonic battle and end up upsetting the course of history.",
+        "es": "En una excursión escolar, los profesores y Boulard viajan al pasado, en plena batalla napoleónica, y alteran sin querer el curso de la historia.",
+        "pt": "Numa visita de estudo, os professores e Boulard são atirados para o passado, em plena batalha napoleónica, e baralham sem querer o rumo da História.",
+        "fr": "Lors d'un voyage scolaire, les profs et Boulard sont projetés dans le passé, en pleine bataille napoléonienne, et chamboulent sans le vouloir le cours de l'Histoire.",
+        "ru": "На школьной экскурсии учителя и Булар переносятся в прошлое, в разгар наполеоновского сражения, и невольно путают ход истории.",
+        "de": "Auf einer Klassenfahrt landen die Lehrer und Boulard in der Vergangenheit, mitten in einer Schlacht Napoleons, und bringen ungewollt die Geschichte durcheinander.",
+        "it": "Durante una gita scolastica, i prof e Boulard finiscono nel passato, in piena battaglia napoleonica, e scombinano senza volerlo il corso della Storia.",
+        "pl": "Na szkolnej wycieczce nauczyciele i Boulard przenoszą się w przeszłość, w sam środek napoleońskiej bitwy, i niechcący mieszają w historii."
+      },
+      "releases": {
+        "FR": "2027-02-10"
+      },
+      "poster": "/cAh54XICL9dxpJraLxzkPfG04vT.jpg"
+    },
+    {
       "id": "papiny-dochki-svadby-ne-budet",
       "title": "Папины дочки. Свадьбы не будет!",
       "titles": {
@@ -1679,6 +2395,96 @@
       "poster": "/ckryrIw4r2vE7PNxXWs0olVoBQF.jpg"
     },
     {
+      "id": "dugun-sarkicisi",
+      "title": "Düğün Şarkıcısı",
+      "release": "2027-02-12",
+      "genres": [
+        "comedy",
+        "drama"
+      ],
+      "moods": {
+        "happy": 2.5,
+        "laugh": 2.5,
+        "heartwarming": 2.5,
+        "cry": 2.5,
+        "romantic": 2,
+        "nostalgia": 3,
+        "adrenaline": 0.5,
+        "adventure": 0.5,
+        "suspense": 0.5,
+        "horror": 0,
+        "mind_bending": 0,
+        "inspiring": 3,
+        "unwind": 3
+      },
+      "director": "Emre Aybek",
+      "cast": [
+        "Yasemin Sakallıoğlu",
+        "Yiğit Özşener",
+        "Sahin Eryilmaz"
+      ],
+      "summary": {
+        "tr": "2001 yılında Ankara'dan İstanbul'a taşınan genç caz şarkıcısı Şahnaz büyük sahnelerin hayalini kurar; yıllar ve değişen ülke bu hayali sınar.",
+        "en": "In 2001, Şahnaz, a young jazz singer who has moved from Ankara to Istanbul, dreams of big stages, but the years and a changing country test that dream.",
+        "es": "En 2001, Şahnaz, una joven cantante de jazz que se muda de Ankara a Estambul, sueña con grandes escenarios, pero los años y un país cambiante ponen a prueba su sueño.",
+        "pt": "Em 2001, Şahnaz, uma jovem cantora de jazz que se muda de Ancara para Istambul, sonha com grandes palcos, mas os anos e um país em mudança põem o sonho à prova.",
+        "fr": "En 2001, Şahnaz, jeune chanteuse de jazz arrivée d'Ankara à Istanbul, rêve de grandes scènes, mais les années et un pays qui change mettent ce rêve à l'épreuve.",
+        "ru": "В 2001 году молодая джазовая певица Шахназ переезжает из Анкары в Стамбул и мечтает о большой сцене, но годы и перемены в стране проверяют эту мечту.",
+        "de": "2001 zieht die junge Jazzsängerin Şahnaz von Ankara nach Istanbul und träumt von großen Bühnen, doch die Jahre und ein Land im Wandel stellen den Traum auf die Probe.",
+        "it": "Nel 2001 Şahnaz, giovane cantante jazz trasferitasi da Ankara a Istanbul, sogna i grandi palchi, ma gli anni e un paese che cambia mettono alla prova il suo sogno.",
+        "pl": "W 2001 roku młoda jazzowa wokalistka Şahnaz przeprowadza się z Ankary do Stambułu i marzy o wielkich scenach, a lata i zmieniający się kraj wystawiają to marzenie na próbę."
+      },
+      "releases": {
+        "TR": "2027-02-12"
+      },
+      "poster": "/y12KjsokCUFc211lbwo0yx96Q62.jpg"
+    },
+    {
+      "id": "voina-i-mir-2027",
+      "title": "Война и мир",
+      "release": "2027-02-18",
+      "genres": [
+        "drama",
+        "romance"
+      ],
+      "moods": {
+        "happy": 1,
+        "laugh": 0,
+        "heartwarming": 1.5,
+        "cry": 3.5,
+        "romantic": 4,
+        "nostalgia": 2.5,
+        "adrenaline": 2.5,
+        "adventure": 2,
+        "suspense": 2,
+        "horror": 0,
+        "mind_bending": 1,
+        "inspiring": 2.5,
+        "unwind": 0.5
+      },
+      "director": "Sarik Andreasyan",
+      "cast": [
+        "Stanislav Bondarenko",
+        "Matvey Lykov",
+        "Polina Gukhman"
+      ],
+      "summary": {
+        "tr": "Tolstoy uyarlaması: 1812 savaşı ve öncesindeki çatışmaların gölgesinde Rus soylularının yazgısı.",
+        "en": "A new take on Tolstoy: the fates of Russian aristocrats against the war of 1812 and the conflicts leading up to it.",
+        "es": "Adaptación de Tolstói: los destinos de la aristocracia rusa con la guerra de 1812 y los conflictos previos como telón de fondo.",
+        "pt": "Adaptação de Tolstói: os destinos da aristocracia russa tendo como pano de fundo a guerra de 1812 e os conflitos que a antecederam.",
+        "fr": "Une adaptation de Tolstoï : le destin de l'aristocratie russe sur fond de guerre de 1812 et des conflits qui l'ont précédée.",
+        "ru": "Экранизация Толстого: судьбы русской аристократии на фоне войны 1812 года и предшествовавших ей конфликтов.",
+        "de": "Nach Tolstoi: die Schicksale der russischen Aristokratie vor dem Hintergrund des Krieges von 1812 und der vorausgehenden Konflikte.",
+        "it": "Dal romanzo di Tolstoj: i destini dell'aristocrazia russa sullo sfondo della guerra del 1812 e dei conflitti che la precedono.",
+        "pl": "Ekranizacja Tołstoja: losy rosyjskiej arystokracji na tle wojny 1812 roku i poprzedzających ją konfliktów."
+      },
+      "releases": {
+        "RU": "2027-02-18"
+      },
+      "poster": "/mhCM95XsjSE74BEJGxjJFKxQfol.jpg"
+    },
+    {
       "id": "medalist-movie",
       "title": "Medalist Movie",
       "release": "2027-02-19",
@@ -1721,7 +2527,153 @@
       "releases": {
         "JP": "2027-02-19"
       },
-      "poster": "/AgAzS5ICvdkqNatvInSbPm1YtHC.jpg"
+      "poster": "/uQUPa7bJ41JDSUJcYIPblucvf1P.jpg"
+    },
+    {
+      "id": "matar-a-ramon",
+      "title": "Matar a Ramón",
+      "release": "2027-02-19",
+      "genres": [
+        "comedy",
+        "thriller"
+      ],
+      "moods": {
+        "happy": 2,
+        "laugh": 4,
+        "heartwarming": 0.5,
+        "cry": 0,
+        "romantic": 0.5,
+        "nostalgia": 0.5,
+        "adrenaline": 1,
+        "adventure": 0.5,
+        "suspense": 3,
+        "horror": 0,
+        "mind_bending": 1.5,
+        "inspiring": 0,
+        "unwind": 3
+      },
+      "director": "Álvaro Fernández Armero",
+      "cast": [
+        "Óscar de la Fuente",
+        "Carla Díaz",
+        "José Mota"
+      ],
+      "summary": {
+        "tr": "Tadilat şirketi sahibi Ramón tuhaf bir kazadan mucizeyle kurtulur; ardından gelen açıklanamaz olaylar iki jandarmayı kuşkulandırır.",
+        "en": "After surviving a strange hit-and-run, renovation business owner Ramón keeps having unexplained accidents, and two officers suspect something is off.",
+        "es": "Ramón, dueño de una empresa de reformas, sobrevive de milagro a un atropello, pero los accidentes inexplicables no cesan y dos guardias civiles sospechan.",
+        "pt": "Ramón, dono de uma empresa de obras, sobrevive por milagre a um atropelamento, mas os acidentes inexplicáveis não param e dois agentes desconfiam.",
+        "fr": "Ramón, patron d'une entreprise de rénovation, survit par miracle à un étrange accident, puis les incidents inexplicables se multiplient et intriguent deux gendarmes.",
+        "ru": "Владелец ремонтной фирмы Рамон чудом выживает после странного наезда, но необъяснимые происшествия продолжаются, и двое полицейских что-то подозревают.",
+        "de": "Ramón, Inhaber einer Renovierungsfirma, überlebt wie durch ein Wunder einen seltsamen Unfall, doch die Merkwürdigkeiten häufen sich und zwei Polizisten werden misstrauisch.",
+        "it": "Ramón, titolare di una ditta di ristrutturazioni, sopravvive per miracolo a uno strano investimento, ma gli incidenti inspiegabili continuano e due agenti si insospettiscono.",
+        "pl": "Ramón, właściciel firmy remontowej, cudem przeżywa dziwne potrącenie, lecz niewyjaśnione wypadki się mnożą i dwaj funkcjonariusze nabierają podejrzeń."
+      },
+      "releases": {
+        "ES": "2027-02-19"
+      },
+      "poster": "/bsyI3o2UGlpD9jf6LzupFHQrCmW.jpg"
+    },
+    {
+      "id": "k-pop-the-debut",
+      "title": "K-POP: The Debut",
+      "titles": {
+        "es": "K-Pop: El debut",
+        "fr": "K-Pop : Les Debuts",
+        "ru": "K-Pop: Дебют",
+        "it": "K-Pop - Vivi il tuo sogno"
+      },
+      "release": "2027-02-25",
+      "genres": [
+        "comedy",
+        "drama"
+      ],
+      "moods": {
+        "happy": 4,
+        "laugh": 2.5,
+        "heartwarming": 3,
+        "cry": 1,
+        "romantic": 1.5,
+        "nostalgia": 0.5,
+        "adrenaline": 2,
+        "adventure": 1.5,
+        "suspense": 0.5,
+        "horror": 0,
+        "mind_bending": 0,
+        "inspiring": 4,
+        "unwind": 3
+      },
+      "director": "Benson Lee",
+      "cast": [
+        "Ji-young Yoo",
+        "Sung Joon",
+        "Eric Nam"
+      ],
+      "summary": {
+        "tr": "Ailesinin çizdiği yolda yürüyen Koreli Amerikalı Lizzy, yeni bir K-pop grubu kurulacak yarışmaya seçilince gizlice Seul'e, hayalinin peşine gider.",
+        "en": "Lizzy, a young Korean-American who has followed her family's plan, earns a spot in a televised K-pop competition and heads to Seoul to chase her secret dream.",
+        "es": "Lizzy, una joven coreano-estadounidense que siempre siguió el plan de su familia, entra en un concurso televisivo de K-pop y viaja a Seúl tras su sueño secreto.",
+        "pt": "Lizzy, uma jovem coreano-americana que sempre seguiu os planos da família, entra num concurso televisivo de K-pop e vai para Seul atrás do seu sonho secreto.",
+        "fr": "Lizzy, jeune Américaine d'origine coréenne qui a toujours suivi le plan familial, est retenue dans un concours télévisé de K-pop et file à Séoul réaliser son rêve secret.",
+        "ru": "Лиззи, американка корейского происхождения, всегда шла по пути, выбранному семьёй, но попадает в телеконкурс K-pop и летит в Сеул за тайной мечтой.",
+        "de": "Lizzy, eine junge Koreaamerikanerin, die bisher dem Plan ihrer Familie folgte, kommt in eine K-Pop-Castingshow und fliegt für ihren heimlichen Traum nach Seoul.",
+        "it": "Lizzy, giovane coreano-americana che ha sempre seguito i piani della famiglia, entra in un talent televisivo di K-pop e va a Seul per il suo sogno segreto.",
+        "pl": "Lizzy, młoda Amerykanka koreańskiego pochodzenia, która zawsze szła drogą wyznaczoną przez rodzinę, trafia do telewizyjnego konkursu K-pop i leci do Seulu za sekretnym marzeniem."
+      },
+      "releases": {
+        "BR": "2027-02-25",
+        "DE": "2027-02-25",
+        "IT": "2027-02-25",
+        "US": "2027-02-26"
+      },
+      "poster": "/9MED2GFhwsMJvYKEc9Wt7aB0S2a.jpg"
+    },
+    {
+      "id": "die-haeschenschule-goldenes-ei",
+      "title": "Die Häschenschule – Geheimnis um das Goldene Ei",
+      "release": "2027-02-25",
+      "genres": [
+        "animation",
+        "family",
+        "adventure"
+      ],
+      "moods": {
+        "happy": 4,
+        "laugh": 3,
+        "heartwarming": 4,
+        "cry": 1,
+        "romantic": 0,
+        "nostalgia": 1,
+        "adrenaline": 1.5,
+        "adventure": 3.5,
+        "suspense": 1,
+        "horror": 0,
+        "mind_bending": 0,
+        "inspiring": 3,
+        "unwind": 4
+      },
+      "director": "Ute von Münchow-Pohl",
+      "cast": [
+        "Senta Berger",
+        "Friedrich von Thun",
+        "Derya Akyol"
+      ],
+      "summary": {
+        "tr": "Altın Yumurta'nın yeni koruyucusu seçilen tavşan Emmy kendinden emin değildir; porsuklar yumurtayı çalınca onu geri almak için yola çıkar.",
+        "en": "Young rabbit Emmy is chosen as the new guardian of the Golden Egg, and when badgers steal it, she sets out to bring it back.",
+        "es": "La conejita Emmy es elegida guardiana del Huevo de Oro y, cuando unos tejones lo roban, sale a recuperarlo.",
+        "pt": "A coelhinha Emmy é escolhida como guardiã do Ovo Dourado e, quando os texugos o roubam, parte para o recuperar.",
+        "fr": "La petite lapine Emmy est choisie comme gardienne de l'Œuf d'or et, quand des blaireaux le volent, elle part le récupérer.",
+        "ru": "Крольчиху Эмми выбирают новой хранительницей Золотого яйца, а когда его крадут барсуки, она отправляется его вернуть.",
+        "de": "Häschen Emmy wird zur neuen Hüterin des Goldenen Eis ernannt, und als Dachse es stehlen, macht sie sich auf, es zurückzuholen.",
+        "it": "La coniglietta Emmy viene scelta come custode dell'Uovo d'oro e, quando i tassi lo rubano, parte per riprenderselo.",
+        "pl": "Króliczka Emmy zostaje nową strażniczką Złotego Jajka, a gdy kradną je borsuki, wyrusza je odzyskać."
+      },
+      "releases": {
+        "DE": "2027-02-25",
+        "PT": "2027-03-25"
+      },
+      "poster": "/662i1camaFGBTbhy1KbXE738d54.jpg"
     },
     {
       "id": "gatto",
@@ -1738,6 +2690,7 @@
         "GB": "2027-03-05",
         "IT": "2027-03-04",
         "JP": "2027-03-19",
+        "KR": "2027-03-10",
         "MX": "2027-03-04",
         "TR": "2027-03-05",
         "US": "2027-03-05"
@@ -1942,6 +2895,8 @@
         "DE": "2027-03-11",
         "FR": "2027-03-10",
         "GB": "2027-03-12",
+        "IT": "2027-03-11",
+        "JP": "2027-05-07",
         "KR": "2027-03-10",
         "MX": "2027-03-11",
         "TR": "2027-03-12",
@@ -1982,7 +2937,7 @@
         "it": "Mike Flanagan porta una nuova, inquietante storia nell'universo de L'esorcista.",
         "pl": "Mike Flanagan wprowadza nową, mrożącą krew w żyłach historię do świata „Egzorcysty”."
       },
-      "poster": "/nituVk6sSSyOk1Q3SWjs5DmefVU.jpg"
+      "poster": "/i3kvS445sWWIhuxgXywPuUcsoP0.jpg"
     },
     {
       "id": "sonic-4",
@@ -2136,7 +3091,7 @@
       "releases": {
         "JP": "2027-04-16"
       },
-      "poster": "/ny5VyHOKKSQtATAbywhIMhps3Lg.jpg"
+      "poster": "/t2XZoNXSCqST96iZbrH8LGzidSq.jpg"
     },
     {
       "id": "spaceballs-the-new-one",
@@ -2238,16 +3193,18 @@
         "pl": "Legendarna seria gier Nintendo przenosi świat Linka i księżniczki Zeldy do kina w wersji aktorskiej."
       },
       "releases": {
-        "BR": "2027-05-06",
+        "BR": "2027-04-29",
         "DE": "2027-04-29",
         "ES": "2027-04-30",
         "FR": "2027-04-28",
         "IT": "2027-04-29",
-        "JP": "2027-04-30",
+        "JP": "2027-04-29",
+        "KR": "2027-04-28",
+        "PL": "2027-04-30",
         "TR": "2027-04-30",
         "US": "2027-04-30"
       },
-      "poster": "/4XuaHHQ5eR9czPZPHcaaUjekx5w.jpg"
+      "poster": "/9qA9JEwEKbnkLuy03uPiRUpdHZ.jpg"
     },
     {
       "id": "the-eminence-in-shadow-lost-echoes",
@@ -2360,7 +3317,7 @@
         "it": "Dragon Trainer 2",
         "pl": "Jak wytresować smoka 2"
       },
-      "release": "2027-05-21",
+      "release": "2027-05-20",
       "genres": [
         "fantasy",
         "adventure",
@@ -2400,7 +3357,7 @@
       },
       "releases": {
         "BR": "2027-06-10",
-        "DE": "2027-06-10",
+        "DE": "2027-05-20",
         "ES": "2027-06-11",
         "FR": "2027-06-09",
         "GB": "2027-06-11",
@@ -2870,6 +3827,7 @@
       "title": "The Simpsons vs. the Future: The Movie",
       "titles": {
         "es": "Los Simpson contra el futuro: La película",
+        "pt": "Os Simpsons vs O Futuro: O Filme",
         "fr": "Les Simpson contre le futur : Le Film",
         "ru": "Симпсоны против будущего",
         "de": "Die Simpsons gegen die Zukunft: Der Film",
@@ -3032,7 +3990,8 @@
       "title": "The Mummy: Book of the Dead",
       "titles": {
         "es": "La momia: el libro de los muertos",
-        "ru": "Мумия: Книга мёртвых"
+        "ru": "Мумия: Книга мёртвых",
+        "de": "Die Mumie: Das Buch der Toten"
       },
       "release": "2027-10-14",
       "genres": [
@@ -3087,7 +4046,8 @@
       "titles": {
         "tr": "Karlar Ülkesi 3",
         "fr": "La Reine des neiges III",
-        "ru": "Холодное сердце 3"
+        "ru": "Холодное сердце 3",
+        "de": "Die Eiskönigin 3"
       },
       "release": "2027-11-24",
       "genres": [
@@ -3251,7 +4211,7 @@
         "TR": "2027-12-17",
         "US": "2027-12-17"
       },
-      "poster": "/xXZdyOcQtCmivHyAY5OOdxDoWAs.jpg"
+      "poster": "/aRtIVdlgVNtvcqFUnuhR3V1RQ7o.jpg"
     },
     {
       "id": "the-housemaids-secret",
@@ -3317,6 +4277,10 @@
       "id": "percy-jackson-s3",
       "title": "Percy Jackson and the Olympians",
       "titles": {
+        "es": "Percy Jackson y los dioses del Olimpo",
+        "fr": "Percy Jackson et les Olympiens",
+        "ru": "Перси Джексон и олимпийцы",
+        "de": "Percy Jackson: Die Serie",
         "it": "Percy Jackson e gli dei dell'Olimpo",
         "pl": "Percy Jackson i bogowie olimpijscy"
       },
@@ -3367,6 +4331,9 @@
       "type": "series",
       "id": "yellowjackets-s4",
       "title": "Yellowjackets",
+      "titles": {
+        "ru": "Шершни"
+      },
       "release": "2026-11-22",
       "season": 4,
       "catalog": "yellowjackets",
@@ -3505,6 +4472,10 @@
       "type": "series",
       "id": "bad-monkey-s2",
       "title": "Bad Monkey",
+      "titles": {
+        "ru": "Плохая обезьяна",
+        "pl": "Małpi biznes"
+      },
       "release": "2026-12-01",
       "season": 2,
       "platform": "Apple TV",
@@ -3549,64 +4520,12 @@
     },
     {
       "type": "series",
-      "id": "pride-and-prejudice-2026",
-      "title": "Pride and Prejudice",
-      "titles": {
-        "tr": "Aşk ve Gurur",
-        "es": "Orgullo y prejuicio",
-        "pt": "Orgulho e Preconceito",
-        "fr": "Orgueil et Préjugés",
-        "ru": "Гордость и предубеждение",
-        "de": "Stolz und Vorurteil",
-        "it": "Orgoglio e pregiudizio",
-        "pl": "Duma i uprzedzenie"
-      },
-      "release": "2026-12-03",
-      "platform": "Netflix",
-      "genres": [
-        "romance",
-        "drama"
-      ],
-      "moods": {
-        "happy": 3,
-        "laugh": 2,
-        "heartwarming": 4,
-        "cry": 1.5,
-        "romantic": 5,
-        "nostalgia": 3,
-        "adrenaline": 0,
-        "adventure": 0.5,
-        "suspense": 0.5,
-        "horror": 0,
-        "mind_bending": 0.5,
-        "inspiring": 2,
-        "unwind": 3
-      },
-      "director": "Dolly Alderton",
-      "cast": [
-        "Emma Corrin",
-        "Jack Lowden",
-        "Rufus Sewell"
-      ],
-      "summary": {
-        "tr": "Jane Austen'ın klasiği yeni bir diziyle geri dönüyor: zeki Elizabeth Bennet ile mağrur Bay Darcy'nin ilk izlenimleri yavaş yavaş aşka dönüşür.",
-        "en": "Jane Austen's classic returns as a new series: sharp Elizabeth Bennet and proud Mr Darcy get off on the wrong foot, and slowly fall in love.",
-        "es": "El clásico de Jane Austen vuelve en forma de serie: la aguda Elizabeth Bennet y el orgulloso señor Darcy empiezan con mal pie y acaban enamorándose.",
-        "pt": "O clássico de Jane Austen regressa numa nova série: a perspicaz Elizabeth Bennet e o orgulhoso Sr. Darcy começam mal e, aos poucos, apaixonam-se.",
-        "fr": "Le classique de Jane Austen revient en série : la vive Elizabeth Bennet et le fier M. Darcy partent du mauvais pied, puis tombent peu à peu amoureux.",
-        "ru": "Классика Джейн Остин в новом сериале: остроумная Элизабет Беннет и гордый мистер Дарси не ладят с первой встречи, но постепенно влюбляются.",
-        "de": "Jane Austens Klassiker als neue Serie: Die kluge Elizabeth Bennet und der stolze Mr. Darcy haben einen schlechten Start und verlieben sich langsam doch.",
-        "it": "Il classico di Jane Austen torna in una nuova serie: l'acuta Elizabeth Bennet e l'orgoglioso Mr Darcy partono male, poi a poco a poco si innamorano.",
-        "pl": "Klasyka Jane Austen powraca jako nowy serial: bystra Elizabeth Bennet i dumny pan Darcy zaczynają źle, lecz powoli się w sobie zakochują."
-      },
-      "poster": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg"
-    },
-    {
-      "type": "series",
       "id": "signal-s2",
       "title": "Signal",
       "titles": {
-        "ru": "Сигнал"
+        "es": "Señal",
+        "ru": "Сигнал",
+        "pl": "Sygnał"
       },
       "release": "2026-12-07",
       "season": 2,
@@ -3656,6 +4575,8 @@
       "title": "Only Murders in the Building",
       "titles": {
         "es": "Solo asesinatos en el edificio",
+        "pt": "Homicídios ao Domicílio",
+        "ru": "Убийства в одном здании",
         "pl": "Zbrodnie po sąsiedzku"
       },
       "release": "2026-12-08",
@@ -3859,6 +4780,9 @@
       "type": "series",
       "id": "ted-animated-series",
       "title": "ted: the animated series",
+      "titles": {
+        "ru": "Третий лишний"
+      },
       "release": "2026-12-17",
       "genres": [
         "animation",
@@ -3909,7 +4833,8 @@
         "pt": "Quando os Olhos Veem",
         "fr": "Enfin ouvrir les yeux",
         "ru": "Потом глаза увидят",
-        "de": "Was zutage tritt"
+        "de": "Was zutage tritt",
+        "pl": "Wszystko wyjdzie na jaw"
       },
       "release": "2026-12-17",
       "platform": "Netflix",
@@ -3998,7 +4923,7 @@
         "it": "Il gangster di New Orleans Russell Lee Washington Jr. arriva a Frisco, in Texas, e trasforma piccoli traffici in un grande affare.",
         "pl": "Gangster z Nowego Orleanu Russell Lee Washington Jr. trafia do Frisco w Teksasie i zamienia drobne przekręty w wielki interes."
       },
-      "poster": "/os92rN7yuta5okrQGldDIfWDJHk.jpg"
+      "poster": "/9wNdTWthGpTZZaOBKlO07pK77pU.jpg"
     },
     {
       "type": "series",
@@ -4008,7 +4933,8 @@
         "es": "Disney Twisted-Wonderland: La serie - El episodio de Savanaclaw",
         "fr": "Disney Twisted-Wonderland : La série d'animation - La Maison Savanaclaw",
         "de": "Disney Twisted-Wonderland: Die Serie - Episode of Savanaclaw",
-        "it": "Disney Twisted-Wonderland: La serie animata - Episodio di Savanaclaw"
+        "it": "Disney Twisted-Wonderland: La serie animata - Episodio di Savanaclaw",
+        "pl": "Disney Twisted-Wonderland: Animacja – Zdarzenia w Savanaclaw"
       },
       "release": "2026-12-23",
       "platform": "Disney+",
@@ -4055,6 +4981,8 @@
       "id": "emily-in-paris-s6",
       "title": "Emily in Paris",
       "titles": {
+        "es": "Emily en París",
+        "ru": "Эмили в Париже",
         "pl": "Emily w Paryżu"
       },
       "release": "2026-12-24",
@@ -4097,55 +5025,7 @@
         "it": "Emily torna nella sesta stagione con nuovi amori, nuovi look e crisi di lavoro a non finire.",
         "pl": "Emily wraca w szóstym sezonie z nowymi miłościami, nowymi stylizacjami i niekończącymi się kryzysami w pracy."
       },
-      "poster": "/c0bkO416OU7YGdOFktk45H8REgL.jpg"
-    },
-    {
-      "type": "series",
-      "id": "harry-potter-series",
-      "title": "Harry Potter",
-      "titles": {
-        "ru": "Гарри Поттер"
-      },
-      "release": "2026-12-25",
-      "platform": "HBO Max",
-      "genres": [
-        "fantasy",
-        "adventure",
-        "family"
-      ],
-      "moods": {
-        "happy": 3.5,
-        "laugh": 2,
-        "heartwarming": 4,
-        "cry": 1,
-        "romantic": 0,
-        "nostalgia": 4.5,
-        "adrenaline": 1.5,
-        "adventure": 5,
-        "suspense": 2.5,
-        "horror": 0.5,
-        "mind_bending": 1,
-        "inspiring": 3,
-        "unwind": 3
-      },
-      "director": "Francesca Gardiner",
-      "cast": [
-        "Dominic McLaughlin",
-        "Arabella Stanton",
-        "Alastair Stout"
-      ],
-      "summary": {
-        "tr": "On birinci yaş gününde Hogwarts'tan gelen mektup, Harry'ye dostluk ve büyüyle dolu gizli bir dünyanın kapısını açar; romanlar baştan, dizi olarak anlatılıyor.",
-        "en": "On his eleventh birthday a letter from Hogwarts opens up a hidden world of friendship and magic for Harry: the books retold from the start as a series.",
-        "es": "El día que cumple once años, una carta de Hogwarts le abre a Harry un mundo oculto de amistad y magia: los libros, contados desde el principio en forma de serie.",
-        "pt": "No dia em que faz onze anos, uma carta de Hogwarts abre a Harry um mundo escondido de amizade e magia: os livros, contados de novo desde o início em série.",
-        "fr": "Le jour de ses onze ans, une lettre de Poudlard ouvre à Harry un monde caché d'amitié et de magie : les livres, repris depuis le début sous forme de série.",
-        "ru": "В одиннадцатый день рождения письмо из Хогвартса открывает Гарри скрытый мир дружбы и волшебства: книги заново рассказаны с самого начала в формате сериала.",
-        "de": "An seinem elften Geburtstag öffnet ein Brief aus Hogwarts Harry eine verborgene Welt voller Freundschaft und Magie: die Bücher, von Anfang an neu erzählt als Serie.",
-        "it": "Nel giorno del suo undicesimo compleanno una lettera da Hogwarts apre a Harry un mondo nascosto di amicizia e magia: i libri, raccontati da capo in forma di serie.",
-        "pl": "W jedenaste urodziny list z Hogwartu otwiera przed Harrym ukryty świat przyjaźni i magii: książki opowiedziane od początku w formie serialu."
-      },
-      "poster": "/zqhAvZvEQ51ocWegraztkwAEucN.jpg"
+      "poster": "/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg"
     },
     {
       "type": "series",
@@ -4196,7 +5076,7 @@
         "it": "Morgan, madre single dalla mente eccezionale, affronta nuovi casi con il suo ligio collega detective nella terza stagione.",
         "pl": "Morgan, samotna matka o wyjątkowym umyśle, w trzecim sezonie rozwiązuje nowe sprawy ze swoim przestrzegającym zasad partnerem."
       },
-      "poster": "/xCtaUDBUP1iKqtoqpHfeH1T2pWF.jpg"
+      "poster": "/syaFyE5VeDYqCrdVuRk5u60cRTg.jpg"
     },
     {
       "type": "series",
@@ -4247,7 +5127,8 @@
       "title": "The Rookie",
       "titles": {
         "fr": "The Rookie : Le Flic de Los Angeles",
-        "ru": "Новичок"
+        "ru": "Новичок",
+        "pl": "Rekrut"
       },
       "release": "2027-01-06",
       "season": 9,
@@ -4338,6 +5219,9 @@
       "type": "series",
       "id": "the-pitt-s3",
       "title": "The Pitt",
+      "titles": {
+        "ru": "Больница Питт"
+      },
       "release": "2027-01-07",
       "season": 3,
       "platform": "HBO Max",
@@ -4639,7 +5523,7 @@
         "it": "Due amici sono cresciuti nel crimine: Leo vuole uscirne, Ricky seguire le orme del padre, e il ritorno del fratello maggiore riapre vecchie ferite.",
         "pl": "Dwaj przyjaciele dorastali w świecie przestępczym: Leo chce się wyrwać, Ricky iść w ślady ojca, a powrót starszego brata otwiera stare rany."
       },
-      "poster": "/dsP6LG9tRl3Szgu32oOq23R5N6H.jpg"
+      "poster": "/yf6KHfWpTtLQAvPDXl49iTvAduT.jpg"
     },
     {
       "type": "series",
@@ -4691,6 +5575,10 @@
       "type": "series",
       "id": "mayor-of-kingstown-s5",
       "title": "Mayor of Kingstown",
+      "titles": {
+        "ru": "Мэр Кингстауна",
+        "pl": "Burmistrz Kingstown"
+      },
       "release": "2027-01-15",
       "season": 5,
       "platform": "Paramount+",
@@ -4738,6 +5626,9 @@
       "type": "series",
       "id": "sakamoto-days-s2",
       "title": "Sakamoto Days",
+      "titles": {
+        "ru": "Дни Сакамото"
+      },
       "release": "2027-01-18",
       "season": 2,
       "catalog": "sakamoto-days",
@@ -4826,7 +5717,7 @@
         "it": "Dal romanzo di William Gibson: un hacker caduto in disgrazia e una letale assassina vengono reclutati per un colpo contro una potente dinastia aziendale.",
         "pl": "Na podstawie powieści Williama Gibsona: skompromitowany haker i zabójczyni zostają zwerbowani do wielkiego skoku na potężną korporacyjną dynastię."
       },
-      "poster": "/iqgZcf5g0KfyAXqyANNun9k2Asg.jpg"
+      "poster": "/9sQPH9uOo2KkEfGZKT4uPgxYepX.jpg"
     },
     {
       "type": "series",
@@ -4870,16 +5761,19 @@
         "it": "La leggendaria avventura di Luffy, che sogna di diventare Re dei pirati, e della ciurma di Cappello di Paglia è raccontata di nuovo in un anime tutto nuovo.",
         "pl": "Legendarna przygoda Luffy'ego, który marzy o tytule Króla Piratów, i załogi Słomkowych Kapeluszy opowiedziana na nowo w zupełnie nowym anime."
       },
-      "poster": "/mZDu3SebpFEgsgrMKFhPVWfVrai.jpg"
+      "poster": "/tcBHXNxz62RaAiDRbkm6DEwiXbJ.jpg"
     },
     {
       "type": "series",
       "id": "the-lincoln-lawyer-s5",
       "title": "The Lincoln Lawyer",
       "titles": {
+        "tr": "Güneşin Karanlığında",
         "es": "El abogado del Lincoln",
+        "pt": "Nos Meandros da Lei",
         "fr": "La Défense Lincoln",
         "ru": "Линкольн для адвоката",
+        "it": "Avvocato di difesa - The Lincoln Lawyer",
         "pl": "Prawnik z Lincolna"
       },
       "release": "2027-02-11",
@@ -4929,7 +5823,10 @@
       "id": "invincible-s5",
       "title": "Invincible",
       "titles": {
-        "ru": "Неуязвимый"
+        "es": "Invencible",
+        "pt": "Invencível",
+        "ru": "Неуязвимый",
+        "pl": "Niezwyciężony"
       },
       "release": "2027-02-17",
       "season": 5,
@@ -5164,6 +6061,11 @@
       "type": "series",
       "id": "silo-s4",
       "title": "Silo",
+      "titles": {
+        "pt": "O Silo",
+        "ru": "Укрытие",
+        "pl": "Silos"
+      },
       "release": "2027-07-08",
       "season": 4,
       "platform": "Apple TV",
@@ -5214,8 +6116,12 @@
       "titles": {
         "en": "Delicious in Dungeon",
         "es": "Tragones y mazmorras",
+        "pt": "Delicious in Dungeon",
         "fr": "Gloutons & Dragons",
-        "ru": "Подземелье вкусностей"
+        "ru": "Подземелье вкусностей",
+        "de": "Delicious in Dungeon",
+        "it": "Dungeon Food",
+        "pl": "Delicious in Dungeon"
       },
       "release": "2027-10-01",
       "season": 2,
